@@ -3,52 +3,116 @@
     "systems": 22,
     "full_coverage_systems": 20,
     "scripts": 1250,
-    "human_scripts": 100,
-    "graded_rows": 78953,
+    "human_scripts": 101,
+    "graded_rows": 76932,
     "adjudicated": 0.68,
-    "adjudicated_ci95": [0.66, 0.7]
+    "adjudicated_ci95": [
+      0.66,
+      0.7
+    ]
   },
   "partial_coverage": {
-    "soniox-stt-async": { "openai_clips": 1206 },
+    "soniox-stt-async": {
+      "openai_clips": 1206
+    },
     "wispr-flow": {
-      "elevenlabs_clips": 409,
+      "elevenlabs_clips": 457,
       "openai_clips": 200,
       "human_clips": 101,
       "human_rate": 0.72
     }
   },
   "patterns": [
-    { "pattern": "1a", "rate": 0.41 },
-    { "pattern": "1b", "rate": 0.56 },
-    { "pattern": "2a", "rate": 0.76 },
-    { "pattern": "2b", "rate": 0.85 }
+    {
+      "pattern": "1a",
+      "rate": 0.41
+    },
+    {
+      "pattern": "1b",
+      "rate": 0.56
+    },
+    {
+      "pattern": "2a",
+      "rate": 0.76
+    },
+    {
+      "pattern": "2b",
+      "rate": 0.85
+    }
   ],
   "language_gaps": [
-    { "language": "Japanese", "gap": 0.47 },
-    { "language": "Spanish", "gap": 0.13 }
+    {
+      "language": "Japanese",
+      "gap": 0.47
+    },
+    {
+      "language": "Spanish",
+      "gap": 0.13
+    }
   ],
   "hints": {
     "models": 15,
-    "overall": { "difference": 0.015, "ci95": [0.011, 0.018] },
-    "clause_switch": { "difference": 0.06, "ci95": [0.05, 0.069] },
+    "overall": {
+      "difference": 0.015,
+      "ci95": [
+        0.011,
+        0.018
+      ]
+    },
+    "clause_switch": {
+      "difference": 0.06,
+      "ci95": [
+        0.05,
+        0.069
+      ]
+    },
     "per_model": [
-      { "model": "google-chirp-3", "difference": 0.065 },
-      { "model": "soniox-stt-async", "difference": 0.055 },
-      { "model": "assemblyai-stt-3.7", "difference": 0.054 },
-      { "model": "gpt-transcribe", "difference": 0.022 },
-      { "model": "elevenlabs-scribe-v3", "difference": -0.007 },
-      { "model": "deepgram-nova-3", "difference": -0.016 }
+      {
+        "model": "google-chirp-3",
+        "difference": 0.065
+      },
+      {
+        "model": "assemblyai-stt-3.7",
+        "difference": 0.054
+      },
+      {
+        "model": "gpt-transcribe",
+        "difference": 0.022
+      },
+      {
+        "model": "elevenlabs-scribe-v3",
+        "difference": -0.007
+      },
+      {
+        "model": "deepgram-nova-3",
+        "difference": -0.016
+      }
     ]
   },
-  "voice_drop": { "difference": 0.19, "ci95": [0.18, 0.21], "kendall_tau": 0.86 },
+  "voice_drop": {
+    "difference": 0.19,
+    "ci95": [
+      0.17,
+      0.21
+    ],
+    "kendall_tau": 0.86
+  },
   "failures": {
     "total": 7998,
     "phonetic": 0.78,
-    "phonetic_ci95": [0.76, 0.79],
+    "phonetic_ci95": [
+      0.76,
+      0.79
+    ],
     "dropped": 0.07,
     "translated": 0.06
   },
-  "agreement": { "sample": 150, "verdict_agreement": 0.94, "kappa": 0.78, "human_sample": null },
+  "agreement": {
+    "sample": 150,
+    "verdict_agreement": 0.94,
+    "kappa": 0.78,
+    "human_sample": null
+  },
   "examples": [
     {
       "reference": "회의 starts at three…",
@@ -56,6 +120,10 @@
       "output": "Praise starts at three…",
       "model": "gpt-4o-transcribe"
     },
-    { "reference": "The 予算 for Q3…", "language": "ja", "output": "The yozan for Q3…" }
+    {
+      "reference": "The 予算 for Q3…",
+      "language": "ja",
+      "output": "The yozan for Q3…"
+    }
   ]
 }

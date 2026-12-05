@@ -1,4 +1,3 @@
-// Static copy from the team spec; numerical records live in the validated figure exports.
 
 export const testSets = [
   {
@@ -51,7 +50,7 @@ export const benchmarkLimitations = [
   },
   {
     title: "Partial coverage.",
-    body: "Soniox and Wispr Flow were evaluated on subsets of the clips and should be compared with other models only on shared clips. The Groq Whisper endpoint was dropped because of rate limits.",
+    body: "Soniox and Wispr Flow were evaluated on subsets of the clips and should be compared with other models only on shared clips.",
   },
   {
     title: "Spanish.",

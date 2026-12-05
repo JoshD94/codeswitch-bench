@@ -153,13 +153,6 @@ export const screeningSchema = z
       avg_adjudicated: z.record(language, rate),
       pooled_ci95: z.record(language, interval),
     }),
-    only_key_wrong: z.object({
-      n_models: count,
-      latin_failures: count,
-      latin_failures_only_key_wrong: count,
-      share: rate,
-      by_category: z.record(pattern, z.tuple([count, count, rate])),
-    }),
     case_mes: z
       .array(
         z.object({
@@ -172,15 +165,6 @@ export const screeningSchema = z
         }),
       )
       .min(1),
-  })
-  .refine(({ only_key_wrong: misses, models }) => {
-    const totals = Object.values(misses.by_category);
-    return (
-      misses.n_models === models.length &&
-      totals.reduce((sum, [only]) => sum + only, 0) === misses.latin_failures_only_key_wrong &&
-      totals.reduce((sum, [, failed]) => sum + failed, 0) === misses.latin_failures &&
-      Math.abs(misses.latin_failures_only_key_wrong / misses.latin_failures - misses.share) < 0.0001
-    );
   });
 
 export type ScreeningData = z.infer<typeof screeningSchema>;

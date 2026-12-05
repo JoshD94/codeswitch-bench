@@ -1,6 +1,3 @@
-// Team-supplied findings from results/findings.md in JoshD94/codeswitch-bench
-// (codeswitch-results.md, December 5, 2026). Unless noted: 20 full-coverage models,
-// ElevenLabs voice, no language hint, adjudicated grading, 95% CIs bootstrapped over sentences.
 
 export type FindingExample = {
   lang: string;
@@ -64,8 +61,8 @@ export const findings = {
   voice: {
     id: "F4",
     key: "voice",
-    title: "The OpenAI voice is harder for every model, and the ranking barely changes",
-    body: "On the same sentences, the OpenAI voice lowered pass rates by 19 points on average (CI 18–21). All 20 models declined, by 3 to 25 points, and the ranking was largely preserved (τ = 0.86). There is no evidence of a home-voice advantage: the decline for ElevenLabs Scribe v3 differed from that of the other models by +1.3 points (CI −0.7 to +3.3), and OpenAI’s own models declined 4.2 points more on the OpenAI voice.",
+    title: "The OpenAI voice is harder for almost every model, and the ranking barely changes",
+    body: "On the same sentences, the OpenAI voice lowered pass rates by 19 points on average (CI 17–21). 19 of 20 models declined with an interval clear of zero, by 2 to 25 points, and the ranking was largely preserved (τ = 0.86). There is no evidence of a home-voice advantage: the decline for ElevenLabs Scribe v3 differed from that of the other models by +1.5 points (CI −0.5 to +3.5), and OpenAI’s own models declined 4.5 points more (CI 2.7–6.3) on the OpenAI voice.",
   },
   script: {
     id: "F5",
@@ -100,7 +97,7 @@ export const findings = {
     id: "F8",
     key: "hint",
     title: "A language hint mainly helps clause switches",
-    body: "Across 15 models, a language hint raised the pass rate by 1.5 points (CI +1.1 to +1.8). Clause switches improved by 6.0 points (CI +5.0 to +6.9); single-word patterns changed by less than 1 point. By model, the change was +6.5 points for Google Chirp 3, +5.5 for Soniox, +5.4 for AssemblyAI Universal 3.7, +2.2 for OpenAI gpt-transcribe, −0.7 for ElevenLabs Scribe v3 and −1.6 for Deepgram Nova-3. APIs accept different types of hint, so effects should be compared within each model.",
+    body: "Across 15 models, a language hint raised the pass rate by 1.5 points (CI +1.1 to +1.8). Clause switches improved by 6.0 points (CI +5.0 to +6.9); single-word patterns changed by less than 1 point. By model, the change was +6.5 points for Google Chirp 3, +5.4 for AssemblyAI Universal 3.7, +2.2 for OpenAI gpt-transcribe, −0.7 for ElevenLabs Scribe v3 and −1.6 for Deepgram Nova-3. APIs accept different types of hint, so effects should be compared within each model.",
   },
   open: {
     id: "F9",
@@ -112,7 +109,7 @@ export const findings = {
     id: "F10",
     key: "wispr",
     title: "Wispr Flow ranks mid-table on synthetic voices and near the top on human speech",
-    body: "Wispr Flow, a consumer dictation application, was evaluated on subsets. On 710 shared synthetic clips it passed 60%, and four APIs exceeded it with confidence intervals clear of zero. On the 101 human clips it passed 72%, ranking fifth of 13 systems with human runs; no API exceeded it with an interval clear of zero (highest: OpenAI gpt-4o-transcribe, 77%).",
+    body: "Wispr Flow, a consumer dictation application, was evaluated on subsets. On 758 shared synthetic clips it passed 61%, and four APIs exceeded it with confidence intervals clear of zero. On the 101 human clips it passed 72%, ranking fifth of 13 systems with human runs; no API exceeded it with an interval clear of zero (highest: OpenAI gpt-4o-transcribe, 77%).",
   },
   position: {
     id: "F11",

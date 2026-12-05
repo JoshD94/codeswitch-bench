@@ -1,21 +1,18 @@
 .paper-report {
-  --background: #fff;
-  --foreground: #21282b;
-  --primary: #1d514e;
-  --muted: #f3f4f2;
-  --muted-foreground: #545c61;
-  --border: #d6d8d5;
-  --destructive: #a54437;
-  --font-prose: Georgia, "Times New Roman", "Showcase CJK", serif;
-  --font-sans: "DM Sans", "Showcase CJK", "Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans CJK KR", sans-serif;
+  --background: transparent;
+  --foreground: var(--ad-ink);
+  --primary: var(--ad-brand);
+  --muted: var(--ad-fill);
+  --muted-foreground: var(--ad-ink-muted);
+  --border: var(--cs-line);
+  --destructive: var(--ad-danger);
+  --font-prose: var(--ad-font), "Showcase CJK", "Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans CJK KR", sans-serif;
+  --font-sans: var(--ad-font), "Showcase CJK", "Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans CJK KR", sans-serif;
   --font-mono: ui-monospace, monospace;
 
-  min-height: 100dvh;
-  color-scheme: light;
   color: var(--foreground);
   background: var(--background);
   font: 1rem/1.7 var(--font-prose);
-  font-variant-numeric: normal;
   overflow-wrap: anywhere;
 }
 
@@ -74,4 +71,11 @@
     padding-inline: 0;
     break-inside: avoid;
   }
+}
+
+.paper-report mark {
+  border-radius: 3px;
+  padding-inline: 2px;
+  background: var(--ad-brand-soft);
+  color: var(--ad-brand-soft-ink);
 }

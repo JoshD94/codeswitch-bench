@@ -23,7 +23,6 @@ export function ReportArticle() {
   return (
     <article className="showcase-page" aria-labelledby="page-title">
       <section className="showcase-hero" aria-labelledby="page-title">
-        <p className="eyebrow">Frontier AI Evals · Voice track · Team #42</p>
         <h1 id="page-title">{paperTitle}</h1>
         <p className="paper-authors">{teamMembers.map((member) => member.name).join(", ")}</p>
         <div className="paper-abstract">

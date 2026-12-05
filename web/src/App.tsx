@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { Search as SearchIcon } from 'react-feather'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { EmptyState } from '@/components/ui/empty-state'
@@ -13,7 +13,6 @@ import { Examples } from '@/pages/Examples'
 import { Method } from '@/pages/Method'
 import { HardCases } from '@/pages/HardCases'
 import { Explorer } from '@/pages/Explorer'
-import { Paper } from '@/pages/Paper'
 
 const PaperReport = lazy(() => import('@/pages/PaperReport'))
 
@@ -31,10 +30,10 @@ export default function App() {
             <Route path="hard-cases" element={<HardCases />} />
             <Route path="explorer" element={<Explorer />} />
             <Route path="method" element={<Method />} />
-            <Route path="paper" element={<Paper />} />
+            <Route path="paper" element={<Suspense fallback={null}><PaperReport /></Suspense>} />
             <Route path="*" element={<EmptyState icon={SearchIcon} title="Page not found" className="py-24" />} />
           </Route>
-          <Route path="paper/report" element={<Suspense fallback={null}><PaperReport /></Suspense>} />
+          <Route path="paper/report" element={<Navigate to="/paper" replace />} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

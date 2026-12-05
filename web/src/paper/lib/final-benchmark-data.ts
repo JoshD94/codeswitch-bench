@@ -100,7 +100,6 @@ export const finalBenchmarkSchema = z
 
 export type FinalBenchmarkData = z.infer<typeof finalBenchmarkSchema>;
 
-// Invalid supplied data is unavailable, never replaced with synthetic figures.
 const parsed = finalBenchmarkSchema.safeParse(suppliedExport);
 export const finalBenchmarkData = parsed.success ? parsed.data : null;
 export const finalBenchmarkDataError = parsed.success ? null : parsed.error.message;

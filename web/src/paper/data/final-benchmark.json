@@ -182,14 +182,14 @@
     ]
   },
   "grader": {
-    "graded_rows": 78953,
+    "graded_rows": 76932,
     "layers": {
       "strict": 0.538,
-      "lenient": 0.637,
+      "lenient": 0.636,
       "adjudicated": 0.639
     },
-    "lenient_failures": 28661,
-    "adjudicator_flips": 184,
+    "lenient_failures": 28006,
+    "adjudicator_flips": 233,
     "llm_agreement": {
       "sample_n": 150,
       "agreement": 0.94,

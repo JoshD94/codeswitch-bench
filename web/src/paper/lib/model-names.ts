@@ -1,4 +1,3 @@
-// Display names from the team dashboard (JoshD94/codeswitch-bench scripts/build_site_data.py).
 export const modelDisplayNames: Record<string, string> = {
   "elevenlabs-scribe-v3": "ElevenLabs Scribe v3",
   "gemini-3.5-transcribe": "Gemini 3.5 Transcribe",

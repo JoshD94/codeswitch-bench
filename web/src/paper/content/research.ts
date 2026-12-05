@@ -1,4 +1,3 @@
-// Team-supplied publication copy. Measurements live in the separately validated export.
 export const site = {
   repo: "https://github.com/JoshD94/codeswitch-bench",
 };

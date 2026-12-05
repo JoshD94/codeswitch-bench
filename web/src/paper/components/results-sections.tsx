@@ -10,7 +10,6 @@ import {
   CaseOutputsFigure,
   ErrorScatterFigure,
   GradingGapFigure,
-  IsolatedMissFigure,
   LanguageFigure,
   PatternFigure,
   HintFigure,
@@ -78,7 +77,6 @@ export function RoundOneSection() {
             <>
               <ErrorScatterFigure data={screeningData} />
               <section aria-labelledby="FIG-04b-title">
-                <IsolatedMissFigure data={screeningData} />
                 <p className="small-note">
                   <a href={screeningExportUrl} download="round-one-screening.json">
                     Download Round 1 screening data (JSON)

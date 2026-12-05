@@ -1,11 +1,10 @@
 import { useEffect } from 'react'
-import { Link, useLocation } from 'react-router-dom'
+import { useLocation } from 'react-router-dom'
 import { ReportArticle, paperTitle } from '@/paper/ReportArticle'
-import { site } from '@/paper/content/research'
 import './paper-report.css'
 
 export default function PaperReport() {
-  const { search, hash } = useLocation()
+  const { hash } = useLocation()
 
   useEffect(() => {
     const previousTitle = document.title
@@ -23,14 +22,7 @@ export default function PaperReport() {
 
   return (
     <div className="paper-report">
-      <nav className="paper-report-navigation" aria-label="Paper navigation">
-        <Link to={{ pathname: '/paper', search }}>← Back to Paper</Link>
-      </nav>
-      <main><ReportArticle /></main>
-      <footer className="paper-report-footer">
-        <p>CodeSwitch Bench</p>
-        <a href={site.repo}>Source on GitHub</a>
-      </footer>
+      <ReportArticle />
     </div>
   )
 }

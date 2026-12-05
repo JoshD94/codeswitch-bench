@@ -238,42 +238,6 @@ export function LanguageFigure({ data }: { data: ScreeningData }) {
   );
 }
 
-export function IsolatedMissFigure({ data }: { data: ScreeningData }) {
-  const result = data.only_key_wrong;
-  const detail = (only: number, failed: number) =>
-    `${only.toLocaleString("en-US")} of ${failed.toLocaleString("en-US")}`;
-  return (
-    <MeasuredFigure
-      id="FIG-04b"
-      title="Isolated switched-word failures"
-      caption={
-        <>
-          Round 1 screening results. In {percent(result.share)} of failed Spanish and Indonesian
-          transcripts ({detail(result.latin_failures_only_key_wrong, result.latin_failures)}), the
-          error was confined to the switched word. The analysis covers {result.n_models}{" "}
-          full-coverage models. Each recording can contribute a failure for each model. Case and
-          punctuation are normalized.
-        </>
-      }
-    >
-      <RateRows
-        decimals={1}
-        rows={[
-          {
-            label: "All patterns",
-            value: result.share,
-            detail: detail(result.latin_failures_only_key_wrong, result.latin_failures),
-          },
-          ...(["1a", "1b", "2a", "2b", "3"] as const).map((pattern) => {
-            const [only, failed, value] = result.by_category[pattern];
-            return { label: `Pattern ${pattern}`, value, detail: detail(only, failed) };
-          }),
-        ]}
-      />
-    </MeasuredFigure>
-  );
-}
-
 function ComparisonTable({
   headers,
   rows,

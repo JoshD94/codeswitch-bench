@@ -6,7 +6,7 @@ export const pipeline = {
     {
       name: "Full benchmark",
       size: "1,250 sentences (5 languages × 5 patterns × 50)",
-      audio: "ElevenLabs voice and OpenAI voice",
+      audio: "ElevenLabs voice and OpenAI voice (tts-1-hd)",
       purpose: "Screening and the main findings",
     },
     {

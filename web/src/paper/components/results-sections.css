@@ -184,7 +184,7 @@
 }
 
 :where(.paper-report) .results-bar-partial {
-  fill: #9aa9a7;
+  fill: var(--ad-ink-muted);
 }
 
 :where(.paper-report) .results-ci {
@@ -212,7 +212,7 @@
   position: absolute;
   top: 8px;
   height: 2px;
-  background: #929e9c;
+  background: var(--ad-ink-muted);
 }
 
 :where(.paper-report) .results-error-columns,
@@ -269,8 +269,8 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  border: 1.5px solid #62716f;
-  background: #fff;
+  border: 1.5px solid var(--ad-ink-muted);
+  background: var(--ad-surface);
 }
 
 :where(.paper-report) .results-dot-after {
@@ -332,15 +332,15 @@
 }
 
 :where(.paper-report) .results-target-meaning-lost {
-  background: #f3e6df;
+  background: var(--ad-danger-soft);
 }
 
 :where(.paper-report) .results-target-translated {
-  background: #f2edd8;
+  background: var(--ad-brand-soft);
 }
 
 :where(.paper-report) .results-target-correct {
-  background: #e4efeb;
+  background: var(--ad-success-soft);
 }
 
 :where(.paper-report) .results-data-table.results-failures-table {
@@ -464,7 +464,7 @@
 }
 
 :where(.paper-report) .results-bar-open {
-  fill: #a85025;
+  fill: var(--ad-brand);
 }
 
 :where(.paper-report) .results-rate-list > div,
@@ -681,7 +681,6 @@
     padding-block: 4px;
   }
 
-  /* The charts already print exact values; avoid duplicating them as disclosure tables. */
   :where(.paper-report) .results-data-details {
     display: none;
   }
@@ -708,15 +707,15 @@
   }
 
   :where(.paper-report) .results-bar {
-    fill: #4c5d4b;
+    fill: var(--ad-ink);
   }
 
   :where(.paper-report) .results-bar-partial {
-    fill: #92988e;
+    fill: var(--ad-ink-muted);
   }
 
   :where(.paper-report) .results-bar-track {
-    fill: #eee;
+    fill: var(--ad-fill);
   }
 
   :where(.paper-report) .results-measured-figure > header {

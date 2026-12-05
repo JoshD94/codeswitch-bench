@@ -7,8 +7,8 @@
 }
 :where(.paper-report) .showcase-page {
   max-width: 880px;
-  margin: auto;
-  padding: 0 40px;
+  margin: 0;
+  padding: 0 0 48px;
   font-family: var(--font-prose);
 }
 :where(.paper-report) .showcase-hero {
@@ -198,10 +198,10 @@
   white-space: nowrap;
 }
 :where(.paper-report) .diff-lost {
-  color: #a04436;
+  color: var(--ad-danger);
 }
 :where(.paper-report) .diff-translated {
-  color: #806225;
+  color: var(--ad-ink-muted);
 }
 :where(.paper-report) .diff-correct {
   color: var(--primary);
@@ -212,10 +212,10 @@
   margin-left: 5px;
 }
 :where(.paper-report) .label-lost {
-  color: #a04436;
+  color: var(--ad-danger);
 }
 :where(.paper-report) .label-translated {
-  color: #806225;
+  color: var(--ad-ink-muted);
 }
 :where(.paper-report) .label-correct {
   color: var(--primary);
@@ -395,7 +395,7 @@
 }
 @media (max-width: 760px) {
   :where(.paper-report) .showcase-page {
-    padding-inline: 24px;
+    padding-inline: 0;
   }
   :where(.paper-report) .showcase-hero {
     padding-top: 40px;
