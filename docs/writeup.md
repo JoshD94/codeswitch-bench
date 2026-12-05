@@ -1,6 +1,6 @@
 # CodeSwitch Bench: technical write-up
 
-Paste each `##` section into the matching heading of the submission form.
+Paste each `##` section into the matching heading of the submission form. The Reproduce section also belongs in the README.
 
 Numbers come from `results/graded.jsonl` on main: ElevenLabs TTS audio, no language hint, strict scoring unless noted. Before submitting, resolve every bracketed note:
 - **[HUMAN – update]**: these numbers come from the partial human set (61 clips; es, id, ko; 13 models). Refresh them.
@@ -43,7 +43,7 @@ Each task is one line of JSONL (`tasks/<lang>.jsonl`, spec in `tasks/SPEC.md`):
 - **Five categories, 50 sentences each per language:** 1a English sentence + one foreign word; 1b English sentence + one foreign word with no English equivalent (food, places, titles); 2a foreign sentence + one English word a native speaker would not normally borrow; 2b foreign sentence + a real English loanword, with native affixes where natural; 3 clause switch (two keys).
 - **Reference answers:** `accept` lists every correct written form (native script, simplified and traditional, standard romanization with and without tone marks or accents). The English translation is **never** accepted: writing "boss" for 老板 is the failure we measure. `accept_translit` holds katakana and hangul forms of English loanwords, which count only under lenient scoring.
 - **Controls built into the design:** `position` (start, middle, end) tests whether early language detection locks the transcript into the wrong language. Category 3 tests clause order (foreign-first vs English-first).
-- **Quality checks:** `scripts/validate_tasks.py` enforces the schema, 50 per category, key text appearing word for word in the sentence, no repeated key within a category, and no English gloss inside the accept lists. Sentences were written and reviewed by fluent speakers; uncertain ones are marked `review: true` (47 of 1,250). **[TEAM – name who reviewed each language.]**
+- **Quality checks:** `scripts/validate_tasks.py` enforces the schema, 50 per category, key text appearing word for word in the sentence, no repeated key within a category, and no English gloss inside the accept lists. Sentences were written and reviewed by fluent speakers; uncertain ones are marked `review: true` (47 of 1,250). Each language was validated by a fluent teammate: Joshua Dirga (Japanese, Mandarin, Indonesian), Junghoon Kim (Korean), Chimdi Ejiogu (Spanish).
 - **Human subset:** 100 sentences (2 hard + 2 easy per language and category, chosen from TTS results and hand-reviewed: 410 candidates, 78 rejected), recorded by team members and consenting friends.
 - **Realistic content:** about 60% of sentences are work talk (meetings, invoices, deadlines), with the rest daily life, food, places and culture.
 
@@ -68,4 +68,35 @@ Each task is one line of JSONL (`tasks/<lang>.jsonl`, spec in `tasks/SPEC.md`):
 6. **Scripts and spelling conventions are a large share of the error in Japanese and Korean** (31.4% and 36.8% strict vs 79.2% for Spanish). Lenient scoring separates "wrong word" from "valid but non-standard script".
 7. **[HUMAN – update] Human speech is much harder than TTS.** On the same 61 clips and 13 models, accuracy falls from 67.6% (TTS) to 32.9% (human). Every model drops: Gemini 3.5 Transcribe 82.0 → 45.9, ElevenLabs Scribe v3 73.8 → 36.1, Deepgram Nova-3 50.8 → 16.4. Synthetic-only benchmarks like CoSE-E overstate how well models handle code-switching. Because the human subset was chosen from TTS results (hard + easy), compare within each band; see the Human vs TTS page.
 
-**Reproduce:** `[TEAM – one command, e.g. uv run python eval/grade.py && uv run python scripts/build_site_data.py]` regrades every saved transcript and prints the leaderboard. Results site: https://codeswitch-bench.vercel.app
+## Reproduce
+
+Needs [uv](https://docs.astral.sh/uv/) and Python 3.11+. Every raw transcript is committed in `results/raw/` (one file per model), so regrading the full benchmark needs no API keys and no audio:
+
+```bash
+git clone https://github.com/JoshD94/codeswitch-bench && cd codeswitch-bench
+uv sync
+uv run python scripts/validate_tasks.py   # checks all 1,250 tasks against tasks/SPEC.md
+uv run python eval/grade.py               # regrades every transcript, prints the leaderboard
+```
+
+`eval/grade.py` writes `results/graded.jsonl` (one row per clip, model, audio source and hint) and `results/summary.json`, and prints strict, lenient, adjudicated accuracy and mixed error rate per model. Strict and lenient grading are deterministic code; adjudicated passes are read from the committed `results/adjudicated.jsonl`.
+
+**Re-running models from audio** needs provider keys in `.env` (names in `.env.example`). Runs resume by skipping finished rows, and `--max-cost` caps spending.
+
+```bash
+uv run python eval/run_api.py --models gpt-4o-transcribe --langs zh --limit 10   # quick check
+uv run python eval/run_api.py                                     # all API models, ElevenLabs voice, no hint + language hint
+uv run python eval/run_api.py --sources tts-openai                # second TTS voice
+uv run python eval/run_api.py --sources human                     # human recordings (audio pulled with scripts/pull_human.py)
+modal run open-models/modal_app.py --model qwen3-asr-1.7b --root . --out results/raw/qwen3-asr-1.7b.jsonl   # open-weight models on Modal
+```
+
+**Optional LLM adjudication** (off by default; it can only turn a lenient fail into a pass):
+
+```bash
+uv run python eval/adjudicate.py run       # Claude Haiku applies the rubric in eval/rubric.md
+uv run python eval/adjudicate.py confirm   # Claude Opus confirms new spellings
+uv run python eval/adjudicate.py agree     # Haiku vs Opus agreement (results/agreement.json)
+```
+
+**Smaller suite:** `tasks/subsets/mini50.jsonl` is a 50-clip subset that keeps the full ranking (held-out Kendall τ 0.849, mean absolute error 4.2 points over 100 splits of 20 models; see `results/mini_ablation.md`). It is uploaded to the Vals AI platform as a test suite but has not been run there.
