@@ -7,8 +7,10 @@ from build_site_data import LANGUAGES, MODELS
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "web" / "public" / "explorer-data"
 HINTS = ("none", "lang")
-SOURCES = ("tts", "tts-openai")
+SOURCES = ("tts", "tts-openai", "human")
 OPENAI_AUDIO = ROOT / "web" / "public" / "audio" / "tts-openai"
+HUMAN_AUDIO = ROOT / "web" / "public" / "audio" / "human"
+DETAIL_KEY = {"tts": "", "tts-openai": "oa_", "human": "hu_"}
 
 
 def load_tasks():
@@ -50,12 +52,13 @@ def main():
     chunks = defaultdict(dict)
     for t in tasks:
         oa_audio = (OPENAI_AUDIO / t["lang"] / f"{t['id']}.mp3").exists()
-        index.append([t["id"], t["text"], [k["text"] for k in t["keys"]], code(t["id"], "tts", "none"), code(t["id"], "tts", "lang"), code(t["id"], "tts-openai", "none"), code(t["id"], "tts-openai", "lang"), int(oa_audio)])
+        hu_audio = (HUMAN_AUDIO / t["lang"] / f"{t['id']}.mp3").exists()
+        index.append([t["id"], t["text"], [k["text"] for k in t["keys"]], code(t["id"], "tts", "none"), code(t["id"], "tts", "lang"), code(t["id"], "tts-openai", "none"), code(t["id"], "tts-openai", "lang"), int(oa_audio), int(hu_audio), code(t["id"], "human", "none"), code(t["id"], "human", "lang")])
         detail = {"keys": [{"text": k["text"], "gloss": k.get("gloss"), "accept": k.get("accept", []) + k.get("accept_translit", [])} for k in t["keys"]]}
         for source in SOURCES:
             for hint in HINTS:
                 got = runs.get((t["id"], source, hint), {})
-                key = hint if source == "tts" else f"oa_{hint}"
+                key = DETAIL_KEY[source] + hint
                 detail[key] = [[got[m]["text"], got[m].get("fail_label")] if m in got else None for m in order]
         chunks[t["lang"]][t["id"]] = detail
 

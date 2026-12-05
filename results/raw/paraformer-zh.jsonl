@@ -2498,3 +2498,104 @@
 {"id": "ko-2b-050", "model": "paraformer-zh", "source": "tts-openai", "hint": "none", "text": "", "seconds_audio": 2.544, "seconds_wall": 0.097, "error": null}
 {"id": "zh-3-050", "model": "paraformer-zh", "source": "tts-openai", "hint": "none", "text": "our team on the hacthon将近有五万块", "seconds_audio": 3.12, "seconds_wall": 0.093, "error": null}
 {"id": "zh-2b-050", "model": "paraformer-zh", "source": "tts-openai", "hint": "none", "text": "这个太慢太紧了能不能往后推", "seconds_audio": 3.192, "seconds_wall": 0.1, "error": null}
+{"id": "ko-1a-001", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "he starts at three so please don't believe", "seconds_audio": 3.3, "seconds_wall": 0.318, "error": null}
+{"id": "ja-1b-001", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i just grabp ed on a guilty for lunch at my desk", "seconds_audio": 3.6, "seconds_wall": 0.338, "error": null}
+{"id": "ko-3-001", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "puwho are china and tashnan day i still need the numbers from finance", "seconds_audio": 4.8, "seconds_wall": 0.382, "error": null}
+{"id": "zh-3-001", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "我今天要加班耍高语tomorrow", "seconds_audio": 4.02, "seconds_wall": 0.327, "error": null}
+{"id": "zh-1b-002", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "jipingqutz is my go to breakfast before stand up", "seconds_audio": 4.2, "seconds_wall": 0.348, "error": null}
+{"id": "es-2a-002", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "", "seconds_audio": 3.96, "seconds_wall": 0.296, "error": null}
+{"id": "id-2a-005", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i could handabout body", "seconds_audio": 4.2, "seconds_wall": 0.327, "error": null}
+{"id": "ko-2b-005", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "", "seconds_audio": 3.72, "seconds_wall": 0.309, "error": null}
+{"id": "id-3-005", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "carard gania mahatan so let's look for another bender", "seconds_audio": 4.8, "seconds_wall": 0.376, "error": null}
+{"id": "ja-1b-006", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "xindicu station is amazed during rush hour", "seconds_audio": 3.72, "seconds_wall": 0.342, "error": null}
+{"id": "ko-2b-006", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "cap jackey US so ownchchyang yyx or cancel this though", "seconds_audio": 3.84, "seconds_wall": 0.356, "error": null}
+{"id": "ko-1b-007", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "my mom always makes me a cook on my birthday", "seconds_audio": 3.18, "seconds_wall": 0.319, "error": null}
+{"id": "id-2a-007", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "angry bunked deer bus climbbut dolen contract near", "seconds_audio": 3.96, "seconds_wall": 0.331, "error": null}
+{"id": "ko-2a-007", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "contract就过年就一千万个环台哦", "seconds_audio": 3.36, "seconds_wall": 0.313, "error": null}
+{"id": "zh-3-007", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "oh i may true fun let's drive food after this call", "seconds_audio": 4.44, "seconds_wall": 0.35, "error": null}
+{"id": "ja-1a-008", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the kitital from monday's meeting never got shared", "seconds_audio": 4.32, "seconds_wall": 0.359, "error": null}
+{"id": "zh-2a-008", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "password我又忘了怎么办", "seconds_audio": 3.78, "seconds_wall": 0.328, "error": null}
+{"id": "zh-2a-009", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "airport那边堵塞特别严重", "seconds_audio": 4.5, "seconds_wall": 0.339, "error": null}
+{"id": "es-2b-009", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "alarance on not calld a rappra a last dress", "seconds_audio": 3.12, "seconds_wall": 0.321, "error": null}
+{"id": "ko-2a-010", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "", "seconds_audio": 3.84, "seconds_wall": 0.316, "error": null}
+{"id": "ko-2b-010", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "could gonna check a follower pregyle", "seconds_audio": 2.94, "seconds_wall": 0.288, "error": null}
+{"id": "es-2b-011", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "yes at least that's less slights", "seconds_audio": 2.52, "seconds_wall": 0.26, "error": null}
+{"id": "ja-3-011", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i data she ddodoor shagger he must daton on julucu over email", "seconds_audio": 5.16, "seconds_wall": 0.403, "error": null}
+{"id": "ja-2a-012", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "eleven yoga thank you your ly newly march data", "seconds_audio": 5.04, "seconds_wall": 0.383, "error": null}
+{"id": "ko-1b-013", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "we had kangatton at two AM after the deadline", "seconds_audio": 3.66, "seconds_wall": 0.338, "error": null}
+{"id": "es-1b-014", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "we should get的这个人novel on the queter", "seconds_audio": 3.3, "seconds_wall": 0.326, "error": null}
+{"id": "id-1b-014", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "we celebrated closing the deal with some dep but down", "seconds_audio": 3.66, "seconds_wall": 0.337, "error": null}
+{"id": "es-1a-015", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i added the several crashed twice during the demo", "seconds_audio": 3.18, "seconds_wall": 0.322, "error": null}
+{"id": "id-1a-015", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "our blondon keeps acsing for a mobile app", "seconds_audio": 3.72, "seconds_wall": 0.341, "error": null}
+{"id": "ja-1a-015", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "grab your kasa it's pouring outside", "seconds_audio": 3.42, "seconds_wall": 0.307, "error": null}
+{"id": "es-3-015", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the little galienhad really saved godial because i mve tomorrow", "seconds_audio": 4.26, "seconds_wall": 0.358, "error": null}
+{"id": "id-1a-016", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "that are part got move to three o'clock", "seconds_audio": 3.36, "seconds_wall": 0.3, "error": null}
+{"id": "ko-1a-016", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "his chonabbono isn't in the company directory", "seconds_audio": 3.96, "seconds_wall": 0.324, "error": null}
+{"id": "ja-1b-016", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the economy guy after work is mandatory apparently", "seconds_audio": 4.02, "seconds_wall": 0.332, "error": null}
+{"id": "ko-1b-016", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i booked the hotel in conknoam for the client visit", "seconds_audio": 3.48, "seconds_wall": 0.317, "error": null}
+{"id": "id-3-016", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the canothe occup son you just need to show up at the airport", "seconds_audio": 4.98, "seconds_wall": 0.38, "error": null}
+{"id": "id-2b-017", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "for a new old i could upload good drive gunn dollar", "seconds_audio": 4.14, "seconds_wall": 0.341, "error": null}
+{"id": "ko-3-017", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "did you uplosomewhere", "seconds_audio": 3.9, "seconds_wall": 0.303, "error": null}
+{"id": "id-3-018", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "grew on grrap a necks so bounded so let's book the bigger one", "seconds_audio": 4.2, "seconds_wall": 0.352, "error": null}
+{"id": "es-1a-019", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "can you rab p the avis before you leave looffice", "seconds_audio": 3.06, "seconds_wall": 0.301, "error": null}
+{"id": "zh-1b-020", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the client sent us a whole box of european for mid autumn", "seconds_audio": 4.62, "seconds_wall": 0.369, "error": null}
+{"id": "es-3-020", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "as saka o that pilillaccoseea can someone wit more", "seconds_audio": 4.14, "seconds_wall": 0.342, "error": null}
+{"id": "es-2a-021", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "they look ked here at the bank at this the gase area", "seconds_audio": 3.06, "seconds_wall": 0.303, "error": null}
+{"id": "es-2b-021", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "we money a heir loommy approval left back as yillness", "seconds_audio": 3.06, "seconds_wall": 0.304, "error": null}
+{"id": "ko-1b-022", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "my cousin runs a cafe and song zzgu", "seconds_audio": 3.3, "seconds_wall": 0.321, "error": null}
+{"id": "zh-2b-022", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "我们下午信一下进步", "seconds_audio": 3.96, "seconds_wall": 0.302, "error": null}
+{"id": "ko-3-022", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "mangeel kill got also and they want a second round", "seconds_audio": 3.6, "seconds_wall": 0.321, "error": null}
+{"id": "id-1a-023", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "please double checked the tumula on the second invoice", "seconds_audio": 3.72, "seconds_wall": 0.331, "error": null}
+{"id": "ja-1a-023", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "she dad so much young this month is insane", "seconds_audio": 3.84, "seconds_wall": 0.334, "error": null}
+{"id": "id-2b-024", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "progress ngi manner who did somemy manners get on", "seconds_audio": 3.36, "seconds_wall": 0.313, "error": null}
+{"id": "zh-3-024", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "期中考试考咋了i really need to ssily order", "seconds_audio": 4.8, "seconds_wall": 0.356, "error": null}
+{"id": "es-2a-026", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "mummles are necessary there are must cheirs but a less alone ruld us", "seconds_audio": 4.08, "seconds_wall": 0.337, "error": null}
+{"id": "id-2b-026", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "well done attract the angary but he tp people devalus", "seconds_audio": 3.9, "seconds_wall": 0.316, "error": null}
+{"id": "es-3-026", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "a recent the proposal but alled the authoria a young condisner", "seconds_audio": 4.14, "seconds_wall": 0.339, "error": null}
+{"id": "zh-1a-028", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "for this trip my eis one three type", "seconds_audio": 3.78, "seconds_wall": 0.316, "error": null}
+{"id": "es-1b-028", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "we make the investors at a cafe and drop with the bed", "seconds_audio": 4.14, "seconds_wall": 0.33, "error": null}
+{"id": "ja-2a-029", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "could i am don't not complaint but a diosity ni know", "seconds_audio": 4.32, "seconds_wall": 0.343, "error": null}
+{"id": "ko-2a-030", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "sir jickiy cause not on behavior got micanhaa jama", "seconds_audio": 3.9, "seconds_wall": 0.321, "error": null}
+{"id": "zh-2a-030", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "这个neighborhood晚上挺安全的", "seconds_audio": 4.86, "seconds_wall": 0.368, "error": null}
+{"id": "es-1a-031", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "right in the middle of the demo michapuzalda rows", "seconds_audio": 3.3, "seconds_wall": 0.326, "error": null}
+{"id": "zh-2b-031", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "我晚上要debug一下这个借口", "seconds_audio": 4.44, "seconds_wall": 0.331, "error": null}
+{"id": "id-1b-032", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the clients had quwitters moved ved gooning and last month", "seconds_audio": 4.02, "seconds_wall": 0.334, "error": null}
+{"id": "ja-2a-032", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "a starwer dentistney koogara google yasinemas", "seconds_audio": 4.8, "seconds_wall": 0.384, "error": null}
+{"id": "id-2b-032", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "too long this he might lugggy divenii saw a boadming moon", "seconds_audio": 4.2, "seconds_wall": 0.351, "error": null}
+{"id": "ko-1a-033", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i'm so tired all this shaggan is killing me", "seconds_audio": 3.9, "seconds_wall": 0.307, "error": null}
+{"id": "zh-3-033", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "have you free this weekend我们一起去爬山吧", "seconds_audio": 4.5, "seconds_wall": 0.354, "error": null}
+{"id": "ja-3-034", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the new higher seems great so school maggieda ship", "seconds_audio": 5.4, "seconds_wall": 0.394, "error": null}
+{"id": "es-1a-035", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i think we should ask the climb from what temple", "seconds_audio": 2.76, "seconds_wall": 0.28, "error": null}
+{"id": "zh-1a-035", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i'm so hungry let's go to fun", "seconds_audio": 3.72, "seconds_wall": 0.321, "error": null}
+{"id": "ja-2b-035", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "just a daughta merged sharp day ill", "seconds_audio": 3.9, "seconds_wall": 0.309, "error": null}
+{"id": "id-3-035", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i can't find the receipt guy negaating the lundy mobile", "seconds_audio": 4.92, "seconds_wall": 0.375, "error": null}
+{"id": "id-1b-036", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the shipment is stuck at dangjung breill again", "seconds_audio": 3.9, "seconds_wall": 0.33, "error": null}
+{"id": "id-2a-036", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "a goona visa a good night but and a gollisa kit the hospital", "seconds_audio": 5.46, "seconds_wall": 0.4, "error": null}
+{"id": "es-2b-037", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the cety came came for one race in corcorrived the plane day", "seconds_audio": 3.78, "seconds_wall": 0.347, "error": null}
+{"id": "ko-1a-038", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the whole team is still waiting on your top zone", "seconds_audio": 3.54, "seconds_wall": 0.325, "error": null}
+{"id": "id-1b-038", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "my mom can't make it the sunday she has arisson", "seconds_audio": 4.86, "seconds_wall": 0.371, "error": null}
+{"id": "zh-2b-038", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "这个方案我觉得不太make sense", "seconds_audio": 3.96, "seconds_wall": 0.313, "error": null}
+{"id": "ko-2a-039", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "year johnny man surickey bodies all called impossible the air", "seconds_audio": 4.44, "seconds_wall": 0.358, "error": null}
+{"id": "ja-3-039", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "house sent the tract tonight income or sh ter handso sticuaside", "seconds_audio": 5.16, "seconds_wall": 0.4, "error": null}
+{"id": "ko-1a-040", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "don't forget to bring your your gun", "seconds_audio": 2.34, "seconds_wall": 0.252, "error": null}
+{"id": "zh-1a-040", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "hold on let me check my really", "seconds_audio": 3.84, "seconds_wall": 0.315, "error": null}
+{"id": "ja-2b-041", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "mother she may neded a lunch delkey died ers", "seconds_audio": 4.8, "seconds_wall": 0.364, "error": null}
+{"id": "ko-3-041", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "my mom is visiting this week poezal communter to angchang ing a booker", "seconds_audio": 4.56, "seconds_wall": 0.363, "error": null}
+{"id": "zh-1b-042", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "a lot of korean companies have offices in wanzeni", "seconds_audio": 4.92, "seconds_wall": 0.365, "error": null}
+{"id": "es-1b-043", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i solutely said the alulto to review the party first", "seconds_audio": 3.48, "seconds_wall": 0.308, "error": null}
+{"id": "zh-1b-044", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "everyone at bido seems to rent near a theety", "seconds_audio": 4.8, "seconds_wall": 0.343, "error": null}
+{"id": "ja-2b-044", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "have why i asked the officer she met the mass", "seconds_audio": 4.92, "seconds_wall": 0.336, "error": null}
+{"id": "ja-1b-045", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i picked up an egyban for the train right to nagoya", "seconds_audio": 4.26, "seconds_wall": 0.317, "error": null}
+{"id": "es-2a-045", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "he had better alone the vocgarlio moduor traffic", "seconds_audio": 4.08, "seconds_wall": 0.268, "error": null}
+{"id": "ja-2a-046", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "knopparty loggto the tabby nenew jerna weird", "seconds_audio": 6.0, "seconds_wall": 0.219, "error": null}
+{"id": "ja-2b-046", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "ashanalo presentation control soddu", "seconds_audio": 4.2, "seconds_wall": 0.176, "error": null}
+{"id": "ko-2b-046", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "ekining spect他是从虐是谁样", "seconds_audio": 3.3, "seconds_wall": 0.163, "error": null}
+{"id": "zh-2b-046", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "quota这个季度完成了吗", "seconds_audio": 4.26, "seconds_wall": 0.173, "error": null}
+{"id": "id-1a-048", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "remember to lock the office door younger lober", "seconds_audio": 4.86, "seconds_wall": 0.195, "error": null}
+{"id": "zh-2a-049", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "我们公司的年会再喝掉吧", "seconds_audio": 4.74, "seconds_wall": 0.184, "error": null}
+{"id": "es-3-049", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the air crash during the pitch give it a winds are gonna leathe the vil", "seconds_audio": 4.68, "seconds_wall": 0.194, "error": null}
+{"id": "ja-3-049", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i need a coffee can know who don't not do the day line liunit", "seconds_audio": 5.34, "seconds_wall": 0.206, "error": null}
+{"id": "es-1b-050", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "i'm going to be in east ast grab lunch", "seconds_audio": 2.52, "seconds_wall": 0.138, "error": null}
+{"id": "ja-1a-003", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "the your son for cute trigger car again", "seconds_audio": 3.18, "seconds_wall": 0.142, "error": null}
+{"id": "id-2a-003", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "slowly this is a senior i cook on bahmona here", "seconds_audio": 4.08, "seconds_wall": 0.153, "error": null}
+{"id": "zh-1a-038", "model": "paraformer-zh", "source": "human", "hint": "none", "text": "honestly a team needs a bigger banang concert", "seconds_audio": 3.72, "seconds_wall": 0.155, "error": null}

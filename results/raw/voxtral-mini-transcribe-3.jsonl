@@ -3748,56 +3748,40 @@
 {"id": "es-3-027", "model": "voxtral-mini-transcribe-3", "source": "tts-openai", "hint": "none", "text": "The meeting ran long, así que llego tarde a la comida.", "seconds_audio": 3.264, "seconds_wall": 2.672, "error": null}
 {"id": "es-2b-050", "model": "voxtral-mini-transcribe-3", "source": "tts-openai", "hint": "none", "text": "Mi laptop se volvió a congelar en plena junta.", "seconds_audio": 2.76, "seconds_wall": 6.184, "error": null}
 {"id": "es-1a-017", "model": "voxtral-mini-transcribe-3", "source": "tts-openai", "hint": "none", "text": "Tell the team the jefe wants it by Friday.", "seconds_audio": 2.616, "seconds_wall": 7.793, "error": null}
-{"id": "id-1a-015", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.569, "error": null}
 {"id": "es-3-049", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "The app crashed during the pitch. Qué vergüenza con el cliente nuevo.", "seconds_audio": 4.68, "seconds_wall": 0.779, "error": null}
-{"id": "id-1b-036", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.412, "error": null}
 {"id": "es-2a-002", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 0.939, "error": null}
-{"id": "id-1a-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.466, "error": null}
 {"id": "es-3-026", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Ahora hice un teproposal, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 4.288, "error": null}
 {"id": "es-3-015", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Necesito que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 4.366, "error": null}
 {"id": "es-1b-028", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "We met the investors at a cafe in Çapultepe.", "seconds_audio": 4.14, "seconds_wall": 7.599, "error": null}
 {"id": "es-1a-031", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 8.745, "error": null}
 {"id": "es-3-015", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Necesito que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 0.49, "error": null}
 {"id": "es-1b-014", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "We should cater chinas and novada for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 8.982, "error": null}
-{"id": "id-1a-023", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.284, "error": null}
 {"id": "es-1a-015", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Ayer, the server crashed twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 0.477, "error": null}
 {"id": "es-2b-037", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Necesito que me formulares el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 8.084, "error": null}
-{"id": "id-1b-038", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.286, "error": null}
 {"id": "es-1a-015", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Ayer, the server crashed twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 0.981, "error": null}
 {"id": "es-1a-035", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 0.408, "error": null}
 {"id": "es-2a-026", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 4.08, "seconds_wall": 0.714, "error": null}
-{"id": "id-1b-014", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.279, "error": null}
 {"id": "es-1b-050", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "I'm going to the Chinese to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 6.148, "error": null}
-{"id": "id-1a-048", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.306, "error": null}
-{"id": "id-1b-032", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.163, "error": null}
 {"id": "es-2b-021", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Mi manager no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 0.434, "error": null}
 {"id": "es-1a-035", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 0.341, "error": null}
 {"id": "es-2b-037", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Necesito que me formulares el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 0.728, "error": null}
-{"id": "id-1a-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.372, "error": null}
-{"id": "id-1a-048", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.726, "error": null}
-{"id": "id-1b-038", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.041, "error": null}
 {"id": "es-1b-028", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "We met the investors at a cafe in Çapultepe.", "seconds_audio": 4.14, "seconds_wall": 3.241, "error": null}
 {"id": "es-3-020", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Ya se acabó el café en la cocina. ¿Quieren someone with a more?", "seconds_audio": 4.14, "seconds_wall": 1.462, "error": null}
 {"id": "es-2a-045", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Y que tarde a la junta porque había mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 1.178, "error": null}
-{"id": "id-1b-036", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.267, "error": null}
 {"id": "es-3-020", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Ya se acabó el café en la cocina. ¿Quieren someone with a more?", "seconds_audio": 4.14, "seconds_wall": 0.615, "error": null}
 {"id": "es-2a-021", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 0.754, "error": null}
 {"id": "es-2a-002", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 3.038, "error": null}
 {"id": "es-2b-021", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Mi manager no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 1.084, "error": null}
 {"id": "es-3-026", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Already sent a proposal, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 0.727, "error": null}
 {"id": "es-1a-019", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Can you grab the Yaves before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 1.625, "error": null}
-{"id": "id-1a-015", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.293, "error": null}
 {"id": "es-2a-021", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 1.42, "error": null}
 {"id": "es-2b-009", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Hagamos una cola rápida a las tres.", "seconds_audio": 3.12, "seconds_wall": 0.727, "error": null}
 {"id": "es-2b-011", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Gestern listest du Slides.", "seconds_audio": 2.52, "seconds_wall": 0.458, "error": null}
 {"id": "es-2a-045", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Y que tarde a la junta porque había mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 0.475, "error": null}
-{"id": "id-1a-023", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.307, "error": null}
 {"id": "es-1a-019", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Can you grab the Yaves before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 0.437, "error": null}
 {"id": "es-2b-011", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Ya están listas las slides.", "seconds_audio": 2.52, "seconds_wall": 0.372, "error": null}
 {"id": "es-1a-031", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 0.652, "error": null}
 {"id": "es-1b-050", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "I'm going to the Chinese to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 0.532, "error": null}
-{"id": "id-1b-014", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.287, "error": null}
-{"id": "id-1b-032", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.277, "error": null}
 {"id": "es-2b-009", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Hagamos una cola rápida a las tres.", "seconds_audio": 3.12, "seconds_wall": 0.444, "error": null}
 {"id": "es-1b-014", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "We should cater chinas and novada for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 10.049, "error": null}
 {"id": "es-2a-026", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 4.08, "seconds_wall": 9.867, "error": null}
@@ -3806,14 +3790,10 @@
 {"id": "es-3-049", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "The app crashed during the pitch. Qué vergüenza con el cliente nuevo.", "seconds_audio": 4.68, "seconds_wall": 9.366, "error": null}
 {"id": "ko-2a-010", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "네이버허드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 0.859, "error": null}
 {"id": "ko-1a-038", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "The whole team is still waiting on your 답장.", "seconds_audio": 3.54, "seconds_wall": 1.43, "error": null}
-{"id": "id-2a-005", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.133, "error": null}
 {"id": "ko-3-001", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 0.537, "error": null}
-{"id": "id-3-005", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.371, "error": null}
 {"id": "ko-3-041", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 1.933, "error": null}
 {"id": "ko-1a-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 0.511, "error": null}
 {"id": "ko-2b-006", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "갑자기 비와서 오늘 저녁 약속 캔서 됐어.", "seconds_audio": 3.84, "seconds_wall": 3.679, "error": null}
-{"id": "id-2a-007", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.346, "error": null}
-{"id": "id-3-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.31, "error": null}
 {"id": "ko-3-001", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 0.616, "error": null}
 {"id": "ko-1a-040", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Don't forget to bring your yukon.", "seconds_audio": 2.34, "seconds_wall": 0.458, "error": null}
 {"id": "ko-1b-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 0.424, "error": null}
@@ -3821,52 +3801,152 @@
 {"id": "ko-1a-040", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Don't forget to bring your yukon.", "seconds_audio": 2.34, "seconds_wall": 0.391, "error": null}
 {"id": "ko-1b-013", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "We had gamjatang at 2:00 AM after the deadline.", "seconds_audio": 3.66, "seconds_wall": 0.493, "error": null}
 {"id": "ko-3-022", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "면접 결과 나왔어. And they won a second round.", "seconds_audio": 3.6, "seconds_wall": 1.122, "error": null}
-{"id": "id-3-035", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.29, "error": null}
 {"id": "ko-2a-039", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "이 일정이면, 솔직히 말해서, 거의 임포서블이에요.", "seconds_audio": 4.44, "seconds_wall": 2.216, "error": null}
-{"id": "id-3-035", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.924, "error": null}
 {"id": "ko-3-017", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "발표 자료 아직 못 받았는데. Did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 0.516, "error": null}
 {"id": "ko-2b-046", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 7.086, "error": null}
-{"id": "id-2a-007", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.267, "error": null}
-{"id": "id-2b-032", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.449, "error": null}
 {"id": "ko-1a-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 0.602, "error": null}
 {"id": "ko-1a-001", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Pray starts at 3, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 7.693, "error": null}
-{"id": "id-2a-036", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.426, "error": null}
-{"id": "id-3-005", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.298, "error": null}
-{"id": "id-2b-017", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.447, "error": null}
 {"id": "ko-3-041", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "My mom is visiting this week. 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 0.502, "error": null}
 {"id": "ko-2a-030", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "솔직히, 그 사람 비헤이버가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 0.506, "error": null}
 {"id": "ko-1b-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 1.054, "error": null}
 {"id": "ko-1b-013", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "We had gamjatang at 2:00 AM after the deadline.", "seconds_audio": 3.66, "seconds_wall": 1.086, "error": null}
 {"id": "ko-2a-007", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 0.487, "error": null}
 {"id": "ko-2b-010", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "그 건은 제가 팔로우업 할게요.", "seconds_audio": 2.94, "seconds_wall": 0.798, "error": null}
-{"id": "id-3-018", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.266, "error": null}
 {"id": "ko-2a-039", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "이 일정이면, 솔직히 말해서, 거의 임파서블이에요.", "seconds_audio": 4.44, "seconds_wall": 10.623, "error": null}
-{"id": "id-2b-032", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.333, "error": null}
-{"id": "id-3-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.444, "error": null}
-{"id": "id-2a-003", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.347, "error": null}
 {"id": "ko-2b-010", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "그 건은 제가 팔로우업 할게요.", "seconds_audio": 2.94, "seconds_wall": 1.381, "error": null}
-{"id": "id-3-018", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.328, "error": null}
 {"id": "ko-1b-022", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "My cousin runs a cafe in Seongsu-dong.", "seconds_audio": 3.3, "seconds_wall": 1.233, "error": null}
 {"id": "ko-2b-005", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 0.501, "error": null}
-{"id": "id-2b-017", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.384, "error": null}
-{"id": "id-2a-036", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.248, "error": null}
-{"id": "id-2a-005", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.295, "error": null}
-{"id": "id-2b-026", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.308, "error": null}
 {"id": "ko-2a-010", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "네이버허드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 1.108, "error": null}
-{"id": "id-2b-024", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 2.407, "error": null}
 {"id": "ko-1b-007", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "My mom always makes miyeokguk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 1.436, "error": null}
-{"id": "id-2b-026", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.349, "error": null}
 {"id": "ko-3-017", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "발표 자료 아직 못 받았는데. Did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 0.577, "error": null}
 {"id": "ko-2b-006", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "갑자기 비와서 오늘 저녁 약속 캔서 됐어.", "seconds_audio": 3.84, "seconds_wall": 8.702, "error": null}
 {"id": "ko-1a-038", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "The whole team is still waiting on your 답장.", "seconds_audio": 3.54, "seconds_wall": 1.105, "error": null}
-{"id": "id-2b-024", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.327, "error": null}
 {"id": "ko-2b-046", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 0.634, "error": null}
 {"id": "ko-1a-033", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "I'm so tired. All this yagen is killing me.", "seconds_audio": 3.9, "seconds_wall": 0.448, "error": null}
 {"id": "ko-1a-033", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "I'm so tired. All this yagen is killing me.", "seconds_audio": 3.9, "seconds_wall": 1.149, "error": null}
 {"id": "ko-2b-005", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 1.501, "error": null}
 {"id": "ko-1a-001", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Pray starts at 3, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 10.658, "error": null}
-{"id": "id-2a-003", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.116, "error": null}
 {"id": "ko-2a-030", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "솔직히, 그 사람 비헤이버가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 0.499, "error": null}
 {"id": "ko-3-022", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "면접 결과 나왔어. And they won a second round.", "seconds_audio": 3.6, "seconds_wall": 1.436, "error": null}
 {"id": "ko-1b-007", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "My mom always makes miyeokguk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 15.362, "error": null}
 {"id": "ko-2a-007", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 7.472, "error": null}
+{"id": "zh-3-001", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "我今天要加班，so I'll call you tomorrow。", "seconds_audio": 4.02, "seconds_wall": 0.782, "error": null}
+{"id": "id-1a-048", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Remember to lock the office door. Jangan lupa.", "seconds_audio": 4.86, "seconds_wall": 0.881, "error": null}
+{"id": "ja-1a-023", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "She did so much yangyo this month. It's insane.", "seconds_audio": 3.84, "seconds_wall": 1.082, "error": null}
+{"id": "id-2b-032", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Tolong di-remind lagi timnya soal laporan mingguan.", "seconds_audio": 4.2, "seconds_wall": 1.125, "error": null}
+{"id": "id-2b-024", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Progressnya gimana? Udah sampai mana sekarang?", "seconds_audio": 3.36, "seconds_wall": 1.53, "error": null}
+{"id": "id-2b-026", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Gue udah ngechat dia dari pagi, tapi belum dibalas.", "seconds_audio": 3.9, "seconds_wall": 0.497, "error": null}
+{"id": "zh-3-024", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "期中考试考假了，I really need to study harder。", "seconds_audio": 4.8, "seconds_wall": 0.598, "error": null}
+{"id": "zh-2b-046", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "过他这个季度完成了吗？", "seconds_audio": 4.26, "seconds_wall": 1.901, "error": null}
+{"id": "ja-2b-041", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "まず、チーム内でアラインしておきたいです。", "seconds_audio": 4.8, "seconds_wall": 1.282, "error": null}
+{"id": "ja-2b-041", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "まず、チーム内でアラインしておきたいです。", "seconds_audio": 4.8, "seconds_wall": 0.567, "error": null}
+{"id": "zh-1b-020", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "The client sent us a whole box of Yuebing for mid-autumn.", "seconds_audio": 4.62, "seconds_wall": 0.484, "error": null}
+{"id": "id-3-035", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "I can't find the receipt. Kayaknya ketinggalan di mobil.", "seconds_audio": 4.92, "seconds_wall": 0.837, "error": null}
+{"id": "ja-3-034", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "The new hire seems great. すごく真面目だし。", "seconds_audio": 5.4, "seconds_wall": 1.245, "error": null}
+{"id": "ja-3-034", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "The new hire seems great. すごく真面目だし。", "seconds_audio": 5.4, "seconds_wall": 2.899, "error": null}
+{"id": "zh-2b-038", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "这个方案，我觉得不太make sense。", "seconds_audio": 3.96, "seconds_wall": 1.144, "error": null}
+{"id": "zh-1a-040", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Hold on, let me check my hourly.", "seconds_audio": 3.84, "seconds_wall": 0.455, "error": null}
+{"id": "zh-3-033", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "If you are free this weekend，我们一起去爬山吧。", "seconds_audio": 4.5, "seconds_wall": 0.958, "error": null}
+{"id": "id-3-018", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Ruang rapatnya kecil banget, so let's book the bigger one.", "seconds_audio": 4.2, "seconds_wall": 3.235, "error": null}
+{"id": "id-3-005", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Harganya kemahalan, so let's look for another vendor.", "seconds_audio": 4.8, "seconds_wall": 0.827, "error": null}
+{"id": "zh-2a-049", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "我们公司的年会在hotel吧。", "seconds_audio": 4.74, "seconds_wall": 1.019, "error": null}
+{"id": "ja-1a-015", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Grab your kasa. It's pouring outside.", "seconds_audio": 3.42, "seconds_wall": 1.129, "error": null}
+{"id": "ja-2b-035", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "テストを取ったら、メールしちゃっていいよ。", "seconds_audio": 3.9, "seconds_wall": 0.84, "error": null}
+{"id": "zh-1b-020", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "The client sent us a whole box of Yuebing for mid-autumn.", "seconds_audio": 4.62, "seconds_wall": 0.542, "error": null}
+{"id": "ja-1b-001", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "I just grabbed an onigiri for lunch at my desk.", "seconds_audio": 3.6, "seconds_wall": 3.675, "error": null}
+{"id": "ja-1b-045", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "I picked up an ekiben for the train ride to Nagoya.", "seconds_audio": 4.26, "seconds_wall": 0.6, "error": null}
+{"id": "zh-2b-031", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "我晚上要debug一下这个借口。", "seconds_audio": 4.44, "seconds_wall": 0.526, "error": null}
+{"id": "ja-2a-029", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "クライアントの complaint、まだ対応してないの。", "seconds_audio": 4.32, "seconds_wall": 0.491, "error": null}
+{"id": "zh-2b-022", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "我们下午星期下进步。", "seconds_audio": 3.96, "seconds_wall": 0.488, "error": null}
+{"id": "id-3-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Tiketnya sudah aku pesan. You just need to show up at the airport.", "seconds_audio": 4.98, "seconds_wall": 1.181, "error": null}
+{"id": "zh-2b-046", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "过他这个季度完成了吗？", "seconds_audio": 4.26, "seconds_wall": 0.437, "error": null}
+{"id": "zh-1b-044", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Everyone at Baidu seems to rent near CRT.", "seconds_audio": 4.8, "seconds_wall": 0.508, "error": null}
+{"id": "id-2a-007", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Angry banget dia pas klien batalin kontraknya.", "seconds_audio": 3.96, "seconds_wall": 0.479, "error": null}
+{"id": "id-2a-007", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Angry banget dia pas klien batalin kontraknya.", "seconds_audio": 3.96, "seconds_wall": 0.535, "error": null}
+{"id": "ja-1b-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "The nomikai after work is mandatory, apparently.", "seconds_audio": 4.02, "seconds_wall": 0.482, "error": null}
+{"id": "id-1b-032", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "The client's headquarters moved to Kundigan last month.", "seconds_audio": 4.02, "seconds_wall": 0.48, "error": null}
+{"id": "ja-1a-015", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Grab your kasa. It's pouring outside.", "seconds_audio": 3.42, "seconds_wall": 0.463, "error": null}
+{"id": "id-1b-036", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "The shipment is stuck at Tanjung Priok again.", "seconds_audio": 3.9, "seconds_wall": 2.893, "error": null}
+{"id": "ja-2a-012", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "レベニューが先月より2折も落ちている。", "seconds_audio": 5.04, "seconds_wall": 0.502, "error": null}
+{"id": "zh-1a-028", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "For this trip, my ES1 is pretty tight.", "seconds_audio": 3.78, "seconds_wall": 0.951, "error": null}
+{"id": "zh-2b-022", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "我们下午星期下进步。", "seconds_audio": 3.96, "seconds_wall": 0.436, "error": null}
+{"id": "ja-2b-046", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "明日のプレゼンテーション、緊張する。", "seconds_audio": 4.2, "seconds_wall": 0.408, "error": null}
+{"id": "id-1a-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "The rapat got moved to 3:00.", "seconds_audio": 3.36, "seconds_wall": 10.573, "error": null}
+{"id": "ja-1a-008", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "The Gichiroku from Monday's meeting never got shared.", "seconds_audio": 4.32, "seconds_wall": 0.42, "error": null}
+{"id": "zh-3-007", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "我还没吃午饭，Let's grab food after this call。", "seconds_audio": 4.44, "seconds_wall": 0.522, "error": null}
+{"id": "ja-3-049", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "I need more coffee. 昨日ほとんど寝てないんだよね。", "seconds_audio": 5.34, "seconds_wall": 13.824, "error": null}
+{"id": "zh-3-024", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "期中考试考假了，I really need to study harder。", "seconds_audio": 4.8, "seconds_wall": 0.448, "error": null}
+{"id": "id-2b-017", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "File-nya udah aku upload ke drive kantor.", "seconds_audio": 4.14, "seconds_wall": 0.389, "error": null}
+{"id": "ja-1b-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "The nomikai after work is mandatory, apparently.", "seconds_audio": 4.02, "seconds_wall": 0.363, "error": null}
+{"id": "id-1a-015", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Our pelanggan keeps asking for a mobile app.", "seconds_audio": 3.72, "seconds_wall": 0.549, "error": null}
+{"id": "id-1a-023", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Please double-check the jumlah on the second invoice.", "seconds_audio": 3.72, "seconds_wall": 14.274, "error": null}
+{"id": "zh-1b-002", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "煎拼果汁 is my go-to breakfast before stand-up.", "seconds_audio": 4.2, "seconds_wall": 0.445, "error": null}
+{"id": "ja-3-049", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "I need more coffee. 昨日、ほとんど寝てないんだよね。", "seconds_audio": 5.34, "seconds_wall": 5.558, "error": null}
+{"id": "zh-1a-035", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "I'm so hungry. Let's go to eat.", "seconds_audio": 3.72, "seconds_wall": 0.414, "error": null}
+{"id": "ja-1b-006", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Shinjuku Station is a maze during rush hour.", "seconds_audio": 3.72, "seconds_wall": 1.159, "error": null}
+{"id": "zh-1b-042", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "A lot of Korean companies have offices in Wangjing.", "seconds_audio": 4.92, "seconds_wall": 0.444, "error": null}
+{"id": "ja-2a-032", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "明日は、デンティストに行くから、午後休みます。", "seconds_audio": 4.8, "seconds_wall": 0.543, "error": null}
+{"id": "id-2b-032", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Tolong di-remind lagi timnya soal laporan mingguan.", "seconds_audio": 4.2, "seconds_wall": 0.517, "error": null}
+{"id": "zh-1b-044", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Everyone at Baidu seems to rent near CRT.", "seconds_audio": 4.8, "seconds_wall": 2.103, "error": null}
+{"id": "id-1a-023", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Please double-check the jumlah on the second invoice.", "seconds_audio": 3.72, "seconds_wall": 0.558, "error": null}
+{"id": "id-2b-026", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Gue udah ngechat dia dari pagi, tapi belum dibalas.", "seconds_audio": 3.9, "seconds_wall": 17.886, "error": null}
+{"id": "id-1b-038", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "My mom can't make it this Sunday. She has a reason.", "seconds_audio": 4.86, "seconds_wall": 12.394, "error": null}
+{"id": "id-1b-014", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "We celebrated closing the deal with Satay Padang.", "seconds_audio": 3.66, "seconds_wall": 0.471, "error": null}
+{"id": "id-1b-032", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "The client's headquarters moved to Kundigan last month.", "seconds_audio": 4.02, "seconds_wall": 2.674, "error": null}
+{"id": "ja-2b-044", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "FYI、明日オフィスを閉めてます。", "seconds_audio": 4.92, "seconds_wall": 26.995, "error": null}
+{"id": "zh-1a-028", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "For this trip, my ES1 is pretty tight.", "seconds_audio": 3.78, "seconds_wall": 0.833, "error": null}
+{"id": "id-2a-005", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Aku hangti banget, belum makan dari pagi.", "seconds_audio": 4.2, "seconds_wall": 22.867, "error": null}
+{"id": "zh-2b-031", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "我晚上要debug一下这个借口。", "seconds_audio": 4.44, "seconds_wall": 0.529, "error": null}
+{"id": "ja-3-011", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "新しい担当者が決まったら、I'll introduce you over email.", "seconds_audio": 5.16, "seconds_wall": 2.634, "error": null}
+{"id": "id-3-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Tiketnya sudah aku pesan. You just need to show up at the airport.", "seconds_audio": 4.98, "seconds_wall": 11.665, "error": null}
+{"id": "id-1a-016", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "The rapat got moved to 3:00.", "seconds_audio": 3.36, "seconds_wall": 3.651, "error": null}
+{"id": "ja-3-039", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "発生の感覚ない。印鑑を押して返送してください。", "seconds_audio": 5.16, "seconds_wall": 12.945, "error": null}
+{"id": "ja-2b-044", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "FYI、明日オフィスを閉めてます。", "seconds_audio": 4.92, "seconds_wall": 1.876, "error": null}
+{"id": "ja-2a-029", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Klien to nu komplainte, mada ta još te naino.", "seconds_audio": 4.32, "seconds_wall": 0.572, "error": null}
+{"id": "id-2b-017", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "File-nya udah aku upload ke drive kantor.", "seconds_audio": 4.14, "seconds_wall": 0.501, "error": null}
+{"id": "zh-2a-009", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Airport那边堵车特别严重。", "seconds_audio": 4.5, "seconds_wall": 0.45, "error": null}
+{"id": "id-1a-048", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Remember to lock the office door. Jangan lupa.", "seconds_audio": 4.86, "seconds_wall": 0.424, "error": null}
+{"id": "zh-2a-009", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Airport那边堵车特别严重。", "seconds_audio": 4.5, "seconds_wall": 0.435, "error": null}
+{"id": "zh-2a-008", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Password我又忘了，怎么办？", "seconds_audio": 3.78, "seconds_wall": 29.142, "error": null}
+{"id": "id-1a-015", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Our pelanggan keeps asking for a mobile app.", "seconds_audio": 3.72, "seconds_wall": 3.109, "error": null}
+{"id": "zh-2a-008", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Password我又忘了，怎么办？", "seconds_audio": 3.78, "seconds_wall": 0.423, "error": null}
+{"id": "ja-2a-032", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "明日は、デンティスに行くから、午後休みます。", "seconds_audio": 4.8, "seconds_wall": 0.468, "error": null}
+{"id": "ja-1b-045", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "I picked up an ekiben for the train ride to Nagoya.", "seconds_audio": 4.26, "seconds_wall": 0.488, "error": null}
+{"id": "zh-3-001", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "我今天要加班，so I'll call you tomorrow。", "seconds_audio": 4.02, "seconds_wall": 0.681, "error": null}
+{"id": "ja-1b-001", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "I just grabbed an onigiri for lunch at my desk.", "seconds_audio": 3.6, "seconds_wall": 0.66, "error": null}
+{"id": "ja-2a-046", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "コナプリ、ログインするたびに落ちるの。ウィアード。", "seconds_audio": 6.0, "seconds_wall": 0.671, "error": null}
+{"id": "zh-3-033", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "If you're free this weekend，我们一起去爬山吧。", "seconds_audio": 4.5, "seconds_wall": 0.548, "error": null}
+{"id": "zh-1a-040", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Hold on, let me check my hourly.", "seconds_audio": 3.84, "seconds_wall": 2.049, "error": null}
+{"id": "id-1b-038", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "My mom can't make it this Sunday. She has a reason.", "seconds_audio": 4.86, "seconds_wall": 0.512, "error": null}
+{"id": "ja-1b-006", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Shinjuku Station is a maze during rush hour.", "seconds_audio": 3.72, "seconds_wall": 10.37, "error": null}
+{"id": "zh-1a-035", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "I'm so hungry. Let's go to eat.", "seconds_audio": 3.72, "seconds_wall": 1.309, "error": null}
+{"id": "zh-2a-030", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "这个neighborhood晚上挺安全的。", "seconds_audio": 4.86, "seconds_wall": 3.129, "error": null}
+{"id": "id-2a-036", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Aku nggak bisa ikut rapat. Anakku lagi sakit di hospital.", "seconds_audio": 5.46, "seconds_wall": 0.545, "error": null}
+{"id": "id-3-018", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Ruang rapatnya kecil banget, so let's book the bigger one.", "seconds_audio": 4.2, "seconds_wall": 0.467, "error": null}
+{"id": "ja-2b-035", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "テストを取ったら、メールしちゃっていいよ。", "seconds_audio": 3.9, "seconds_wall": 1.085, "error": null}
+{"id": "ja-3-011", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "新しい担当者が決まったら、I'll introduce you over email.", "seconds_audio": 5.16, "seconds_wall": 10.173, "error": null}
+{"id": "id-1b-014", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "We celebrated closing the deal with Satay Padang.", "seconds_audio": 3.66, "seconds_wall": 0.453, "error": null}
+{"id": "ja-3-039", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "発生の感覚ない。印鑑を押して返送してください。", "seconds_audio": 5.16, "seconds_wall": 0.628, "error": null}
+{"id": "zh-2b-038", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "这个方案，我觉得不太make sense。", "seconds_audio": 3.96, "seconds_wall": 0.49, "error": null}
+{"id": "zh-2a-030", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "这个neighborhood晚上挺安全的。", "seconds_audio": 4.86, "seconds_wall": 0.792, "error": null}
+{"id": "ja-1a-008", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "The Gichiroku from Monday's meeting never got shared.", "seconds_audio": 4.32, "seconds_wall": 0.516, "error": null}
+{"id": "zh-2a-049", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "我们公司的年会在hotel吧。", "seconds_audio": 4.74, "seconds_wall": 0.494, "error": null}
+{"id": "zh-1b-002", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Jianping guozi is my go-to breakfast before stand-up.", "seconds_audio": 4.2, "seconds_wall": 1.122, "error": null}
+{"id": "id-1b-036", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "The shipment is stuck at Tanjung Priok again.", "seconds_audio": 3.9, "seconds_wall": 0.455, "error": null}
+{"id": "ja-2b-046", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "明日のプレゼンテーション、緊張する。", "seconds_audio": 4.2, "seconds_wall": 0.765, "error": null}
+{"id": "id-2b-024", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Progressnya gimana? Udah sampai mana sekarang?", "seconds_audio": 3.36, "seconds_wall": 0.678, "error": null}
+{"id": "zh-3-007", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "我还没吃午饭，Let's grab food after this call.", "seconds_audio": 4.44, "seconds_wall": 11.893, "error": null}
+{"id": "ja-1a-023", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "She did so much yangyo this month. It's insane.", "seconds_audio": 3.84, "seconds_wall": 1.963, "error": null}
+{"id": "id-3-035", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "I can't find the receipt. Kayaknya ketinggalan di mobil.", "seconds_audio": 4.92, "seconds_wall": 0.48, "error": null}
+{"id": "ja-2a-046", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "このアプリ、ログインするたびに落ちるの。ウィアード。", "seconds_audio": 6.0, "seconds_wall": 1.943, "error": null}
+{"id": "id-2a-036", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Aku nggak bisa ikut rapat. Anakku lagi sakit di hospital.", "seconds_audio": 5.46, "seconds_wall": 14.72, "error": null}
+{"id": "zh-1b-042", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "A lot of Korean companies have offices in Wangjing.", "seconds_audio": 4.92, "seconds_wall": 4.48, "error": null}
+{"id": "ja-2a-012", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "レベニューが先月より2よりも落ちている。", "seconds_audio": 5.04, "seconds_wall": 5.565, "error": null}
+{"id": "id-3-005", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Harganya kemahalan, so let's look for another vendor.", "seconds_audio": 4.8, "seconds_wall": 17.748, "error": null}
+{"id": "id-2a-005", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Aku hangti banget, belum makan dari pagi.", "seconds_audio": 4.2, "seconds_wall": 3.778, "error": null}
+{"id": "zh-1a-038", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Honestly, our team needs a bigger pan gong shirt.", "seconds_audio": 3.72, "seconds_wall": 0.692, "error": null}
+{"id": "id-2a-003", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Slowly aja jelasinnya, aku belum paham alurnya.", "seconds_audio": 4.08, "seconds_wall": 0.835, "error": null}
+{"id": "ja-1a-003", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "The Yosan for Q3 got cut again.", "seconds_audio": 3.18, "seconds_wall": 5.499, "error": null}
+{"id": "zh-1a-038", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "Honestly, our team needs a bigger pan gong shirt.", "seconds_audio": 3.72, "seconds_wall": 6.955, "error": null}
+{"id": "ja-1a-003", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "lang", "text": "The Yosan for Q3 got cut again.", "seconds_audio": 3.18, "seconds_wall": 9.071, "error": null}
+{"id": "id-2a-003", "model": "voxtral-mini-transcribe-3", "source": "human", "hint": "none", "text": "Slowly aja jelasinnya, aku belum paham alurnya.", "seconds_audio": 4.08, "seconds_wall": 12.551, "error": null}

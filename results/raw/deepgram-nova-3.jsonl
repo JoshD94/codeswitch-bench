@@ -3748,75 +3748,46 @@
 {"id": "es-1b-022", "model": "deepgram-nova-3", "source": "tts-openai", "hint": "none", "text": "Traffic on Peripherical made me late for the demo.", "seconds_audio": 3.072, "seconds_wall": 0.061, "error": null}
 {"id": "es-1a-039", "model": "deepgram-nova-3", "source": "tts-openai", "hint": "none", "text": "The new intern is honestly very trabahador.", "seconds_audio": 2.616, "seconds_wall": 0.048, "error": null}
 {"id": "es-3-023", "model": "deepgram-nova-3", "source": "tts-openai", "hint": "none", "text": "Tengo que recoger a mi hija a las 4, so I'll leave early.", "seconds_audio": 3.84, "seconds_wall": 0.056, "error": null}
-{"id": "id-1a-016", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.447, "error": null}
 {"id": "es-2b-011", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Yesterday's list slides", "seconds_audio": 2.52, "seconds_wall": 0.575, "error": null}
-{"id": "id-2b-017", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.652, "error": null}
 {"id": "es-2b-009", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Hagamos una call rápida a las 3.", "seconds_audio": 3.12, "seconds_wall": 0.712, "error": null}
 {"id": "es-1a-015", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "I entered the server crash twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 0.278, "error": null}
 {"id": "es-2b-009", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Akamsa una culpa rapida alastres.", "seconds_audio": 3.12, "seconds_wall": 0.296, "error": null}
 {"id": "es-2b-021", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Mi mánager no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 0.917, "error": null}
 {"id": "es-1a-035", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 0.213, "error": null}
 {"id": "es-1b-050", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "I'm going to the Yangys to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 0.143, "error": null}
-{"id": "id-1b-014", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.415, "error": null}
 {"id": "es-2a-002", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 0.125, "error": null}
-{"id": "id-1a-023", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.11, "error": null}
 {"id": "es-1a-019", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Can you wrap the Yavuz before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 1.15, "error": null}
-{"id": "id-1a-023", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.11, "error": null}
 {"id": "es-1a-015", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "I heard the server crash twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 0.545, "error": null}
 {"id": "es-2a-045", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Y que tarda la unta porque ha habido mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 0.144, "error": null}
 {"id": "es-2b-037", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Necesito que me porvalece el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 0.128, "error": null}
-{"id": "id-1b-038", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.282, "error": null}
-{"id": "id-1a-048", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.109, "error": null}
 {"id": "es-1b-043", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Ask the Lisa and Diago to review the contract first.", "seconds_audio": 3.48, "seconds_wall": 0.11, "error": null}
 {"id": "es-3-049", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "The air crashed during the pitch. Iba erguenza con el cliente nuevo.", "seconds_audio": 4.68, "seconds_wall": 0.142, "error": null}
 {"id": "es-2a-026", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Vamos a necesitar más chairs para alasarla de untas.", "seconds_audio": 4.08, "seconds_wall": 0.307, "error": null}
-{"id": "id-2a-007", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.285, "error": null}
 {"id": "es-3-015", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Necesito que alguien revise el código.", "seconds_audio": 4.26, "seconds_wall": 0.738, "error": null}
 {"id": "es-2a-026", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Vamos a necesitar más chefs para la sala de ventas.", "seconds_audio": 4.08, "seconds_wall": 0.105, "error": null}
 {"id": "es-3-020", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Esakaol kathela kusina kinsamulima.", "seconds_audio": 4.14, "seconds_wall": 0.31, "error": null}
-{"id": "id-2a-003", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.203, "error": null}
 {"id": "es-3-015", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Le dito que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 0.156, "error": null}
 {"id": "es-2a-045", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Y que está real la multa, porque ha habido mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 0.774, "error": null}
 {"id": "es-3-020", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Ya se acabó el cartel en la cocina, que el sabor del amor.", "seconds_audio": 4.14, "seconds_wall": 0.157, "error": null}
-{"id": "id-1b-032", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.101, "error": null}
-{"id": "id-1b-038", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.391, "error": null}
-{"id": "id-1a-048", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.358, "error": null}
 {"id": "es-1b-014", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "We should keep the shoes in Norada when the clientele.", "seconds_audio": 3.3, "seconds_wall": 0.4, "error": null}
 {"id": "es-2a-021", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 0.225, "error": null}
 {"id": "es-1b-043", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Ask the Lisa Santiago to review the content first.", "seconds_audio": 3.48, "seconds_wall": 0.205, "error": null}
-{"id": "id-2a-005", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.277, "error": null}
 {"id": "es-1b-028", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "We met the investors at a cafe in Chapultepe.", "seconds_audio": 4.14, "seconds_wall": 0.115, "error": null}
 {"id": "es-2b-037", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Necesito que me por guardes el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 0.194, "error": null}
 {"id": "es-3-049", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "The acrash join the page. Qué vergüenza con el cliente nuevo.", "seconds_audio": 4.68, "seconds_wall": 0.795, "error": null}
-{"id": "id-2a-003", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.138, "error": null}
 {"id": "es-1a-035", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "I think we should ask the client from.", "seconds_audio": 2.76, "seconds_wall": 0.433, "error": null}
 {"id": "es-2a-021", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Enuke iRalphantha enzeke siyere.", "seconds_audio": 3.06, "seconds_wall": 0.222, "error": null}
-{"id": "id-2a-036", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.105, "error": null}
 {"id": "es-2b-011", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "¿Ya están listas los slides?", "seconds_audio": 2.52, "seconds_wall": 0.195, "error": null}
-{"id": "id-2a-007", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.101, "error": null}
 {"id": "es-2b-021", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Mi manejero no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 0.121, "error": null}
-{"id": "id-1b-036", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.17, "error": null}
 {"id": "es-1b-014", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "We should give the chinos and nogala for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 0.113, "error": null}
-{"id": "id-1b-032", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.097, "error": null}
-{"id": "id-1b-036", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.107, "error": null}
-{"id": "id-2a-036", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.218, "error": null}
 {"id": "es-1a-019", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Can you grab the Yavez before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 0.128, "error": null}
-{"id": "id-1a-015", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.465, "error": null}
-{"id": "id-1b-014", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.205, "error": null}
-{"id": "id-1a-016", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.285, "error": null}
-{"id": "id-1a-015", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.143, "error": null}
 {"id": "es-1a-031", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Right in the middle of the demo, my compadora froze.", "seconds_audio": 3.3, "seconds_wall": 0.115, "error": null}
 {"id": "es-3-026", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "I recently proposal, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 0.51, "error": null}
 {"id": "es-2a-002", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 0.149, "error": null}
-{"id": "id-2b-017", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.434, "error": null}
 {"id": "es-1a-031", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Right in the middle of the demo, my computer ola froze.", "seconds_audio": 3.3, "seconds_wall": 0.523, "error": null}
 {"id": "es-1b-028", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Uymeti investe za café en djapultepec.", "seconds_audio": 4.14, "seconds_wall": 0.111, "error": null}
-{"id": "id-2a-005", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.627, "error": null}
 {"id": "es-3-026", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 0.596, "error": null}
 {"id": "es-1b-050", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "I'm going to the galleys to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 0.333, "error": null}
-{"id": "id-2b-032", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.243, "error": null}
-{"id": "id-3-018", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.254, "error": null}
-{"id": "id-3-005", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.035, "error": null}
 {"id": "ko-2a-007", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 0.32, "error": null}
 {"id": "ko-2b-005", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 0.309, "error": null}
 {"id": "ko-3-041", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "My mom is visiting this week. Crystal commute umchanging buka.", "seconds_audio": 4.56, "seconds_wall": 0.334, "error": null}
@@ -3824,45 +3795,34 @@
 {"id": "ko-3-041", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "마이 마음에서 배재했는데 수익. 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 0.141, "error": null}
 {"id": "ko-1a-016", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "His Chonabono isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 0.05, "error": null}
 {"id": "ko-1a-016", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "His Chonobono isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 0.048, "error": null}
-{"id": "id-2b-026", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.064, "error": null}
 {"id": "ko-1b-007", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "My mom always makes myeokluk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 0.053, "error": null}
 {"id": "ko-1b-016", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "I booked a hotel in Kungnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 0.05, "error": null}
 {"id": "ko-1b-013", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "We had Kamjatang at 2AM after the deadline.", "seconds_audio": 3.66, "seconds_wall": 0.048, "error": null}
 {"id": "ko-1b-022", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "My cousin runs a cafe in Song Joo Dong.", "seconds_audio": 3.3, "seconds_wall": 0.062, "error": null}
-{"id": "id-3-016", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.034, "error": null}
-{"id": "id-3-016", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.083, "error": null}
 {"id": "ko-2b-010", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "그거는 제가 팔로우업 할게요.", "seconds_audio": 2.94, "seconds_wall": 0.045, "error": null}
 {"id": "ko-1b-022", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "My cousin runs a cafe in Jeongju Dong.", "seconds_audio": 3.3, "seconds_wall": 0.063, "error": null}
 {"id": "ko-1b-013", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "We had Gangjatang at 2AM after the deadline.", "seconds_audio": 3.66, "seconds_wall": 0.045, "error": null}
 {"id": "ko-1b-007", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "My mom always makes miyeokguk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 0.052, "error": null}
 {"id": "ko-2a-030", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "솔직히 그 사람 가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 0.118, "error": null}
 {"id": "ko-2a-039", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "이 일정이면 솔직히 말해서 거의 임파서블이에요.", "seconds_audio": 4.44, "seconds_wall": 0.049, "error": null}
-{"id": "id-3-005", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.561, "error": null}
 {"id": "ko-1a-033", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "I'm so tired. All this yagun is killing me.", "seconds_audio": 3.9, "seconds_wall": 0.051, "error": null}
-{"id": "id-2b-032", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.04, "error": null}
 {"id": "ko-2b-010", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "그 건은 제가 팔로우업 할게요.", "seconds_audio": 2.94, "seconds_wall": 0.714, "error": null}
 {"id": "ko-2b-046", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 0.945, "error": null}
 {"id": "ko-3-001", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "보고서 초안은 다 썼는데,", "seconds_audio": 4.8, "seconds_wall": 0.076, "error": null}
 {"id": "ko-1a-001", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Hey. It starts at three, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 0.043, "error": null}
-{"id": "id-2b-024", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.044, "error": null}
 {"id": "ko-2b-006", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬 됐어.", "seconds_audio": 3.84, "seconds_wall": 0.686, "error": null}
 {"id": "ko-2a-010", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "네이버 헤드가 조용해서 이사오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 0.048, "error": null}
 {"id": "ko-1a-040", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Don't forget to bring your Yakuan.", "seconds_audio": 2.34, "seconds_wall": 0.07, "error": null}
 {"id": "ko-2b-006", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "갑자기 비 와서 오늘 저녁 약속 캔설됐어.", "seconds_audio": 3.84, "seconds_wall": 0.07, "error": null}
 {"id": "ko-2b-046", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 0.052, "error": null}
-{"id": "id-3-035", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.033, "error": null}
 {"id": "ko-2a-007", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Contract 조건이 좀 이상한 거 같아요.", "seconds_audio": 3.36, "seconds_wall": 0.116, "error": null}
 {"id": "ko-1a-033", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "I'm so tired. All this Yagen is killing me.", "seconds_audio": 3.9, "seconds_wall": 0.126, "error": null}
-{"id": "id-3-018", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.037, "error": null}
 {"id": "ko-3-001", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "보고서 초안은 다 썼는데 I sould that need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 0.177, "error": null}
 {"id": "ko-2a-030", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "솔직히 그 사람 비헤이셔가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 0.049, "error": null}
 {"id": "ko-1b-016", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 0.063, "error": null}
 {"id": "ko-2a-010", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "네이버 로드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 0.128, "error": null}
 {"id": "ko-1a-038", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "The whole team is still waiting on your tapjang.", "seconds_audio": 3.54, "seconds_wall": 0.058, "error": null}
-{"id": "id-3-035", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.083, "error": null}
 {"id": "ko-3-017", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "발표 자료 아직 못 받았는데 디귿 업로드 선물?", "seconds_audio": 3.9, "seconds_wall": 0.108, "error": null}
-{"id": "id-2b-024", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.089, "error": null}
-{"id": "id-2b-026", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.096, "error": null}
 {"id": "ko-1a-038", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "The whole team is still waiting on your tapjam.", "seconds_audio": 3.54, "seconds_wall": 0.103, "error": null}
 {"id": "ko-3-017", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "발표 자료 아직 못 받았는데,", "seconds_audio": 3.9, "seconds_wall": 0.048, "error": null}
 {"id": "ko-1a-001", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Hey. Starts at three, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 0.053, "error": null}
@@ -3870,3 +3830,123 @@
 {"id": "ko-1a-040", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Don't forget to bring your Yakwon.", "seconds_audio": 2.34, "seconds_wall": 0.082, "error": null}
 {"id": "ko-2b-005", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "이번 데드라인은 진짜 너무 빡빡한 거 같아요.", "seconds_audio": 3.72, "seconds_wall": 0.118, "error": null}
 {"id": "ko-2a-039", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "이 일정이면 솔직히 말해서 거의 이에요.", "seconds_audio": 4.44, "seconds_wall": 0.644, "error": null}
+{"id": "ja-1b-006", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Shinjuku Station is a maze during rush hour.", "seconds_audio": 3.72, "seconds_wall": 0.493, "error": null}
+{"id": "zh-1a-035", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "I'm so hungry. Let's go chiffon", "seconds_audio": 3.72, "seconds_wall": 0.45, "error": null}
+{"id": "ja-2a-029", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "クライアントのコンプレックス、まだ対応してないの?", "seconds_audio": 4.32, "seconds_wall": 0.482, "error": null}
+{"id": "ja-2a-029", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Ucraintă nu complaint, mada taioște naino.", "seconds_audio": 4.32, "seconds_wall": 0.484, "error": null}
+{"id": "id-1b-038", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "My mom can't make it this Sunday. She has Arizon", "seconds_audio": 4.86, "seconds_wall": 0.475, "error": null}
+{"id": "zh-1b-020", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "The client sent us a whole box of European for mid-Auptum.", "seconds_audio": 4.62, "seconds_wall": 0.507, "error": null}
+{"id": "zh-2b-031", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "我晚上要debug一下这个借口", "seconds_audio": 4.44, "seconds_wall": 0.513, "error": null}
+{"id": "zh-1a-035", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "I'm so hungry. Let's go True Fun.", "seconds_audio": 3.72, "seconds_wall": 0.093, "error": null}
+{"id": "ja-2b-044", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "FYI、あしたオフィスを閉まってます。", "seconds_audio": 4.92, "seconds_wall": 0.085, "error": null}
+{"id": "ja-1b-045", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "I picked up an ekiben for the train ride to Nagoya.", "seconds_audio": 4.26, "seconds_wall": 0.119, "error": null}
+{"id": "ja-1a-015", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Grab your cassa, it's pouring outside.", "seconds_audio": 3.42, "seconds_wall": 0.083, "error": null}
+{"id": "id-3-018", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Ruang rapatnya kecil banget. So, let's book the bigger 1.", "seconds_audio": 4.2, "seconds_wall": 0.605, "error": null}
+{"id": "zh-1b-020", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "The client sent us a whole box of Europing for mid autumn.", "seconds_audio": 4.62, "seconds_wall": 0.106, "error": null}
+{"id": "zh-2b-038", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "这个方案我觉得不太makesense", "seconds_audio": 3.96, "seconds_wall": 0.042, "error": null}
+{"id": "id-3-018", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Ruang rapatnya kecil banget, so let's book the big 1.", "seconds_audio": 4.2, "seconds_wall": 0.134, "error": null}
+{"id": "ja-1b-006", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Shinjuku Station is amazed during rush hour.", "seconds_audio": 3.72, "seconds_wall": 0.05, "error": null}
+{"id": "ja-2a-032", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "あしたは電鉄に行くから、午後休みます。", "seconds_audio": 4.8, "seconds_wall": 0.136, "error": null}
+{"id": "id-3-005", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Harganya kemahalan, so let's look for another vendor.", "seconds_audio": 4.8, "seconds_wall": 0.067, "error": null}
+{"id": "id-1a-015", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Our Palanggan keeps asking for a mobile app.", "seconds_audio": 3.72, "seconds_wall": 0.057, "error": null}
+{"id": "zh-2b-031", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "我晚上要 debug一下这个结果", "seconds_audio": 4.44, "seconds_wall": 0.056, "error": null}
+{"id": "zh-2a-030", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "这个 neighborhood晚上挺安全的", "seconds_audio": 4.86, "seconds_wall": 0.046, "error": null}
+{"id": "id-3-005", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Harganya kemahalan, so let's look for another bender.", "seconds_audio": 4.8, "seconds_wall": 0.104, "error": null}
+{"id": "id-1b-036", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "The shipment is stuck at Tanjung Priok again.", "seconds_audio": 3.9, "seconds_wall": 0.049, "error": null}
+{"id": "zh-2b-046", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "郭塔这个季度完成了吗?", "seconds_audio": 4.26, "seconds_wall": 0.092, "error": null}
+{"id": "id-2a-036", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Aku nggak bisa ikut rapat. Anakku lagi sakit di hospital.", "seconds_audio": 5.46, "seconds_wall": 0.105, "error": null}
+{"id": "ja-1b-001", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "I just grabbed an onigiri for lunch at my desk.", "seconds_audio": 3.6, "seconds_wall": 0.045, "error": null}
+{"id": "ja-3-034", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Thankharrseemscat.すごくまじめだし。", "seconds_audio": 5.4, "seconds_wall": 0.114, "error": null}
+{"id": "ja-2a-012", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "レベニューが先月よりによりも落ちてる", "seconds_audio": 5.04, "seconds_wall": 0.173, "error": null}
+{"id": "id-1a-023", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Please double check the tomblah on the second invoice.", "seconds_audio": 3.72, "seconds_wall": 0.051, "error": null}
+{"id": "ja-2a-046", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "このアプリ、ログインするたびに落ちるのwhered", "seconds_audio": 6.0, "seconds_wall": 0.105, "error": null}
+{"id": "zh-2a-009", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Airport 那边堵车特别严重", "seconds_audio": 4.5, "seconds_wall": 0.061, "error": null}
+{"id": "zh-2b-022", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "我们下午星期下进步", "seconds_audio": 3.96, "seconds_wall": 0.104, "error": null}
+{"id": "id-2b-024", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Progresnya gimana? Udah sampai mana sekarang?", "seconds_audio": 3.36, "seconds_wall": 0.052, "error": null}
+{"id": "ja-1b-001", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "I just grabbed an Onigidi for lunch at my desk.", "seconds_audio": 3.6, "seconds_wall": 0.06, "error": null}
+{"id": "zh-2a-008", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Password我又忘了,怎么办?", "seconds_audio": 3.78, "seconds_wall": 0.081, "error": null}
+{"id": "ja-3-039", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "派生のコンタクト内、インカーを押して返送してください。", "seconds_audio": 5.16, "seconds_wall": 0.069, "error": null}
+{"id": "id-2b-017", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Filenya udah aku upload ke drive kantor.", "seconds_audio": 4.14, "seconds_wall": 0.063, "error": null}
+{"id": "id-1b-036", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "The shipment is stuck at Tanjung Priok again.", "seconds_audio": 3.9, "seconds_wall": 0.046, "error": null}
+{"id": "id-3-016", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Tiketnya udah aku pesan, you just need to show up at the airport.", "seconds_audio": 4.98, "seconds_wall": 0.102, "error": null}
+{"id": "id-2a-007", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Angry banget dia pas klien batalin kontraknya.", "seconds_audio": 3.96, "seconds_wall": 0.045, "error": null}
+{"id": "ja-1a-008", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "The from Monday's meeting never got shared.", "seconds_audio": 4.32, "seconds_wall": 0.052, "error": null}
+{"id": "ja-2b-046", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "明日のプレゼンテーション、緊張する。", "seconds_audio": 4.2, "seconds_wall": 0.123, "error": null}
+{"id": "ja-2b-035", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "టెస్ట్ తోత్తారా మిర్చ్ చత్తెయ్యి", "seconds_audio": 3.9, "seconds_wall": 0.057, "error": null}
+{"id": "zh-3-024", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "其中考试考假了, I really need to study harder", "seconds_audio": 4.8, "seconds_wall": 0.047, "error": null}
+{"id": "zh-2b-038", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Jacob Fanghan would rather不太 make sense", "seconds_audio": 3.96, "seconds_wall": 0.049, "error": null}
+{"id": "ja-2b-044", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "F y I ashta officer oshimadamas", "seconds_audio": 4.92, "seconds_wall": 0.063, "error": null}
+{"id": "ja-2b-035", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "テスト取ったら、無理しちゃっていいよ", "seconds_audio": 3.9, "seconds_wall": 0.103, "error": null}
+{"id": "id-2a-036", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Aku nggak bisa ikut dapat, anakku lagi sakit di hospital.", "seconds_audio": 5.46, "seconds_wall": 0.071, "error": null}
+{"id": "zh-2a-008", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Password我又忘了, jemapan?", "seconds_audio": 3.78, "seconds_wall": 0.045, "error": null}
+{"id": "ja-3-034", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "The new hire seems great. Sugoku, Maji Medashi.", "seconds_audio": 5.4, "seconds_wall": 0.057, "error": null}
+{"id": "id-1b-038", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "My mom can't make it this Sunday. She has arisan.", "seconds_audio": 4.86, "seconds_wall": 0.051, "error": null}
+{"id": "zh-2a-049", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "我们公司的年会在火掉吧", "seconds_audio": 4.74, "seconds_wall": 0.15, "error": null}
+{"id": "id-1a-015", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Our pelanggan keeps asking for a mobile app.", "seconds_audio": 3.72, "seconds_wall": 0.057, "error": null}
+{"id": "ja-3-011", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "新しい担当者が決まったらI'djustworrymail.", "seconds_audio": 5.16, "seconds_wall": 0.146, "error": null}
+{"id": "ja-1a-023", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Schieder Thomas Sangio Dismant It's insane.", "seconds_audio": 3.84, "seconds_wall": 0.051, "error": null}
+{"id": "zh-3-024", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "其中考试考砸了EverYNIZerliharder。", "seconds_audio": 4.8, "seconds_wall": 0.117, "error": null}
+{"id": "id-1a-023", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Please double-check the jumlah on the second invoice.", "seconds_audio": 3.72, "seconds_wall": 0.052, "error": null}
+{"id": "zh-2a-009", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Airport那边堵车特别严重", "seconds_audio": 4.5, "seconds_wall": 0.107, "error": null}
+{"id": "zh-1b-044", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Everyone at Baidu seems to rent near CRT", "seconds_audio": 4.8, "seconds_wall": 0.077, "error": null}
+{"id": "ja-1a-015", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Grab your casa. It's pouring outside.", "seconds_audio": 3.42, "seconds_wall": 0.062, "error": null}
+{"id": "zh-1b-002", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Jianping Guo Ce is my go to breakfast before stand up.", "seconds_audio": 4.2, "seconds_wall": 0.059, "error": null}
+{"id": "id-1b-014", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "We celebrated closing the deal with Saathe Patang.", "seconds_audio": 3.66, "seconds_wall": 0.063, "error": null}
+{"id": "zh-1a-040", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Hold on. Let me check my Rally.", "seconds_audio": 3.84, "seconds_wall": 0.068, "error": null}
+{"id": "zh-3-001", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "我今天要加班刷高育骏马肉", "seconds_audio": 4.02, "seconds_wall": 0.665, "error": null}
+{"id": "zh-2a-030", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "这个内拨会晚上挺安全的", "seconds_audio": 4.86, "seconds_wall": 0.486, "error": null}
+{"id": "ja-2a-046", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "ಕೊನಾಪರಿ ರೌಗಿನ್ಸ್ ರಥಬಿ ಯಾವುದ್ ಚೀರ್ಣೋ ವೀರ್ಡ್", "seconds_audio": 6.0, "seconds_wall": 0.083, "error": null}
+{"id": "ja-2b-046", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "అష్టానో ప్రెజెంటేషన్ కించోసుడు", "seconds_audio": 4.2, "seconds_wall": 0.077, "error": null}
+{"id": "id-1a-048", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Remember to lock the office door.", "seconds_audio": 4.86, "seconds_wall": 0.085, "error": null}
+{"id": "ja-2b-041", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "まず、チーム内でアラインしておきます。", "seconds_audio": 4.8, "seconds_wall": 0.079, "error": null}
+{"id": "id-1b-032", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "The client's headquarters moved to Kunigaan last month.", "seconds_audio": 4.02, "seconds_wall": 0.057, "error": null}
+{"id": "zh-2b-046", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Quota这个季度完成了吗?", "seconds_audio": 4.26, "seconds_wall": 0.052, "error": null}
+{"id": "zh-3-001", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "We're gonna change out Japan, so I'll call you tomorrow.", "seconds_audio": 4.02, "seconds_wall": 0.057, "error": null}
+{"id": "id-1b-014", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "We celebrated closing the deal with Sate Padang.", "seconds_audio": 3.66, "seconds_wall": 0.064, "error": null}
+{"id": "zh-1a-028", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "For this trip, my ease one is pretty tight.", "seconds_audio": 3.78, "seconds_wall": 0.093, "error": null}
+{"id": "ja-1a-008", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "The from Monday's meeting never got shared.", "seconds_audio": 4.32, "seconds_wall": 0.061, "error": null}
+{"id": "ja-2a-032", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "明日はデンティストに行くから午後休みます。", "seconds_audio": 4.8, "seconds_wall": 0.07, "error": null}
+{"id": "id-1a-016", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "The rapat got moved to 03:00.", "seconds_audio": 3.36, "seconds_wall": 0.119, "error": null}
+{"id": "id-3-016", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Tiketnya udah aku pesan. You just need to show up at the airport.", "seconds_audio": 4.98, "seconds_wall": 0.05, "error": null}
+{"id": "id-2b-017", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Filenya udah aku upload ke drive kantor", "seconds_audio": 4.14, "seconds_wall": 0.059, "error": null}
+{"id": "id-3-035", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "I can't find the receipt, kayaknya ketinggalan di mobil.", "seconds_audio": 4.92, "seconds_wall": 0.068, "error": null}
+{"id": "ja-1b-045", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "I picked up an echi-ban for the train ride to Nagoya.", "seconds_audio": 4.26, "seconds_wall": 0.079, "error": null}
+{"id": "zh-3-033", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "If you're free this weekend, woman eats iqi pashan pa.", "seconds_audio": 4.5, "seconds_wall": 0.124, "error": null}
+{"id": "zh-3-033", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Haveyoufreeliswgant,我们一起去爬山吧", "seconds_audio": 4.5, "seconds_wall": 0.119, "error": null}
+{"id": "zh-1b-042", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "A lot of Korean companies have offices in Wanting.", "seconds_audio": 4.92, "seconds_wall": 0.074, "error": null}
+{"id": "ja-3-049", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Idmaカフェ、昨日ほとんど寝てないんだよね?", "seconds_audio": 5.34, "seconds_wall": 0.193, "error": null}
+{"id": "ja-3-039", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "はせねかんなくない。印鑑を押して返送してください。", "seconds_audio": 5.16, "seconds_wall": 0.125, "error": null}
+{"id": "id-3-035", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "I can't find the receipt, kayaknya ketinggalan di mobil.", "seconds_audio": 4.92, "seconds_wall": 0.109, "error": null}
+{"id": "zh-1a-040", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Hold on, let me check my early", "seconds_audio": 3.84, "seconds_wall": 0.077, "error": null}
+{"id": "zh-1b-042", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "A lot of Korean companies have offices in Wanjing.", "seconds_audio": 4.92, "seconds_wall": 0.093, "error": null}
+{"id": "zh-3-007", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Let's grab food after this call.", "seconds_audio": 4.44, "seconds_wall": 0.059, "error": null}
+{"id": "ja-3-011", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Atarashi Tan Tosha ga. I'll introduce you over email.", "seconds_audio": 5.16, "seconds_wall": 0.064, "error": null}
+{"id": "ja-2b-041", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "まず、チーム内でアラインしておきたいです。", "seconds_audio": 4.8, "seconds_wall": 0.118, "error": null}
+{"id": "id-2a-005", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Aku hungry banget belum makan dari pagi.", "seconds_audio": 4.2, "seconds_wall": 0.118, "error": null}
+{"id": "zh-2b-022", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Woman下午 singkisha jinpoo", "seconds_audio": 3.96, "seconds_wall": 0.051, "error": null}
+{"id": "id-1a-016", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "The rapid got moved to 03:00.", "seconds_audio": 3.36, "seconds_wall": 0.056, "error": null}
+{"id": "id-2b-032", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Tolong dirimain lagi timnya soal laporan mingguan.", "seconds_audio": 4.2, "seconds_wall": 0.608, "error": null}
+{"id": "id-1a-048", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Remember to lock the office door. Jangan lupa.", "seconds_audio": 4.86, "seconds_wall": 0.057, "error": null}
+{"id": "ja-1b-016", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "The nomicai after work is mandatory, apparently.", "seconds_audio": 4.02, "seconds_wall": 0.056, "error": null}
+{"id": "id-2a-005", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Aku hungry banget, belum makan dari pagi.", "seconds_audio": 4.2, "seconds_wall": 0.133, "error": null}
+{"id": "ja-1b-016", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "The nomikai after work is mandatory, apparently.", "seconds_audio": 4.02, "seconds_wall": 0.159, "error": null}
+{"id": "id-2a-007", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Angry banget dia pas klien batalin kontraknya.", "seconds_audio": 3.96, "seconds_wall": 0.122, "error": null}
+{"id": "ja-3-049", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "I need more coffee.昨日ほとんど寝てないんだよね?", "seconds_audio": 5.34, "seconds_wall": 0.062, "error": null}
+{"id": "ja-1a-023", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "She did so much jangyo this month. It's insane", "seconds_audio": 3.84, "seconds_wall": 0.052, "error": null}
+{"id": "id-2b-026", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Gue udah ngechat dia dari pagi, tapi belum dibales.", "seconds_audio": 3.9, "seconds_wall": 0.096, "error": null}
+{"id": "zh-1b-044", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Everyone at Baitul seems to rent near CRT.", "seconds_audio": 4.8, "seconds_wall": 0.062, "error": null}
+{"id": "id-1b-032", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "The client's headquarters moved to Kuningan last month.", "seconds_audio": 4.02, "seconds_wall": 0.067, "error": null}
+{"id": "zh-1a-028", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "For this trip, my ES1 is pretty tight.", "seconds_audio": 3.78, "seconds_wall": 0.066, "error": null}
+{"id": "id-2b-032", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Tolong diremain lagi timnya soal laporan mingguan.", "seconds_audio": 4.2, "seconds_wall": 0.061, "error": null}
+{"id": "zh-1b-002", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Jianping Kuoter is my go-to breakfast before stand-up.", "seconds_audio": 4.2, "seconds_wall": 0.065, "error": null}
+{"id": "id-2b-026", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Gue udah ngechat dia dari pagi tapi belum dibalas.", "seconds_audio": 3.9, "seconds_wall": 0.055, "error": null}
+{"id": "ja-2a-012", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "రెవెన్యూగా సంగతియోరి న్యూ రిమోర్చ్ తెరు", "seconds_audio": 5.04, "seconds_wall": 0.11, "error": null}
+{"id": "zh-3-007", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "我还没吃午饭", "seconds_audio": 4.44, "seconds_wall": 0.106, "error": null}
+{"id": "zh-2a-049", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "我们公司的年会在 hotel吧", "seconds_audio": 4.74, "seconds_wall": 0.2, "error": null}
+{"id": "id-2b-024", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Progresnya gimana? Udah sampai mana sekarang?", "seconds_audio": 3.36, "seconds_wall": 0.641, "error": null}
+{"id": "zh-1a-038", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Honestly, our team needs a bigger Pankokshire.", "seconds_audio": 3.72, "seconds_wall": 0.413, "error": null}
+{"id": "ja-1a-003", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "The yo-san for q three got cut again.", "seconds_audio": 3.18, "seconds_wall": 0.454, "error": null}
+{"id": "id-2a-003", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "Slowly aja jelasinnya. Aku belum paham alurnya.", "seconds_audio": 4.08, "seconds_wall": 0.507, "error": null}
+{"id": "zh-1a-038", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Honestly, our team meets a bigger punk rock shirt.", "seconds_audio": 3.72, "seconds_wall": 0.561, "error": null}
+{"id": "id-2a-003", "model": "deepgram-nova-3", "source": "human", "hint": "none", "text": "Slowly aja jelasinnya. Aku belum paham alurnya.", "seconds_audio": 4.08, "seconds_wall": 0.768, "error": null}
+{"id": "ja-1a-003", "model": "deepgram-nova-3", "source": "human", "hint": "lang", "text": "The Yosan for q three got cut again.", "seconds_audio": 3.18, "seconds_wall": 1.019, "error": null}

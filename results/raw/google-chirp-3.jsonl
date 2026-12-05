@@ -3804,46 +3804,6 @@
 {"id": "ko-2a-030", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "솔직히 그 사람 비헤이비어가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 0.891, "error": null}
 {"id": "ko-2b-046", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 0.739, "error": null}
 {"id": "ko-1a-038", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "The whole team is still waiting on your top 10.", "seconds_audio": 3.54, "seconds_wall": 0.81, "error": null}
-{"id": "id-3-018", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.225, "error": null}
-{"id": "id-1b-036", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 1.225, "error": null}
-{"id": "id-2b-032", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 1.228, "error": null}
-{"id": "id-3-018", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.237, "error": null}
-{"id": "id-2b-017", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.24, "error": null}
-{"id": "id-2a-003", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.234, "error": null}
-{"id": "id-1a-023", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.974, "error": null}
-{"id": "id-1a-048", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.971, "error": null}
-{"id": "id-3-035", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.995, "error": null}
-{"id": "id-3-005", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.003, "error": null}
-{"id": "id-2a-003", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.011, "error": null}
-{"id": "id-1a-023", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.161, "error": null}
-{"id": "id-1b-032", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.003, "error": null}
-{"id": "id-1b-014", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.98, "error": null}
-{"id": "id-2a-036", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.032, "error": null}
-{"id": "id-2a-005", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.025, "error": null}
-{"id": "id-2b-024", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.016, "error": null}
-{"id": "id-1b-038", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.986, "error": null}
-{"id": "id-1a-016", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.978, "error": null}
-{"id": "id-2a-036", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.963, "error": null}
-{"id": "id-2a-007", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.996, "error": null}
-{"id": "id-1b-036", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 1.002, "error": null}
-{"id": "id-3-016", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.042, "error": null}
-{"id": "id-2a-007", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.998, "error": null}
-{"id": "id-2b-017", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.628, "error": null}
-{"id": "id-1b-014", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.977, "error": null}
-{"id": "id-1a-015", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 1.011, "error": null}
-{"id": "id-1a-015", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.967, "error": null}
-{"id": "id-3-035", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.069, "error": null}
-{"id": "id-2b-024", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.003, "error": null}
-{"id": "id-3-016", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.023, "error": null}
-{"id": "id-3-005", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.96, "error": null}
-{"id": "id-1a-016", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.93, "error": null}
-{"id": "id-1a-048", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.033, "error": null}
-{"id": "id-2b-026", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.057, "error": null}
-{"id": "id-2b-032", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.932, "error": null}
-{"id": "id-1b-038", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.036, "error": null}
-{"id": "id-2a-005", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.987, "error": null}
-{"id": "id-2b-026", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.029, "error": null}
-{"id": "id-1b-032", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.954, "error": null}
 {"id": "es-1a-015", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "I heard the server crashed twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 0.795, "error": null}
 {"id": "es-2a-045", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Y llegué tarde a la junta porque había mucho traffic.", "seconds_audio": 4.08, "seconds_wall": 0.829, "error": null}
 {"id": "es-1b-043", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "I have to be sent a lot to review the computer first.", "seconds_audio": 3.48, "seconds_wall": 0.833, "error": null}
@@ -3884,3 +3844,123 @@
 {"id": "es-2a-026", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Vamos a necesitar más chairs para las alitas.", "seconds_audio": 4.08, "seconds_wall": 0.814, "error": null}
 {"id": "es-2a-021", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Tengo que ir al banco antes de que cierren.", "seconds_audio": 3.06, "seconds_wall": 0.757, "error": null}
 {"id": "es-3-020", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Ya se acabó el cartel en la cocina, pensamos en un almuerzo.", "seconds_audio": 4.14, "seconds_wall": 1.016, "error": null}
+{"id": "id-1b-032", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "The client's headquarters moved to Kuningan last month.", "seconds_audio": 4.02, "seconds_wall": 1.577, "error": null}
+{"id": "id-1a-048", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Remember to lock the office door. Jangan lupa.", "seconds_audio": 4.86, "seconds_wall": 1.685, "error": null}
+{"id": "id-2a-007", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Angry banget dia pas klien batalin kontraknya.", "seconds_audio": 3.96, "seconds_wall": 1.822, "error": null}
+{"id": "id-1b-038", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "My mom can't make it this Sunday. She has a reason.", "seconds_audio": 4.86, "seconds_wall": 1.796, "error": null}
+{"id": "id-2a-036", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Aku enggak bisa ikut rapat, anakku lagi sakit di hospital.", "seconds_audio": 5.46, "seconds_wall": 1.824, "error": null}
+{"id": "id-3-016", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Tiketnya sudah aku pesan. You just need to show up at the airport.", "seconds_audio": 4.98, "seconds_wall": 1.861, "error": null}
+{"id": "id-1a-023", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Please double check the jumlah on the second invoice.", "seconds_audio": 3.72, "seconds_wall": 1.369, "error": null}
+{"id": "id-1b-036", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "The shipment is stuck at Tanjung Priok again.", "seconds_audio": 3.9, "seconds_wall": 1.401, "error": null}
+{"id": "id-2b-026", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Gue udah nge-chat dia dari pagi tapi belum dibalas.", "seconds_audio": 3.9, "seconds_wall": 1.434, "error": null}
+{"id": "id-3-035", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "I can't find the receipt. Kayaknya ketinggalan di mobil.", "seconds_audio": 4.92, "seconds_wall": 1.553, "error": null}
+{"id": "id-2b-026", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Gue udah nge-chat dia dari pagi tapi belum dibalas.", "seconds_audio": 3.9, "seconds_wall": 1.399, "error": null}
+{"id": "id-3-016", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Tiketnya sudah aku pesan. You just need to show up at the airport.", "seconds_audio": 4.98, "seconds_wall": 1.553, "error": null}
+{"id": "id-3-018", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Ruang rapatnya kecil banget, so let's book the bigger one.", "seconds_audio": 4.2, "seconds_wall": 1.456, "error": null}
+{"id": "id-1b-014", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "We celebrated closing the deal with Sate Padang.", "seconds_audio": 3.66, "seconds_wall": 1.301, "error": null}
+{"id": "id-1b-038", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "My mom can't make it this Sunday. She has a reason.", "seconds_audio": 4.86, "seconds_wall": 1.512, "error": null}
+{"id": "id-1b-032", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "The client's headquarters moved to Kuningan last month.", "seconds_audio": 4.02, "seconds_wall": 1.417, "error": null}
+{"id": "id-2a-005", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Aku hungry banget, belum makan dari pagi.", "seconds_audio": 4.2, "seconds_wall": 1.614, "error": null}
+{"id": "id-3-035", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "I can't find the receipt. Kayaknya ketinggalan di mobil.", "seconds_audio": 4.92, "seconds_wall": 1.573, "error": null}
+{"id": "id-2a-005", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Aku hungry banget, belum makan dari pagi.", "seconds_audio": 4.2, "seconds_wall": 1.008, "error": null}
+{"id": "id-1a-016", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "The rapat got moved to 3:00.", "seconds_audio": 3.36, "seconds_wall": 1.358, "error": null}
+{"id": "id-3-005", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Harganya kemahalan. So let's look for another vendor.", "seconds_audio": 4.8, "seconds_wall": 1.514, "error": null}
+{"id": "id-1b-036", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "The shipment is stuck at Tanjung Priok again.", "seconds_audio": 3.9, "seconds_wall": 1.433, "error": null}
+{"id": "id-2a-003", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Slowly aja jelasinnya, aku belum paham alurnya.", "seconds_audio": 4.08, "seconds_wall": 1.394, "error": null}
+{"id": "id-1a-016", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "The rapat got moved to 3:00.", "seconds_audio": 3.36, "seconds_wall": 1.667, "error": null}
+{"id": "id-2b-024", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Progresnya gimana? Sudah sampai mana sekarang?", "seconds_audio": 3.36, "seconds_wall": 1.351, "error": null}
+{"id": "id-3-005", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Harganya kemahalan. So, let's look for another vendor.", "seconds_audio": 4.8, "seconds_wall": 1.171, "error": null}
+{"id": "id-1a-015", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Our pelanggan keeps asking for a mobile app.", "seconds_audio": 3.72, "seconds_wall": 1.29, "error": null}
+{"id": "id-2b-024", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Progresnya gimana? Sudah sampai mana sekarang?", "seconds_audio": 3.36, "seconds_wall": 1.315, "error": null}
+{"id": "id-2a-036", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Aku enggak bisa ikut rapat, anakku lagi sakit di hospital.", "seconds_audio": 5.46, "seconds_wall": 1.572, "error": null}
+{"id": "id-2b-032", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Tolong di-remind lagi timnya soal laporan mingguan.", "seconds_audio": 4.2, "seconds_wall": 1.403, "error": null}
+{"id": "id-2b-017", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "File-nya sudah aku upload ke drive kantor.", "seconds_audio": 4.14, "seconds_wall": 1.592, "error": null}
+{"id": "id-1a-015", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Our pelanggan keeps asking for a mobile app.", "seconds_audio": 3.72, "seconds_wall": 1.275, "error": null}
+{"id": "id-3-018", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Ruang rapatnya kecil banget. So, let's book the bigger one.", "seconds_audio": 4.2, "seconds_wall": 1.447, "error": null}
+{"id": "id-2b-032", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Tolong di-remind lagi timnya soal laporan mingguan.", "seconds_audio": 4.2, "seconds_wall": 1.142, "error": null}
+{"id": "id-1a-023", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Please double check the jumlah on the second invoice.", "seconds_audio": 3.72, "seconds_wall": 1.312, "error": null}
+{"id": "id-2a-007", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Angry banget dia pas klien batalin kontraknya.", "seconds_audio": 3.96, "seconds_wall": 1.406, "error": null}
+{"id": "id-1a-048", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Remember to lock the office door. Jangan lupa.", "seconds_audio": 4.86, "seconds_wall": 1.517, "error": null}
+{"id": "id-2a-003", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Slowly aja jelasinnya, aku belum paham alurnya.", "seconds_audio": 4.08, "seconds_wall": 1.423, "error": null}
+{"id": "id-2b-017", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "File-nya udah aku upload ke drive kantor.", "seconds_audio": 4.14, "seconds_wall": 1.416, "error": null}
+{"id": "id-1b-014", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "We celebrated closing the deal with Sate Padang.", "seconds_audio": 3.66, "seconds_wall": 1.379, "error": null}
+{"id": "zh-1a-035", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "I'm so hungry. Let's go to fun.", "seconds_audio": 3.72, "seconds_wall": 0.848, "error": null}
+{"id": "zh-2b-046", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "郭 德 , 这 个 几 度 完 成 了 吗 ?", "seconds_audio": 4.26, "seconds_wall": 0.895, "error": null}
+{"id": "zh-3-001", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "我 今 天 要 加 班 , so I'll call you tomorrow.", "seconds_audio": 4.02, "seconds_wall": 0.912, "error": null}
+{"id": "zh-2b-031", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "我 晚 上 要 debug 一 下 这 个 结 果 。", "seconds_audio": 4.44, "seconds_wall": 0.955, "error": null}
+{"id": "zh-3-007", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "我 还 没 吃 午 饭 , let's grab food after this call.", "seconds_audio": 4.44, "seconds_wall": 0.962, "error": null}
+{"id": "zh-1b-042", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "A lot of Korean companies have offices in Wangjing.", "seconds_audio": 4.92, "seconds_wall": 1.083, "error": null}
+{"id": "zh-2a-008", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "password 我 又 忘 了 怎 么 办 ?", "seconds_audio": 3.78, "seconds_wall": 0.737, "error": null}
+{"id": "zh-1b-002", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "jianbingguozi is my go-to breakfast before stand up.", "seconds_audio": 4.2, "seconds_wall": 0.807, "error": null}
+{"id": "zh-1a-035", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "I'm so hungry. Let's go 吃 饭 。", "seconds_audio": 3.72, "seconds_wall": 0.743, "error": null}
+{"id": "zh-2b-046", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "郭 达 , 这 个 几 度 完 成 了 吗 ?", "seconds_audio": 4.26, "seconds_wall": 0.821, "error": null}
+{"id": "zh-3-033", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "If you're free this weekend, 我 们 一 起 去 爬 山 吧 。", "seconds_audio": 4.5, "seconds_wall": 0.869, "error": null}
+{"id": "zh-2b-038", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "这 个 方 案 , 我 觉 得 不 太 make sense 。", "seconds_audio": 3.96, "seconds_wall": 0.809, "error": null}
+{"id": "zh-1b-044", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Everyone at Baidu seems to rent near CRT.", "seconds_audio": 4.8, "seconds_wall": 0.761, "error": null}
+{"id": "zh-3-024", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "期 中 考 试 考 砸 了 , I really need to study harder.", "seconds_audio": 4.8, "seconds_wall": 0.849, "error": null}
+{"id": "zh-2b-022", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "我 们 下 午 星 期 下 进 步 。", "seconds_audio": 3.96, "seconds_wall": 0.834, "error": null}
+{"id": "zh-1a-040", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Hold on. Let me check my early.", "seconds_audio": 3.84, "seconds_wall": 0.825, "error": null}
+{"id": "zh-2b-038", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "这 个 方 案 , 我 觉 得 不 太 make sense 。", "seconds_audio": 3.96, "seconds_wall": 0.896, "error": null}
+{"id": "zh-2a-009", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "airport 那 边 堵 车 特 别 严 重 。", "seconds_audio": 4.5, "seconds_wall": 0.833, "error": null}
+{"id": "zh-1b-020", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "The client sent us a whole box of mooncake for Mid-Autumn.", "seconds_audio": 4.62, "seconds_wall": 0.826, "error": null}
+{"id": "zh-1b-044", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Everyone at Baidu seems to rent near a CRT.", "seconds_audio": 4.8, "seconds_wall": 0.917, "error": null}
+{"id": "zh-1a-038", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Honestly, our team needs a bigger fun function.", "seconds_audio": 3.72, "seconds_wall": 0.658, "error": null}
+{"id": "zh-3-033", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "If you're free this weekend, 我 们 一 起 去 爬 山 吧 。", "seconds_audio": 4.5, "seconds_wall": 0.973, "error": null}
+{"id": "zh-1b-020", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "The client sent us a whole box of you are being for mid-autumn.", "seconds_audio": 4.62, "seconds_wall": 0.848, "error": null}
+{"id": "zh-3-024", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "期 中 考 试 考 砸 了 , I really need to study harder.", "seconds_audio": 4.8, "seconds_wall": 0.832, "error": null}
+{"id": "zh-2b-022", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "我 们 下 午 星 期 下 进 步 。", "seconds_audio": 3.96, "seconds_wall": 0.814, "error": null}
+{"id": "zh-2a-008", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Password 我 又 忘 了 怎 么 办 ?", "seconds_audio": 3.78, "seconds_wall": 0.845, "error": null}
+{"id": "zh-1b-002", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Jianbingguozi is my go-to breakfast before stand up.", "seconds_audio": 4.2, "seconds_wall": 0.8, "error": null}
+{"id": "zh-2a-049", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "我 们 控 制 的 年 会 在 hotel 吧 。", "seconds_audio": 4.74, "seconds_wall": 0.804, "error": null}
+{"id": "zh-2a-030", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "这 个 neighbor hood 晚 上 挺 安 全 的 。", "seconds_audio": 4.86, "seconds_wall": 0.839, "error": null}
+{"id": "zh-2b-031", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "我 晚 上 要 debug 一 下 这 个 结 果 。", "seconds_audio": 4.44, "seconds_wall": 0.893, "error": null}
+{"id": "zh-1a-038", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Honestly, our team needs a bigger fun concert.", "seconds_audio": 3.72, "seconds_wall": 0.707, "error": null}
+{"id": "zh-1b-042", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "A lot of Korean companies have offices in Wangjing.", "seconds_audio": 4.92, "seconds_wall": 0.794, "error": null}
+{"id": "zh-3-007", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "我 还 没 吃 午 饭 , let's grab food after this call.", "seconds_audio": 4.44, "seconds_wall": 0.859, "error": null}
+{"id": "zh-1a-028", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "For this trip, my E1 is pretty tight.", "seconds_audio": 3.78, "seconds_wall": 0.716, "error": null}
+{"id": "zh-2a-049", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "我 们 控 制 的 年 会 在 hotel 吧 。", "seconds_audio": 4.74, "seconds_wall": 0.816, "error": null}
+{"id": "zh-3-001", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "我 今 天 要 加 班 , so I'll call you tomorrow.", "seconds_audio": 4.02, "seconds_wall": 0.869, "error": null}
+{"id": "zh-1a-028", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "For this trip, my E1 is pretty tight.", "seconds_audio": 3.78, "seconds_wall": 0.774, "error": null}
+{"id": "zh-1a-040", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Hold on, let me check my early.", "seconds_audio": 3.84, "seconds_wall": 0.832, "error": null}
+{"id": "zh-2a-009", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "airport 那 边 堵 车 特 别 严 重 。", "seconds_audio": 4.5, "seconds_wall": 0.823, "error": null}
+{"id": "zh-2a-030", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "这 个 neighborhood 晚 上 挺 安 全 的 。", "seconds_audio": 4.86, "seconds_wall": 0.89, "error": null}
+{"id": "ja-1a-015", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Grab your casa. It's pouring outside.", "seconds_audio": 3.42, "seconds_wall": 0.823, "error": null}
+{"id": "ja-1a-023", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "She did so much zangyo this month. It's insane.", "seconds_audio": 3.84, "seconds_wall": 0.849, "error": null}
+{"id": "ja-2a-029", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "クライアント の クレーム まだ 対応 し て ない の ?", "seconds_audio": 4.32, "seconds_wall": 0.856, "error": null}
+{"id": "ja-2a-032", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "明日 は 歯 医者 に 行く から 午後 休み ます 。", "seconds_audio": 4.8, "seconds_wall": 0.914, "error": null}
+{"id": "ja-1b-006", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Shinjuku station is a maze during rush hour.", "seconds_audio": 3.72, "seconds_wall": 0.914, "error": null}
+{"id": "ja-3-049", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "I need more coffee 。 昨日 ほとんど 寝 て ない ん だ よ ね 。", "seconds_audio": 5.34, "seconds_wall": 1.016, "error": null}
+{"id": "ja-1b-016", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "The nomikai after work is mandatory, apparently.", "seconds_audio": 4.02, "seconds_wall": 0.751, "error": null}
+{"id": "ja-2a-029", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "クライアント の コンプレイン と まだ 対応 し て ない の 。", "seconds_audio": 4.32, "seconds_wall": 0.886, "error": null}
+{"id": "ja-2b-041", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "まず 質問 ない で 、 洗い し て おき たい です 。", "seconds_audio": 4.8, "seconds_wall": 0.848, "error": null}
+{"id": "ja-1a-003", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "The Yosan for Q3 got cut again.", "seconds_audio": 3.18, "seconds_wall": 0.829, "error": null}
+{"id": "ja-3-039", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "印鑑 を 押し て 返送 し て ください 。", "seconds_audio": 5.16, "seconds_wall": 1.032, "error": null}
+{"id": "ja-2a-046", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "この アプリ 、 ログ イン する たび に 落ちる の 。 weird", "seconds_audio": 6.0, "seconds_wall": 0.97, "error": null}
+{"id": "ja-1a-015", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "Grab your kasa. It's pouring outside.", "seconds_audio": 3.42, "seconds_wall": 0.804, "error": null}
+{"id": "ja-2b-044", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "FYI 、 明日 オフィス を 閉まっ て ます 。", "seconds_audio": 4.92, "seconds_wall": 0.777, "error": null}
+{"id": "ja-2a-012", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "レベニュー が 先月 より 上回り も し てる 。", "seconds_audio": 5.04, "seconds_wall": 0.915, "error": null}
+{"id": "ja-3-011", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "新しい 担当 者 が 決まっ たら 、 I'll introduce you over email.", "seconds_audio": 5.16, "seconds_wall": 0.874, "error": null}
+{"id": "ja-1b-045", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "I picked up an ekiben for the train ride to Nagoya.", "seconds_audio": 4.26, "seconds_wall": 0.947, "error": null}
+{"id": "ja-2a-032", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "明日 は 歯 医者 に 行く から 午後 休み ます 。", "seconds_audio": 4.8, "seconds_wall": 1.031, "error": null}
+{"id": "ja-2b-035", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "テスト を 取っ たら メール し ちゃっ て いい よ 。", "seconds_audio": 3.9, "seconds_wall": 0.755, "error": null}
+{"id": "ja-1b-001", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "I just grabbed an onigiri for lunch at my desk.", "seconds_audio": 3.6, "seconds_wall": 0.823, "error": null}
+{"id": "ja-1a-003", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "The Yosan for Q3 got cut again.", "seconds_audio": 3.18, "seconds_wall": 0.771, "error": null}
+{"id": "ja-1b-001", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "I just grabbed an onigiri for lunch at my desk.", "seconds_audio": 3.6, "seconds_wall": 1.118, "error": null}
+{"id": "ja-3-011", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "新しい 担当 者 が 決まっ たら 、 I'll introduce you over email.", "seconds_audio": 5.16, "seconds_wall": 0.985, "error": null}
+{"id": "ja-2b-044", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "FYI 、 明日 オフィス を 閉まっ て ます 。", "seconds_audio": 4.92, "seconds_wall": 0.941, "error": null}
+{"id": "ja-2b-046", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "明日 の プレゼンテーション 緊張 する 。", "seconds_audio": 4.2, "seconds_wall": 0.72, "error": null}
+{"id": "ja-2b-046", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "明日 の プレゼンテーション 緊張 する 。", "seconds_audio": 4.2, "seconds_wall": 0.746, "error": null}
+{"id": "ja-3-049", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "I need more coffee 。 昨日 は ほとんど 寝 て ない ん だ よ ね 。", "seconds_audio": 5.34, "seconds_wall": 0.906, "error": null}
+{"id": "ja-1b-045", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "I picked up an ekiben for the train ride to Nagoya.", "seconds_audio": 4.26, "seconds_wall": 0.821, "error": null}
+{"id": "ja-2a-046", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "この アプリ ログ イン する たび に 落ちる の 。 weird", "seconds_audio": 6.0, "seconds_wall": 0.894, "error": null}
+{"id": "ja-3-039", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "I'll send a contract tonight 。 印鑑 を 押し て 返送 し て ください 。", "seconds_audio": 5.16, "seconds_wall": 0.854, "error": null}
+{"id": "ja-3-034", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "The new hire seems great. すごく 真面目 だ し 。", "seconds_audio": 5.4, "seconds_wall": 0.991, "error": null}
+{"id": "ja-1a-008", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "The Gijiroku from Monday's meeting never got shared.", "seconds_audio": 4.32, "seconds_wall": 0.934, "error": null}
+{"id": "ja-1b-016", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "The nomikai after work is mandatory, apparently.", "seconds_audio": 4.02, "seconds_wall": 0.704, "error": null}
+{"id": "ja-3-034", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "The new hire seems great. すごく 真面目 だ し 。", "seconds_audio": 5.4, "seconds_wall": 0.773, "error": null}
+{"id": "ja-2b-035", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "テスト を 撮っ たら 埋め ちゃっ て いい よ 。", "seconds_audio": 3.9, "seconds_wall": 0.822, "error": null}
+{"id": "ja-2b-041", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "まず 、 チーム 内 で アライアンス し て おき たい です 。", "seconds_audio": 4.8, "seconds_wall": 0.848, "error": null}
+{"id": "ja-2a-012", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "レベニュー が 先月 より に より も 落ち てる 。", "seconds_audio": 5.04, "seconds_wall": 1.018, "error": null}
+{"id": "ja-1b-006", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "Shinjuku station is a maze during rush hour.", "seconds_audio": 3.72, "seconds_wall": 0.76, "error": null}
+{"id": "ja-1a-023", "model": "google-chirp-3", "source": "human", "hint": "none", "text": "She did so much work this month. It's insane.", "seconds_audio": 3.84, "seconds_wall": 0.734, "error": null}
+{"id": "ja-1a-008", "model": "google-chirp-3", "source": "human", "hint": "lang", "text": "the 議事 録 from Monday's meeting never got shared", "seconds_audio": 4.32, "seconds_wall": 1.316, "error": null}
