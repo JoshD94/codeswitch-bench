@@ -17,6 +17,9 @@ export interface Model {
   vendor: string
   access: Access
   costPerHour: number | null
+  rows?: number
+  humanRows?: number
+  ttsRows?: number
 }
 
 export interface Cell {
@@ -80,13 +83,13 @@ export interface Filters {
 
 export const DEFAULT_FILTERS: Filters = { langs: [], cats: [], voice: 'human', hint: false, scoring: 'strict' }
 
-export function filterCount(f: Filters) {
+export function filterCount(f: Filters, defaults: Filters = DEFAULT_FILTERS) {
   return (
     (f.langs.length ? 1 : 0) +
     (f.cats.length ? 1 : 0) +
-    (f.voice !== DEFAULT_FILTERS.voice ? 1 : 0) +
-    (f.hint !== DEFAULT_FILTERS.hint ? 1 : 0) +
-    (f.scoring !== DEFAULT_FILTERS.scoring ? 1 : 0)
+    (f.voice !== defaults.voice ? 1 : 0) +
+    (f.hint !== defaults.hint ? 1 : 0) +
+    (f.scoring !== defaults.scoring ? 1 : 0)
   )
 }
 
@@ -156,4 +159,24 @@ export const CATEGORY_SHORT: Record<string, string> = {
 
 export function passed(run: Run, scoring: Scoring) {
   return scoring === 'strict' ? run.strict : run.lenient
+}
+
+export function defaultVoice(data: Results): VoiceFilter {
+  const have = data.models.filter((m) => (m.humanRows ?? 0) >= 200).length
+  return data.models.length && have * 2 >= data.models.length ? 'human' : 'tts'
+}
+
+const ET = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'America/New_York',
+  month: 'short',
+  day: 'numeric',
+  hour: 'numeric',
+  minute: '2-digit',
+  hour12: true,
+  timeZoneName: 'short',
+})
+
+export function updatedLabel(iso: string) {
+  const d = new Date(iso)
+  return Number.isNaN(d.getTime()) ? '' : `Updated ${ET.format(d).replace(',', '').replace(' at', '')}`
 }

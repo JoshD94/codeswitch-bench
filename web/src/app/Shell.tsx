@@ -6,6 +6,7 @@ import { useMediaQuery } from '@/lib/ad-hooks'
 import { ThemeSwitch, type ThemeChoice } from '@/components/ui/theme-switch'
 import { Pill } from '@/components/ui/status'
 import { MobileTab, MobileTabBar } from '@/components/ui/mobile-tab-bar'
+import { updatedLabel } from './results'
 import { useStore } from './store'
 
 const NAV = [
@@ -87,7 +88,7 @@ export function Shell() {
             </nav>
           )}
           <div className="ml-auto flex items-center gap-2">
-            {data?.preview ? <Pill>Preview data</Pill> : null}
+            {data?.preview ? <Pill>Preview data</Pill> : data ? <span className="hidden whitespace-nowrap text-small text-ink-muted sm:inline">{updatedLabel(data.generatedAt)}</span> : null}
             <ThemeSwitch value={theme} onValueChange={onTheme} system={false} iconOnly />
           </div>
         </div>

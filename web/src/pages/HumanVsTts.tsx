@@ -54,9 +54,9 @@ export function HumanVsTts() {
         <FilterMenu data={data} voice={false} />
       </PageHeader>
       <TileRow>
-        <MetricCard label="Human voice" value={loading ? '00.0%' : `${(human * 100).toFixed(1)}%`} loading={loading} />
+        <MetricCard label="Human voice" value={loading ? '00.0%' : Number.isFinite(human) ? `${(human * 100).toFixed(1)}%` : 'Awaiting recordings'} loading={loading} />
         <MetricCard label="TTS voice" value={loading ? '00.0%' : `${(tts * 100).toFixed(1)}%`} loading={loading} />
-        <MetricCard label="Gap" value={loading ? '+00.0 pts' : `${pts(tts - human)} pts`} loading={loading} primary />
+        <MetricCard label="Gap" value={loading ? '+00.0 pts' : Number.isFinite(human) ? `${pts(tts - human)} pts` : 'Awaiting'} loading={loading} primary />
       </TileRow>
       <Card>
         <CardHeader

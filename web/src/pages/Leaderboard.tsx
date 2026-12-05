@@ -96,7 +96,7 @@ export function Leaderboard() {
               </Button>
             }
           />
-          <MetricCard className="max-w-[320px]" variant="hero" label="TTS over human voice" value={loading ? '+00.0 pts' : `${pts(gap)} pts`} fitTo="+00.0 pts" loading={loading} />
+          <MetricCard className="max-w-[320px]" variant="hero" label="TTS over human voice" value={loading ? '+00.0 pts' : Number.isFinite(gap) ? `${pts(gap)} pts` : 'Awaiting'} fitTo="+00.0 pts" loading={loading} />
           <VoiceLegend />
           <div className="-mx-2.5">
             <Dumbbell rows={byCategory} labelWidth={phone ? 104 : 172} loading={loading} />

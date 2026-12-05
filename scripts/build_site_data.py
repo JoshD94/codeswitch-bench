@@ -1,0 +1,216 @@
+import json
+import sys
+from collections import defaultdict
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "eval"))
+
+import grade
+
+OUT = ROOT / "web" / "public" / "results.json"
+MIN_ROWS = 200
+
+LANGUAGES = [
+    {"id": "id", "name": "Indonesian"},
+    {"id": "ko", "name": "Korean"},
+    {"id": "zh", "name": "Mandarin"},
+    {"id": "es", "name": "Spanish"},
+    {"id": "ja", "name": "Japanese"},
+]
+CATEGORIES = [
+    {"id": "1a", "name": "English sentence, one random foreign word"},
+    {"id": "1b", "name": "English sentence, one foreign word with no English equivalent"},
+    {"id": "2a", "name": "Foreign sentence, one random English word"},
+    {"id": "2b", "name": "Foreign sentence, one English loanword"},
+    {"id": "3", "name": "Clause switch"},
+]
+MODELS = {
+    "gpt-transcribe": ("OpenAI gpt-transcribe", "OpenAI", "closed"),
+    "gpt-4o-transcribe": ("OpenAI gpt-4o-transcribe", "OpenAI", "closed"),
+    "gemini-3.5-transcribe": ("Gemini 3.5 Transcribe", "Google", "closed"),
+    "assemblyai-stt-3.7": ("AssemblyAI Universal 3.7", "AssemblyAI", "closed"),
+    "mai-transcribe-2": ("Azure MAI-Transcribe-2", "Microsoft", "closed"),
+    "voxtral-mini-transcribe-3": ("Mistral Voxtral Mini Transcribe", "Mistral", "closed"),
+    "grok-stt": ("xAI Grok STT", "xAI", "closed"),
+    "elevenlabs-scribe-v3": ("ElevenLabs Scribe v3", "ElevenLabs", "closed"),
+    "deepgram-nova-3": ("Deepgram Nova-3", "Deepgram", "closed"),
+    "whisper-large-v3": ("Whisper large-v3", "OpenAI", "open"),
+    "whisper-large-v3-turbo": ("Whisper large-v3-turbo", "OpenAI", "open"),
+    "qwen3-asr-1.7b": ("Qwen3-ASR 1.7B", "Alibaba Qwen", "open"),
+    "qwen3-asr-0.6b": ("Qwen3-ASR 0.6B", "Alibaba Qwen", "open"),
+    "fun-asr-mlt-nano": ("Fun-ASR-MLT-Nano", "Alibaba FunAudioLLM", "open"),
+    "sensevoice-small": ("SenseVoice Small", "Alibaba FunAudioLLM", "open"),
+    "paraformer-zh": ("Paraformer-zh", "Alibaba FunAudioLLM", "open"),
+    "omnilingual-ctc-300m": ("Omnilingual CTC 300M", "Meta", "open"),
+}
+MEASURED_SPEND_PER_RUN = {
+    "gpt-transcribe": 0.36,
+    "gpt-4o-transcribe": 0.29,
+    "gemini-3.5-transcribe": 0.40,
+    "assemblyai-stt-3.7": 0.28,
+    "mai-transcribe-2": 0.12,
+    "voxtral-mini-transcribe-3": 0.21,
+    "grok-stt": 0.12,
+    "elevenlabs-scribe-v3": 0.26,
+    "deepgram-nova-3": 0.37,
+}
+
+
+def slug(model):
+    return model.replace(".", "-")
+
+
+def reference_hours(rows):
+    seconds = {}
+    for r in rows:
+        if r["hint"] == "none" and r["source"] == "tts" and r.get("seconds_audio"):
+            seconds.setdefault(r["model"], {})[r["id"]] = r["seconds_audio"]
+    full = [sum(v.values()) for v in seconds.values() if len(v) >= 1240]
+    if not full:
+        return None
+    return sorted(full)[len(full) // 2] / 3600
+
+
+def pick_examples(graded_rows, tasks, model_ids):
+    by_task = defaultdict(list)
+    for r in graded_rows:
+        by_task[r["id"]].append(r)
+    picks = []
+    for lang in grade.LANGS:
+        for cat in [c["id"] for c in CATEGORIES]:
+            ids = sorted(t for t, v in tasks.items() if v["lang"] == lang and v["category"] == cat)
+            scored = []
+            for tid in ids:
+                rows = [r for r in by_task.get(tid, []) if r["hint"] == "none" and r["source"] == "tts"]
+                if len(rows) < 6:
+                    continue
+                p = sum(1 for r in rows if r["pass_strict"]) / len(rows)
+                scored.append((abs(p - 0.5), tid))
+            scored.sort()
+            chosen = [t for _, t in scored[:2]]
+            if ids and ids[0] not in chosen:
+                chosen.append(ids[0])
+            picks.extend(chosen)
+    return picks
+
+
+def main():
+    tasks = grade.load_tasks()
+    raw_rows = [
+        r
+        for r in grade.load_raw()
+        if r["id"] in tasks and not (r["model"] in grade.HINT_IGNORED and r["hint"] == "lang")
+    ]
+    ok_rows = [r for r in raw_rows if r.get("error") is None]
+    graded_rows = [grade.grade_row(r, tasks[r["id"]]) for r in ok_rows]
+
+    counts = defaultdict(lambda: {"rows": 0, "human": 0, "tts": 0})
+    for r in graded_rows:
+        counts[r["model"]]["rows"] += 1
+        counts[r["model"]][r["source"]] += 1
+    shown = sorted(
+        (m for m, c in counts.items() if c["rows"] >= MIN_ROWS and m in MODELS),
+        key=lambda m: (MODELS[m][2] != "closed", m),
+    )
+
+    hours = reference_hours(ok_rows)
+    models = []
+    for m in shown:
+        name, vendor, access = MODELS[m]
+        spend = MEASURED_SPEND_PER_RUN.get(m)
+        cost = round(spend / hours, 2) if spend and hours else None
+        models.append(
+            {
+                "id": slug(m),
+                "name": name,
+                "vendor": vendor,
+                "access": access,
+                "costPerHour": cost,
+                "rows": counts[m]["rows"],
+                "humanRows": counts[m]["human"],
+                "ttsRows": counts[m]["tts"],
+            }
+        )
+
+    buckets = defaultdict(list)
+    for r in graded_rows:
+        if r["model"] in shown:
+            buckets[(r["model"], r["lang"], r["category"], r["source"], r["hint"] == "lang")].append(r)
+    cells = []
+    for (m, lang, cat, voice, hint), rows in sorted(buckets.items()):
+        mers = [x["mer"] for x in rows if x["mer"] is not None]
+        cells.append(
+            {
+                "model": slug(m),
+                "lang": lang,
+                "category": cat,
+                "voice": voice,
+                "hint": hint,
+                "n": len(rows),
+                "strict": sum(1 for x in rows if x["pass_strict"]),
+                "lenient": sum(1 for x in rows if x["pass_lenient"]),
+                "mer": round(sum(mers) / len(mers), 4) if mers else 0,
+            }
+        )
+
+    shown_set = set(shown)
+    by_task = defaultdict(list)
+    for r in graded_rows:
+        if r["model"] in shown_set:
+            by_task[r["id"]].append(r)
+    examples = []
+    for tid in pick_examples(graded_rows, tasks, shown_set):
+        t = tasks[tid]
+        runs = [
+            {
+                "model": slug(r["model"]),
+                "voice": r["source"],
+                "hint": r["hint"] == "lang",
+                "transcript": r["text"],
+                "strict": r["pass_strict"],
+                "lenient": r["pass_lenient"],
+            }
+            for r in sorted(by_task[tid], key=lambda x: (x["model"], x["source"], x["hint"]))
+        ]
+        examples.append(
+            {
+                "id": tid,
+                "lang": t["lang"],
+                "category": t["category"],
+                "text": t["text"],
+                "keys": [
+                    {
+                        "text": k["text"],
+                        "accept": k["accept"],
+                        "acceptTranslit": k.get("accept_translit", []),
+                        "gloss": k.get("gloss", ""),
+                    }
+                    for k in t["keys"]
+                ],
+                "runs": runs,
+            }
+        )
+
+    result = {
+        "schemaVersion": 1,
+        "preview": False,
+        "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "languages": LANGUAGES,
+        "categories": CATEGORIES,
+        "models": models,
+        "cells": cells,
+        "examples": examples,
+    }
+    OUT.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"{OUT}: {len(models)} models, {len(cells)} cells, {len(examples)} examples, {OUT.stat().st_size // 1024} KB")
+    for m in models:
+        print(f"  {m['id']:28} {m['access']:6} rows={m['rows']:5} human={m['humanRows']:4} cost/h={m['costPerHour']}")
+    skipped = sorted(m for m in counts if m not in shown_set)
+    if skipped:
+        print("hidden (<%d rows):" % MIN_ROWS, ", ".join(f"{m}={counts[m]['rows']}" for m in skipped))
+
+
+if __name__ == "__main__":
+    main()

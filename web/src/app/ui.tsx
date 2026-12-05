@@ -5,7 +5,7 @@ import { FilterButton, FilterChecks, FilterPick } from '@/components/ui/filter-b
 import { Pill } from '@/components/ui/status'
 import { Tooltip } from '@/components/ui/tooltip'
 import { Skeleton } from '@/components/ui/skeleton'
-import { DEFAULT_FILTERS, filterCount, pct, pts, type Access, type Filters, type Results, type Scoring, type VoiceFilter } from './results'
+import { filterCount, pct, pts, type Access, type Filters, type Results, type Scoring, type VoiceFilter } from './results'
 import { useStore } from './store'
 
 export function PageHeader({ title, children }: { title: React.ReactNode; children?: React.ReactNode }) {
@@ -18,13 +18,13 @@ export function PageHeader({ title, children }: { title: React.ReactNode; childr
 }
 
 export function FilterMenu({ voice = true, data }: { voice?: boolean; data: Results | null }) {
-  const { filters, setFilters } = useStore()
+  const { filters, defaults, setFilters } = useStore()
   const set = (patch: Partial<Filters>) => setFilters({ ...filters, ...patch })
-  const count = filterCount(voice ? filters : { ...filters, voice: DEFAULT_FILTERS.voice })
+  const count = filterCount(voice ? filters : { ...filters, voice: defaults.voice }, defaults)
   return (
     <FilterButton
       count={count}
-      onClear={() => setFilters(voice ? DEFAULT_FILTERS : { ...DEFAULT_FILTERS, voice: filters.voice })}
+      onClear={() => setFilters(voice ? defaults : { ...defaults, voice: filters.voice })}
     >
       <FilterChecks
         label="Language"
@@ -177,8 +177,9 @@ export function Dumbbell({ rows, labelWidth = 180, loading }: { rows: DumbbellRo
   return (
     <div className="grid gap-px">
       {rows.map((r) => {
-        const lo = Math.min(r.human, r.tts)
-        const hi = Math.max(r.human, r.tts)
+        const waiting = !Number.isFinite(r.human)
+        const lo = waiting ? r.tts : Math.min(r.human, r.tts)
+        const hi = waiting ? r.tts : Math.max(r.human, r.tts)
         const Row = r.onClick ? 'button' : 'div'
         return (
           <Row
@@ -201,12 +202,14 @@ export function Dumbbell({ rows, labelWidth = 180, loading }: { rows: DumbbellRo
                     className="absolute top-1/2 h-1 -translate-y-1/2 rounded-small bg-fill-strong"
                     style={{ left: `${lo * 100}%`, width: `${(hi - lo) * 100}%` }}
                   />
-                  <Tooltip content={`Human ${pct(r.human)}`}>
-                    <span
-                      className="absolute top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-chart-1 shadow-thumb"
-                      style={{ left: `${r.human * 100}%` }}
-                    />
-                  </Tooltip>
+                  {waiting ? null : (
+                    <Tooltip content={`Human ${pct(r.human)}`}>
+                      <span
+                        className="absolute top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-chart-1 shadow-thumb"
+                        style={{ left: `${r.human * 100}%` }}
+                      />
+                    </Tooltip>
+                  )}
                   <Tooltip content={`TTS ${pct(r.tts)}`}>
                     <span
                       className="absolute top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-chart-3 shadow-thumb"
@@ -216,7 +219,7 @@ export function Dumbbell({ rows, labelWidth = 180, loading }: { rows: DumbbellRo
                 </>
               )}
             </span>
-            <span className={cn('text-right tabular-nums text-ink', loading && 'text-transparent')}>{pts(r.tts - r.human)}</span>
+            <span className={cn('text-right tabular-nums text-ink', loading && 'text-transparent')}>{waiting && !loading ? 'Awaiting' : pts(r.tts - r.human)}</span>
           </Row>
         )
       })}
