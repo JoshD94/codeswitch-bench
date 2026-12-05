@@ -107,7 +107,7 @@ function renderName() {
     if (!v) return;
     speaker = v;
     store.set("speaker", v);
-    render();
+    if (lang && tasks[lang]) chooseLang(lang); else render();
   };
   input.addEventListener("keydown", (e) => { if (e.key === "Enter") go(); });
   app.replaceChildren(
@@ -269,6 +269,6 @@ async function save() {
 
 fetch("/tasks.json").then((r) => r.json()).then((j) => {
   tasks = j;
-  if (lang && tasks[lang]) { chooseLang(lang); } else render();
+  if (speaker && lang && tasks[lang]) { chooseLang(lang); } else render();
 });
 render();
