@@ -1,0 +1,78 @@
+{
+ "rubric": "eval/rubric.md",
+ "notes": [
+  "verdict_after_guard is the independent comparison: Haiku after code guardrails vs a separate Opus pass on the same rows.",
+  "verdict_final adds the consensus rule: an accept_gap PASS needs an Opus confirmation, so it agrees with Opus by construction on those rows.",
+  "The sample was stratified by language x category on the Haiku verdict after guardrails, oversampling PASS."
+ ],
+ "population": "rows the code grader failed under lenient scoring",
+ "sample": {
+  "n": 150,
+  "by_lang": {
+   "es": 30,
+   "id": 30,
+   "ja": 30,
+   "ko": 30,
+   "zh": 30
+  },
+  "by_category": {
+   "1a": 30,
+   "1b": 30,
+   "2a": 30,
+   "2b": 30,
+   "3": 30
+  },
+  "haiku_pass": 20
+ },
+ "haiku_vs_opus": {
+  "raters": [
+   "claude-haiku-5-5",
+   "claude-opus-5-5"
+  ],
+  "verdict_final": {
+   "n": 150,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "verdict_after_guard": {
+   "n": 150,
+   "agreement": 0.94,
+   "kappa": 0.7819
+  },
+  "verdict_raw": {
+   "n": 150,
+   "agreement": 0.9333,
+   "kappa": 0.7612
+  },
+  "label_final": {
+   "n": 150,
+   "agreement": 0.9333,
+   "kappa": 0.8716
+  },
+  "label_after_guard": {
+   "n": 150,
+   "agreement": 0.8733,
+   "kappa": 0.7686
+  },
+  "label_raw": {
+   "n": 150,
+   "agreement": 0.8733,
+   "kappa": 0.7683
+  },
+  "label_given_both_fail": {
+   "n": 130,
+   "agreement": 0.9231,
+   "kappa": 0.7994
+  },
+  "verdict_confusion": {
+   "haiku_FAIL_opus_FAIL": 130,
+   "haiku_PASS_opus_PASS": 20
+  }
+ },
+ "human": {
+  "page": "https://codeswitch-bench.vercel.app/review/adjudication.html",
+  "n": null,
+  "vs_haiku": null,
+  "vs_opus": null
+ }
+}

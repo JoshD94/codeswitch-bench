@@ -345,6 +345,11 @@ def agree(workers):
     conf = Counter((x["haiku"]["verdict"], x["opus"]["verdict"]) for x in both)
     result = {
         "rubric": "eval/rubric.md",
+        "notes": [
+            "verdict_after_guard is the independent comparison: Haiku after code guardrails vs a separate Opus pass on the same rows.",
+            "verdict_final adds the consensus rule: an accept_gap PASS needs an Opus confirmation, so it agrees with Opus by construction on those rows.",
+            "The sample was stratified by language x category on the Haiku verdict after guardrails, oversampling PASS.",
+        ],
         "population": "rows the code grader failed under lenient scoring",
         "sample": {
             "n": len(lines),
