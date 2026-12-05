@@ -1,7 +1,7 @@
 import json
 import sys
-from collections import defaultdict
-from datetime import datetime, timezone
+from collections import Counter, defaultdict
+from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT / "eval"))
 import grade
 
 OUT = ROOT / "web" / "public" / "results.json"
+AGREEMENT = ROOT / "results" / "agreement.json"
 MIN_ROWS = 200
 
 LANGUAGES = [
@@ -104,7 +105,7 @@ def main():
         if r["id"] in tasks and not (r["model"] in grade.HINT_IGNORED and r["hint"] == "lang")
     ]
     ok_rows = [r for r in raw_rows if r.get("error") is None]
-    graded_rows = [grade.grade_row(r, tasks[r["id"]]) for r in ok_rows]
+    graded_rows = grade.apply_adjudications([grade.grade_row(r, tasks[r["id"]]) for r in ok_rows], tasks)
 
     counts = defaultdict(lambda: {"rows": 0, "human": 0, "tts": 0})
     for r in graded_rows:
@@ -151,6 +152,8 @@ def main():
                 "n": len(rows),
                 "strict": sum(1 for x in rows if x["pass_strict"]),
                 "lenient": sum(1 for x in rows if x["pass_lenient"]),
+                "adjudicated": sum(1 for x in rows if x["pass_adjudicated"]),
+                "failLabels": dict(sorted(Counter(x["fail_label"] for x in rows if x["fail_label"]).items())),
                 "mer": round(sum(mers) / len(mers), 4) if mers else 0,
             }
         )
@@ -171,6 +174,8 @@ def main():
                 "transcript": r["text"],
                 "strict": r["pass_strict"],
                 "lenient": r["pass_lenient"],
+                "adjudicated": r["pass_adjudicated"],
+                "failLabel": r["fail_label"],
             }
             for r in sorted(by_task[tid], key=lambda x: (x["model"], x["source"], x["hint"]))
         ]
@@ -196,12 +201,13 @@ def main():
     result = {
         "schemaVersion": 1,
         "preview": False,
-        "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "generatedAt": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "languages": LANGUAGES,
         "categories": CATEGORIES,
         "models": models,
         "cells": cells,
         "examples": examples,
+        "agreement": json.loads(AGREEMENT.read_text(encoding="utf-8")) if AGREEMENT.exists() else None,
     }
     OUT.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{OUT}: {len(models)} models, {len(cells)} cells, {len(examples)} examples, {OUT.stat().st_size // 1024} KB")
@@ -209,7 +215,7 @@ def main():
         print(f"  {m['id']:28} {m['access']:6} rows={m['rows']:5} human={m['humanRows']:4} cost/h={m['costPerHour']}")
     skipped = sorted(m for m in counts if m not in shown_set)
     if skipped:
-        print("hidden (<%d rows):" % MIN_ROWS, ", ".join(f"{m}={counts[m]['rows']}" for m in skipped))
+        print(f"hidden (<{MIN_ROWS} rows):", ", ".join(f"{m}={counts[m]['rows']}" for m in skipped))
 
 
 if __name__ == "__main__":

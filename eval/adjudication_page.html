@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grader check · CodeSwitch Bench</title>
+<link rel="stylesheet" href="https://design.alorawork.com/tokens.css">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ad-page);color:var(--ad-ink);font-family:var(--ad-font);-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:28px var(--ad-pad) 120px}
+h1{font-size:var(--ad-text-heading);font-weight:600;margin:0 0 6px}
+.lede{color:var(--ad-ink-muted);font-size:var(--ad-text-body);line-height:1.5;margin:0 0 20px}
+.bar{position:sticky;top:0;z-index:2;background:var(--ad-page);padding:10px 0;display:flex;gap:var(--ad-gap);align-items:center;flex-wrap:wrap}
+.stat{font-size:var(--ad-text-body);color:var(--ad-ink-muted);flex:1;min-width:160px}
+.stat b{color:var(--ad-ink);font-weight:600}
+button{font:inherit;font-size:var(--ad-text-body);border:0;cursor:pointer;min-height:var(--ad-touch-h);padding:0 16px;border-radius:var(--ad-radius-control);corner-shape:var(--ad-corner);background:var(--ad-fill);color:var(--ad-ink);transition:background var(--ad-dur) var(--ad-ease),color var(--ad-dur) var(--ad-ease)}
+button.primary{background:var(--ad-brand);color:var(--ad-brand-ink,#fff)}
+button.on{background:var(--ad-on);color:var(--ad-on-ink)}
+.list{display:flex;flex-direction:column;gap:12px}
+.card{background:var(--ad-surface);border-radius:var(--ad-radius-card);corner-shape:var(--ad-corner);padding:var(--ad-pad)}
+.meta{font-size:var(--ad-text-small);color:var(--ad-ink-muted);margin-bottom:10px}
+.k{font-size:var(--ad-text-small);color:var(--ad-ink-muted);margin:0 0 2px}
+.v{font-size:var(--ad-text-title);line-height:1.45;margin:0 0 12px;word-break:break-word}
+.v.big{font-size:17px}
+mark{background:var(--ad-brand-soft);color:var(--ad-brand-soft-ink);padding:1px 5px;border-radius:6px;font-weight:600}
+.forms{font-size:var(--ad-text-body);color:var(--ad-ink-muted);line-height:1.5;margin:0 0 12px}
+.row{display:flex;gap:var(--ad-gap);flex-wrap:wrap;margin-top:4px}
+.row button{flex:1;min-width:88px}
+.labels{display:none;margin-top:8px}
+.labels.show{display:flex}
+.labels button{flex:0 1 auto;min-width:0}
+.reveal{display:none;margin-top:12px;padding:12px;border-radius:var(--ad-radius-control);corner-shape:var(--ad-corner);background:var(--ad-fill);font-size:var(--ad-text-body);line-height:1.5}
+.reveal.show{display:block}
+.agree{color:var(--ad-success)}
+.disagree{color:var(--ad-danger)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ad-on);color:var(--ad-on-ink);padding:10px 16px;border-radius:999px;font-size:var(--ad-text-body);opacity:0;transition:opacity var(--ad-dur) var(--ad-ease);pointer-events:none}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<main>
+<h1>Grader check</h1>
+<p class="lede">A speech model transcribed a sentence that mixes two languages. The code grader said the key word is missing. Decide whether the key word is really there. PASS if only formatting differs (spacing, punctuation, case, hyphens, traditional/simplified, kanji/kana, digits) or it is a correct spelling the list missed. Otherwise FAIL and pick why. The AI grader's answer appears after you choose.</p>
+<div class="bar">
+<div class="stat" id="stat"></div>
+<button id="copy" class="primary">Copy results</button>
+</div>
+<div class="list" id="list"></div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const ROWS = __ROWS__;
+const STORE = "csb-adjudication-v1";
+const LABELS = ["translated", "phonetic", "wrong_word", "partial", "dropped", "other"];
+const NAMES = {id: "Indonesian", ko: "Korean", zh: "Mandarin", es: "Spanish", ja: "Japanese"};
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(STORE) || "{}"); } catch (e) { answers = {}; }
+const save = () => { try { localStorage.setItem(STORE, JSON.stringify(answers)); } catch (e) {} };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+function highlight(text, keys) {
+  let out = esc(text);
+  for (const k of keys) out = out.split(esc(k.key)).join("<mark>" + esc(k.key) + "</mark>");
+  return out;
+}
+function done(a) { return a && (a.verdict === "PASS" || (a.verdict === "FAIL" && a.label)); }
+function render() {
+  const list = document.getElementById("list");
+  list.innerHTML = ROWS.map((r, i) => {
+    const a = answers[r.key] || {};
+    const keys = r.keys.map(k => `<p class="v">${esc(k.key)} <span class="forms">· ${esc(k.gloss)}</span></p><p class="forms">Accepted: ${k.accept.map(esc).join(" · ")}${k.accept_translit.length ? "<br>Loanword forms: " + k.accept_translit.map(esc).join(" · ") : ""}</p>`).join("");
+    const labels = LABELS.map(l => `<button data-i="${i}" data-l="${l}" class="${a.label === l ? "on" : ""}">${l.replace("_", " ")}</button>`).join("");
+    let reveal = "";
+    if (done(a)) {
+      const same = a.verdict === r.ai.verdict;
+      const sameLabel = a.verdict === "PASS" || a.label === r.ai.label;
+      reveal = `<div class="reveal show">AI grader: <b>${r.ai.verdict}</b>${r.ai.verdict === "FAIL" ? " · " + esc(r.ai.label.replace("_", " ")) : ""} <span class="${same && sameLabel ? "agree" : "disagree"}">${same ? (sameLabel ? "· agrees" : "· same verdict, other reason") : "· disagrees"}</span><br>${esc(r.ai.why)}</div>`;
+    }
+    return `<article class="card"><div class="meta">${i + 1} of ${ROWS.length} · ${NAMES[r.lang]} · category ${r.category}</div>
+<p class="k">Spoken</p><p class="v">${highlight(r.sentence, r.keys)}</p>
+<p class="k">Transcript</p><p class="v big">${esc(r.transcript)}</p>
+<p class="k">Key</p>${keys}
+<div class="row"><button data-i="${i}" data-v="PASS" class="${a.verdict === "PASS" ? "on" : ""}">PASS</button><button data-i="${i}" data-v="FAIL" class="${a.verdict === "FAIL" ? "on" : ""}">FAIL</button></div>
+<div class="row labels ${a.verdict === "FAIL" ? "show" : ""}">${labels}</div>${reveal}</article>`;
+  }).join("");
+  const finished = ROWS.filter(r => done(answers[r.key]));
+  const agree = finished.filter(r => answers[r.key].verdict === r.ai.verdict).length;
+  document.getElementById("stat").innerHTML = `<b>${finished.length}</b> of ${ROWS.length} done` + (finished.length ? ` · agree with AI on <b>${agree}</b>` : "");
+}
+document.getElementById("list").addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const r = ROWS[+b.dataset.i];
+  const a = answers[r.key] || {};
+  if (b.dataset.v) { a.verdict = b.dataset.v; if (a.verdict === "PASS") delete a.label; }
+  if (b.dataset.l) { a.verdict = "FAIL"; a.label = b.dataset.l; }
+  answers[r.key] = a;
+  save();
+  const y = window.scrollY;
+  render();
+  window.scrollTo(0, y);
+});
+function toast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 1800);
+}
+document.getElementById("copy").addEventListener("click", async () => {
+  const out = {page: "adjudication", version: 1, answers: ROWS.filter(r => done(answers[r.key])).map(r => ({key: r.key, verdict: answers[r.key].verdict, label: answers[r.key].verdict === "PASS" ? "formatting" : answers[r.key].label}))};
+  const text = JSON.stringify(out);
+  try { await navigator.clipboard.writeText(text); toast(`Copied ${out.answers.length} answers`); }
+  catch (e) {
+    const ta = document.createElement("textarea");
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); toast(`Copied ${out.answers.length} answers`); } catch (e2) { toast("Copy failed"); }
+    ta.remove();
+  }
+});
+render();
+</script>
+</body>
+</html>

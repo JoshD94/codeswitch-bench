@@ -1,9 +1,10 @@
 import argparse
+import hashlib
 import json
 import random
 import re
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 import jiwer
@@ -14,6 +15,7 @@ TASKS = ROOT / "tasks"
 RAW = ROOT / "results" / "raw"
 OUT_GRADED = ROOT / "results" / "graded.jsonl"
 OUT_SUMMARY = ROOT / "results" / "summary.json"
+ADJUDICATED = ROOT / "results" / "adjudicated.jsonl"
 LANGS = ["id", "ko", "zh", "es", "ja"]
 
 PRICE_PER_SECOND = {
@@ -37,6 +39,23 @@ NOTES = [
 T2S = opencc.OpenCC("t2s")
 CJK_RE = re.compile(r"[ᄀ-ᇿ぀-ヿ㄰-㆏ㇰ-ㇿ㐀-䶿一-鿿가-힯豈-﫿ｦ-ﾟ]")
 SEP_RE = re.compile(r"[\s\-‐‑‒–—_]+")
+SHINJITAI = str.maketrans({
+    "駅": "驿", "円": "圆", "発": "发", "気": "气", "楽": "乐", "広": "广", "売": "卖", "読": "读", "経": "经",
+    "験": "验", "様": "样", "関": "关", "歩": "步", "図": "图", "転": "转", "対": "对", "価": "价", "戦": "战",
+    "単": "单", "営": "营", "鉄": "铁", "続": "续", "実": "实", "険": "险", "済": "济", "処": "处", "変": "变",
+    "数": "数", "労": "劳", "働": "动", "残": "残", "払": "付", "込": "込", "伝": "传", "総": "总", "録": "录",
+    "帰": "归", "飲": "饮", "茶": "茶", "国": "国", "会": "会", "社": "社", "当": "当", "担": "担", "来": "来",
+    "週": "周", "曜": "曜", "従": "从", "仏": "佛", "沢": "泽", "浜": "滨", "横": "横", "渋": "涩", "谷": "谷",
+    "宿": "宿", "駐": "驻", "車": "车", "結": "结", "絡": "络", "連": "连", "議": "议", "資": "资", "料": "料",
+    "予": "予", "算": "算", "締": "缔", "切": "切", "請": "请", "求": "求", "書": "书", "確": "确", "認": "认",
+})
+CN_DIGITS = {"零": 0, "〇": 0, "一": 1, "二": 2, "两": 2, "兩": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
+CN_UNITS = {"十": 10, "百": 100, "千": 1000, "万": 10000, "萬": 10000, "亿": 100000000, "億": 100000000}
+NUMBER_WORDS = {
+    "es": {"cero": 0, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8, "nueve": 9, "diez": 10, "once": 11, "doce": 12, "quince": 15, "veinte": 20, "treinta": 30, "cien": 100, "mil": 1000},
+    "id": {"nol": 0, "satu": 1, "dua": 2, "tiga": 3, "empat": 4, "lima": 5, "enam": 6, "tujuh": 7, "delapan": 8, "sembilan": 9, "sepuluh": 10, "sebelas": 11, "dua belas": 12, "lima belas": 15, "dua puluh": 20, "seratus": 100, "seribu": 1000},
+    "ko": {"하나": 1, "둘": 2, "셋": 3, "넷": 4, "다섯": 5, "열": 10},
+}
 
 
 def is_cjk(ch):
@@ -49,20 +68,74 @@ def strip_marks(token):
     return unicodedata.normalize("NFC", "".join(c for c in unicodedata.normalize("NFD", token) if unicodedata.category(c) != "Mn"))
 
 
+def fold_kana(text):
+    return "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in text)
+
+
 def base_norm(text, lang):
     text = unicodedata.normalize("NFKC", text or "").casefold()
-    if lang == "zh":
+    if lang in ("zh", "ja"):
         text = T2S.convert(text)
+    if lang == "ja":
+        text = text.translate(SHINJITAI)
     out = []
     for c in text:
         cat = unicodedata.category(c)
         if c in "-‐‑‒–—_":
             out.append("-")
+        elif cat == "Cf":
+            continue
         elif cat[0] in ("P", "S"):
             out.append(" ")
         else:
             out.append(c)
     return "".join(out)
+
+
+def cn_to_int(run):
+    total, section, digit = 0, 0, None
+    for c in run:
+        if c in CN_DIGITS:
+            digit = CN_DIGITS[c]
+        elif c in CN_UNITS:
+            unit = CN_UNITS[c]
+            if unit >= 10000:
+                total = (total + section + (digit or 0)) * unit
+                section, digit = 0, None
+            else:
+                section += (1 if digit is None else digit) * unit
+                digit = None
+    return total + section + (digit or 0)
+
+
+def numeral_variants(form, lang):
+    out = set()
+    if lang in ("zh", "ja"):
+        runs = re.findall(f"[{''.join(CN_DIGITS)}{''.join(CN_UNITS)}]+", form)
+        if runs:
+            full, digits_only = form, form
+            for run in runs:
+                if not any(c in CN_DIGITS for c in run) and run[0] not in "十百千":
+                    continue
+                full = full.replace(run, str(cn_to_int(run)), 1)
+                digits_only = digits_only.replace(run, "".join(str(CN_DIGITS[c]) if c in CN_DIGITS else c for c in run), 1)
+            out.update({full, digits_only})
+    words = NUMBER_WORDS.get(lang, {})
+    key = " ".join(tokens(form, lang))
+    if key in words:
+        out.add(str(words[key]))
+    if key.isdigit():
+        out.update(w for w, n in words.items() if str(n) == key)
+    out.discard(form)
+    return sorted(out)
+
+
+def expand_forms(forms, lang):
+    out = []
+    for f in forms:
+        out.append(f)
+        out.extend(numeral_variants(f, lang))
+    return out
 
 
 def tokens(text, lang):
@@ -108,6 +181,7 @@ def key_pass(key, hyp_tokens, hyp_compact, lang, lenient):
     forms = list(key.get("accept") or [])
     if lenient:
         forms += list(key.get("accept_translit") or [])
+    forms = expand_forms(forms, lang)
     return any(form_matches(f, hyp_tokens, hyp_compact, lang) for f in forms)
 
 
@@ -185,6 +259,57 @@ def grade_row(r, task):
     }
 
 
+def text_hash(text):
+    return hashlib.sha1((text or "").encode("utf-8")).hexdigest()[:12]
+
+
+def task_hash(task):
+    return hashlib.sha1(json.dumps(task["keys"], sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:12]
+
+
+def resolve(haiku, confirm):
+    if haiku["verdict"] == "PASS" and "accept_gap" in haiku["guard"]:
+        if confirm is None:
+            return "FAIL", haiku["fallback_label"], "awaiting_confirm"
+        if confirm["verdict"] != "PASS":
+            return "FAIL", confirm["label"], "confirm_rejected"
+        return "PASS", "formatting", "confirmed"
+    return haiku["verdict"], haiku["label"], None
+
+
+def load_adjudications():
+    haiku, opus = {}, {}
+    if ADJUDICATED.exists():
+        rubric = hashlib.sha1((ROOT / "eval" / "rubric.md").read_bytes()).hexdigest()[:12]
+        for line in ADJUDICATED.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                x = json.loads(line)
+                if x.get("rubric") != rubric:
+                    continue
+                k = (x["id"], x["model"], x["source"], x["hint"], x["text_hash"])
+                (haiku if x.get("rater") == "claude-haiku-5-5" else opus)[k] = x
+    best = {}
+    for k, x in haiku.items():
+        o = opus.get(k)
+        if o and o.get("task_hash") != x.get("task_hash"):
+            o = None
+        verdict, label, consensus = resolve(x, o)
+        best[k] = {**x, "verdict": verdict, "label": label, "consensus": consensus}
+    return best
+
+
+def apply_adjudications(graded, tasks, adj=None):
+    adj = load_adjudications() if adj is None else adj
+    for row in graded:
+        a = None if row["pass_lenient"] else adj.get((row["id"], row["model"], row["source"], row["hint"], text_hash(row["text"])))
+        if a and a.get("task_hash") != task_hash(tasks[row["id"]]):
+            a = None
+        row["pass_adjudicated"] = row["pass_lenient"] or bool(a and a["verdict"] == "PASS")
+        row["fail_label"] = None if row["pass_adjudicated"] else (a["label"] if a else "unadjudicated")
+        row["accept_gap"] = bool(a and a["verdict"] == "PASS" and a.get("accept_gap"))
+    return graded
+
+
 def summarize(graded, raw_rows):
     dims = ["model", "lang", "category", "source", "hint"]
     groupings = [
@@ -202,6 +327,7 @@ def summarize(graded, raw_rows):
             rows = buckets[key]
             strict = [1.0 if x["pass_strict"] else 0.0 for x in rows]
             lenient = [1.0 if x["pass_lenient"] else 0.0 for x in rows]
+            adjudicated = [1.0 if x.get("pass_adjudicated", x["pass_lenient"]) else 0.0 for x in rows]
             mers = [x["mer"] for x in rows if x["mer"] is not None]
             entry = {d: "all" for d in dims}
             entry.update(dict(zip(g, key)))
@@ -211,6 +337,9 @@ def summarize(graded, raw_rows):
                 "pass_strict_ci95": bootstrap_ci(strict),
                 "pass_lenient": round(sum(lenient) / len(rows), 4),
                 "pass_lenient_ci95": bootstrap_ci(lenient),
+                "pass_adjudicated": round(sum(adjudicated) / len(rows), 4),
+                "pass_adjudicated_ci95": bootstrap_ci(adjudicated),
+                "fail_labels": dict(sorted(Counter(x["fail_label"] for x in rows if x.get("fail_label")).items())),
                 "mean_mer": round(sum(mers) / len(mers), 4) if mers else None,
             })
             groups.append(entry)
@@ -245,17 +374,17 @@ def main():
     args = ap.parse_args()
     tasks = load_tasks()
     raw_rows = [r for r in load_raw() if r["id"] in tasks and (not args.models or r["model"] in args.models) and not (r["model"] in HINT_IGNORED and r["hint"] == "lang")]
-    graded = [grade_row(r, tasks[r["id"]]) for r in raw_rows if r.get("error") is None]
+    graded = apply_adjudications([grade_row(r, tasks[r["id"]]) for r in raw_rows if r.get("error") is None], tasks)
     graded.sort(key=lambda x: (x["model"], x["source"], x["hint"], x["id"]))
     with OUT_GRADED.open("w", encoding="utf-8") as f:
         for row in graded:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
     summary = summarize(graded, raw_rows)
     OUT_SUMMARY.write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{'model':28} {'src':5} {'hint':5} {'n':>5} {'strict':>7} {'lenient':>7} {'MER':>6}")
+    print(f"{'model':28} {'src':5} {'hint':5} {'n':>5} {'strict':>7} {'lenient':>7} {'adjud':>7} {'MER':>6}")
     for g in summary["groups"]:
         if g["lang"] == "all" and g["category"] == "all":
-            print(f"{g['model']:28} {g['source']:5} {g['hint']:5} {g['n']:5d} {g['pass_strict']:7.3f} {g['pass_lenient']:7.3f} {g['mean_mer'] if g['mean_mer'] is not None else float('nan'):6.3f}")
+            print(f"{g['model']:28} {g['source']:5} {g['hint']:5} {g['n']:5d} {g['pass_strict']:7.3f} {g['pass_lenient']:7.3f} {g['pass_adjudicated']:7.3f} {g['mean_mer'] if g['mean_mer'] is not None else float('nan'):6.3f}")
 
 
 if __name__ == "__main__":
