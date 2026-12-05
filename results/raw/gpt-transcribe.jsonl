@@ -2497,3 +2497,4 @@
 {"id": "ja-2a-043", "model": "gpt-transcribe", "source": "tts", "hint": "lang", "text": "あの新人、すごくポライトだね。", "seconds_audio": 2.952, "seconds_wall": 0.574, "error": null}
 {"id": "ja-2b-032", "model": "gpt-transcribe", "source": "tts", "hint": "lang", "text": "今回のスプリント、タスク詰め込みすぎ。", "seconds_audio": 3.422, "seconds_wall": 0.568, "error": null}
 {"id": "es-1b-029", "model": "gpt-transcribe", "source": "tts", "hint": "none", "text": "Take the metro to Insurgentes, and I'll meet you there.", "seconds_audio": 3.187, "seconds_wall": 1.311, "error": null}
+{"id": "ja-2b-047", "model": "gpt-transcribe", "source": "tts", "hint": "none", "text": "今はリソースが足りないんですよ。", "seconds_audio": 2.612, "seconds_wall": 0.597, "error": null}

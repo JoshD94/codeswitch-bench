@@ -2496,3 +2496,5 @@
 {"id": "zh-3-049", "model": "gpt-4o-transcribe", "source": "tts", "hint": "lang", "text": "I finished the slides last night，你看看哪里需要调整。", "seconds_audio": 4.075, "seconds_wall": 0.983, "error": null}
 {"id": "es-3-022", "model": "gpt-4o-transcribe", "source": "tts", "hint": "lang", "text": "Los clientes de Monterrey están contentos, so let's keep the same team.", "seconds_audio": 4.624, "seconds_wall": 0.6, "error": null}
 {"id": "es-1b-015", "model": "gpt-4o-transcribe", "source": "tts", "hint": "none", "text": "I'll grab a torta ahogada before my flight.", "seconds_audio": 2.534, "seconds_wall": 1.457, "error": null}
+{"id": "zh-3-015", "model": "gpt-4o-transcribe", "source": "tts", "hint": "none", "text": "地铁晚点了。I'll be there in ten minutes.", "seconds_audio": 3.03, "seconds_wall": 0.738, "error": null}
+{"id": "zh-3-015", "model": "gpt-4o-transcribe", "source": "tts", "hint": "lang", "text": "地铁晚点了。I'll be there in ten minutes.", "seconds_audio": 3.03, "seconds_wall": 0.777, "error": null}
