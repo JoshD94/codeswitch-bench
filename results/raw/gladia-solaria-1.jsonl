@@ -2506,3 +2506,19 @@
 {"id": "ko-3-041", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "My mom is visiting this week. Karissa, come you in?", "seconds_audio": 3.84, "seconds_wall": 92.63, "error": null}
 {"id": "ko-1b-011", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "There's a great P-Beamp-Up spot near the client's office.", "seconds_audio": 3.48, "seconds_wall": 92.8, "error": null}
 {"id": "ko-2a-003", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "로이한테 계약서 먼저 보내주세요. 검토 받게요.", "seconds_audio": 3.528, "seconds_wall": 96.978, "error": null}
+{"id": "ko-1a-036", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "Sorry I'm running late because of the chia char.", "seconds_audio": 2.952, "seconds_wall": 17.428, "error": null}
+{"id": "ko-1a-049", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "The app crashes every time I open Sartang.", "seconds_audio": 2.424, "seconds_wall": 17.181, "error": null}
+{"id": "ko-2b-021", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "그 기능 아직 테스트다오.", "seconds_audio": 2.112, "seconds_wall": 12.067, "error": null}
+{"id": "ko-1b-014", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "Grab some punga pang on your way back.", "seconds_audio": 2.28, "seconds_wall": 16.277, "error": null}
+{"id": "ko-2b-008", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "발표 슬라이드 아직 몇 장 남았어? 도와줄까?", "seconds_audio": 2.88, "seconds_wall": 17.499, "error": null}
+{"id": "ko-1a-007", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "My yoursay must be somewhere in this office.", "seconds_audio": 2.712, "seconds_wall": 16.996, "error": null}
+{"id": "ko-3-017", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "발표 자료 아직 못 받았는데, Did you upload it somewhere?", "seconds_audio": 3.528, "seconds_wall": 17.38, "error": null}
+{"id": "ko-3-001", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "I still need the numbers from finance.", "seconds_audio": 4.32, "seconds_wall": 18.061, "error": null}
+{"id": "ko-2b-035", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "이번 달 리포트는 누가 쓰기로 했어요?", "seconds_audio": 2.544, "seconds_wall": 10.742, "error": null}
+{"id": "ko-1b-044", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "My grandma still wears a humbok for the holidays.", "seconds_audio": 2.784, "seconds_wall": 10.843, "error": null}
+{"id": "ko-1b-007", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "My mom always makes biakuk on my birthday.", "seconds_audio": 2.688, "seconds_wall": 10.923, "error": null}
+{"id": "ko-3-008", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "Emmma got kimchi, so come over for dinner.", "seconds_audio": 3.456, "seconds_wall": 11.097, "error": null}
+{"id": "ko-2a-018", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "오늘 저녁에 집에 가서 런드리 좀 돌려야 돼.", "seconds_audio": 3.216, "seconds_wall": 10.607, "error": null}
+{"id": "ko-2b-017", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "제레 이라고 해서 콜 드릴게요.", "seconds_audio": 2.832, "seconds_wall": 13.981, "error": null}
+{"id": "ko-2b-039", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "고객사 가기 전에 브리핑 좀 해주세요.", "seconds_audio": 2.712, "seconds_wall": 14.011, "error": null}
+{"id": "ko-1a-017", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "So Bogum got moved up to Wednesday.", "seconds_audio": 2.136, "seconds_wall": 14.701, "error": null}
