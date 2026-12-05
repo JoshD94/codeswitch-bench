@@ -5,6 +5,7 @@ Speech-to-text models score about 98% word accuracy, but they still miss the one
 - Results site: [codeswitch-bench.pages.dev](https://codeswitch-bench.pages.dev)
 - Recorder for human clips: [codeswitch-recorder.pages.dev](https://codeswitch-recorder.pages.dev)
 - Report: [docs/REPORT.md](docs/REPORT.md)
+- Explainer video (58 s): [web/public/video/explainer.mp4](web/public/video/explainer.mp4)
 - Related work map: [docs/landscape.html](docs/landscape.html)
 
 Built at the Frontier AI Evals Hackathon at Cornell, Voice track, 5 December 2026.

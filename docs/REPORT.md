@@ -4,7 +4,7 @@ Frontier AI Evals Hackathon at Cornell, Voice track, 5 December 2026.
 Joshua Dirga, Enzo Hiu, Chimdi Ejiogu, Junghoon Kim.
 Site: [codeswitch-bench.pages.dev](https://codeswitch-bench.pages.dev) · Recorder: [codeswitch-recorder.pages.dev](https://codeswitch-recorder.pages.dev)
 
-Numbers below come from `results/summary.json`, `results/findings.md`, `results/agreement.json` and `results/mini_ablation.md` on `main` at the time of writing (snapshot: commit 23891d3, 2026-12-05 17:05 -0500).
+Numbers below come from `results/summary.json`, `results/findings.md`, `results/agreement.json` and `results/mini_ablation.md` on `main` at the time of writing (snapshot: commit c0c60ea, 2026-12-05 17:09 -0500).
 
 ## Problem
 
@@ -44,7 +44,7 @@ Chimdi Ejiogu reviewed the Spanish set and proposed 29 changes (content words in
 |---|---|---|
 | ElevenLabs voice (`tts`) | `eleven_v4`, voices Sarah and Eric alternating | 1,250 |
 | OpenAI voice (`tts-openai`) | `openai/tts-1-hd` through the Vercel AI Gateway, voices coral and ash, paired to the ElevenLabs voice per clip | 1,250 |
-| Human (`human`) | Phone recorder; 100 sentences = 2 hard + 2 easy per language × category, one speaker per language | 101 of 100 graded |
+| Human (`human`) | Phone recorder; 2 hard + 2 easy sentences per language × category, one speaker per language | 101 graded |
 
 Hard and easy were picked from ElevenLabs-voice results (fail-count bands over 21 models) and every pick was hand-reviewed (`tasks/human_subset_review.md`). The recorder lets the speaker play the AI voice before recording, so some human clips may be primed by the TTS pronunciation.
 
@@ -97,11 +97,11 @@ No language hint. Strict pass rate with 95% CI; "adj." is the adjudicated pass r
 | 21 | SenseVoice Small (open) | 27.3 (24.8–29.7) | 38.0 | 21.0 (19.0–23.2) | 23.8 | — |
 | 22 | Omnilingual CTC 300M (open) | 17.9 (15.9–20.1) | 23.4 | 15.6 (13.6–17.5) | 16.7 | — |
 
-The top four are within each other's intervals on the ElevenLabs voice. Rows marked with n cover a subset (Wispr Flow's ElevenLabs-voice clips skew hard), so compare them only on shared clips. On the OpenAI voice the 12 APIs with paired coverage in `results/findings.md` drop by 17 to 25 adjudicated points and the order barely moves (Kendall τ 0.85, 95% CI 0.70–0.91). ElevenLabs Scribe shows no home advantage on ElevenLabs audio: its drop differs from the other models' by −0.5 pts (95% CI −2.4 to +1.4).
+The top four are within each other's intervals on the ElevenLabs voice. Rows marked with n cover a subset (Wispr Flow's ElevenLabs-voice clips skew hard), so compare them only on shared clips. On the OpenAI voice all 20 models with paired coverage drop, by 3 to 25 adjudicated points (19 pts on average, 95% CI 18–21), and the order barely moves (Kendall τ 0.86, 95% CI 0.80–0.91). ElevenLabs Scribe shows no home advantage on ElevenLabs audio: its drop differs from the other models' by +1.3 pts (95% CI −0.7 to +3.3).
 
 ### Human vs TTS
 
-On the 101 recorded sentences, the same 13 API models, no hint, adjudicated:
+On the 101 recorded sentences, the same 21 models, no hint, adjudicated:
 
 | Audio | Rows | Strict | Adjudicated (95% CI) |
 |---|---|---|---|
@@ -109,9 +109,9 @@ On the 101 recorded sentences, the same 13 API models, no hint, adjudicated:
 | ElevenLabs voice | 2121 | 57.1 | 68.4 (66.4–70.3) |
 | OpenAI voice | 2115 | 38.9 | 44.9 (42.9–47.0) |
 
-Languages with graded human clips so far: es, id, ja, ko, zh. Rows are model × sentence pairs; the interval resamples rows, so it is narrower than one that resamples sentences.
+Languages with graded human clips: es, id, ja, ko, zh. Rows are model × sentence pairs; the interval resamples rows, so it is narrower than one that resamples sentences.
 
-Human speech is much harder than either voice, on easy picks as well as hard ones, so the gap is not regression to the mean from choosing hard items (`results/findings.md`, finding 3).
+Real speech lands between the two synthetic voices: 10 pts (95% CI 5–16) below the ElevenLabs voice and 13 pts (95% CI 7–19) above the OpenAI voice (`results/findings.md`, finding 3, intervals over sentences). The ElevenLabs gap is 18 pts on the easy picks and 3 pts on the hard picks (CI crosses zero). The hard picks were chosen where the ElevenLabs voice failed, which biases that half toward ElevenLabs failing, so the easy half and the OpenAI voice are the cleaner comparisons. Model order on human clips tracks the ElevenLabs order (Kendall τ 0.83).
 
 ### Language hint
 
@@ -119,26 +119,26 @@ Across 15 models, sending the language changes the overall pass rate by +1.5 pts
 
 ## Findings
 
-From `results/findings.md` (21 models, ElevenLabs voice, no hint, adjudicated, 95% CIs bootstrapped over sentences):
+From `results/findings.md` (20 models, ElevenLabs voice, no hint, adjudicated, 95% CIs bootstrapped over sentences):
 
-1. **A foreign word inside an English sentence is the hardest switch.** 1a passes 41% against 76% for 2a: −35 pts (95% CI −39 to −30), in all five languages; largest in Japanese (48 pts).
-2. **Models write the sound, they rarely translate.** 78% of failed keys are phonetic (95% CI 76–80%): 회의 → "Praise", 予算 → "yozan". Translation is 6%, dropping 7%.
-3. **Real voices fail far more often.** Human clips pass about 40 points below ElevenLabs clips of the same sentences (see above).
-4. **Japanese and Korean loanwords are a spelling question.** Strict grading passes 10% of English words in Japanese sentences; counting katakana raises it to 79%. Korean goes from 9% to 75%. Other languages move under 2 pts.
-5. **Untranslatable words survive better than ordinary ones.** 1b beats 1a by +15 pts (95% CI +10 to +20).
-6. **Borrowed business English is easier than random English** in Korean (+24 pts) and Japanese (+19 pts); overall 2b beats 2a by +9 pts (95% CI +6 to +13).
-7. **Best open vs best closed.** Whisper large-v3 trails ElevenLabs Scribe v3 by 7.3 pts (95% CI 5.3–9.3). Price does not track accuracy across 13 priced APIs (Spearman ρ −0.15, exploratory): MAI-Transcribe-2 is within CI of first at about $0.10/hour.
-8. **Wispr Flow lands mid-table** on its 602 shared clips (58%); four APIs beat it with a CI clear of zero.
+1. **A foreign word inside an English sentence is the hardest switch.** 1a passes 41% against 76% for 2a: −35 pts (95% CI −39 to −30), in all five languages; largest in Japanese (47 pts).
+2. **Models write the sound, they rarely translate.** 78% of failed keys are phonetic (95% CI 76–79%): 회의 → "Praise", 予算 → "yozan". Translation is 6%, dropping 7%.
+3. **Real speech scores between the two synthetic voices.** Human clips pass 58% against 68% for the ElevenLabs voice (+10 pts, 95% CI 5–16) and 44% for the OpenAI voice (13 pts below human, 95% CI 7–19), 21 models on 101 sentences.
+4. **Japanese and Korean loanwords are a spelling question.** Strict grading passes 11% of English words in Japanese sentences; counting katakana raises it to 79%. Korean goes from 10% to 75%. Other languages move under 2 pts.
+5. **Untranslatable words survive better than ordinary ones.** 1b beats 1a by +15 pts (95% CI +10 to +20); Korean shows the largest gap (+26 pts).
+6. **Borrowed business English is easier than random English** in Korean (+23 pts) and Japanese (+19 pts); overall 2b beats 2a by +9 pts (95% CI +6 to +13).
+7. **Best open vs best closed.** Whisper large-v3 trails ElevenLabs Scribe v3 by 7.3 pts (95% CI 5.3–9.4). Price does not track accuracy across 12 priced APIs (Spearman ρ −0.22, exploratory): MAI-Transcribe-2 is within CI of first at about $0.10/hour.
+8. **Wispr Flow lands mid-table on synthetic audio and near the top on human speech.** On 710 shared synthetic clips it passes 60% and four APIs beat it with a CI clear of zero. On the 101 human clips it passes 72%, rank 5 of 13, and no API beats it with a CI clear of zero (best: gpt-4o-transcribe, 77%).
 
-Key position (start, middle, end) makes no measurable difference (start minus end −0.8 pts, 95% CI −6.1 to +4.6).
+Key position (start, middle, end) makes no measurable difference (start minus end −0.9 pts, 95% CI −6.3 to +4.4).
 
 ## Mini-benchmark (Mini-50)
 
-`tasks/mini50.jsonl` is a 50-clip subset (2 per language × category) for quick runs such as Vals AI. The pool excludes 178 tasks that fewer than 3 models pass, plus 12 hand-review swaps for TTS or key faults. Four selection methods were compared on 100 random half-splits of the 21 models: pick on one half, score on the other. The chosen greedy method keeps the ranking (held-out Kendall τ 0.833, 95% range 0.548–0.982) with the lowest error (MAE 4.2 pts, range 2.3–6.4); stratified random gets τ 0.824 and MAE 5.9. On all 21 models the final set has τ 0.986 and MAE 1.9 pts against the full benchmark (in-sample, optimistic). Details: `results/mini_ablation.md`.
+`tasks/mini50.jsonl` is a 50-clip subset (2 per language × category) for quick runs such as Vals AI. The pool excludes 178 tasks that fewer than 3 models pass, plus 12 hand-review swaps for TTS or key faults. Four selection methods were compared on 100 random half-splits of the 21 models: pick on one half, score on the other. The chosen greedy method keeps the ranking (held-out Kendall τ 0.833, 95% range 0.548–0.982) with the lowest error (MAE 4.2 pts, range 2.3–6.4); stratified random gets τ 0.824 and MAE 5.9. On all 21 models the final set has τ 0.986 and MAE 1.9 pts against the full benchmark (in-sample, optimistic). Details: `results/mini_ablation.md`. These numbers include Groq; the Mini-50 is being regenerated without it, so check that file for the current figures.
 
 ## Limitations
 
-- Most graded audio is synthetic. Human audio is one speaker per language, 101 of 100 sentences graded, and the speakers could hear the AI voice first.
+- Most graded audio is synthetic. Human audio is one speaker per language, 101 sentences, and the speakers could hear the AI voice first; the hard half of the human set was picked from ElevenLabs-voice failures.
 - Some all-fail tasks reflect TTS pronunciation faults; they remain in the full score.
 - The language hint differs by API (see above), so hint effects are per model and not strictly comparable.
 - Soniox and Wispr Flow have partial coverage on some sources. A Groq adapter (Whisper large-v3-turbo on Groq, in `eval/adapters_extra.py`) exists but was not run to completion because of rate limits; it is excluded, and the same model runs self-hosted.
