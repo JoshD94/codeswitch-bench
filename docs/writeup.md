@@ -21,11 +21,23 @@ The switched word is usually the one carrying the meaning: a person, a place, an
 
 ## Why existing evals miss it
 
-1. **They score the whole clip.** Word error rate averages over every word, and a switched word is 1 of about 9. For 21 of our 23 models, the key-phrase error rate is **1.9–3.4× the clip error rate** (all 23: 1.3–3.4×) (ElevenLabs Scribe v3: 26.0% key-phrase error vs 10.8% clip error; Gemini 3.5 Transcribe: 26.7% vs 10.7%). The clip number makes the problem look half as big as it is.
-2. **They use synthetic or read speech.** The closest benchmark, CoSE-E (ServiceNow, 2026), reports 2–9% WER for top systems on 1,212 code-switched clips, all generated with ElevenLabs TTS; the authors call this a best case. CS-FLEURS (113 language pairs) uses artificially written sentences that are read or synthesized. We test synthetic audio from two TTS engines **and** human recordings of the same sentences. **[HUMAN – update]** On the 61 clips recorded so far, the same 13 models drop from 67.6% key-phrase accuracy on TTS to 32.9% on human speech.
-3. **They test the other direction.** Most sets put English inside a foreign sentence. Our hardest category is the reverse, one foreign word inside an English sentence (1a: 41.1%), where the model decides the clip is English and spells the foreign word as English sounds.
-4. **Indonesian–English has no public benchmark.** We include English roots with Indonesian affixes (`di-remind`, `nge-chat`, `meeting-nya`), which no existing set covers.
-5. **PIER** showed that fine-tuning Whisper improved overall WER by 5% while making switched-word errors 39% worse. We build that switched-word-only scoring into a full multi-model benchmark.
+| Prior work | What it covers | What it leaves out |
+|---|---|---|
+| [CoSE-E](https://arxiv.org/abs/2609.35645) (ServiceNow, 2026; [dataset](https://huggingface.co/datasets/ServiceNow-AI/asr_codeswitched)) | 1,212 clips: Spanish, French, Canadian French, German and Mandarin mixed with English, in HR and IT support conversations. 8 frontier systems; the best score about 2–9% WER. | All audio is ElevenLabs TTS (the authors call their numbers a best case). Scored by whole-clip WER. |
+| [CS-FLEURS](https://huggingface.co/datasets/byan/cs-fleurs) (Interspeech 2025) | 113 language pairs | Mixed sentences are written artificially, then read aloud or synthesized. Non-commercial license. |
+| [CS-Dialogue](https://arxiv.org/abs/2502.18913) | 104 hours of real Mandarin–English conversation | No frontier models tested. One language pair. |
+| SEAME, ASCEND | Older Mandarin–English corpora | Mostly used to fine-tune Whisper, not to compare current models. One language pair. |
+| [HiKE](https://arxiv.org/abs/2509.24613) | Korean–English, 1,121 clips | One language pair. |
+| [PIER](https://github.com/enesyugan/PIER-CodeSwitching-Evaluation) | A metric that scores only the switched words | A metric, not a multi-model benchmark. |
+| Indonesian–English | — | No public dataset, only a couple of small papers. |
+
+How CodeSwitch Bench differs:
+
+1. **We score the switched word, not the whole clip.** Word error rate averages over every word, and a switched word is 1 of about 9. [PIER](https://github.com/enesyugan/PIER-CodeSwitching-Evaluation) showed the cost: fine-tuning Whisper improved overall WER by 5% while making switched-word errors 39% worse. We make that switched-word scoring the headline of a 23-model benchmark, checked by code against a list of accepted spellings. For 21 of our 23 models, the key-phrase error rate is **1.9–3.4× the clip error rate** (all 23: 1.3–3.4×). For example, ElevenLabs Scribe v3 has 26.0% key-phrase error vs 10.8% clip error, and Gemini 3.5 Transcribe 26.7% vs 10.7%. The clip number makes the problem look half as big as it is.
+2. **We test real human speech, not only synthetic audio.** CoSE-E's 2–9% WER comes entirely from ElevenLabs TTS, and CS-FLEURS uses scripted sentences that are read or synthesized. Real-speech corpora (CS-Dialogue, SEAME, ASCEND) exist but haven't been used to compare frontier models. We run the same sentences through two TTS engines **and** human recordings. **[HUMAN – update]** On the 61 clips recorded so far, the same 13 models drop from 67.6% key-phrase accuracy on TTS to 32.9% on human speech.
+3. **We test the hard direction: a foreign word inside an English sentence.** Most sets put English words inside a foreign sentence. Our hardest category is the reverse (1a: 41.1%). The model decides the clip is English and spells the foreign word as English sounds, e.g. Mandarin 洗澡 → "she sow", Spanish *Pues* → "Boys". We also test the usual direction (2a, 2b) and full clause switches (3), so all three are compared on the same sentences and models.
+4. **We cover five language pairs in one benchmark,** including **Indonesian–English, which has no public benchmark.** It includes English roots with Indonesian affixes (`di-remind`, `nge-chat`, `meeting-nya`), which no existing set covers. CS-Dialogue, SEAME, ASCEND and HiKE each cover a single pair.
+5. **We compare 23 current models side by side,** 14 closed APIs and 9 open-weight models, with and without a language hint. CoSE-E tests 8 systems; the real-speech corpora test none of today's frontier models.
 
 ## Tasks
 
