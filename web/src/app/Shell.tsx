@@ -1,6 +1,6 @@
 import * as React from 'react'
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
-import { AlertTriangle, BarChart2, BookOpen, Grid, MessageSquare, Mic } from 'react-feather'
+import { AlertTriangle, BarChart2, BookOpen, Grid, List, MessageSquare, Mic } from 'react-feather'
 import { cn } from '@/lib/ad'
 import { useMediaQuery } from '@/lib/ad-hooks'
 import { ThemeSwitch, type ThemeChoice } from '@/components/ui/theme-switch'
@@ -15,6 +15,7 @@ const NAV = [
   { to: '/heatmap', label: 'Heatmap', short: 'Heatmap', icon: Grid },
   { to: '/examples', label: 'Examples', short: 'Examples', icon: MessageSquare },
   { to: '/hard-cases', label: 'Hard cases', short: 'Hard', icon: AlertTriangle },
+  { to: '/explorer', label: 'Explorer', short: 'Explore', icon: List },
   { to: '/method', label: 'Method', short: 'Method', icon: BookOpen },
 ]
 
