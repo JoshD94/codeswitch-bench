@@ -1,0 +1,59 @@
+.paper-report {
+  min-height: 100dvh;
+  color-scheme: light;
+  color: #21282b;
+  background: #fff;
+  font: 1rem/1.7 Georgia, "Times New Roman", serif;
+  font-variant-numeric: normal;
+  overflow-wrap: anywhere;
+}
+
+.paper-report > :is(nav, main, footer) {
+  max-width: 880px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 5vw, 2.5rem);
+}
+
+.paper-report-navigation,
+.paper-report-footer {
+  padding-block: 1rem;
+  font: 0.875rem/1.5 system-ui, sans-serif;
+}
+
+.paper-report-navigation a,
+.paper-report-footer a {
+  color: #1d514e;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.paper-report :focus-visible {
+  outline: 2px solid #1d514e;
+  outline-offset: 3px;
+}
+
+.paper-report-content {
+  padding-block: 2.5rem;
+}
+
+.paper-report-content > h1 {
+  margin-block-end: 1rem;
+  font-size: clamp(1.625rem, 5vw, 2.25rem);
+  line-height: 1.25;
+}
+
+@media print {
+  .paper-report {
+    min-height: 0;
+    color: #000;
+  }
+
+  .paper-report-navigation {
+    display: none;
+  }
+
+  .paper-report > :is(main, footer) {
+    max-width: none;
+    padding-inline: 0;
+  }
+}
