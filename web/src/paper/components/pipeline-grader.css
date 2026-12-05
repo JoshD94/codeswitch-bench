@@ -1,0 +1,414 @@
+/* Reuse the existing self-hosted subset for the two Mandarin example glyphs. */
+@font-face {
+  font-family: "Grader CJK";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/noto-sans-sc-examples.woff2") format("woff2");
+  unicode-range: U+6D17, U+6FA1;
+}
+
+:where(.paper-report) .grader-card .example-cjk {
+  font-family: "Grader CJK", var(--font-sans);
+}
+
+:where(.paper-report) .pipeline-grader-section {
+  scroll-margin-top: 6rem;
+}
+
+:where(.paper-report) .pipeline-grader-section > p {
+  max-width: 70ch;
+}
+
+:where(.paper-report) .pipeline-grader-section .pg-subsection {
+  margin-top: 2.5rem;
+}
+
+:where(.paper-report) .pipeline-grader-section .pg-subsection > h3 {
+  margin-bottom: 1rem;
+}
+
+:where(.paper-report) .pipeline-figure {
+  margin: 2rem 0 2.5rem;
+  font-family: var(--font-sans);
+}
+
+:where(.paper-report) .pipeline-figure-title {
+  margin-bottom: 1rem;
+  color: var(--muted-foreground);
+  font-size: 0.8rem;
+}
+
+:where(.paper-report) .pipeline-figure-title span {
+  margin-right: 0.75rem;
+  font-family: var(--font-mono);
+}
+
+:where(.paper-report) .pipeline-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 5rem minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+:where(.paper-report) .pipeline-stage {
+  min-width: 0;
+}
+
+:where(.paper-report) .pipeline-stage h3 {
+  margin: 0 0 1.25rem;
+  font-size: 1rem;
+}
+
+:where(.paper-report) .pipeline-stage h3 small {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--muted-foreground);
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+:where(.paper-report) .pipeline-stage ol {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where(.paper-report) .pipeline-stage li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+:where(.paper-report) .pipeline-step-number {
+  color: var(--muted-foreground);
+  font: 0.7rem var(--font-mono);
+}
+
+:where(.paper-report) .pipeline-stage-note {
+  margin: 0.8rem 0 0;
+  color: var(--muted-foreground);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+:where(.paper-report) .pipeline-selection {
+  display: grid;
+  justify-items: center;
+  gap: 0.5rem;
+  color: var(--muted-foreground);
+  text-align: center;
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+:where(.paper-report) .pipeline-selection svg {
+  width: 3rem;
+  height: 3rem;
+  color: var(--primary);
+}
+
+:where(.paper-report) .pipeline-stage-pending h3 > span {
+  display: block;
+  width: fit-content;
+  margin-top: 0.6rem;
+}
+
+:where(.paper-report) .pipeline-stage-pending .pipeline-pending-node {
+  margin: 0.65rem 0 0;
+  padding: 0.7rem 0.8rem;
+  border: 1px dashed var(--border);
+  border-radius: 0.25rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+:where(.paper-report) .pipeline-pending-node small {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+}
+
+:where(.paper-report) .pipeline-audio-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+:where(.paper-report) .pipeline-figure figcaption,
+:where(.paper-report) .pg-table-note {
+  margin-top: 0.85rem;
+  color: var(--muted-foreground);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+:where(.paper-report) .pipeline-model-group {
+  margin-top: 1.25rem;
+}
+
+:where(.paper-report) .pipeline-model-group dt {
+  margin-bottom: 0.65rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+:where(.paper-report) .pipeline-model-group dd {
+  margin: 0;
+}
+
+:where(.paper-report) .pipeline-model-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+:where(.paper-report) .pipeline-model-list li {
+  margin: 0;
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.25rem;
+  background: var(--muted);
+  font-size: 0.75rem;
+}
+
+:where(.paper-report) .pg-table-scroll {
+  margin-top: 1.5rem;
+  max-width: 100%;
+}
+
+:where(.paper-report) .pg-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.85rem;
+  font-family: var(--font-sans);
+}
+
+:where(.paper-report) .pg-table caption {
+  margin-bottom: 0.8rem;
+  text-align: left;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+:where(.paper-report) .pg-table th,
+:where(.paper-report) .pg-table td {
+  padding: 0.7rem 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+:where(.paper-report) .pg-table th:first-child,
+:where(.paper-report) .pg-table td:first-child {
+  padding-left: 0;
+}
+
+:where(.paper-report) .pg-table thead {
+  border-bottom: 1px solid var(--border);
+  color: var(--muted-foreground);
+}
+
+:where(.paper-report) .pg-table th {
+  font-weight: 500;
+}
+
+:where(.paper-report) .pg-table tbody tr + tr {
+  border-top: 1px solid var(--border);
+}
+
+@media screen and (max-width: 600px) {
+  :where(.paper-report) .pg-grading-table,
+  :where(.paper-report) .pg-grading-table tbody,
+  :where(.paper-report) .pg-grading-table caption {
+    display: block;
+  }
+
+  :where(.paper-report) .pg-grading-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  :where(.paper-report) .pg-grading-table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 16px;
+    padding-block: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  :where(.paper-report) .pg-grading-table th,
+  :where(.paper-report) .pg-grading-table td {
+    display: block;
+    padding: 0;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: normal;
+  }
+
+  :where(.paper-report) .pg-grading-table th::before,
+  :where(.paper-report) .pg-grading-table td::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--muted-foreground);
+    font-size: 11px;
+    font-weight: 400;
+  }
+
+  :where(.paper-report) .pg-grading-table .grade-result {
+    white-space: nowrap;
+  }
+}
+
+@media print {
+  :where(.paper-report) .pg-table th,
+  :where(.paper-report) .pg-table td {
+    padding: 0.5rem 0.3rem;
+    font-size: 8pt;
+  }
+}
+
+:where(.paper-report) .grader-cards {
+  display: grid;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+:where(.paper-report) .grader-card {
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+:where(.paper-report) .grader-card-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.85rem;
+}
+
+:where(.paper-report) .grader-card-heading h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+:where(.paper-report) .grader-method {
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  background: var(--muted);
+  color: var(--muted-foreground);
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+:where(.paper-report) .grader-card p {
+  margin: 0.75rem 0 0;
+  max-width: 72ch;
+}
+
+:where(.paper-report) .grader-primary-note {
+  margin-top: 2rem;
+  max-width: 72ch;
+}
+
+:where(.paper-report) .grader-primary-note h3 {
+  font-size: 1.05rem;
+}
+
+:where(.paper-report) .grade-result {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+}
+
+:where(.paper-report) .grade-result svg {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+:where(.paper-report) .grade-pass {
+  color: var(--primary);
+}
+
+:where(.paper-report) .grade-fail {
+  color: var(--destructive);
+}
+
+@media (max-width: 640px) {
+  :where(.paper-report) .pipeline-flow {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+
+  :where(.paper-report) .pipeline-selection {
+    grid-template-columns: auto 1fr;
+    justify-self: center;
+    align-items: center;
+    max-width: 12rem;
+    text-align: left;
+  }
+
+  :where(.paper-report) .pipeline-selection svg {
+    transform: rotate(90deg);
+  }
+
+  :where(.paper-report) .grader-card {
+    padding: 1.1rem;
+  }
+}
+
+:where(.paper-report) .grader-validation {
+  margin-top: 2.5rem;
+}
+
+:where(.paper-report) .grader-validation > h3 {
+  margin-bottom: 0.75rem;
+}
+
+:where(.paper-report) .grader-layers-table th:first-child {
+  width: 26%;
+}
+
+:where(.paper-report) .grader-layers-table th:last-child,
+:where(.paper-report) .grader-layers-table td:last-child {
+  width: 16%;
+  text-align: right;
+  padding-right: 0;
+}
+
+:where(.paper-report) .grader-layers-table tbody th small {
+  display: block;
+  color: var(--muted-foreground);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+:where(.paper-report) .grader-validation-list {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+}
+
+:where(.paper-report) .grader-validation-list li + li {
+  margin-top: 10px;
+}

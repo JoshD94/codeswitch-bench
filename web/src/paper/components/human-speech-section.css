@@ -1,0 +1,102 @@
+/* The global CJK subset lacks the human-set examples; this subset adds only 新宿 and 予算. */
+@font-face {
+  font-family: "Showcase CJK";
+  src: url("../fonts/noto-sans-sc-human.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+65B0, U+5BBF, U+4E88, U+7B97;
+}
+
+:where(.paper-report) .human-voice-chart .results-chart-columns,
+:where(.paper-report) .human-voice-chart .results-chart-row {
+  grid-template-columns: minmax(0, 2.1fr) minmax(0, 2.7fr) 150px;
+}
+
+:where(.paper-report) .human-voice-chart .results-chart-columns > :last-child {
+  text-align: left;
+}
+
+:where(.paper-report) .human-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+:where(.paper-report) .human-dot-human {
+  background: var(--primary);
+  border: 1.5px solid var(--primary);
+}
+
+:where(.paper-report) .human-dot-elevenlabs {
+  background: #fff;
+  border: 1.5px solid #62716f;
+}
+
+:where(.paper-report) .human-dot-openai {
+  background: #9aa9a7;
+  border: 1.5px solid #9aa9a7;
+  border-radius: 1px;
+}
+
+:where(.paper-report) .human-voice-chart .human-dot-human {
+  z-index: 1;
+}
+
+:where(.paper-report) .human-bar-open {
+  fill: #b8673d;
+}
+
+:where(.paper-report) .human-open-label {
+  color: var(--muted-foreground);
+}
+
+:where(.paper-report) .human-difference-table,
+:where(.paper-report) .human-examples-table {
+  font-size: 13px;
+}
+
+:where(.paper-report) .human-difference-table th:first-child {
+  width: 30%;
+}
+
+:where(.paper-report) .human-examples-table th:first-child {
+  width: 60%;
+}
+
+:where(.paper-report) .human-examples-table tbody th {
+  font-family: var(--font-sans);
+}
+
+:where(.paper-report) .human-target {
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  :where(.paper-report) .human-voice-chart .results-chart-columns,
+  :where(.paper-report) .human-voice-chart .results-chart-row {
+    grid-template-columns: minmax(0, 1fr) 126px;
+  }
+
+  :where(.paper-report) .human-difference-table caption,
+  :where(.paper-report) .human-examples-table caption {
+    display: block;
+    width: auto;
+  }
+}
+
+@media print {
+  :where(.paper-report) .human-voice-chart .results-chart-columns,
+  :where(.paper-report) .human-voice-chart .results-chart-row {
+    grid-template-columns: minmax(0, 2.1fr) minmax(0, 2.7fr) 150px;
+  }
+
+  :where(.paper-report) .human-dot-human,
+  :where(.paper-report) .human-bar-open {
+    print-color-adjust: exact;
+  }
+}
+
+:where(.paper-report) .human-model-chart .results-row-count {
+  text-align: right;
+}

@@ -1,0 +1,210 @@
+{
+  "source": "JoshD94/codeswitch-bench results/mini_ablation.md, results/agreement.json, results/summary.json (5:16 PM ET, 2026-12-05)",
+  "mini50": {
+    "sentences": 50,
+    "per_cell": 2,
+    "languages": 5,
+    "patterns": 5,
+    "candidate_pool": 1250,
+    "removed_low_pass": 178,
+    "low_pass_threshold_models": 3,
+    "splits": 100,
+    "split_models": 10,
+    "methods": [
+      {
+        "method": "Greedy rank-preserving",
+        "heldout_tau": 0.849,
+        "heldout_mae_pp": 4.2,
+        "selected": true
+      },
+      {
+        "method": "Stratified random",
+        "heldout_tau": 0.838,
+        "heldout_mae_pp": 5.8,
+        "selected": false
+      }
+    ],
+    "hand_swaps": 4,
+    "in_sample": {
+      "models": 20,
+      "tau": 0.989,
+      "mae_pp": 2.0
+    },
+    "failure_modes": {
+      "phonetic": 222,
+      "translated": 26,
+      "dropped": 26,
+      "other": 14,
+      "wrong_word": 10,
+      "partial": 4
+    },
+    "models": [
+      {
+        "id": "elevenlabs-scribe-v3",
+        "name": "ElevenLabs Scribe v3",
+        "open": false,
+        "full": 0.857,
+        "mini50": 0.92
+      },
+      {
+        "id": "mai-transcribe-2",
+        "name": "MAI-Transcribe-2",
+        "open": false,
+        "full": 0.853,
+        "mini50": 0.9
+      },
+      {
+        "id": "gpt-4o-transcribe",
+        "name": "gpt-4o-transcribe",
+        "open": false,
+        "full": 0.849,
+        "mini50": 0.9
+      },
+      {
+        "id": "gemini-3.5-transcribe",
+        "name": "Gemini 3.5 Transcribe",
+        "open": false,
+        "full": 0.833,
+        "mini50": 0.88
+      },
+      {
+        "id": "gpt-transcribe",
+        "name": "gpt-transcribe",
+        "open": false,
+        "full": 0.804,
+        "mini50": 0.82
+      },
+      {
+        "id": "whisper-large-v3",
+        "name": "Whisper large-v3",
+        "open": true,
+        "full": 0.784,
+        "mini50": 0.8
+      },
+      {
+        "id": "voxtral-mini-transcribe-3",
+        "name": "Voxtral Mini Transcribe 3",
+        "open": false,
+        "full": 0.783,
+        "mini50": 0.8
+      },
+      {
+        "id": "google-chirp-3",
+        "name": "Google Chirp 3",
+        "open": false,
+        "full": 0.758,
+        "mini50": 0.78
+      },
+      {
+        "id": "whisper-large-v3-turbo",
+        "name": "Whisper large-v3-turbo",
+        "open": true,
+        "full": 0.748,
+        "mini50": 0.78
+      },
+      {
+        "id": "gladia-solaria-1",
+        "name": "Gladia Solaria-1",
+        "open": false,
+        "full": 0.746,
+        "mini50": 0.76
+      },
+      {
+        "id": "assemblyai-stt-3.7",
+        "name": "AssemblyAI 3.7",
+        "open": false,
+        "full": 0.743,
+        "mini50": 0.76
+      },
+      {
+        "id": "grok-stt",
+        "name": "Grok STT",
+        "open": false,
+        "full": 0.729,
+        "mini50": 0.74
+      },
+      {
+        "id": "speechmatics-melia-1",
+        "name": "Speechmatics Melia-1",
+        "open": false,
+        "full": 0.712,
+        "mini50": 0.72
+      },
+      {
+        "id": "qwen3-asr-1.7b",
+        "name": "Qwen3-ASR 1.7B",
+        "open": true,
+        "full": 0.66,
+        "mini50": 0.66
+      },
+      {
+        "id": "deepgram-nova-3",
+        "name": "Deepgram Nova-3",
+        "open": false,
+        "full": 0.633,
+        "mini50": 0.64
+      },
+      {
+        "id": "fun-asr-mlt-nano",
+        "name": "Fun-ASR-MLT-Nano",
+        "open": true,
+        "full": 0.63,
+        "mini50": 0.62
+      },
+      {
+        "id": "qwen3-asr-0.6b",
+        "name": "Qwen3-ASR 0.6B",
+        "open": true,
+        "full": 0.582,
+        "mini50": 0.58
+      },
+      {
+        "id": "sensevoice-small",
+        "name": "SenseVoice Small",
+        "open": true,
+        "full": 0.38,
+        "mini50": 0.38
+      },
+      {
+        "id": "paraformer-zh",
+        "name": "Paraformer-zh",
+        "open": true,
+        "full": 0.286,
+        "mini50": 0.28
+      },
+      {
+        "id": "omnilingual-ctc-300m",
+        "name": "Omnilingual CTC 300M",
+        "open": true,
+        "full": 0.234,
+        "mini50": 0.24
+      }
+    ]
+  },
+  "grader": {
+    "graded_rows": 78953,
+    "layers": {
+      "strict": 0.538,
+      "lenient": 0.637,
+      "adjudicated": 0.639
+    },
+    "lenient_failures": 28661,
+    "adjudicator_flips": 184,
+    "llm_agreement": {
+      "sample_n": 150,
+      "agreement": 0.94,
+      "kappa": 0.78
+    },
+    "task_validation": {
+      "rows": 1250,
+      "errors": 0,
+      "flagged_for_review": 46
+    },
+    "spanish_review": {
+      "proposed": 29,
+      "applied": 25,
+      "reverted": 4
+    },
+    "human_agreement_n": null
+  }
+}

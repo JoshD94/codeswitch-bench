@@ -1,0 +1,298 @@
+{
+  "source": "codeswitch-results.md §5 and leaderboard_combined.json (JoshD94/codeswitch-bench, 2026-12-05 17:16 ET)",
+  "human_set_sentences": 101,
+  "paired": {
+    "models": 20,
+    "sentences": 100
+  },
+  "kendall_tau": {
+    "human_vs_elevenlabs": 0.83,
+    "elevenlabs_vs_openai": 0.86
+  },
+  "by_difficulty": [
+    {
+      "label": "All sentences",
+      "human": 0.58,
+      "elevenlabs": 0.68,
+      "openai": 0.45,
+      "human_minus_elevenlabs": [-0.1, -0.16, -0.05],
+      "human_minus_openai": [0.13, 0.07, 0.19]
+    },
+    {
+      "label": "Hard half",
+      "human": 0.5,
+      "elevenlabs": 0.53,
+      "openai": 0.36,
+      "human_minus_elevenlabs": [-0.03, -0.11, 0.04],
+      "human_minus_openai": [0.14, 0.07, 0.21]
+    },
+    {
+      "label": "Easy half",
+      "human": 0.66,
+      "elevenlabs": 0.84,
+      "openai": 0.53,
+      "human_minus_elevenlabs": [-0.18, -0.25, -0.12],
+      "human_minus_openai": [0.12, 0.04, 0.21]
+    }
+  ],
+  "by_pattern": [
+    {
+      "label": "1a · Foreign word in English",
+      "human": 0.4,
+      "elevenlabs": 0.52,
+      "openai": 0.14
+    },
+    {
+      "label": "1b · Untranslatable word in English",
+      "human": 0.51,
+      "elevenlabs": 0.62,
+      "openai": 0.32
+    },
+    {
+      "label": "2a · English word in foreign sentence",
+      "human": 0.65,
+      "elevenlabs": 0.72,
+      "openai": 0.65
+    },
+    {
+      "label": "2b · English loanword in foreign sentence",
+      "human": 0.61,
+      "elevenlabs": 0.78,
+      "openai": 0.57
+    },
+    {
+      "label": "3 · Clause switch",
+      "human": 0.72,
+      "elevenlabs": 0.78,
+      "openai": 0.55
+    }
+  ],
+  "by_language": [
+    {
+      "label": "Indonesian",
+      "speaker": "Joshua",
+      "human": 0.76,
+      "elevenlabs": 0.64,
+      "openai": 0.5
+    },
+    {
+      "label": "Korean",
+      "speaker": "Junghoon",
+      "human": 0.61,
+      "elevenlabs": 0.67,
+      "openai": 0.44
+    },
+    {
+      "label": "Japanese",
+      "speaker": "Joshua",
+      "human": 0.59,
+      "elevenlabs": 0.64,
+      "openai": 0.4
+    },
+    {
+      "label": "Mandarin",
+      "speaker": "Joshua",
+      "human": 0.49,
+      "elevenlabs": 0.74,
+      "openai": 0.4
+    },
+    {
+      "label": "Spanish",
+      "speaker": "Chimdi",
+      "human": 0.44,
+      "elevenlabs": 0.72,
+      "openai": 0.5
+    }
+  ],
+  "examples": {
+    "models": 21,
+    "rows": [
+      {
+        "before": "",
+        "target": "新宿",
+        "lang": "ja",
+        "after": " station is a maze during rush hour.",
+        "human": 18,
+        "elevenlabs": 7
+      },
+      {
+        "before": "The ",
+        "target": "予算",
+        "lang": "ja",
+        "after": " for Q3 got cut again.",
+        "human": 15,
+        "elevenlabs": 5
+      },
+      {
+        "before": "Please double check the ",
+        "target": "jumlah",
+        "lang": "id",
+        "after": " on the second invoice.",
+        "human": 18,
+        "elevenlabs": 9
+      },
+      {
+        "before": "",
+        "target": "Angry",
+        "lang": "en",
+        "after": " banget dia pas klien batalin kontraknya.",
+        "sentence_lang": "id",
+        "human": 19,
+        "elevenlabs": 11
+      }
+    ]
+  },
+  "wispr_flow": {
+    "human": 0.72,
+    "clips": 101
+  },
+  "models": [
+    {
+      "model": "elevenlabs-scribe-v3",
+      "open_weights": false,
+      "elevenlabs_rank": 1,
+      "human": 0.75,
+      "human_ci95": [0.67, 0.83]
+    },
+    {
+      "model": "mai-transcribe-2",
+      "open_weights": false,
+      "elevenlabs_rank": 2,
+      "human": 0.77,
+      "human_ci95": [0.69, 0.85]
+    },
+    {
+      "model": "gpt-4o-transcribe",
+      "open_weights": false,
+      "elevenlabs_rank": 3,
+      "human": 0.78,
+      "human_ci95": [0.7, 0.86]
+    },
+    {
+      "model": "gemini-3.5-transcribe",
+      "open_weights": false,
+      "elevenlabs_rank": 4,
+      "human": 0.76,
+      "human_ci95": [0.68, 0.84]
+    },
+    {
+      "model": "gpt-transcribe",
+      "open_weights": false,
+      "elevenlabs_rank": 5,
+      "human": 0.71,
+      "human_ci95": [0.62, 0.8]
+    },
+    {
+      "model": "soniox-stt-async",
+      "open_weights": false,
+      "elevenlabs_rank": 6,
+      "human": 0.69,
+      "human_ci95": [0.6, 0.78]
+    },
+    {
+      "model": "whisper-large-v3",
+      "open_weights": true,
+      "elevenlabs_rank": 7,
+      "human": 0.66,
+      "human_ci95": [0.57, 0.75]
+    },
+    {
+      "model": "voxtral-mini-transcribe-3",
+      "open_weights": false,
+      "elevenlabs_rank": 8,
+      "human": 0.69,
+      "human_ci95": [0.6, 0.78]
+    },
+    {
+      "model": "google-chirp-3",
+      "open_weights": false,
+      "elevenlabs_rank": 9,
+      "human": 0.71,
+      "human_ci95": [0.62, 0.8]
+    },
+    {
+      "model": "whisper-large-v3-turbo",
+      "open_weights": true,
+      "elevenlabs_rank": 10,
+      "human": 0.65,
+      "human_ci95": [0.55, 0.74]
+    },
+    {
+      "model": "gladia-solaria-1",
+      "open_weights": false,
+      "elevenlabs_rank": 11,
+      "human": 0.59,
+      "human_ci95": [0.49, 0.69]
+    },
+    {
+      "model": "assemblyai-stt-3.7",
+      "open_weights": false,
+      "elevenlabs_rank": 12,
+      "human": 0.59,
+      "human_ci95": [0.49, 0.69]
+    },
+    {
+      "model": "grok-stt",
+      "open_weights": false,
+      "elevenlabs_rank": 13,
+      "human": 0.58,
+      "human_ci95": [0.48, 0.68]
+    },
+    {
+      "model": "speechmatics-melia-1",
+      "open_weights": false,
+      "elevenlabs_rank": 14,
+      "human": 0.65,
+      "human_ci95": [0.55, 0.74]
+    },
+    {
+      "model": "qwen3-asr-1.7b",
+      "open_weights": true,
+      "elevenlabs_rank": 15,
+      "human": 0.57,
+      "human_ci95": [0.47, 0.66]
+    },
+    {
+      "model": "deepgram-nova-3",
+      "open_weights": false,
+      "elevenlabs_rank": 16,
+      "human": 0.5,
+      "human_ci95": [0.41, 0.6]
+    },
+    {
+      "model": "fun-asr-mlt-nano",
+      "open_weights": true,
+      "elevenlabs_rank": 18,
+      "human": 0.44,
+      "human_ci95": [0.35, 0.53]
+    },
+    {
+      "model": "qwen3-asr-0.6b",
+      "open_weights": true,
+      "elevenlabs_rank": 19,
+      "human": 0.48,
+      "human_ci95": [0.38, 0.58]
+    },
+    {
+      "model": "sensevoice-small",
+      "open_weights": true,
+      "elevenlabs_rank": 20,
+      "human": 0.3,
+      "human_ci95": [0.21, 0.39]
+    },
+    {
+      "model": "paraformer-zh",
+      "open_weights": true,
+      "elevenlabs_rank": 21,
+      "human": 0.23,
+      "human_ci95": [0.15, 0.31]
+    },
+    {
+      "model": "omnilingual-ctc-300m",
+      "open_weights": true,
+      "elevenlabs_rank": 22,
+      "human": 0.18,
+      "human_ci95": [0.11, 0.26]
+    }
+  ]
+}

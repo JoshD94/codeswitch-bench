@@ -1,0 +1,129 @@
+/* Noto Sans CJK subsets use the SIL Open Font License in /fonts/OFL-Noto-Sans-SC.txt. */
+@font-face {
+  font-family: "Benchmark Mandarin";
+  src: url("../fonts/noto-sans-sc-examples.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range:
+    U+3002, U+4E24, U+4E2A, U+4E86, U+4ECA, U+4F60, U+505A, U+516D, U+5305, U+5386, U+53BB, U+53C8,
+    U+53D1, U+573A, U+5757, U+5B8C, U+5C0F, U+6211, U+65E5, U+665A, U+6708, U+673A, U+6DA8, U+70B9,
+    U+767E, U+7B3C, U+7ED9, U+8981, U+8FD9;
+}
+
+@font-face {
+  font-family: "Benchmark Japanese";
+  src: url("../fonts/noto-sans-jp-benchmark.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range:
+    U+3002, U+3046, U+304B, U+304D, U+3057, U+3066, U+306A, U+306B, U+307E, U+307F, U+3083, U+3087,
+    U+3089, U+308B, U+308C, U+3093, U+4ECA, U+5341, U+5927, U+65E5, U+6642, U+671D, U+6BCE, U+75B2,
+    U+884C, U+9280, U+962A;
+}
+
+@font-face {
+  font-family: "Benchmark Korean";
+  src: url("../fonts/noto-sans-kr-benchmark.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range:
+    U+AC00, U+AC8C, U+AD8C, U+B0B4, U+B108, U+B141, U+B294, U+B298, U+B354, U+B3CC, U+B824, U+B9AC,
+    U+B9B4, U+BB34, U+BC88, U+BD95, U+BE75, U+C3E0, U+C5B4, U+C5D0, U+C5EC, U+C624, U+C694, U+C740,
+    U+C758, U+C800, U+C804, U+C988, U+C9C4, U+C9DC, U+D55C, U+D588, U+D68C, U+D6C4;
+}
+
+:where(.paper-report) .benchmark-sentence {
+  font-family: var(--font-prose);
+  overflow-wrap: anywhere;
+}
+
+:where(.paper-report) .benchmark-sentence .target-word {
+  white-space: normal;
+}
+
+:where(.paper-report) .benchmark-sentence:lang(zh),
+:where(.paper-report) .benchmark-sentence [lang]:lang(zh) {
+  font-family: "Benchmark Mandarin", var(--font-prose);
+}
+
+:where(.paper-report) .benchmark-sentence:lang(ja),
+:where(.paper-report) .benchmark-sentence [lang]:lang(ja) {
+  font-family: "Benchmark Japanese", var(--font-prose);
+}
+
+:where(.paper-report) .benchmark-sentence:lang(ko),
+:where(.paper-report) .benchmark-sentence [lang]:lang(ko) {
+  font-family: "Benchmark Korean", var(--font-prose);
+}
+
+:where(.paper-report) .benchmark-coverage {
+  margin-top: 32px;
+}
+
+:where(.paper-report) .benchmark-coverage table {
+  table-layout: fixed;
+}
+
+:where(.paper-report) .benchmark-coverage caption {
+  caption-side: top;
+  padding: 0 0 6px;
+  color: var(--foreground);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+:where(.paper-report) .benchmark-coverage tbody tr + tr {
+  border-top: 1px solid var(--border);
+}
+
+:where(.paper-report) .benchmark-coverage th:first-child {
+  width: 14%;
+}
+
+:where(.paper-report) .benchmark-coverage th,
+:where(.paper-report) .benchmark-coverage td {
+  overflow-wrap: anywhere;
+}
+
+:where(.paper-report) .benchmark-coverage-mobile-label {
+  display: none;
+}
+
+@media screen and (max-width: 680px) {
+  :where(.paper-report) .benchmark-coverage table,
+  :where(.paper-report) .benchmark-coverage caption,
+  :where(.paper-report) .benchmark-coverage tbody,
+  :where(.paper-report) .benchmark-coverage tbody tr,
+  :where(.paper-report) .benchmark-coverage tbody th {
+    display: block;
+  }
+
+  :where(.paper-report) .benchmark-coverage thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  :where(.paper-report) .benchmark-coverage tbody th {
+    width: auto;
+    padding-bottom: 2px;
+  }
+
+  :where(.paper-report) .benchmark-coverage td {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 8px;
+    padding: 5px 0;
+  }
+
+  :where(.paper-report) .benchmark-coverage td:last-child {
+    padding-bottom: 12px;
+  }
+
+  :where(.paper-report) .benchmark-coverage-mobile-label {
+    display: block;
+    color: var(--muted-foreground);
+  }
+}

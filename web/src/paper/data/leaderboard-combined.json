@@ -1,0 +1,373 @@
+[
+ {
+  "rank": 1,
+  "name": "ElevenLabs Scribe v3",
+  "id": "elevenlabs-scribe-v3",
+  "open": false,
+  "el_strict": "74.0 (71.7\u201376.5)",
+  "el_adj": 85.7,
+  "oa_strict": "57.0 (54.2\u201359.8)",
+  "oa_adj": 65.3,
+  "price": "0.22",
+  "human": 75,
+  "human_ci": [
+   67,
+   83
+  ],
+  "mini": 92.0
+ },
+ {
+  "rank": 2,
+  "name": "MAI-Transcribe-2",
+  "id": "mai-transcribe-2",
+  "open": false,
+  "el_strict": "72.5 (70.1\u201375.0)",
+  "el_adj": 85.3,
+  "oa_strict": "57.3 (54.6\u201360.1)",
+  "oa_adj": 65.6,
+  "price": "0.10",
+  "human": 77,
+  "human_ci": [
+   69,
+   85
+  ],
+  "mini": 90.0
+ },
+ {
+  "rank": 3,
+  "name": "gpt-4o-transcribe",
+  "id": "gpt-4o-transcribe",
+  "open": false,
+  "el_strict": "71.5 (69.2\u201374.2)",
+  "el_adj": 84.9,
+  "oa_strict": "49.6 (46.8\u201352.4)",
+  "oa_adj": 59.8,
+  "price": "0.36",
+  "human": 78,
+  "human_ci": [
+   70,
+   86
+  ],
+  "mini": 90.0
+ },
+ {
+  "rank": 4,
+  "name": "Gemini 3.5 Transcribe",
+  "id": "gemini-3.5-transcribe",
+  "open": false,
+  "el_strict": "73.3 (70.9\u201375.8)",
+  "el_adj": 83.3,
+  "oa_strict": "57.5 (54.7\u201360.3)",
+  "oa_adj": 62.6,
+  "price": "0.34",
+  "human": 76,
+  "human_ci": [
+   68,
+   84
+  ],
+  "mini": 88.0
+ },
+ {
+  "rank": 5,
+  "name": "gpt-transcribe",
+  "id": "gpt-transcribe",
+  "open": false,
+  "el_strict": "67.5 (65.0\u201370.2)",
+  "el_adj": 80.4,
+  "oa_strict": "49.7 (47.1\u201352.6)",
+  "oa_adj": 59.5,
+  "price": "0.27",
+  "human": 71,
+  "human_ci": [
+   62,
+   80
+  ],
+  "mini": 82.0
+ },
+ {
+  "rank": 6,
+  "name": "Soniox (async)",
+  "id": "soniox-stt-async",
+  "open": false,
+  "el_strict": "67.5 (64.8\u201370.0)",
+  "el_adj": 80.2,
+  "oa_strict": "54.0 (51.1\u201356.6) (n=1206)",
+  "oa_adj": 62.5,
+  "price": "\u2014",
+  "human": 69,
+  "human_ci": [
+   60,
+   78
+  ],
+  "mini": null
+ },
+ {
+  "rank": 7,
+  "name": "Whisper large-v3 (open)",
+  "id": "whisper-large-v3",
+  "open": true,
+  "el_strict": "65.1 (62.5\u201367.8)",
+  "el_adj": 78.4,
+  "oa_strict": "44.9 (42.0\u201347.7)",
+  "oa_adj": 53.2,
+  "price": "\u2014",
+  "human": 66,
+  "human_ci": [
+   57,
+   75
+  ],
+  "mini": 80.0
+ },
+ {
+  "rank": 8,
+  "name": "Voxtral Mini Transcribe 3",
+  "id": "voxtral-mini-transcribe-3",
+  "open": false,
+  "el_strict": "64.6 (62.0\u201367.4)",
+  "el_adj": 78.3,
+  "oa_strict": "48.6 (45.8\u201351.4)",
+  "oa_adj": 57.7,
+  "price": "0.21",
+  "human": 69,
+  "human_ci": [
+   60,
+   78
+  ],
+  "mini": 80.0
+ },
+ {
+  "rank": 9,
+  "name": "Google Chirp 3",
+  "id": "google-chirp-3",
+  "open": false,
+  "el_strict": "62.9 (60.2\u201365.5)",
+  "el_adj": 75.8,
+  "oa_strict": "47.3 (44.8\u201350.3)",
+  "oa_adj": 57.9,
+  "price": "\u2014",
+  "human": 71,
+  "human_ci": [
+   62,
+   80
+  ],
+  "mini": 78.0
+ },
+ {
+  "rank": 10,
+  "name": "Whisper large-v3-turbo (open)",
+  "id": "whisper-large-v3-turbo",
+  "open": true,
+  "el_strict": "62.0 (59.4\u201364.9)",
+  "el_adj": 74.8,
+  "oa_strict": "43.2 (40.6\u201346.0)",
+  "oa_adj": 51.0,
+  "price": "\u2014",
+  "human": 65,
+  "human_ci": [
+   55,
+   74
+  ],
+  "mini": 78.0
+ },
+ {
+  "rank": 11,
+  "name": "Gladia Solaria-1",
+  "id": "gladia-solaria-1",
+  "open": false,
+  "el_strict": "61.5 (59.0\u201364.3)",
+  "el_adj": 74.6,
+  "oa_strict": "41.9 (39.2\u201344.6)",
+  "oa_adj": 49.1,
+  "price": "\u2014",
+  "human": 59,
+  "human_ci": [
+   49,
+   69
+  ],
+  "mini": 76.0
+ },
+ {
+  "rank": 12,
+  "name": "AssemblyAI 3.7",
+  "id": "assemblyai-stt-3.7",
+  "open": false,
+  "el_strict": "61.4 (59.0\u201364.1)",
+  "el_adj": 74.3,
+  "oa_strict": "48.1 (45.4\u201351.0)",
+  "oa_adj": 57.2,
+  "price": "0.21",
+  "human": 59,
+  "human_ci": [
+   49,
+   69
+  ],
+  "mini": 76.0
+ },
+ {
+  "rank": 13,
+  "name": "Grok STT",
+  "id": "grok-stt",
+  "open": false,
+  "el_strict": "60.3 (57.5\u201363.1)",
+  "el_adj": 72.9,
+  "oa_strict": "46.2 (43.5\u201349.1)",
+  "oa_adj": 54.6,
+  "price": "0.10",
+  "human": 58,
+  "human_ci": [
+   48,
+   68
+  ],
+  "mini": 74.0
+ },
+ {
+  "rank": 14,
+  "name": "Speechmatics Melia-1",
+  "id": "speechmatics-melia-1",
+  "open": false,
+  "el_strict": "58.0 (55.4\u201360.6)",
+  "el_adj": 71.2,
+  "oa_strict": "40.9 (38.2\u201343.7)",
+  "oa_adj": 47.7,
+  "price": "\u2014",
+  "human": 65,
+  "human_ci": [
+   55,
+   74
+  ],
+  "mini": 72.0
+ },
+ {
+  "rank": 15,
+  "name": "Qwen3-ASR 1.7B (open)",
+  "id": "qwen3-asr-1.7b",
+  "open": true,
+  "el_strict": "54.8 (52.2\u201357.5)",
+  "el_adj": 66.0,
+  "oa_strict": "37.9 (35.3\u201340.9)",
+  "oa_adj": 44.9,
+  "price": "\u2014",
+  "human": 57,
+  "human_ci": [
+   47,
+   66
+  ],
+  "mini": 66.0
+ },
+ {
+  "rank": 16,
+  "name": "Deepgram Nova-3",
+  "id": "deepgram-nova-3",
+  "open": false,
+  "el_strict": "51.7 (49.0\u201354.6)",
+  "el_adj": 63.3,
+  "oa_strict": "35.9 (33.4\u201338.6)",
+  "oa_adj": 42.2,
+  "price": "0.33",
+  "human": 50,
+  "human_ci": [
+   41,
+   60
+  ],
+  "mini": 64.0
+ },
+ {
+  "rank": 17,
+  "name": "Wispr Flow",
+  "id": "wispr-flow",
+  "open": false,
+  "el_strict": "43.5 (38.9\u201348.2) (n=409)",
+  "el_adj": 63.3,
+  "oa_strict": "41.5 (35.0\u201348.5) (n=200)",
+  "oa_adj": 48.0,
+  "price": "\u2014",
+  "human": null,
+  "human_ci": null,
+  "mini": null
+ },
+ {
+  "rank": 18,
+  "name": "Fun-ASR-MLT-Nano (open)",
+  "id": "fun-asr-mlt-nano",
+  "open": true,
+  "el_strict": "51.8 (49.1\u201354.5)",
+  "el_adj": 63.0,
+  "oa_strict": "37.7 (35.0\u201340.5)",
+  "oa_adj": 43.8,
+  "price": "\u2014",
+  "human": 44,
+  "human_ci": [
+   35,
+   53
+  ],
+  "mini": 62.0
+ },
+ {
+  "rank": 19,
+  "name": "Qwen3-ASR 0.6B (open)",
+  "id": "qwen3-asr-0.6b",
+  "open": true,
+  "el_strict": "48.4 (45.6\u201351.1)",
+  "el_adj": 58.2,
+  "oa_strict": "34.7 (32.2\u201337.3)",
+  "oa_adj": 39.3,
+  "price": "\u2014",
+  "human": 48,
+  "human_ci": [
+   38,
+   58
+  ],
+  "mini": 58.0
+ },
+ {
+  "rank": 20,
+  "name": "SenseVoice Small (open)",
+  "id": "sensevoice-small",
+  "open": true,
+  "el_strict": "27.3 (24.8\u201329.7)",
+  "el_adj": 38.0,
+  "oa_strict": "21.0 (19.0\u201323.2)",
+  "oa_adj": 23.8,
+  "price": "\u2014",
+  "human": 30,
+  "human_ci": [
+   21,
+   39
+  ],
+  "mini": 38.0
+ },
+ {
+  "rank": 21,
+  "name": "Paraformer-zh (open)",
+  "id": "paraformer-zh",
+  "open": true,
+  "el_strict": "28.0 (25.5\u201330.5)",
+  "el_adj": 28.6,
+  "oa_strict": "25.1 (22.6\u201327.6)",
+  "oa_adj": 25.2,
+  "price": "\u2014",
+  "human": 23,
+  "human_ci": [
+   15,
+   31
+  ],
+  "mini": 28.0
+ },
+ {
+  "rank": 22,
+  "name": "Omnilingual CTC 300M (open)",
+  "id": "omnilingual-ctc-300m",
+  "open": true,
+  "el_strict": "17.9 (15.9\u201320.1)",
+  "el_adj": 23.4,
+  "oa_strict": "15.6 (13.6\u201317.5)",
+  "oa_adj": 16.7,
+  "price": "\u2014",
+  "human": 18,
+  "human_ci": [
+   11,
+   26
+  ],
+  "mini": 24.0
+ }
+]
