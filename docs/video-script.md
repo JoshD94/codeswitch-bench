@@ -1,68 +1,56 @@
 # Demo video script (≤ 2:00)
 
-Narrator: Korean-speaking teammate. Fill in the `{{…}}` blanks, then read the quoted lines aloud. *(optional)* lines can be cut if you run long.
-
-**Blanks**
-- `{{NAME}}`: your first name
-- `{{BACKGROUND}}`: one clause, e.g. "I grew up speaking Korean at home and English at school"
-- `{{WORK_MOMENT}}`: one clause, e.g. "in group chats with my lab, half of every sentence is Korean"
-- `{{me / a bilingual speaker}}`: say "me" only if the human clip of `ko-1a-038` is your voice
+Narrator: Junghoon. Read the quoted lines. Slide numbers match https://codeswitch-bench.pages.dev/slides/. Confirm the two personal lines in section 1 and 3 are true for you, and change them if not.
 
 ---
 
-## 1. It looks solved (0:00–0:20)
-*Screen: title card, then you on camera.*
+## 1. It looks solved (0:00–0:15)
+*Slide 1, then Junghoon on camera.*
 
-> "Hi, I'm {{NAME}}. Speech-to-text feels like a solved problem. Vendors advertise accuracy in the high nineties, and the best models transcribe clean English almost perfectly. Even the benchmarks that test mixed-language speech report error rates in the single digits. So why would anyone still be working on this?"
+> "Hi, I'm Junghoon. I grew up speaking Korean at home and English at school. Speech-to-text looks solved. The best models transcribe clean English almost perfectly, and vendors advertise accuracy in the high nineties."
 
-## 2. Where it breaks (0:20–0:45)
-*Screen: Explorer pages for `ko-1a-024` and `ko-1a-031`. Play each clip, then show the transcripts.*
+## 2. Where it breaks (0:15–0:40)
+*Slides 2 and 3. Play each clip from the Explorer before the slide shows the result.*
 
-> "Because most people who speak two languages mix them, often mid-sentence. Listen. A Korean speaker says *'We have to fix that 오류 before the demo.'* 오류 means 'error'. Every model we tested gets it wrong, and almost all of them write 'audio'. Another says *'My manager said our 매출 dropped last month.'* 매출 means 'sales'. Models write 'metric' or 'metro'. The English around the switched word is perfect. The switched word, the one that carried the meaning, is gone."
+> "But people who speak two languages mix them, often mid-sentence. Listen. *'We have to fix that 오류 before the demo.'* 오류 means error. We tested 22 speech systems. None of them got it right. Every one wrote 'audio'."
 
-## 3. Why it matters (0:45–1:05)
-*Screen: you on camera, or a video call with live captions.*
+> "*'My manager said our 매출 dropped last month.'* 매출 means sales. Again, zero out of 22. Most wrote 'metro' or 'metric'. The English around it is perfect. The one word that carried the meaning is gone."
 
-> "{{BACKGROUND}}. And {{WORK_MOMENT}}. That's normal for millions of non-native English speakers at work. The switched word is usually the important one: a client's name, a city, a number, a deadline. When meeting notes, captions, or a call-center log drop it, the record is wrong, and nobody notices, because the rest of the sentence reads fine."
+## 3. Why it matters (0:40–0:55)
+*Junghoon on camera.*
 
-## 4. How we tested (1:05–1:25)
-*Screen: Method page, then the leaderboard.*
+> "In my group chats, half of every sentence is Korean. Millions of people work like this. The switched word is often the important one: a client's name, a place, a number. When captions or meeting notes lose it, the record is wrong, and nobody notices, because the rest reads fine."
 
-> "So we built CodeSwitch Bench: 1,250 sentences in five language pairs, Korean, Spanish, Mandarin, Japanese and Indonesian, each mixed with English. We ran 23 speech models and graded only the switched word, against spellings native speakers approved. Translating it into English counts as a miss. We tested both AI voices and real bilingual speakers."
+## 4. How we tested (0:55–1:20)
+*Slides 4, 5, 6.*
 
-*(optional)* > "The best model gets the switched word right 74% of the time. The weakest, 18%."
+> "So we built CodeSwitch Bench. 1,250 sentences in Korean, Spanish, Mandarin, Japanese and Indonesian, each mixed with English. We ran 22 speech systems and graded only the switched word, against spellings native speakers approved. Translating it into English counts as a miss."
 
-## 5. Demo: AI voice vs human voice (1:25–2:00)
-*Screen: the sentence with 답장 highlighted. Play the AI clip, then the human clip, then show this table.*
+> "The best system, ElevenLabs Scribe, gets the switched word right 86% of the time. The weakest gets 23%."
 
-| Model | AI voice | Human voice |
-|---|---|---|
-| ElevenLabs Scribe v3 | ✓ 답장 | ✗ 탑장 |
-| Google Chirp 3 | ✓ 답장 | ✗ top 10 |
-| AssemblyAI | ✓ 답장 | ✗ tap-jong |
-| Grok STT | ✓ 답장 | ✗ tapjang |
-| Deepgram Nova-3 | ✗ tapzung | ✗ tapjang |
-| Gemini 3.5 | ✓ 답장 | ✓ 답장 |
-| gpt-4o-transcribe | ✓ 답장 | ✓ 답장 |
-| **Fails, 13 models** | **2** | **5** |
+> "The hardest case is a foreign word inside an English sentence. Models get it right only 41% of the time."
 
-> "Here's one more. *'The whole team is still waiting on your 답장.'* 답장 means reply. With an AI voice, almost every model gets it. Now here's {{me / a bilingual speaker}} saying the same sentence. ElevenLabs writes a different Korean word. Google hears 'top 10'. The failures more than double."
+## 5. AI voice and human voice (1:20–1:55)
+*Slide 7: play the AI clip, then the human clip of `ko-1a-038`. Slide 8: hold the table at least 3 seconds. Slide 9: the three bars.*
 
-> "That gap holds across the benchmark. On the same sentences, real speakers drop model accuracy from about 68% to about 33%. CodeSwitch Bench is open: tasks, grader and every transcript."
+> "Most benchmarks like this use AI voices. We also recorded real speakers. *'The whole team is still waiting on your 답장.'* 답장 means reply. Here's the AI voice. *[play]* And here's me. *[play]*"
+
+> "On the AI voice, 9 of 22 systems miss it. On my voice, 12 miss it. ElevenLabs writes a different Korean word. Google hears 'top 10'."
+
+> "Across all 101 sentences we recorded, the ElevenLabs voice scores 68%, real people 58%, and the OpenAI voice 44%. Switching from one AI voice to the other drops the average score by 19 points."
+
+## 6. Close (1:55–2:00)
+*Slide 10.*
+
+> "CodeSwitch Bench is open source: every sentence, recording, grader and transcript."
 
 ---
 
 ## For the editor (not read aloud)
 
-- All results are real: ElevenLabs TTS for the AI voice, no language hint, strict grading. `ko-1a-024` and `ko-1a-031` fail on 23 of 23 models.
-- The 68% → 33% human number comes from a partial set (61 clips, es/id/ko). Refresh it before final export.
-- **Backup demo sentences:**
-  - `ko-1a-016` 전화번호 (phone number): Gemini, Chirp and gpt-transcribe translate it to "phone number". Fails: 7 of 13 on the AI voice, 6 of 13 on the human voice.
-  - `ko-1a-033` 야근 (overtime): almost every model fails on both voices, e.g. "yoga" and "Jargon".
-- If you re-record the demo clip, reprint the table:
-
-```bash
-python3 -c "import json;[print(r['source'],('PASS' if r['pass_strict'] else 'FAIL'),r['model'],'|',r['text']) for r in map(json.loads,open('results/graded.jsonl')) if r['id']=='ko-1a-038' and r['hint']=='none']"
-```
-
-- Record at 1080p and keep each table on screen at least 3 seconds. Give the AI-vs-human moment the longest beat.
+- Numbers are from main on 2026-12-05 at 5:30 PM ET: ElevenLabs voice, no language hint, strict grading, 22 systems (Groq removed, Wispr Flow included).
+- `ko-1a-024` (오류) and `ko-1a-031` (매출) pass on 0 of 22 systems.
+- `ko-1a-038` (답장) fails on 9 of 22 with the AI voice and 12 of 22 with Junghoon's voice.
+- Three-voice numbers: results/findings.md, finding 3 (101 sentences, one speaker per language). The OpenAI voice is 19 points below the ElevenLabs voice over all 1,250 sentences (finding 4).
+- Backup sentences: `ko-1a-016` 전화번호 (models translate it to "phone number"), `ko-1a-033` 야근 (heard as "yoga", "Jargon").
+- Record at 1080p. Give the AI-vs-human moment the longest beat.
