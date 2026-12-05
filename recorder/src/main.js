@@ -165,9 +165,7 @@ function renderRecord() {
     el("div", { class: "card" },
       el("div", { class: "cat" }, `${idx + 1} of ${list.length} · ${CATS[cat] || cat}${isDone ? " · ✓ saved" : ""}`),
       sentenceNode(t),
-      state === "review" || isDone
-        ? el("div", { class: "ai" }, el("div", { class: "cat" }, "AI voice"), el("audio", { controls: "", preload: "none", src: `${AI_AUDIO}/${lang}/${t.id}.mp3`, id: "ai-voice" }))
-        : null),
+      el("div", { class: "ai" }, el("div", { class: "cat" }, "AI voice"), el("audio", { controls: "", preload: "none", src: `${AI_AUDIO}/${lang}/${t.id}.mp3`, id: "ai-voice" }))),
     actions,
     el("div", { id: "status", class: "status " + message.kind }, message.text),
     dots,
