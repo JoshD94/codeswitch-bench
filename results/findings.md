@@ -1,23 +1,23 @@
 # CodeSwitch Bench findings
 
-Generated 2026-12-05T21:58:26Z by `scripts/analyze.py` (seed 20261205, 2000 bootstrap resamples over sentences). Primary metric: adjudicated key pass rate, ElevenLabs voice, no language hint, the 21 models with all 1,250 sentences, unless a finding says otherwise. Paired comparisons average the per-sentence difference over models and bootstrap over sentences; p-values come from a sign-flip permutation test on those per-sentence differences.
+Generated 2026-12-05T22:06:01Z by `scripts/analyze.py` (seed 20261205, 2000 bootstrap resamples over sentences). Primary metric: adjudicated key pass rate, ElevenLabs voice, no language hint, the 20 models with all 1,250 sentences, unless a finding says otherwise. Paired comparisons average the per-sentence difference over models and bootstrap over sentences; p-values come from a sign-flip permutation test on those per-sentence differences.
 
 ## 1. A foreign word inside an English sentence is the hardest switch
 
-Across 21 models, a foreign word in an English sentence (1a) is transcribed correctly 41% of the time, against 76% for an English word in a foreign sentence (2a), a gap of 35 pts (95% CI 30–39). The gap holds in 5 of 5 languages; it is largest in Japanese (48 pts) and smallest in Spanish (12 pts).
+Across 20 models, a foreign word in an English sentence (1a) is transcribed correctly 41% of the time, against 76% for an English word in a foreign sentence (2a), a gap of 35 pts (95% CI 30–39). The gap holds in 5 of 5 languages; it is largest in Japanese (47 pts) and smallest in Spanish (13 pts).
 
 - Number: −35 pts 1a minus 2a (95% CI −39 to −30)
-- n: 250 + 250 sentences × 21 models, ElevenLabs voice, no hint
+- n: 250 + 250 sentences × 20 models, ElevenLabs voice, no hint
 - Survives CI: yes
 - Chart idea: Dot plot per language: 1a and 2a pass rates side by side with 95% CI whiskers. Data: `web/public/findings.json`, finding `direction`.
 - Example (gpt-4o-transcribe, ko-1a-001): said "회의 starts at three, so please don't be late." → heard "Praise starts at three, so please don't be late."
 
 ## 2. Models write the sound of the word in English, they rarely translate it
 
-Of 8,311 failed keys, 78% (95% CI 76%–80%) are phonetic: the model spells English words that sound like the foreign word. Translation into English is only 6% and dropping the word 7%. In clause switches, dropping rises to 42% of Korean failures.
+Of 7,998 failed keys, 78% (95% CI 76%–79%) are phonetic: the model spells English words that sound like the foreign word. Translation into English is only 6% and dropping the word 7%. In clause switches, dropping rises to 39% of Korean failures.
 
-- Number: 78% of failures are phonetic (95% CI 76% to 80%)
-- n: 8,311 failed keys over 1214 sentences
+- Number: 78% of failures are phonetic (95% CI 76% to 79%)
+- n: 7,998 failed keys over 1214 sentences
 - Survives CI: yes
 - Chart idea: Horizontal bar of failure-label shares with CI whiskers; optional per-language small multiples. Data: `web/public/findings.json`, finding `phonetic`.
 - Example (gpt-4o-transcribe, ja-1a-003): said "The 予算 for Q3 got cut again." → heard "The yozan for Q3 got cut again."
@@ -43,30 +43,30 @@ The same 1,250 sentences read by OpenAI's voice score 21 pts (95% CI 19–23) lo
 
 ## 5. In Japanese and Korean, most English-word misses are the word written in katakana or hangul
 
-For English words in Japanese sentences, strict grading passes 10%; counting katakana spellings like アンブレラ raises it to 79%. Korean goes from 9% to 75%. In Mandarin, Spanish and Indonesian the grading level moves scores by under 2 pts, so spelling convention is a Japanese and Korean question.
+For English words in Japanese sentences, strict grading passes 11%; counting katakana spellings like アンブレラ raises it to 79%. Korean goes from 10% to 75%. In Mandarin, Spanish and Indonesian the grading level moves scores by under 2 pts, so spelling convention is a Japanese and Korean question.
 
-- Number: +69 pts Japanese 2a+2b, native script counted
-- n: 2,100 Japanese and 2,100 Korean model×sentence rows (2a, 2b)
+- Number: +68 pts Japanese 2a+2b, native script counted
+- n: 2,000 Japanese and 2,000 Korean model×sentence rows (2a, 2b)
 - Survives CI: yes
 - Chart idea: Paired dots per language: strict vs adjudicated pass rate; only ja/ko move. Data: `web/public/findings.json`, finding `script`.
 - Example (gpt-4o-transcribe, ja-2a-001): said "Umbrella 持ってくるの忘れちゃった。" → heard "アンブレラ持ってくるの忘れちゃった。"
 
 ## 6. Untranslatable words survive better than ordinary ones
 
-Dishes, places and cultural terms with no English equivalent (1b) pass 57% against 41% for ordinary foreign words with a common translation (1a): +15 pts (95% CI +10 to +20). The CI clears zero in 5 of 5 languages; Korean shows the largest gap (+25 pts). Names like 三里屯 still fail phonetically.
+Dishes, places and cultural terms with no English equivalent (1b) pass 56% against 41% for ordinary foreign words with a common translation (1a): +15 pts (95% CI +10 to +20). The CI clears zero in 5 of 5 languages; Korean shows the largest gap (+26 pts). Names like 三里屯 still fail phonetically.
 
 - Number: +15 pts 1b minus 1a (95% CI +10 to +20)
-- n: 250 + 250 sentences × 21 models
+- n: 250 + 250 sentences × 20 models
 - Survives CI: yes
 - Chart idea: Difference bars per language (1b minus 1a) with CIs. Data: `web/public/findings.json`, finding `untranslatable`.
 - Example (gpt-4o-transcribe, zh-1b-039): said "Let's grab drinks in 三里屯 after the client dinner." → heard "Let's grab drinks in Sannytown after the client dinner."
 
 ## 7. Borrowed business English is easier than random English, in Korean and Japanese
 
-Loanwords such as meeting, deadline or KPI (2b) pass 85% against 76% for English words a speaker would not usually borrow (2a): +9 pts (95% CI +6 to +13). The gain comes from Korean (+24 pts) and Japanese (+19 pts); Indonesian, Mandarin, Spanish show no clear difference. Indonesian affixed forms (di-brief, meeting-nya) score 73% against 84% for bare words, a gap inside the noise (n=10 bare).
+Loanwords such as meeting, deadline or KPI (2b) pass 85% against 76% for English words a speaker would not usually borrow (2a): +9 pts (95% CI +6 to +13). The gain comes from Korean (+23 pts) and Japanese (+19 pts); Indonesian, Mandarin, Spanish show no clear difference. Indonesian affixed forms (di-brief, meeting-nya) score 72% against 84% for bare words, a gap inside the noise (n=10 bare).
 
 - Number: +9 pts 2b minus 2a (95% CI +6 to +13)
-- n: 250 + 250 sentences × 21 models
+- n: 250 + 250 sentences × 20 models
 - Survives CI: yes
 - Chart idea: Difference bars per language (2b minus 2a) with CIs; ko/ja clear zero. Data: `web/public/findings.json`, finding `loanword`.
 - Example (qwen3-asr-1.7b, id-2b-034): said "Gue di-brief dulu sama manajer sebelum ketemu klien." → heard "Gedi brief dulu sama manajer sebelum ketemu klien."
@@ -83,10 +83,10 @@ Sending the language with the audio changes the overall pass rate by +1.5 pts (9
 
 ## 9. The best open model trails the best closed API by 7 points
 
-ElevenLabs Scribe v3 passes 86% and the best open model, Whisper large-v3, 78%: +7.3 pts (95% CI +5.3 to +9.3). In Mandarin the gap closes (Paraformer 2 pts behind, CI crosses zero). Price and accuracy are unrelated across the 13 priced APIs (Spearman ρ -0.15, exploratory): Azure MAI-Transcribe-2 costs $0.10 per hour and is within CI of first, while the most expensive, Google Chirp 3 at $0.96, places mid-table.
+ElevenLabs Scribe v3 passes 86% and the best open model, Whisper large-v3, 78%: +7.3 pts (95% CI +5.3 to +9.4). In Mandarin the gap closes (Paraformer 2 pts behind, CI crosses zero). Price and accuracy are unrelated across the 12 priced APIs (Spearman ρ -0.22, exploratory): Azure MAI-Transcribe-2 costs $0.10 per hour and is within CI of first, while the most expensive, Google Chirp 3 at $0.96, places mid-table.
 
-- Number: +7.3 pts Best closed minus best open (95% CI +5.3 to +9.3)
-- n: 1,250 sentences, 21 models
+- Number: +7.3 pts Best closed minus best open (95% CI +5.3 to +9.4)
+- n: 1,250 sentences, 20 models
 - Survives CI: yes
 - Chart idea: Price (x, log $/h) vs pass rate (y) scatter, open models at x=0 or a separate strip, CI whiskers. Data: `web/public/findings.json`, finding `open`.
 
@@ -102,18 +102,18 @@ On 602 shared clips, Wispr Flow passes 58%. 4 APIs beat it with a CI clear of ze
 
 ## 11. Where the switched word sits makes no measurable difference (exploratory)
 
-Keys at the start pass 66%, in the middle 70% and at the end 67% (1a, 2a, 2b). Start versus end: −0.8 pts (95% CI −6.1 to +4.6). Clause order in switches is also within noise (−2.8 pts (95% CI −6.0 to +0.3), foreign-first minus English-first).
+Keys at the start pass 66%, in the middle 69% and at the end 67% (1a, 2a, 2b). Start versus end: −0.9 pts (95% CI −6.3 to +4.4). Clause order in switches is also within noise (−2.3 pts (95% CI −5.4 to +0.8), foreign-first minus English-first).
 
-- Number: −0.8 pts Start minus end (95% CI −6.1 to +4.6)
-- n: 289 / 252 / 209 sentences × 21 models
+- Number: −0.9 pts Start minus end (95% CI −6.3 to +4.4)
+- n: 289 / 252 / 209 sentences × 20 models
 - Survives CI: no
 - Chart idea: Three dots (start/middle/end) with overlapping CIs. Data: `web/public/findings.json`, finding `position`.
 
 ## Caveats
 
-- Data snapshot: 66,620 graded rows. Human audio is one speaker per language and 61 of 100 sentences so far; those sentences were picked as easy or hard from ElevenLabs-voice results, so human comparisons are split by band.
+- Data snapshot: 64,564 graded rows. Human audio is one speaker per language and 61 of 100 sentences so far; those sentences were picked as easy or hard from ElevenLabs-voice results, so human comparisons are split by band.
 - TTS rows use two synthetic voices; absolute pass rates on real speech are much lower (finding 3).
 - Adjudicated grades come from an LLM judge with code guardrails; Haiku vs Opus agreement on a 150-row sample is kappa 0.78 before the consensus rule (`results/agreement.json`).
-- The 21-model panel includes language-specific open models (Paraformer is Mandarin-only, SenseVoice covers zh/en/ja/ko), which pull down open-model averages; finding 9 compares best-to-best for that reason.
+- The model panel includes language-specific open models (Paraformer is Mandarin-only, SenseVoice covers zh/en/ja/ko), which pull down open-model averages; finding 9 compares best-to-best for that reason.
 - Wispr Flow is a consumer app run on a subset; its numbers are paired only with the same clips.
 

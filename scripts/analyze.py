@@ -31,6 +31,7 @@ CAT_NAME = {
     "3": "Clause switch",
 }
 FULL = 1250
+DROPPED = ("groq-whisper-large-v3-turbo",)
 OPEN = {
     "whisper-large-v3",
     "whisper-large-v3-turbo",
@@ -49,6 +50,7 @@ def ok(r):
 
 def load():
     rows = [json.loads(l) for l in GRADED.open() if l.strip()]
+    rows = [r for r in rows if r["model"] not in DROPPED]
     tasks = {}
     for lang in LANGS:
         for l in (TASKS / f"{lang}.jsonl").open():
@@ -65,7 +67,7 @@ def index(rows):
     return ix
 
 
-def full_models(rows, source, hint, exclude=("wispr-flow",)):
+def full_models(rows, source, hint, exclude=("wispr-flow", *DROPPED)):
     c = Counter(r["model"] for r in rows if r["source"] == source and r["hint"] == hint)
     return sorted(m for m, n in c.items() if n >= FULL and m not in exclude)
 
@@ -644,7 +646,7 @@ def main():
     diff_of = {it["id"]: it["difficulty"] for it in subset["items"]}
     h_models = sorted(
         {r["model"] for r in rows if r["source"] == "human" and r["hint"] == "none"}
-        - {"wispr-flow"}
+        - {"wispr-flow", *DROPPED}
     )
     h_ids = sorted(
         {r["id"] for r in rows if r["source"] == "human" and r["hint"] == "none"}
@@ -1216,7 +1218,7 @@ def build_findings(A, tasks):
                 "lo": pt(u["all"]["lo"]),
                 "hi": pt(u["all"]["hi"]),
             },
-            "n": "250 + 250 sentences × 21 models",
+            "n": f"250 + 250 sentences × {len(A['panel'])} models",
             "significant": sig(u["all"]),
             "exploratory": False,
             "chart": {
@@ -1245,7 +1247,7 @@ def build_findings(A, tasks):
                 "lo": pt(lo["all"]["lo"]),
                 "hi": pt(lo["all"]["hi"]),
             },
-            "n": "250 + 250 sentences × 21 models",
+            "n": f"250 + 250 sentences × {len(A['panel'])} models",
             "significant": sig(lo["all"]),
             "exploratory": False,
             "chart": {
@@ -1371,7 +1373,7 @@ def build_findings(A, tasks):
                 "lo": pt(p["start_vs_end"]["lo"], 1),
                 "hi": pt(p["start_vs_end"]["hi"], 1),
             },
-            "n": f"{p['start']['n']} / {p['middle']['n']} / {p['end']['n']} sentences × 21 models",
+            "n": f"{p['start']['n']} / {p['middle']['n']} / {p['end']['n']} sentences × {len(A['panel'])} models",
             "significant": sig(p["start_vs_end"]),
             "exploratory": True,
             "chart": {
@@ -1436,7 +1438,7 @@ def markdown(F):
         f"- Data snapshot: {F['rows']:,} graded rows. Human audio is one speaker per language and {F['human_ids']} of 100 sentences so far; those sentences were picked as easy or hard from ElevenLabs-voice results, so human comparisons are split by band.",
         "- TTS rows use two synthetic voices; absolute pass rates on real speech are much lower (finding 3).",
         "- Adjudicated grades come from an LLM judge with code guardrails; Haiku vs Opus agreement on a 150-row sample is kappa 0.78 before the consensus rule (`results/agreement.json`).",
-        "- The 21-model panel includes language-specific open models (Paraformer is Mandarin-only, SenseVoice covers zh/en/ja/ko), which pull down open-model averages; finding 9 compares best-to-best for that reason.",
+        "- The model panel includes language-specific open models (Paraformer is Mandarin-only, SenseVoice covers zh/en/ja/ko), which pull down open-model averages; finding 9 compares best-to-best for that reason.",
         "- Wispr Flow is a consumer app run on a subset; its numbers are paired only with the same clips.",
         "",
     ]

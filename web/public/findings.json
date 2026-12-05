@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-05T21:58:26Z",
- "panel": 21,
- "rows": 66620,
+ "generatedAt": "2026-12-05T22:06:01Z",
+ "panel": 20,
+ "rows": 64564,
  "human_ids": 61,
  "overall": {
-  "mean": 0.6834,
-  "lo": 0.667,
-  "hi": 0.6984,
+  "mean": 0.6801,
+  "lo": 0.6641,
+  "hi": 0.6951,
   "n": 1250
  },
  "findings": [
@@ -14,7 +14,7 @@
    "id": "direction",
    "chart_idea": "Dot plot per language: 1a and 2a pass rates side by side with 95% CI whiskers.",
    "title": "A foreign word inside an English sentence is the hardest switch",
-   "claim": "Across 21 models, a foreign word in an English sentence (1a) is transcribed correctly 41% of the time, against 76% for an English word in a foreign sentence (2a), a gap of 35 pts (95% CI 30–39). The gap holds in 5 of 5 languages; it is largest in Japanese (48 pts) and smallest in Spanish (12 pts).",
+   "claim": "Across 20 models, a foreign word in an English sentence (1a) is transcribed correctly 41% of the time, against 76% for an English word in a foreign sentence (2a), a gap of 35 pts (95% CI 30–39). The gap holds in 5 of 5 languages; it is largest in Japanese (47 pts) and smallest in Spanish (13 pts).",
    "stat": {
     "value": "−35",
     "unit": "pts",
@@ -22,7 +22,7 @@
     "lo": "−39",
     "hi": "−30"
    },
-   "n": "250 + 250 sentences × 21 models, ElevenLabs voice, no hint",
+   "n": "250 + 250 sentences × 20 models, ElevenLabs voice, no hint",
    "significant": true,
    "exploratory": false,
    "chart": {
@@ -42,14 +42,14 @@
       "label": "Indonesian",
       "values": {
        "a": {
-        "v": 0.3981,
-        "lo": 0.319,
-        "hi": 0.479
+        "v": 0.398,
+        "lo": 0.322,
+        "hi": 0.477
        },
        "b": {
-        "v": 0.7752,
-        "lo": 0.7076,
-        "hi": 0.8352
+        "v": 0.771,
+        "lo": 0.703,
+        "hi": 0.831
        }
       }
      },
@@ -57,14 +57,14 @@
       "label": "Korean",
       "values": {
        "a": {
-        "v": 0.2895,
-        "lo": 0.2286,
-        "hi": 0.3495
+        "v": 0.279,
+        "lo": 0.222,
+        "hi": 0.338
        },
        "b": {
-        "v": 0.6362,
-        "lo": 0.5638,
-        "hi": 0.7057
+        "v": 0.634,
+        "lo": 0.564,
+        "hi": 0.701
        }
       }
      },
@@ -72,14 +72,14 @@
       "label": "Mandarin",
       "values": {
        "a": {
-        "v": 0.4905,
-        "lo": 0.4295,
-        "hi": 0.5571
+        "v": 0.487,
+        "lo": 0.426,
+        "hi": 0.552
        },
        "b": {
-        "v": 0.901,
-        "lo": 0.8762,
-        "hi": 0.919
+        "v": 0.899,
+        "lo": 0.875,
+        "hi": 0.917
        }
       }
      },
@@ -87,14 +87,14 @@
       "label": "Spanish",
       "values": {
        "a": {
-        "v": 0.6781,
-        "lo": 0.6143,
-        "hi": 0.741
+        "v": 0.669,
+        "lo": 0.606,
+        "hi": 0.732
        },
        "b": {
-        "v": 0.799,
-        "lo": 0.7267,
-        "hi": 0.8657
+        "v": 0.795,
+        "lo": 0.723,
+        "hi": 0.862
        }
       }
      },
@@ -102,14 +102,14 @@
       "label": "Japanese",
       "values": {
        "a": {
-        "v": 0.2181,
-        "lo": 0.1667,
-        "hi": 0.279
+        "v": 0.218,
+        "lo": 0.168,
+        "hi": 0.276
        },
        "b": {
-        "v": 0.6943,
-        "lo": 0.619,
-        "hi": 0.7629
+        "v": 0.69,
+        "lo": 0.614,
+        "hi": 0.758
        }
       }
      }
@@ -132,15 +132,15 @@
    "id": "phonetic",
    "chart_idea": "Horizontal bar of failure-label shares with CI whiskers; optional per-language small multiples.",
    "title": "Models write the sound of the word in English, they rarely translate it",
-   "claim": "Of 8,311 failed keys, 78% (95% CI 76%–80%) are phonetic: the model spells English words that sound like the foreign word. Translation into English is only 6% and dropping the word 7%. In clause switches, dropping rises to 42% of Korean failures.",
+   "claim": "Of 7,998 failed keys, 78% (95% CI 76%–79%) are phonetic: the model spells English words that sound like the foreign word. Translation into English is only 6% and dropping the word 7%. In clause switches, dropping rises to 39% of Korean failures.",
    "stat": {
     "value": "78%",
     "unit": "",
     "label": "of failures are phonetic",
     "lo": "76%",
-    "hi": "80%"
+    "hi": "79%"
    },
-   "n": "8,311 failed keys over 1214 sentences",
+   "n": "7,998 failed keys over 1214 sentences",
    "significant": true,
    "exploratory": false,
    "chart": {
@@ -156,9 +156,9 @@
       "label": "Phonetic",
       "values": {
        "a": {
-        "v": 0.7779,
-        "lo": 0.7616,
-        "hi": 0.7952
+        "v": 0.7766,
+        "lo": 0.7604,
+        "hi": 0.7936
        }
       }
      },
@@ -166,9 +166,9 @@
       "label": "Dropped",
       "values": {
        "a": {
-        "v": 0.0714,
-        "lo": 0.0641,
-        "hi": 0.0791
+        "v": 0.071,
+        "lo": 0.064,
+        "hi": 0.0786
        }
       }
      },
@@ -176,9 +176,9 @@
       "label": "Translated",
       "values": {
        "a": {
-        "v": 0.0561,
-        "lo": 0.0464,
-        "hi": 0.0664
+        "v": 0.0564,
+        "lo": 0.0468,
+        "hi": 0.0669
        }
       }
      },
@@ -186,9 +186,9 @@
       "label": "Other",
       "values": {
        "a": {
-        "v": 0.0438,
-        "lo": 0.0381,
-        "hi": 0.0503
+        "v": 0.0451,
+        "lo": 0.0395,
+        "hi": 0.0515
        }
       }
      },
@@ -197,8 +197,8 @@
       "values": {
        "a": {
         "v": 0.0375,
-        "lo": 0.0309,
-        "hi": 0.0445
+        "lo": 0.0312,
+        "hi": 0.0442
        }
       }
      },
@@ -208,7 +208,7 @@
        "a": {
         "v": 0.0134,
         "lo": 0.0095,
-        "hi": 0.0177
+        "hi": 0.0179
        }
       }
      }
@@ -400,15 +400,15 @@
    "id": "script",
    "chart_idea": "Paired dots per language: strict vs adjudicated pass rate; only ja/ko move.",
    "title": "In Japanese and Korean, most English-word misses are the word written in katakana or hangul",
-   "claim": "For English words in Japanese sentences, strict grading passes 10%; counting katakana spellings like アンブレラ raises it to 79%. Korean goes from 9% to 75%. In Mandarin, Spanish and Indonesian the grading level moves scores by under 2 pts, so spelling convention is a Japanese and Korean question.",
+   "claim": "For English words in Japanese sentences, strict grading passes 11%; counting katakana spellings like アンブレラ raises it to 79%. Korean goes from 10% to 75%. In Mandarin, Spanish and Indonesian the grading level moves scores by under 2 pts, so spelling convention is a Japanese and Korean question.",
    "stat": {
-    "value": "+69",
+    "value": "+68",
     "unit": "pts",
     "label": "Japanese 2a+2b, native script counted",
     "lo": null,
     "hi": null
    },
-   "n": "2,100 Japanese and 2,100 Korean model×sentence rows (2a, 2b)",
+   "n": "2,000 Japanese and 2,000 Korean model×sentence rows (2a, 2b)",
    "significant": true,
    "exploratory": false,
    "chart": {
@@ -428,12 +428,12 @@
       "label": "Indonesian",
       "values": {
        "a": {
-        "v": 0.6341,
+        "v": 0.6314,
         "lo": null,
         "hi": null
        },
        "b": {
-        "v": 0.6472,
+        "v": 0.6446,
         "lo": null,
         "hi": null
        }
@@ -443,12 +443,12 @@
       "label": "Korean",
       "values": {
        "a": {
-        "v": 0.3634,
+        "v": 0.362,
         "lo": null,
         "hi": null
        },
        "b": {
-        "v": 0.6341,
+        "v": 0.6302,
         "lo": null,
         "hi": null
        }
@@ -458,12 +458,12 @@
       "label": "Mandarin",
       "values": {
        "a": {
-        "v": 0.7514,
+        "v": 0.7492,
         "lo": null,
         "hi": null
        },
        "b": {
-        "v": 0.7531,
+        "v": 0.751,
         "lo": null,
         "hi": null
        }
@@ -473,12 +473,12 @@
       "label": "Spanish",
       "values": {
        "a": {
-        "v": 0.788,
+        "v": 0.7824,
         "lo": null,
         "hi": null
        },
        "b": {
-        "v": 0.7916,
+        "v": 0.786,
         "lo": null,
         "hi": null
        }
@@ -488,12 +488,12 @@
       "label": "Japanese",
       "values": {
        "a": {
-        "v": 0.312,
+        "v": 0.3116,
         "lo": null,
         "hi": null
        },
        "b": {
-        "v": 0.5909,
+        "v": 0.5886,
         "lo": null,
         "hi": null
        }
@@ -518,7 +518,7 @@
    "id": "untranslatable",
    "chart_idea": "Difference bars per language (1b minus 1a) with CIs.",
    "title": "Untranslatable words survive better than ordinary ones",
-   "claim": "Dishes, places and cultural terms with no English equivalent (1b) pass 57% against 41% for ordinary foreign words with a common translation (1a): +15 pts (95% CI +10 to +20). The CI clears zero in 5 of 5 languages; Korean shows the largest gap (+25 pts). Names like 三里屯 still fail phonetically.",
+   "claim": "Dishes, places and cultural terms with no English equivalent (1b) pass 56% against 41% for ordinary foreign words with a common translation (1a): +15 pts (95% CI +10 to +20). The CI clears zero in 5 of 5 languages; Korean shows the largest gap (+26 pts). Names like 三里屯 still fail phonetically.",
    "stat": {
     "value": "+15",
     "unit": "pts",
@@ -526,7 +526,7 @@
     "lo": "+10",
     "hi": "+20"
    },
-   "n": "250 + 250 sentences × 21 models",
+   "n": "250 + 250 sentences × 20 models",
    "significant": true,
    "exploratory": false,
    "chart": {
@@ -534,44 +534,44 @@
     "rows": [
      {
       "label": "Indonesian",
-      "v": 0.12,
-      "lo": 0.0076,
-      "hi": 0.2314,
+      "v": 0.123,
+      "lo": 0.012,
+      "hi": 0.234,
       "note": null
      },
      {
       "label": "Korean",
-      "v": 0.2543,
-      "lo": 0.1686,
-      "hi": 0.3352,
+      "v": 0.259,
+      "lo": 0.175,
+      "hi": 0.34,
       "note": null
      },
      {
       "label": "Mandarin",
-      "v": 0.1048,
-      "lo": 0.001,
-      "hi": 0.2057,
+      "v": 0.107,
+      "lo": 0.005,
+      "hi": 0.208,
       "note": null
      },
      {
       "label": "Spanish",
-      "v": 0.0886,
-      "lo": 0.0038,
-      "hi": 0.1686,
+      "v": 0.09,
+      "lo": 0.006,
+      "hi": 0.169,
       "note": null
      },
      {
       "label": "Japanese",
-      "v": 0.1876,
-      "lo": 0.081,
-      "hi": 0.2914,
+      "v": 0.185,
+      "lo": 0.079,
+      "hi": 0.289,
       "note": null
      },
      {
       "label": "All",
-      "v": 0.151,
-      "lo": 0.1002,
-      "hi": 0.1987,
+      "v": 0.1528,
+      "lo": 0.1028,
+      "hi": 0.1996,
       "note": null
      }
     ],
@@ -594,7 +594,7 @@
    "id": "loanword",
    "chart_idea": "Difference bars per language (2b minus 2a) with CIs; ko/ja clear zero.",
    "title": "Borrowed business English is easier than random English, in Korean and Japanese",
-   "claim": "Loanwords such as meeting, deadline or KPI (2b) pass 85% against 76% for English words a speaker would not usually borrow (2a): +9 pts (95% CI +6 to +13). The gain comes from Korean (+24 pts) and Japanese (+19 pts); Indonesian, Mandarin, Spanish show no clear difference. Indonesian affixed forms (di-brief, meeting-nya) score 73% against 84% for bare words, a gap inside the noise (n=10 bare).",
+   "claim": "Loanwords such as meeting, deadline or KPI (2b) pass 85% against 76% for English words a speaker would not usually borrow (2a): +9 pts (95% CI +6 to +13). The gain comes from Korean (+23 pts) and Japanese (+19 pts); Indonesian, Mandarin, Spanish show no clear difference. Indonesian affixed forms (di-brief, meeting-nya) score 72% against 84% for bare words, a gap inside the noise (n=10 bare).",
    "stat": {
     "value": "+9",
     "unit": "pts",
@@ -602,7 +602,7 @@
     "lo": "+6",
     "hi": "+13"
    },
-   "n": "250 + 250 sentences × 21 models",
+   "n": "250 + 250 sentences × 20 models",
    "significant": true,
    "exploratory": false,
    "chart": {
@@ -610,37 +610,37 @@
     "rows": [
      {
       "label": "Indonesian",
-      "v": -0.0257,
-      "lo": -0.1105,
-      "hi": 0.0619,
+      "v": -0.027,
+      "lo": -0.111,
+      "hi": 0.061,
       "note": null
      },
      {
       "label": "Korean",
-      "v": 0.2362,
-      "lo": 0.159,
-      "hi": 0.3162,
+      "v": 0.234,
+      "lo": 0.16,
+      "hi": 0.314,
       "note": null
      },
      {
       "label": "Mandarin",
-      "v": 0.0076,
-      "lo": -0.0324,
-      "hi": 0.0448,
+      "v": 0.007,
+      "lo": -0.032,
+      "hi": 0.044,
       "note": null
      },
      {
       "label": "Spanish",
-      "v": 0.0448,
-      "lo": -0.0429,
-      "hi": 0.14,
+      "v": 0.046,
+      "lo": -0.041,
+      "hi": 0.142,
       "note": null
      },
      {
       "label": "Japanese",
-      "v": 0.1933,
-      "lo": 0.1095,
-      "hi": 0.2752,
+      "v": 0.194,
+      "lo": 0.111,
+      "hi": 0.275,
       "note": null
      }
     ],
@@ -732,15 +732,15 @@
    "id": "open",
    "chart_idea": "Price (x, log $/h) vs pass rate (y) scatter, open models at x=0 or a separate strip, CI whiskers.",
    "title": "The best open model trails the best closed API by 7 points",
-   "claim": "ElevenLabs Scribe v3 passes 86% and the best open model, Whisper large-v3, 78%: +7.3 pts (95% CI +5.3 to +9.3). In Mandarin the gap closes (Paraformer 2 pts behind, CI crosses zero). Price and accuracy are unrelated across the 13 priced APIs (Spearman ρ -0.15, exploratory): Azure MAI-Transcribe-2 costs $0.10 per hour and is within CI of first, while the most expensive, Google Chirp 3 at $0.96, places mid-table.",
+   "claim": "ElevenLabs Scribe v3 passes 86% and the best open model, Whisper large-v3, 78%: +7.3 pts (95% CI +5.3 to +9.4). In Mandarin the gap closes (Paraformer 2 pts behind, CI crosses zero). Price and accuracy are unrelated across the 12 priced APIs (Spearman ρ -0.22, exploratory): Azure MAI-Transcribe-2 costs $0.10 per hour and is within CI of first, while the most expensive, Google Chirp 3 at $0.96, places mid-table.",
    "stat": {
     "value": "+7.3",
     "unit": "pts",
     "label": "Best closed minus best open",
     "lo": "+5.3",
-    "hi": "+9.3"
+    "hi": "+9.4"
    },
-   "n": "1,250 sentences, 21 models",
+   "n": "1,250 sentences, 20 models",
    "significant": true,
    "exploratory": false,
    "chart": {
@@ -811,8 +811,8 @@
       "values": {
        "open": {
         "v": 0.784,
-        "lo": 0.7592,
-        "hi": 0.804
+        "lo": 0.76,
+        "hi": 0.8064
        }
       }
      },
@@ -821,8 +821,8 @@
       "values": {
        "closed": {
         "v": 0.7832,
-        "lo": 0.7608,
-        "hi": 0.8064
+        "lo": 0.7632,
+        "hi": 0.8056
        }
       }
      },
@@ -837,22 +837,12 @@
       }
      },
      {
-      "label": "Whisper large-v3-turbo (Groq API) · $0.12/h",
-      "values": {
-       "closed": {
-        "v": 0.7496,
-        "lo": 0.7224,
-        "hi": 0.7728
-       }
-      }
-     },
-     {
       "label": "Whisper large-v3-turbo",
       "values": {
        "open": {
         "v": 0.748,
-        "lo": 0.7256,
-        "hi": 0.7744
+        "lo": 0.7192,
+        "hi": 0.768
        }
       }
      },
@@ -873,6 +863,16 @@
         "v": 0.7432,
         "lo": 0.7192,
         "hi": 0.7656
+       }
+      }
+     },
+     {
+      "label": "xAI Grok STT · $0.10/h",
+      "values": {
+       "closed": {
+        "v": 0.7288,
+        "lo": 0.7032,
+        "hi": 0.7536
        }
       }
      }
@@ -908,8 +908,8 @@
      {
       "label": "ElevenLabs Scribe v3",
       "v": -0.1013,
-      "lo": -0.1329,
-      "hi": -0.0731,
+      "lo": -0.1346,
+      "hi": -0.0698,
       "note": null
      },
      {
@@ -930,62 +930,55 @@
       "label": "AssemblyAI Universal 3.7",
       "v": -0.0233,
       "lo": -0.0615,
-      "hi": 0.0133,
-      "note": null
-     },
-     {
-      "label": "Whisper large-v3-turbo (Groq API)",
-      "v": 0.0126,
-      "lo": -0.0315,
-      "hi": 0.0588,
+      "hi": 0.0166,
       "note": null
      },
      {
       "label": "OpenAI gpt-transcribe",
       "v": -0.01,
       "lo": -0.0432,
-      "hi": 0.0233,
+      "hi": 0.0249,
       "note": null
      },
      {
       "label": "Mistral Voxtral Mini Transcribe",
       "v": -0.0083,
-      "lo": -0.0449,
-      "hi": 0.0266,
+      "lo": -0.0432,
+      "hi": 0.0249,
       "note": null
      },
      {
       "label": "Google Chirp 3",
       "v": 0.0083,
       "lo": -0.025,
-      "hi": 0.0416,
+      "hi": 0.0383,
       "note": null
      },
      {
       "label": "Gladia Solaria-1",
       "v": 0.0166,
       "lo": -0.0233,
-      "hi": 0.0548,
+      "hi": 0.0565,
       "note": null
      },
      {
       "label": "xAI Grok STT",
       "v": 0.0581,
       "lo": 0.0249,
-      "hi": 0.093,
+      "hi": 0.0914,
       "note": null
      },
      {
       "label": "Speechmatics Melia-1",
       "v": 0.0581,
-      "lo": 0.0233,
+      "lo": 0.0249,
       "hi": 0.093,
       "note": null
      },
      {
       "label": "Deepgram Nova-3",
       "v": 0.1628,
-      "lo": 0.1279,
+      "lo": 0.1262,
       "hi": 0.1977,
       "note": null
      }
@@ -1009,15 +1002,15 @@
    "id": "position",
    "chart_idea": "Three dots (start/middle/end) with overlapping CIs.",
    "title": "Where the switched word sits makes no measurable difference",
-   "claim": "Keys at the start pass 66%, in the middle 70% and at the end 67% (1a, 2a, 2b). Start versus end: −0.8 pts (95% CI −6.1 to +4.6). Clause order in switches is also within noise (−2.8 pts (95% CI −6.0 to +0.3), foreign-first minus English-first).",
+   "claim": "Keys at the start pass 66%, in the middle 69% and at the end 67% (1a, 2a, 2b). Start versus end: −0.9 pts (95% CI −6.3 to +4.4). Clause order in switches is also within noise (−2.3 pts (95% CI −5.4 to +0.8), foreign-first minus English-first).",
    "stat": {
-    "value": "−0.8",
+    "value": "−0.9",
     "unit": "pts",
     "label": "Start minus end",
-    "lo": "−6.1",
-    "hi": "+4.6"
+    "lo": "−6.3",
+    "hi": "+4.4"
    },
-   "n": "289 / 252 / 209 sentences × 21 models",
+   "n": "289 / 252 / 209 sentences × 20 models",
    "significant": false,
    "exploratory": true,
    "chart": {
@@ -1033,9 +1026,9 @@
       "label": "Start",
       "values": {
        "a": {
-        "v": 0.6634,
-        "lo": 0.6278,
-        "hi": 0.696
+        "v": 0.6587,
+        "lo": 0.6227,
+        "hi": 0.6908
        }
       }
      },
@@ -1043,9 +1036,9 @@
       "label": "Middle",
       "values": {
        "a": {
-        "v": 0.695,
-        "lo": 0.6565,
-        "hi": 0.7322
+        "v": 0.6913,
+        "lo": 0.6528,
+        "hi": 0.7284
        }
       }
      },
@@ -1053,9 +1046,9 @@
       "label": "End",
       "values": {
        "a": {
-        "v": 0.671,
-        "lo": 0.6286,
-        "hi": 0.7122
+        "v": 0.6679,
+        "lo": 0.6258,
+        "hi": 0.7084
        }
       }
      }
