@@ -27,7 +27,7 @@ const chunkCache = new Map<string, Promise<Chunk>>()
 function loadChunk(lang: string) {
   let p = chunkCache.get(lang)
   if (!p) {
-    p = fetch(`/explorer/${lang}.json`).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    p = fetch(`/explorer-data/${lang}.json`).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
     p.catch(() => chunkCache.delete(lang))
     chunkCache.set(lang, p)
   }
@@ -251,7 +251,7 @@ export function Explorer() {
   const listRef = React.useRef<HTMLDivElement>(null)
 
   React.useEffect(() => {
-    fetch('/explorer/index.json')
+    fetch('/explorer-data/index.json')
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then(setIndex)
       .catch(() => setFailed(true))

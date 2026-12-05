@@ -5,7 +5,7 @@ from pathlib import Path
 from build_site_data import LANGUAGES, MODELS
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "web" / "public" / "explorer"
+OUT = ROOT / "web" / "public" / "explorer-data"
 HINTS = ("none", "lang")
 
 
