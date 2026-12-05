@@ -667,3 +667,584 @@
 {"id": "id-2b-027", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "timeline projecnia moon did wung inggg tta get off end door", "seconds_audio": 3.52, "seconds_wall": 0.259, "error": null}
 {"id": "ja-2b-027", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "what could you mind你if i check with什m来do", "seconds_audio": 2.72, "seconds_wall": 0.211, "error": null}
 {"id": "ko-2b-027", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "唱歌嘛有wonderful of schedule MM pucking able girl", "seconds_audio": 3.44, "seconds_wall": 0.256, "error": null}
+{"id": "zh-2b-027", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我们组新来了一个internet", "seconds_audio": 2.08, "seconds_wall": 0.188, "error": null}
+{"id": "es-3-027", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the meeting ran long i see k ji go data there algomita", "seconds_audio": 4.0, "seconds_wall": 0.262, "error": null}
+{"id": "id-3-027", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the clients called this morning got dyou but on you bloom some by", "seconds_audio": 3.76, "seconds_wall": 0.261, "error": null}
+{"id": "ja-3-027", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the cry young to loved the demo那个拉来一首看a红cock 给你好几没吗", "seconds_audio": 5.2, "seconds_wall": 0.292, "error": null}
+{"id": "ko-3-027", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the clients called again there 克鲁克西干怕过去不动", "seconds_audio": 4.56, "seconds_wall": 0.279, "error": null}
+{"id": "zh-3-027", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "if the coints is yes我们下周就能开工了", "seconds_audio": 3.52, "seconds_wall": 0.253, "error": null}
+{"id": "es-1a-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "somebody broke the new banddja in the conference room", "seconds_audio": 3.04, "seconds_wall": 0.233, "error": null}
+{"id": "id-1a-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we still need the thandard dguand from their finance director", "seconds_audio": 3.36, "seconds_wall": 0.246, "error": null}
+{"id": "ja-1a-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "text me your bunhoall so we can coordinate", "seconds_audio": 2.56, "seconds_wall": 0.213, "error": null}
+{"id": "ko-1a-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "did you remember to pay the words a this month", "seconds_audio": 2.48, "seconds_wall": 0.204, "error": null}
+{"id": "zh-1a-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "for this trip my预算is pretty tight", "seconds_audio": 3.12, "seconds_wall": 0.221, "error": null}
+{"id": "es-1b-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we met the investors at a cafe into a bulldebic", "seconds_audio": 3.2, "seconds_wall": 0.205, "error": null}
+{"id": "id-1b-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "common has the best coffee jobs for client meetings", "seconds_audio": 3.36, "seconds_wall": 0.222, "error": null}
+{"id": "ja-1b-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the lunch place downstairs has amazing parataaga", "seconds_audio": 3.76, "seconds_wall": 0.242, "error": null}
+{"id": "ko-1b-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "shopping in youngdog is a nightmare on weekends", "seconds_audio": 3.6, "seconds_wall": 0.233, "error": null}
+{"id": "zh-1b-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my dad has into with clients almost every night", "seconds_audio": 3.44, "seconds_wall": 0.227, "error": null}
+{"id": "es-2a-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.2, "seconds_wall": 0.2, "error": null}
+{"id": "id-2a-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "are good danik neighbor是不是很多的说all about care", "seconds_audio": 3.44, "seconds_wall": 0.234, "error": null}
+{"id": "ja-2a-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "啊", "seconds_audio": 3.28, "seconds_wall": 0.195, "error": null}
+{"id": "ko-2a-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "可以跟那个娘说明一次充面的时候没录朋友就来哦", "seconds_audio": 3.84, "seconds_wall": 0.223, "error": null}
+{"id": "zh-2a-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我把wallet丢在出租车上了", "seconds_audio": 2.56, "seconds_wall": 0.181, "error": null}
+{"id": "es-2b-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "ilvittual lolosing but is your istdoes sell your movie an", "seconds_audio": 3.2, "seconds_wall": 0.215, "error": null}
+{"id": "id-2b-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.76, "seconds_wall": 0.212, "error": null}
+{"id": "ja-2b-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "put the bols that don't know that after door meet um moi am asscar", "seconds_audio": 3.04, "seconds_wall": 0.208, "error": null}
+{"id": "ko-2b-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "可苦给给配送队伍呢多complain your时候", "seconds_audio": 3.52, "seconds_wall": 0.223, "error": null}
+{"id": "zh-2b-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "ok二定的太高了根本完不成", "seconds_audio": 3.68, "seconds_wall": 0.22, "error": null}
+{"id": "es-3-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we can launch on monday see a likeybothat i mean i less prove us", "seconds_audio": 3.6, "seconds_wall": 0.23, "error": null}
+{"id": "id-3-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's finish this tonight so on yeah they're sock akholey buor", "seconds_audio": 4.24, "seconds_wall": 0.246, "error": null}
+{"id": "ja-3-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "if you finish early kindse knock does does girl does that take get a say", "seconds_audio": 4.24, "seconds_wall": 0.243, "error": null}
+{"id": "ko-3-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's wrap this up陪我put chocuss on", "seconds_audio": 3.12, "seconds_wall": 0.2, "error": null}
+{"id": "zh-3-028", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the servers down again你能不能帮我看一下日志", "seconds_audio": 4.08, "seconds_wall": 0.231, "error": null}
+{"id": "es-1a-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i told the caunt we'd have a draft by monday", "seconds_audio": 2.64, "seconds_wall": 0.191, "error": null}
+{"id": "id-1a-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's grab some mchaand young after the review", "seconds_audio": 2.64, "seconds_wall": 0.195, "error": null}
+{"id": "ja-1a-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "don't forget the schogood eye from the training session", "seconds_audio": 2.56, "seconds_wall": 0.196, "error": null}
+{"id": "ko-1a-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "they want a lower cagyo before they sign anything", "seconds_audio": 3.2, "seconds_wall": 0.213, "error": null}
+{"id": "zh-1a-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "can you book a会议室for three o'clock", "seconds_audio": 2.72, "seconds_wall": 0.191, "error": null}
+{"id": "es-1b-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "take the metro to insuluhence and i'll meet you there", "seconds_audio": 3.12, "seconds_wall": 0.212, "error": null}
+{"id": "id-1b-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's meet at serena after work it's right by the station", "seconds_audio": 3.36, "seconds_wall": 0.219, "error": null}
+{"id": "ja-1b-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's just get it newdone before the flight", "seconds_audio": 2.24, "seconds_wall": 0.178, "error": null}
+{"id": "ko-1b-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the new office is near yaido by the river", "seconds_audio": 3.12, "seconds_wall": 0.209, "error": null}
+{"id": "zh-1b-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "turns out my new manager is a老乡for my hometown", "seconds_audio": 3.44, "seconds_wall": 0.25, "error": null}
+{"id": "es-2a-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "lainplsora staff broken authobice yuma supported", "seconds_audio": 3.52, "seconds_wall": 0.253, "error": null}
+{"id": "id-2a-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "紧紧把他给我赶到了他的巴黎", "seconds_audio": 2.88, "seconds_wall": 0.216, "error": null}
+{"id": "ja-2a-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "在哪里弄", "seconds_audio": 3.52, "seconds_wall": 0.235, "error": null}
+{"id": "ko-2a-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.52, "seconds_wall": 0.23, "error": null}
+{"id": "zh-2a-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "会议室的chairs不够了再搬级吧", "seconds_audio": 2.96, "seconds_wall": 0.22, "error": null}
+{"id": "es-2b-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's that top yellivanthose those body made made around the the eberssie", "seconds_audio": 3.44, "seconds_wall": 0.234, "error": null}
+{"id": "id-2b-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "laberannia would have could submit that the barglar a system", "seconds_audio": 3.2, "seconds_wall": 0.217, "error": null}
+{"id": "ja-2b-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "nice you need money see", "seconds_audio": 3.2, "seconds_wall": 0.198, "error": null}
+{"id": "ko-2b-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "一般project跟name on suga海怪啊", "seconds_audio": 2.64, "seconds_wall": 0.194, "error": null}
+{"id": "zh-2b-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "这个项目的ROI不太好算", "seconds_audio": 3.04, "seconds_wall": 0.2, "error": null}
+{"id": "es-3-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'll review the contract tonight in manyana a demdm is commmendidious", "seconds_audio": 4.0, "seconds_wall": 0.241, "error": null}
+{"id": "id-3-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we can sign the contract today i saw dis gone younger bluu ber", "seconds_audio": 3.68, "seconds_wall": 0.237, "error": null}
+{"id": "ja-3-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's take a break mean lescotted did to go up", "seconds_audio": 2.88, "seconds_wall": 0.189, "error": null}
+{"id": "ko-3-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "can you review my PR wounder on a paper out this on", "seconds_audio": 3.68, "seconds_wall": 0.23, "error": null}
+{"id": "zh-3-029", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "然后sending invoice tonight你明天记得查收", "seconds_audio": 3.28, "seconds_wall": 0.219, "error": null}
+{"id": "es-1a-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we're still waiting on the photomup from legal", "seconds_audio": 2.48, "seconds_wall": 0.191, "error": null}
+{"id": "id-1a-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the office wifi is lamet again this afternoon", "seconds_audio": 3.52, "seconds_wall": 0.228, "error": null}
+{"id": "ja-1a-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the client loved the happial you gave yesterday", "seconds_audio": 3.12, "seconds_wall": 0.213, "error": null}
+{"id": "ko-1a-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "please double check the truthal on the invoice", "seconds_audio": 2.8, "seconds_wall": 0.194, "error": null}
+{"id": "zh-1a-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i think the老师already greeted our meterms", "seconds_audio": 3.44, "seconds_wall": 0.216, "error": null}
+{"id": "es-1b-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the clients factory is into that what is", "seconds_audio": 2.88, "seconds_wall": 0.197, "error": null}
+{"id": "id-1b-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "our suitaba branch closes its books a day earlier", "seconds_audio": 3.6, "seconds_wall": 0.221, "error": null}
+{"id": "ja-1b-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the client loves yacininice so books some were good", "seconds_audio": 3.921, "seconds_wall": 0.235, "error": null}
+{"id": "ko-1b-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's go hiking at put cancine on saturday", "seconds_audio": 2.8, "seconds_wall": 0.202, "error": null}
+{"id": "zh-1b-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "can you ask the师傅to drop us at the north gate", "seconds_audio": 3.44, "seconds_wall": 0.226, "error": null}
+{"id": "es-2a-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "our later demand level is the lland depot what's up", "seconds_audio": 2.88, "seconds_wall": 0.206, "error": null}
+{"id": "id-2a-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.36, "seconds_wall": 0.203, "error": null}
+{"id": "ja-2a-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "哦难读的是那个啊", "seconds_audio": 2.0, "seconds_wall": 0.187, "error": null}
+{"id": "ko-2a-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.921, "seconds_wall": 0.217, "error": null}
+{"id": "zh-2a-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "这个neighborhood晚上挺安全的", "seconds_audio": 2.72, "seconds_wall": 0.192, "error": null}
+{"id": "es-2b-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "it freeenced in digglose the seniors managa", "seconds_audio": 2.8, "seconds_wall": 0.203, "error": null}
+{"id": "id-2b-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "clean mean that i fice you like e but long be adjassed的概念", "seconds_audio": 3.6, "seconds_wall": 0.233, "error": null}
+{"id": "ja-2b-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my yeyes are jugeniney thinks my shl", "seconds_audio": 2.32, "seconds_wall": 0.179, "error": null}
+{"id": "ko-2b-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "一梦上有到他跟着说哟", "seconds_audio": 3.28, "seconds_wall": 0.21, "error": null}
+{"id": "zh-2b-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "bug太多了这版先别发", "seconds_audio": 2.96, "seconds_wall": 0.2, "error": null}
+{"id": "es-3-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the client loved the demo not getting gone ted at that about all der project or", "seconds_audio": 4.48, "seconds_wall": 0.25, "error": null}
+{"id": "id-3-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "send me the file when you can i cool bloom oot doskget down", "seconds_audio": 3.6, "seconds_wall": 0.22, "error": null}
+{"id": "ja-3-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the numbers look off kiase on all moika at he knows the motatdo", "seconds_audio": 4.32, "seconds_wall": 0.247, "error": null}
+{"id": "ko-3-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we close the deal all it on your glegcirkay", "seconds_audio": 3.36, "seconds_wall": 0.221, "error": null}
+{"id": "zh-3-030", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we miss the deadline领导肯定会生气", "seconds_audio": 3.68, "seconds_wall": 0.224, "error": null}
+{"id": "es-1a-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "right in the middle of the demo my compudlata froze", "seconds_audio": 3.44, "seconds_wall": 0.228, "error": null}
+{"id": "id-1a-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm still waiting for the lapdon from the regional team", "seconds_audio": 2.88, "seconds_wall": 0.206, "error": null}
+{"id": "ja-1a-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'll meet you at the aki after work", "seconds_audio": 2.48, "seconds_wall": 0.184, "error": null}
+{"id": "ko-1a-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my manager said our mature dropped last month", "seconds_audio": 3.36, "seconds_wall": 0.216, "error": null}
+{"id": "zh-1a-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "somebody from the银行called about my wire transfer", "seconds_audio": 3.28, "seconds_wall": 0.242, "error": null}
+{"id": "es-1b-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the client has warehouses in whether a hutter and get it at all", "seconds_audio": 3.36, "seconds_wall": 0.247, "error": null}
+{"id": "id-1b-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i take the mrt from labca bulles every morning", "seconds_audio": 3.28, "seconds_wall": 0.241, "error": null}
+{"id": "ja-1b-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the team dinner is somewhere in your bongee tonight", "seconds_audio": 3.04, "seconds_wall": 0.234, "error": null}
+{"id": "ko-1b-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "you really need some bunch ch in client meetings", "seconds_audio": 3.28, "seconds_wall": 0.243, "error": null}
+{"id": "zh-1b-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "而老总want to demo before the board meeting", "seconds_audio": 2.72, "seconds_wall": 0.208, "error": null}
+{"id": "es-2a-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "真尼摩斯k get early把他不对把他拉散了", "seconds_audio": 2.96, "seconds_wall": 0.201, "error": null}
+{"id": "id-2a-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.04, "seconds_wall": 0.185, "error": null}
+{"id": "ja-2a-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "恐能ship mental一直多the gill at this ca", "seconds_audio": 3.04, "seconds_wall": 0.208, "error": null}
+{"id": "ko-2a-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 4.48, "seconds_wall": 0.232, "error": null}
+{"id": "zh-2a-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "这家restaurant周末要排队吗", "seconds_audio": 2.64, "seconds_wall": 0.184, "error": null}
+{"id": "es-2b-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "may passons said password they'll said without the previous", "seconds_audio": 2.72, "seconds_wall": 0.199, "error": null}
+{"id": "id-2b-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i body", "seconds_audio": 4.16, "seconds_wall": 0.226, "error": null}
+{"id": "ja-2b-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "stand up q are golffwatwater sale", "seconds_audio": 2.88, "seconds_wall": 0.235, "error": null}
+{"id": "ko-2b-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "tom your workshop down to哪是感觉你就是了", "seconds_audio": 3.2, "seconds_wall": 0.217, "error": null}
+{"id": "zh-2b-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我晚上要debug一下这个接口", "seconds_audio": 2.48, "seconds_wall": 0.178, "error": null}
+{"id": "es-3-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's grab lunch after this tangmci i nobody", "seconds_audio": 3.52, "seconds_wall": 0.235, "error": null}
+{"id": "id-3-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the deadline is friday jeddies more how to spirit it's had a comamis", "seconds_audio": 4.24, "seconds_wall": 0.253, "error": null}
+{"id": "ja-3-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we are learning rate cyki huhumitted it could does say", "seconds_audio": 3.36, "seconds_wall": 0.224, "error": null}
+{"id": "ko-3-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm stuck in traffic wondo heis the council", "seconds_audio": 3.52, "seconds_wall": 0.229, "error": null}
+{"id": "zh-3-031", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my fly got delayed今晚可能到不了", "seconds_audio": 3.44, "seconds_wall": 0.226, "error": null}
+{"id": "es-1a-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's roll it out this batheal so nothing breaks in production", "seconds_audio": 4.0, "seconds_wall": 0.239, "error": null}
+{"id": "id-1a-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "their godden is full so shipping will be late", "seconds_audio": 3.28, "seconds_wall": 0.195, "error": null}
+{"id": "ja-1a-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "he's been at the biling all morning with his kid", "seconds_audio": 3.04, "seconds_wall": 0.209, "error": null}
+{"id": "ko-1a-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we should hire another keabboard up for the back end", "seconds_audio": 2.88, "seconds_wall": 0.204, "error": null}
+{"id": "zh-1a-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "just put the文件in the share drive", "seconds_audio": 2.48, "seconds_wall": 0.182, "error": null}
+{"id": "es-1b-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm flying from to you that they may he go to boggddown on monday", "seconds_audio": 3.76, "seconds_wall": 0.247, "error": null}
+{"id": "id-1b-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the clients headquarters moved to cunning and last month", "seconds_audio": 3.2, "seconds_wall": 0.229, "error": null}
+{"id": "ja-1b-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "their new office is right by表参到", "seconds_audio": 2.96, "seconds_wall": 0.2, "error": null}
+{"id": "ko-1b-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "there's a lot of tong on this team honestly", "seconds_audio": 3.28, "seconds_wall": 0.221, "error": null}
+{"id": "zh-1b-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my学长referred me for the internship at tenent", "seconds_audio": 3.2, "seconds_wall": 0.212, "error": null}
+{"id": "es-2a-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "lesa la的home does is stuff freezing 贝拉sugalifoxion", "seconds_audio": 3.921, "seconds_wall": 0.233, "error": null}
+{"id": "id-2a-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 4.08, "seconds_wall": 0.209, "error": null}
+{"id": "ja-2a-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i steve a dentistony together我哥斯密斯", "seconds_audio": 3.12, "seconds_wall": 0.212, "error": null}
+{"id": "ko-2a-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "有种无理外车哦", "seconds_audio": 4.0, "seconds_wall": 0.226, "error": null}
+{"id": "zh-2a-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我在kitchen做饭呢等会儿回你", "seconds_audio": 2.8, "seconds_wall": 0.192, "error": null}
+{"id": "es-2b-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i can say on benchmark they like like compedence sia", "seconds_audio": 2.64, "seconds_wall": 0.197, "error": null}
+{"id": "id-2b-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.36, "seconds_wall": 0.202, "error": null}
+{"id": "ja-2b-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "ggood good美国米斯界", "seconds_audio": 3.36, "seconds_wall": 0.207, "error": null}
+{"id": "ko-2b-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "五湖ownera interview got two days ago", "seconds_audio": 2.88, "seconds_wall": 0.196, "error": null}
+{"id": "zh-2b-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "你先把代码merge进去吧", "seconds_audio": 2.24, "seconds_wall": 0.172, "error": null}
+{"id": "es-3-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the invoice is overdue i get a muddlittle thervis", "seconds_audio": 3.52, "seconds_wall": 0.227, "error": null}
+{"id": "id-3-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i talk to the vendor but i coming that one mklulu", "seconds_audio": 3.6, "seconds_wall": 0.224, "error": null}
+{"id": "ja-3-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i can't make it tonight our stanalds and that i dige over this", "seconds_audio": 3.921, "seconds_wall": 0.231, "error": null}
+{"id": "ko-3-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "to invoices overdue call it to it他是your lucky able girl", "seconds_audio": 4.4, "seconds_wall": 0.242, "error": null}
+{"id": "zh-3-032", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the demo went really well投资人都很满意", "seconds_audio": 4.08, "seconds_wall": 0.237, "error": null}
+{"id": "es-1a-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "don't worry i'll send you the file our leader", "seconds_audio": 2.72, "seconds_wall": 0.189, "error": null}
+{"id": "id-1a-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the new design looks rappy and very professional", "seconds_audio": 3.36, "seconds_wall": 0.221, "error": null}
+{"id": "ja-1a-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we should talk about your codio at the review", "seconds_audio": 2.56, "seconds_wall": 0.184, "error": null}
+{"id": "ko-1a-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm so tired all this yagon is killing me", "seconds_audio": 3.84, "seconds_wall": 0.229, "error": null}
+{"id": "zh-1a-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we should hire another程序员for the back end", "seconds_audio": 2.8, "seconds_wall": 0.194, "error": null}
+{"id": "es-1b-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "our colombian debs are mostly in kelly and baronkigia", "seconds_audio": 3.36, "seconds_wall": 0.224, "error": null}
+{"id": "id-1b-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "in march we're planning a team retreree to bun jack", "seconds_audio": 2.88, "seconds_wall": 0.203, "error": null}
+{"id": "ja-1b-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm staying in number for the osaka trip", "seconds_audio": 2.8, "seconds_wall": 0.194, "error": null}
+{"id": "ko-1b-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i can't skip the hissie tonight my boss is going", "seconds_audio": 3.28, "seconds_wall": 0.22, "error": null}
+{"id": "zh-1b-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the RE at the cafeteria always gives me extra rice", "seconds_audio": 3.921, "seconds_wall": 0.221, "error": null}
+{"id": "es-2a-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "as it and there is more difficult to the commmensal", "seconds_audio": 3.12, "seconds_wall": 0.214, "error": null}
+{"id": "id-2a-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "document esyliia is inbandy covered at one high at a day", "seconds_audio": 4.0, "seconds_wall": 0.243, "error": null}
+{"id": "ja-2a-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "红头牛牛啊做啥子呢", "seconds_audio": 3.12, "seconds_wall": 0.202, "error": null}
+{"id": "ko-2a-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 4.48, "seconds_wall": 0.238, "error": null}
+{"id": "zh-2a-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "请把多尔关上我们在开会", "seconds_audio": 2.56, "seconds_wall": 0.185, "error": null}
+{"id": "es-2b-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "it 了leoudebut he not no convinced out clean day", "seconds_audio": 3.12, "seconds_wall": 0.214, "error": null}
+{"id": "id-2b-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 2.96, "seconds_wall": 0.193, "error": null}
+{"id": "ja-2b-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "说的话把哥给你的丢一点", "seconds_audio": 2.24, "seconds_wall": 0.169, "error": null}
+{"id": "ko-2b-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "堂主悉尼磅礴顶着的哦密的区别就是哦", "seconds_audio": 3.44, "seconds_wall": 0.24, "error": null}
+{"id": "zh-2b-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "今晚十点deploy大家先别走", "seconds_audio": 2.72, "seconds_wall": 0.185, "error": null}
+{"id": "es-3-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm working from home today but can we got ton no putting there", "seconds_audio": 3.28, "seconds_wall": 0.22, "error": null}
+{"id": "id-3-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the meeting ran really long marcanian a coubms but had a ban", "seconds_audio": 4.72, "seconds_wall": 0.266, "error": null}
+{"id": "ja-3-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "before you sign anything joe gan was cutting on the net", "seconds_audio": 3.76, "seconds_wall": 0.239, "error": null}
+{"id": "ko-3-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "don't worry about it那个不讲你们他妈的味给", "seconds_audio": 3.36, "seconds_wall": 0.222, "error": null}
+{"id": "zh-3-033", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "if you're free this weekend我们一起去爬山吧", "seconds_audio": 3.12, "seconds_wall": 0.213, "error": null}
+{"id": "es-1a-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let me know when the whole deck is lisa", "seconds_audio": 2.48, "seconds_wall": 0.184, "error": null}
+{"id": "id-1a-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "make sure the anger in column see match the receipts", "seconds_audio": 3.84, "seconds_wall": 0.238, "error": null}
+{"id": "ja-1a-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i can't find my yanggun anywhere today", "seconds_audio": 2.8, "seconds_wall": 0.19, "error": null}
+{"id": "ko-1a-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's take a short music after this section", "seconds_audio": 2.88, "seconds_wall": 0.188, "error": null}
+{"id": "zh-1a-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "啊guess what my房租went up again", "seconds_audio": 3.76, "seconds_wall": 0.224, "error": null}
+{"id": "es-1b-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we had such a long somebody measa that i missed my next call", "seconds_audio": 4.0, "seconds_wall": 0.24, "error": null}
+{"id": "id-1b-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "glodoch is still the cheapest place ys to buy office electronics", "seconds_audio": 3.921, "seconds_wall": 0.239, "error": null}
+{"id": "ja-1b-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we're flying into bottle for the fucwalker client", "seconds_audio": 3.04, "seconds_wall": 0.213, "error": null}
+{"id": "ko-1b-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my tumber helped me fix the deployment script", "seconds_audio": 3.04, "seconds_wall": 0.214, "error": null}
+{"id": "zh-1b-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my舅舅runs a small factory in东莞", "seconds_audio": 3.04, "seconds_wall": 0.204, "error": null}
+{"id": "es-2a-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "manana is a birthday the luca跟bermwas was scile", "seconds_audio": 3.2, "seconds_wall": 0.22, "error": null}
+{"id": "id-2a-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "get a the mocliyand it the the trenin basspband got get a jar", "seconds_audio": 3.2, "seconds_wall": 0.223, "error": null}
+{"id": "ja-2a-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "对的", "seconds_audio": 2.32, "seconds_wall": 0.188, "error": null}
+{"id": "ko-2a-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "sasi's stempson an instructions all diopersy seron", "seconds_audio": 3.68, "seconds_wall": 0.259, "error": null}
+{"id": "zh-2a-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我们的accountant下周休假", "seconds_audio": 2.4, "seconds_wall": 0.197, "error": null}
+{"id": "es-2b-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "buomas are said on where we not but i looks ly and thkknow i was", "seconds_audio": 2.96, "seconds_wall": 0.234, "error": null}
+{"id": "id-2b-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "getting brief luluu some of many jealous bloolooget the mmore client", "seconds_audio": 3.44, "seconds_wall": 0.257, "error": null}
+{"id": "ja-2b-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "so again it's get the a kid dokey must set", "seconds_audio": 2.56, "seconds_wall": 0.198, "error": null}
+{"id": "ko-2b-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "clide at all prince tomming and beneboil", "seconds_audio": 2.64, "seconds_wall": 0.211, "error": null}
+{"id": "zh-2b-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "dashboard每天早上自动更新", "seconds_audio": 3.04, "seconds_wall": 0.226, "error": null}
+{"id": "es-3-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the new higher starts monday jelly ba body like like on pudalta", "seconds_audio": 3.68, "seconds_wall": 0.261, "error": null}
+{"id": "id-3-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "our new higher starts monday balancy have been made jason my laptop yeah", "seconds_audio": 4.24, "seconds_wall": 0.275, "error": null}
+{"id": "ja-3-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the new hiirer seems great school 没东西", "seconds_audio": 3.921, "seconds_wall": 0.247, "error": null}
+{"id": "ko-3-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my wrapped up just died children give your appear to acy so", "seconds_audio": 4.08, "seconds_wall": 0.249, "error": null}
+{"id": "zh-3-034", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i can't find the file你放在哪个文件夹了", "seconds_audio": 3.6, "seconds_wall": 0.217, "error": null}
+{"id": "es-1a-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i think we should ask the client for more denmple", "seconds_audio": 2.8, "seconds_wall": 0.19, "error": null}
+{"id": "id-1a-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we will finalize the contract with them losa", "seconds_audio": 2.48, "seconds_wall": 0.184, "error": null}
+{"id": "ja-1a-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's just order banglahung for the team", "seconds_audio": 2.4, "seconds_wall": 0.179, "error": null}
+{"id": "ko-1a-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's talk about it over a tomition", "seconds_audio": 2.4, "seconds_wall": 0.176, "error": null}
+{"id": "zh-1a-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm so hungry let's go吃饭", "seconds_audio": 3.52, "seconds_wall": 0.216, "error": null}
+{"id": "es-1b-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm taking friday off from my nissskinin in yah", "seconds_audio": 2.88, "seconds_wall": 0.203, "error": null}
+{"id": "id-1b-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "our designer works remotely from uoooot most of the year", "seconds_audio": 3.12, "seconds_wall": 0.213, "error": null}
+{"id": "ja-1b-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "should we stay in panokokoa or modernogy for the conference", "seconds_audio": 3.84, "seconds_wall": 0.235, "error": null}
+{"id": "ko-1b-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "ask obba if you can pick us up from the airport", "seconds_audio": 2.88, "seconds_wall": 0.201, "error": null}
+{"id": "zh-1b-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "买表哥just got a return offer from by dance", "seconds_audio": 3.28, "seconds_wall": 0.206, "error": null}
+{"id": "es-2a-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "german dalpha dota doors define", "seconds_audio": 2.32, "seconds_wall": 0.187, "error": null}
+{"id": "id-2a-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "thought i'm getting everyeveryhe seen yes the bloom had a gum this morning", "seconds_audio": 2.88, "seconds_wall": 0.206, "error": null}
+{"id": "ja-2a-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "me got inzocdon used day more exhausted", "seconds_audio": 3.68, "seconds_wall": 0.233, "error": null}
+{"id": "ko-2a-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "伊邦达尔唱的是在青争we looking expensive", "seconds_audio": 3.76, "seconds_wall": 0.24, "error": null}
+{"id": "zh-2a-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "他每天早上骑bicycle上班", "seconds_audio": 2.72, "seconds_wall": 0.197, "error": null}
+{"id": "es-2b-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "manana dynams had revealed mister ali gon direction tion", "seconds_audio": 2.96, "seconds_wall": 0.213, "error": null}
+{"id": "id-2b-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "but是say you you would he play better than any米古拉陆", "seconds_audio": 2.72, "seconds_wall": 0.193, "error": null}
+{"id": "ja-2b-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 2.4, "seconds_wall": 0.162, "error": null}
+{"id": "ko-2b-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "you want that the putunon ruga security issale", "seconds_audio": 2.56, "seconds_wall": 0.197, "error": null}
+{"id": "zh-2b-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我们下周要launch新功能", "seconds_audio": 2.32, "seconds_wall": 0.177, "error": null}
+{"id": "es-3-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we missed the deadline but or at lesince each other for him more compedensive", "seconds_audio": 4.32, "seconds_wall": 0.254, "error": null}
+{"id": "id-3-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i can't find a receipt guy oponion up ving a andy mobile", "seconds_audio": 3.84, "seconds_wall": 0.243, "error": null}
+{"id": "ja-3-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my wrap top is acting up shooting你打算哪走的没干嘛", "seconds_audio": 4.24, "seconds_wall": 0.251, "error": null}
+{"id": "ko-3-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm heading out now他在我那儿吃过麻辣丝哦", "seconds_audio": 3.36, "seconds_wall": 0.224, "error": null}
+{"id": "zh-3-035", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the market opened higher但是下午又跌回去了", "seconds_audio": 3.921, "seconds_wall": 0.224, "error": null}
+{"id": "es-1a-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we finally close the deal so felly sy that is", "seconds_audio": 3.6, "seconds_wall": 0.227, "error": null}
+{"id": "id-1a-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's wrap up the meeting i'm already lapper", "seconds_audio": 3.04, "seconds_wall": 0.203, "error": null}
+{"id": "ja-1a-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the whole team is waiting on your handgets", "seconds_audio": 2.8, "seconds_wall": 0.196, "error": null}
+{"id": "ko-1a-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "sorry i'm running late because of the chaatter", "seconds_audio": 3.28, "seconds_wall": 0.212, "error": null}
+{"id": "zh-1a-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the client meeting got moved to星期五", "seconds_audio": 2.88, "seconds_wall": 0.197, "error": null}
+{"id": "es-1b-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "mcambthity is helping me set up the new office", "seconds_audio": 2.88, "seconds_wall": 0.206, "error": null}
+{"id": "id-1b-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the shipment is stuck at danjon playok again", "seconds_audio": 2.88, "seconds_wall": 0.203, "error": null}
+{"id": "ja-1b-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm commuting from your guhahama to akihabta every day now", "seconds_audio": 3.84, "seconds_wall": 0.235, "error": null}
+{"id": "ko-1b-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my onion work covered my shift", "seconds_audio": 2.48, "seconds_wall": 0.185, "error": null}
+{"id": "zh-1b-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we're opening a second office in深圳next spring", "seconds_audio": 3.12, "seconds_wall": 0.215, "error": null}
+{"id": "es-2a-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "a lan the knock on this that he just doing more worried", "seconds_audio": 3.76, "seconds_wall": 0.24, "error": null}
+{"id": "id-2a-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 4.0, "seconds_wall": 0.221, "error": null}
+{"id": "ja-2a-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "送了个同一样的玩意", "seconds_audio": 3.12, "seconds_wall": 0.205, "error": null}
+{"id": "ko-2a-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.52, "seconds_wall": 0.21, "error": null}
+{"id": "zh-2a-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "天气这么好我们周末去b去吧", "seconds_audio": 2.8, "seconds_wall": 0.188, "error": null}
+{"id": "es-2b-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i like keep the motigating length like i'm bania lunis", "seconds_audio": 3.36, "seconds_wall": 0.23, "error": null}
+{"id": "id-2b-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "bacaccuta breakdown be a young but the balland", "seconds_audio": 2.48, "seconds_wall": 0.199, "error": null}
+{"id": "ja-2b-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "you know know也没有", "seconds_audio": 2.8, "seconds_wall": 0.195, "error": null}
+{"id": "ko-2b-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "他跑那给l", "seconds_audio": 3.2, "seconds_wall": 0.205, "error": null}
+{"id": "zh-2b-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "这个需求很urgent今天要做完", "seconds_audio": 3.12, "seconds_wall": 0.21, "error": null}
+{"id": "es-3-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my flight got cancelled i see again make a limbo o doubt ter i not you", "seconds_audio": 4.24, "seconds_wall": 0.241, "error": null}
+{"id": "id-3-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the server is down again go back at lebon IIA lulu", "seconds_audio": 4.0, "seconds_wall": 0.242, "error": null}
+{"id": "ja-3-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the flight got delayed told takoa you do juergiy good anany animous", "seconds_audio": 4.64, "seconds_wall": 0.269, "error": null}
+{"id": "ko-3-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "to demo went great to that are the deal on唱to eice on", "seconds_audio": 4.32, "seconds_wall": 0.253, "error": null}
+{"id": "zh-3-036", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's wrap this up我六点要去机场", "seconds_audio": 2.96, "seconds_wall": 0.203, "error": null}
+{"id": "es-1a-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i can't make the call i'm stucking graphicical", "seconds_audio": 3.04, "seconds_wall": 0.207, "error": null}
+{"id": "id-1a-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "sorry the shipment is going to be the lambert", "seconds_audio": 2.96, "seconds_wall": 0.216, "error": null}
+{"id": "ja-1a-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i need to stop by the ingle", "seconds_audio": 2.08, "seconds_wall": 0.176, "error": null}
+{"id": "ko-1a-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the client wants everything in one propostor", "seconds_audio": 2.88, "seconds_wall": 0.214, "error": null}
+{"id": "zh-1a-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "don't forget to bring your护照", "seconds_audio": 2.0, "seconds_wall": 0.185, "error": null}
+{"id": "es-1b-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i was coding until the mother will got ther to fix that bug", "seconds_audio": 3.12, "seconds_wall": 0.236, "error": null}
+{"id": "id-1b-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "half of our sales team lives in dangdangladan or debbock", "seconds_audio": 3.84, "seconds_wall": 0.268, "error": null}
+{"id": "ja-1b-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the team trip is to osaga this year", "seconds_audio": 2.48, "seconds_wall": 0.203, "error": null}
+{"id": "ko-1b-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "as the monday i always order food for the team", "seconds_audio": 3.28, "seconds_wall": 0.244, "error": null}
+{"id": "zh-1b-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the investor meeting is in杭州near alibababa's campus", "seconds_audio": 3.921, "seconds_wall": 0.268, "error": null}
+{"id": "es-2a-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we cycle than banana then could see that going to look to the ES toy tired", "seconds_audio": 4.72, "seconds_wall": 0.312, "error": null}
+{"id": "id-2a-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.44, "seconds_wall": 0.249, "error": null}
+{"id": "ja-2a-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "俺们没车载的消息", "seconds_audio": 2.72, "seconds_wall": 0.228, "error": null}
+{"id": "ko-2a-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "coocer baber", "seconds_audio": 3.921, "seconds_wall": 0.231, "error": null}
+{"id": "zh-2a-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "报销单上还需要你的signature", "seconds_audio": 2.64, "seconds_wall": 0.181, "error": null}
+{"id": "es-2b-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "this is she to give me foodward day", "seconds_audio": 3.12, "seconds_wall": 0.208, "error": null}
+{"id": "id-2b-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.52, "seconds_wall": 0.212, "error": null}
+{"id": "ja-2b-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 2.64, "seconds_wall": 0.18, "error": null}
+{"id": "ko-2b-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "是不是", "seconds_audio": 3.2, "seconds_wall": 0.204, "error": null}
+{"id": "zh-2b-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "你明天能帮我cover一下吗", "seconds_audio": 2.32, "seconds_wall": 0.18, "error": null}
+{"id": "es-3-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the numbers are good but or dallavia felt the abp was younthe finances", "seconds_audio": 4.48, "seconds_wall": 0.267, "error": null}
+{"id": "id-3-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "if the budget gets approved kitb is a number who what i'm lugky", "seconds_audio": 3.76, "seconds_wall": 0.251, "error": null}
+{"id": "ja-3-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "don't worry about the invoice she had everyone more syindemous", "seconds_audio": 3.68, "seconds_wall": 0.235, "error": null}
+{"id": "ko-3-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "if the build fails again keep by t man how do are you to sell", "seconds_audio": 4.16, "seconds_wall": 0.246, "error": null}
+{"id": "zh-3-037", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i already push the fix你重新部署一下试试", "seconds_audio": 3.84, "seconds_wall": 0.24, "error": null}
+{"id": "es-1a-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "everyone stayed late fixing that bug kp banner", "seconds_audio": 3.76, "seconds_wall": 0.236, "error": null}
+{"id": "id-1a-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'll send you the revised quote ntty", "seconds_audio": 2.16, "seconds_wall": 0.173, "error": null}
+{"id": "ja-1a-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "can someone double check the数字", "seconds_audio": 2.4, "seconds_wall": 0.18, "error": null}
+{"id": "ko-1a-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the whole team is still waiting on your top down", "seconds_audio": 2.88, "seconds_wall": 0.187, "error": null}
+{"id": "zh-1a-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "honestly our team needs a bigger办公室", "seconds_audio": 3.2, "seconds_wall": 0.21, "error": null}
+{"id": "es-1b-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "donyacademan from accounting approved the invoice", "seconds_audio": 3.2, "seconds_wall": 0.218, "error": null}
+{"id": "id-1b-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my mom can't make it this sunday she has every son", "seconds_audio": 3.36, "seconds_wall": 0.215, "error": null}
+{"id": "ja-1b-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the bottle in winter is beautiful but freezing", "seconds_audio": 3.921, "seconds_wall": 0.236, "error": null}
+{"id": "ko-1b-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "or pudn me once the deck by tomorrow morning", "seconds_audio": 3.04, "seconds_wall": 0.214, "error": null}
+{"id": "zh-1b-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "our hotel is right on南京aboo super convenient for clients", "seconds_audio": 4.24, "seconds_wall": 0.249, "error": null}
+{"id": "es-2a-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "lebrresent us in the lunis a leo really well", "seconds_audio": 3.28, "seconds_wall": 0.218, "error": null}
+{"id": "id-2a-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "allong that would be cas neand i be at a stable", "seconds_audio": 2.64, "seconds_wall": 0.206, "error": null}
+{"id": "ja-2a-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.84, "seconds_wall": 0.242, "error": null}
+{"id": "ko-2a-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.52, "seconds_wall": 0.232, "error": null}
+{"id": "zh-2a-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我最喜欢的季节是autumn", "seconds_audio": 2.88, "seconds_wall": 0.22, "error": null}
+{"id": "es-2b-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i guess it will loupgrade the plan untithe if in they miss", "seconds_audio": 3.28, "seconds_wall": 0.246, "error": null}
+{"id": "id-2b-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "bowas mean that import ant adicate him ms a bloom germany吗", "seconds_audio": 3.12, "seconds_wall": 0.235, "error": null}
+{"id": "ja-2b-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "speak good bad coda deny this", "seconds_audio": 2.48, "seconds_wall": 0.179, "error": null}
+{"id": "ko-2b-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 4.24, "seconds_wall": 0.231, "error": null}
+{"id": "zh-2b-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "这个方案我觉得不太make sense", "seconds_audio": 3.04, "seconds_wall": 0.205, "error": null}
+{"id": "es-3-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'll be late to stand up it's so yet thought everythem it's better afficgal", "seconds_audio": 3.68, "seconds_wall": 0.237, "error": null}
+{"id": "id-3-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "this report is due tomorrow boppi that IAA blue monk up", "seconds_audio": 4.0, "seconds_wall": 0.245, "error": null}
+{"id": "ja-3-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we hit the war to get this coder mean as i know gug get this", "seconds_audio": 3.921, "seconds_wall": 0.239, "error": null}
+{"id": "ko-3-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "thanks for covering for me tom a pop said gay", "seconds_audio": 2.88, "seconds_wall": 0.205, "error": null}
+{"id": "zh-3-038", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my mom keeps calling me他又问我什么时候结婚", "seconds_audio": 4.32, "seconds_wall": 0.253, "error": null}
+{"id": "es-1a-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the new in turn is honestly very知道吧hellorter", "seconds_audio": 3.28, "seconds_wall": 0.24, "error": null}
+{"id": "id-1a-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "don't worry the deployment went landker", "seconds_audio": 2.96, "seconds_wall": 0.228, "error": null}
+{"id": "ja-1a-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we finally hit this quarter's mokure", "seconds_audio": 2.4, "seconds_wall": 0.201, "error": null}
+{"id": "ko-1a-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i already told the vendor about the wind day", "seconds_audio": 2.64, "seconds_wall": 0.208, "error": null}
+{"id": "zh-1a-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i need to finish this stack before the周末", "seconds_audio": 2.72, "seconds_wall": 0.211, "error": null}
+{"id": "es-1b-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "don't robert though still signs every contract by hand", "seconds_audio": 3.6, "seconds_wall": 0.257, "error": null}
+{"id": "id-1b-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "everyone takes leave before muddick so plan the release early", "seconds_audio": 4.0, "seconds_wall": 0.251, "error": null}
+{"id": "ja-1b-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "honesty the championon的meeting was exhausting", "seconds_audio": 3.68, "seconds_wall": 0.229, "error": null}
+{"id": "ko-1b-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "everyone stood up when the hedjonin walked in", "seconds_audio": 2.64, "seconds_wall": 0.199, "error": null}
+{"id": "zh-1b-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's grab drinks in三里屯after the client dinner", "seconds_audio": 2.88, "seconds_wall": 0.208, "error": null}
+{"id": "es-2a-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let me normally said project to antizeila blananao so proud", "seconds_audio": 4.0, "seconds_wall": 0.247, "error": null}
+{"id": "id-2a-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "clean us and but that up and it is got on starving", "seconds_audio": 3.76, "seconds_wall": 0.238, "error": null}
+{"id": "ja-2a-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "project or", "seconds_audio": 3.2, "seconds_wall": 0.201, "error": null}
+{"id": "ko-2a-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "的说可以in pass不不了", "seconds_audio": 4.0, "seconds_wall": 0.228, "error": null}
+{"id": "zh-2a-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "下班以后我要去超市买vegetables", "seconds_audio": 3.12, "seconds_wall": 0.205, "error": null}
+{"id": "es-2b-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "it's dofufull liinion this is does in mana no bowell", "seconds_audio": 3.44, "seconds_wall": 0.225, "error": null}
+{"id": "id-2b-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.6, "seconds_wall": 0.211, "error": null}
+{"id": "ja-2b-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "几个lopriority大概", "seconds_audio": 1.92, "seconds_wall": 0.164, "error": null}
+{"id": "ko-2b-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "品种没注册哦", "seconds_audio": 2.8, "seconds_wall": 0.189, "error": null}
+{"id": "zh-2b-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "这个proposal你看过了吗", "seconds_audio": 2.24, "seconds_wall": 0.171, "error": null}
+{"id": "es-3-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the design is almost done no must felt down the school notice", "seconds_audio": 3.52, "seconds_wall": 0.228, "error": null}
+{"id": "id-3-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the client loved the design 玛guwhat II mean that gandy", "seconds_audio": 4.24, "seconds_wall": 0.249, "error": null}
+{"id": "ja-3-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i dissend as a contract tonight enga wash the hand washed datasa", "seconds_audio": 4.72, "seconds_wall": 0.28, "error": null}
+{"id": "ko-3-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the contract looks fine could on day we are come to on and pasass by your helill", "seconds_audio": 4.96, "seconds_wall": 0.298, "error": null}
+{"id": "zh-3-039", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the quarterly numbers look bad营收比去年少了两成", "seconds_audio": 4.56, "seconds_wall": 0.279, "error": null}
+{"id": "es-1a-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "send me the final version when it's ready bodfa", "seconds_audio": 2.64, "seconds_wall": 0.208, "error": null}
+{"id": "id-1a-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we can't cut the price any further it's already mortder", "seconds_audio": 3.84, "seconds_wall": 0.26, "error": null}
+{"id": "ja-1a-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "please loop in the whole bushall", "seconds_audio": 2.56, "seconds_wall": 0.204, "error": null}
+{"id": "ko-1a-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "don't forget to bring your york one", "seconds_audio": 1.92, "seconds_wall": 0.179, "error": null}
+{"id": "zh-1a-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "hold on let me check my日历", "seconds_audio": 2.4, "seconds_wall": 0.198, "error": null}
+{"id": "es-1b-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we're closed monday for the other one of us", "seconds_audio": 2.64, "seconds_wall": 0.182, "error": null}
+{"id": "id-1b-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "don't forget to bring olay olier for the singapore team", "seconds_audio": 2.96, "seconds_wall": 0.203, "error": null}
+{"id": "ja-1b-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "he finally told me his本应over drinks", "seconds_audio": 3.44, "seconds_wall": 0.215, "error": null}
+{"id": "ko-1b-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we're flying home for hello next week", "seconds_audio": 2.4, "seconds_wall": 0.176, "error": null}
+{"id": "zh-1b-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the view of the y pan from our office is unreal", "seconds_audio": 3.921, "seconds_wall": 0.231, "error": null}
+{"id": "es-2a-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "no together good laday it's that crazy", "seconds_audio": 3.2, "seconds_wall": 0.205, "error": null}
+{"id": "id-2a-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "countergly and motorleepa i did it been get liver", "seconds_audio": 2.96, "seconds_wall": 0.21, "error": null}
+{"id": "ja-2a-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "so no gaver i show cocochinchmas probably", "seconds_audio": 3.28, "seconds_wall": 0.218, "error": null}
+{"id": "ko-2a-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "区长准备抬松要", "seconds_audio": 3.44, "seconds_wall": 0.212, "error": null}
+{"id": "zh-2a-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "明天早上八点在公司entrance见", "seconds_audio": 3.04, "seconds_wall": 0.207, "error": null}
+{"id": "es-2b-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the names could have a happded storytelling bilamadga", "seconds_audio": 3.04, "seconds_wall": 0.215, "error": null}
+{"id": "id-2b-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "that it i wbut but nene're like get the on board some of them HR", "seconds_audio": 3.28, "seconds_wall": 0.211, "error": null}
+{"id": "ja-2b-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "do ts must", "seconds_audio": 3.28, "seconds_wall": 0.2, "error": null}
+{"id": "ko-2b-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "even就confidence could your shell", "seconds_audio": 2.64, "seconds_wall": 0.185, "error": null}
+{"id": "zh-2b-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "sprint结束前必须修完", "seconds_audio": 2.64, "seconds_wall": 0.186, "error": null}
+{"id": "es-3-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "send me the file when you can learus a seetle under the lemmitsong", "seconds_audio": 4.0, "seconds_wall": 0.24, "error": null}
+{"id": "id-3-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'll be late to the office but motor oguba jar", "seconds_audio": 4.0, "seconds_wall": 0.237, "error": null}
+{"id": "ja-3-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the office is freezing today when do i get them we", "seconds_audio": 4.16, "seconds_wall": 0.238, "error": null}
+{"id": "ko-3-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we're launching on monday colonega or the in ejictathan ns l", "seconds_audio": 4.56, "seconds_wall": 0.261, "error": null}
+{"id": "zh-3-040", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i don't have cash on me我用微信转给你吧", "seconds_audio": 3.36, "seconds_wall": 0.219, "error": null}
+{"id": "es-1a-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'll finish the report after lunch thank you one body", "seconds_audio": 3.04, "seconds_wall": 0.206, "error": null}
+{"id": "id-1a-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "could you finish the slides i'm really see book", "seconds_audio": 2.88, "seconds_wall": 0.183, "error": null}
+{"id": "ja-1a-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my flight leaves early so i'm going straight to the coogal", "seconds_audio": 3.52, "seconds_wall": 0.229, "error": null}
+{"id": "ko-1a-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we should all celebrate after the去屑", "seconds_audio": 2.8, "seconds_wall": 0.193, "error": null}
+{"id": "zh-1a-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the interview went well i think they liked my简历", "seconds_audio": 3.44, "seconds_wall": 0.214, "error": null}
+{"id": "es-1b-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my sweatter is visiting so i'm logging off early", "seconds_audio": 3.2, "seconds_wall": 0.215, "error": null}
+{"id": "id-1b-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "he bought the expensive car purely for整史", "seconds_audio": 3.2, "seconds_wall": 0.211, "error": null}
+{"id": "ja-1b-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "learning proper cago is the hardest part of my new job", "seconds_audio": 3.921, "seconds_wall": 0.232, "error": null}
+{"id": "ko-1b-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we're visiting family for truseak so i'm off thursday", "seconds_audio": 3.44, "seconds_wall": 0.222, "error": null}
+{"id": "zh-1b-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we stayed near王府井during the beijing trip", "seconds_audio": 2.88, "seconds_wall": 0.202, "error": null}
+{"id": "es-2a-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "lanoniable is seeing that anyone ehave stopped beautiful", "seconds_audio": 3.28, "seconds_wall": 0.216, "error": null}
+{"id": "id-2a-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "江啊撸宝宝我把泳看一下你没storm", "seconds_audio": 3.12, "seconds_wall": 0.207, "error": null}
+{"id": "ja-2a-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "come ry", "seconds_audio": 3.2, "seconds_wall": 0.192, "error": null}
+{"id": "ko-2a-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.68, "seconds_wall": 0.21, "error": null}
+{"id": "zh-2a-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我的笔记本电脑快没battery了", "seconds_audio": 2.96, "seconds_wall": 0.198, "error": null}
+{"id": "es-2b-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "it's checklist to the luntherian do yes II like out a beda", "seconds_audio": 2.96, "seconds_wall": 0.211, "error": null}
+{"id": "id-2b-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "visa大long beginning deafanning露露那第二jack", "seconds_audio": 2.88, "seconds_wall": 0.202, "error": null}
+{"id": "ja-2b-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "mother jim and idea are i installed status", "seconds_audio": 3.04, "seconds_wall": 0.21, "error": null}
+{"id": "ko-2b-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "可以提交any show as to cat up on the show", "seconds_audio": 3.04, "seconds_wall": 0.201, "error": null}
+{"id": "zh-2b-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我们来brainstorm一下新名字", "seconds_audio": 2.4, "seconds_wall": 0.179, "error": null}
+{"id": "es-3-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the printer is broken again kadgian jammy has technical", "seconds_audio": 3.76, "seconds_wall": 0.234, "error": null}
+{"id": "id-3-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we need more people on this do get snickan II can't with but do啊", "seconds_audio": 4.16, "seconds_wall": 0.241, "error": null}
+{"id": "ja-3-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm stack on the highway do you带点真正的歌看来", "seconds_audio": 4.0, "seconds_wall": 0.236, "error": null}
+{"id": "ko-3-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my mom is visiting this week good at all could you i don't tell in a boga", "seconds_audio": 4.64, "seconds_wall": 0.255, "error": null}
+{"id": "zh-3-041", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "this apartment is way too expensive房租一个月要四千", "seconds_audio": 4.88, "seconds_wall": 0.269, "error": null}
+{"id": "es-1a-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we got the contract so let's celebrate in vieitineness", "seconds_audio": 3.68, "seconds_wall": 0.234, "error": null}
+{"id": "id-1a-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the venterors new office is really jaw", "seconds_audio": 3.12, "seconds_wall": 0.206, "error": null}
+{"id": "ja-1a-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "make sure the demo works on the new画面", "seconds_audio": 2.96, "seconds_wall": 0.202, "error": null}
+{"id": "ko-1a-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the payment still hasn't hit a caada", "seconds_audio": 2.64, "seconds_wall": 0.2, "error": null}
+{"id": "zh-1a-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "tell the client the new timeline is没问题", "seconds_audio": 3.52, "seconds_wall": 0.216, "error": null}
+{"id": "es-1b-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the whole team went to the office for sel last night", "seconds_audio": 3.04, "seconds_wall": 0.208, "error": null}
+{"id": "id-1b-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "pok buddy from procurement still hasn't signed the PO", "seconds_audio": 3.6, "seconds_wall": 0.227, "error": null}
+{"id": "ja-1b-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "you have to cook your yoma in those client meetings", "seconds_audio": 3.68, "seconds_wall": 0.23, "error": null}
+{"id": "ko-1b-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the team always ends up at a dota bung after dinner", "seconds_audio": 3.36, "seconds_wall": 0.218, "error": null}
+{"id": "zh-1b-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "a lot of korean companies have offices in望京", "seconds_audio": 3.52, "seconds_wall": 0.223, "error": null}
+{"id": "es-2a-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "be the music gamds starving", "seconds_audio": 3.6, "seconds_wall": 0.219, "error": null}
+{"id": "id-2a-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "jujor president city bed taxi we can acall scared", "seconds_audio": 4.48, "seconds_wall": 0.25, "error": null}
+{"id": "ja-2a-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "可众号data almost diety expensiver", "seconds_audio": 3.28, "seconds_wall": 0.22, "error": null}
+{"id": "ko-2a-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "联通", "seconds_audio": 3.36, "seconds_wall": 0.204, "error": null}
+{"id": "zh-2a-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "他刚在市中心买了一套apartment", "seconds_audio": 2.8, "seconds_wall": 0.196, "error": null}
+{"id": "es-2b-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "lehensiiin in gatagthe branding dylon with ea madga", "seconds_audio": 3.36, "seconds_wall": 0.229, "error": null}
+{"id": "id-2b-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.44, "seconds_wall": 0.208, "error": null}
+{"id": "ja-2b-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "call me to", "seconds_audio": 2.32, "seconds_wall": 0.174, "error": null}
+{"id": "ko-2b-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "丽丽这种的", "seconds_audio": 3.12, "seconds_wall": 0.193, "error": null}
+{"id": "zh-2b-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "有任何问题直接聘我就行", "seconds_audio": 2.48, "seconds_wall": 0.183, "error": null}
+{"id": "es-3-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we hit our sale started gap bumles as a lilited ted vietnness", "seconds_audio": 3.6, "seconds_wall": 0.237, "error": null}
+{"id": "id-3-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's take a short break kaba a pushsing wron let", "seconds_audio": 3.921, "seconds_wall": 0.236, "error": null}
+{"id": "ja-3-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "if the client calls what you guys do them lisited it's that that ad", "seconds_audio": 4.08, "seconds_wall": 0.243, "error": null}
+{"id": "ko-3-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "tall numbers don't add up take it to me touch bto bike song", "seconds_audio": 4.48, "seconds_wall": 0.26, "error": null}
+{"id": "zh-3-042", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we need someone senior on this新人搞不定", "seconds_audio": 3.84, "seconds_wall": 0.234, "error": null}
+{"id": "es-1a-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my laptop died in the middle of the presentation keep it greinsa", "seconds_audio": 4.16, "seconds_wall": 0.256, "error": null}
+{"id": "id-1a-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i owe you for covering that client call but the van", "seconds_audio": 2.96, "seconds_wall": 0.226, "error": null}
+{"id": "ja-1a-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "sorry i totally forgot our yag so good", "seconds_audio": 3.04, "seconds_wall": 0.223, "error": null}
+{"id": "ko-1a-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "finance keeps asking about the travel bill", "seconds_audio": 2.72, "seconds_wall": 0.21, "error": null}
+{"id": "zh-1a-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm working from home today i feel不舒服", "seconds_audio": 3.52, "seconds_wall": 0.239, "error": null}
+{"id": "es-1b-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "ask the licenseellow to review the contract first", "seconds_audio": 3.28, "seconds_wall": 0.24, "error": null}
+{"id": "id-1b-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "can you ask bu sadi to approve the leave request", "seconds_audio": 2.96, "seconds_wall": 0.231, "error": null}
+{"id": "ja-1b-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we always send oceable to our biggest clients", "seconds_audio": 3.28, "seconds_wall": 0.26, "error": null}
+{"id": "ko-1b-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i spent all sunday at a gimgenary bang to recover", "seconds_audio": 3.28, "seconds_wall": 0.324, "error": null}
+{"id": "zh-1b-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we're flying into浦东not虹桥", "seconds_audio": 2.88, "seconds_wall": 0.289, "error": null}
+{"id": "es-2a-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "还给你别的了算了给我抹一点的", "seconds_audio": 3.04, "seconds_wall": 0.292, "error": null}
+{"id": "id-2a-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "can dota get up in是不是like a far dollar", "seconds_audio": 3.36, "seconds_wall": 0.328, "error": null}
+{"id": "ja-2a-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "阿弄刑警是我破来多大呢", "seconds_audio": 2.88, "seconds_wall": 0.282, "error": null}
+{"id": "ko-2a-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "妈他们说呢一个人他跟那样", "seconds_audio": 3.6, "seconds_wall": 0.32, "error": null}
+{"id": "zh-2a-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我嗓子疼下午要去看doctor", "seconds_audio": 2.96, "seconds_wall": 0.285, "error": null}
+{"id": "es-2b-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "it cleanly japaa oil invoys they otued", "seconds_audio": 2.64, "seconds_wall": 0.292, "error": null}
+{"id": "id-2b-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "he dhad has sno itchc c investaroming goodbye", "seconds_audio": 2.64, "seconds_wall": 0.296, "error": null}
+{"id": "ja-2b-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "ACB的痕迹莫奈的朵塔斯蒂姆斯", "seconds_audio": 2.88, "seconds_wall": 0.306, "error": null}
+{"id": "ko-2b-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "确定ACP的超的HC哦不太care", "seconds_audio": 4.32, "seconds_wall": 0.353, "error": null}
+{"id": "zh-2b-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "这个数据要在double check一下", "seconds_audio": 2.48, "seconds_wall": 0.267, "error": null}
+{"id": "es-3-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i talked to the landlord this is elelekeelte suvene and eattle", "seconds_audio": 4.16, "seconds_wall": 0.35, "error": null}
+{"id": "id-3-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the invoice was paid last week book they knowed how could seem bundy all there", "seconds_audio": 4.4, "seconds_wall": 0.356, "error": null}
+{"id": "ja-3-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "this bag is so hnowgame but didn't in wcka onnight", "seconds_audio": 4.48, "seconds_wall": 0.356, "error": null}
+{"id": "ko-3-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i already sent the files pardon kenjiam hambourn hockingable zalil", "seconds_audio": 4.32, "seconds_wall": 0.369, "error": null}
+{"id": "zh-3-043", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm working remotely today有事给我发消息", "seconds_audio": 3.36, "seconds_wall": 0.316, "error": null}
+{"id": "es-1a-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "can you call me back in when are they don't", "seconds_audio": 2.56, "seconds_wall": 0.269, "error": null}
+{"id": "id-1a-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "our server bills this month are way to mahao", "seconds_audio": 3.2, "seconds_wall": 0.319, "error": null}
+{"id": "ja-1a-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "before we hire anyone we need a real cake aggood", "seconds_audio": 3.921, "seconds_wall": 0.325, "error": null}
+{"id": "ko-1a-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "everyone is waiting for the bosses final coach jone", "seconds_audio": 3.44, "seconds_wall": 0.321, "error": null}
+{"id": "zh-1a-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "can you text me the restaurant地址", "seconds_audio": 2.4, "seconds_wall": 0.268, "error": null}
+{"id": "es-1b-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the inhmiitto from the vender is coming on tuesday", "seconds_audio": 3.2, "seconds_wall": 0.319, "error": null}
+{"id": "id-1b-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "our boss gave everyone they're bonus before labor on this year", "seconds_audio": 3.76, "seconds_wall": 0.352, "error": null}
+{"id": "ja-1b-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the office clothes for albang in mid august", "seconds_audio": 3.6, "seconds_wall": 0.335, "error": null}
+{"id": "ko-1b-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my grandma still wears a hamburg for the holidays", "seconds_audio": 3.04, "seconds_wall": 0.308, "error": null}
+{"id": "zh-1b-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "everyone at百度seems to rent near西二旗", "seconds_audio": 3.36, "seconds_wall": 0.316, "error": null}
+{"id": "es-2a-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let me think good that that is article survet weird", "seconds_audio": 3.68, "seconds_wall": 0.334, "error": null}
+{"id": "id-2a-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "fourunmilla in bersnia at the damage arko one nine nine yellow", "seconds_audio": 3.921, "seconds_wall": 0.336, "error": null}
+{"id": "ja-2a-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "他们can any nounce der hopefully", "seconds_audio": 3.84, "seconds_wall": 0.336, "error": null}
+{"id": "ko-2a-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "一炮哥哥这个人子哦哦哦完整night mare", "seconds_audio": 4.56, "seconds_wall": 0.364, "error": null}
+{"id": "zh-2a-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "老板让我给客户写一封apology", "seconds_audio": 3.04, "seconds_wall": 0.297, "error": null}
+{"id": "es-2b-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i guess addly scheduled that i hounduup confinances", "seconds_audio": 3.04, "seconds_wall": 0.301, "error": null}
+{"id": "id-2b-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "planning yeah how a smart dance suthe proyke", "seconds_audio": 3.28, "seconds_wall": 0.324, "error": null}
+{"id": "ja-2b-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "if who are IA star office sumondeomas", "seconds_audio": 3.2, "seconds_wall": 0.305, "error": null}
+{"id": "ko-2b-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.68, "seconds_wall": 0.309, "error": null}
+{"id": "zh-2b-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "记得把文件back up一下", "seconds_audio": 2.16, "seconds_wall": 0.254, "error": null}
+{"id": "es-3-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the climate wants changes bit tle of the anmal stem bony the neattle", "seconds_audio": 4.64, "seconds_wall": 0.365, "error": null}
+{"id": "id-3-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my fly g got cancelled yedia like graa", "seconds_audio": 3.76, "seconds_wall": 0.346, "error": null}
+{"id": "ja-3-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's celebrate after the launch yeah kiny good when we go al", "seconds_audio": 3.84, "seconds_wall": 0.351, "error": null}
+{"id": "ko-3-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we need more people on this是那还苗头burberry girl", "seconds_audio": 4.0, "seconds_wall": 0.335, "error": null}
+{"id": "zh-3-044", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the printer is broken again我去楼下打印", "seconds_audio": 3.76, "seconds_wall": 0.331, "error": null}
+{"id": "es-1a-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the client changed the scope so we redo the budget all that i is", "seconds_audio": 4.32, "seconds_wall": 0.359, "error": null}
+{"id": "id-1a-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i submitted the reimbursement form daddy bggie", "seconds_audio": 2.56, "seconds_wall": 0.292, "error": null}
+{"id": "ja-1a-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i think the bug is in the head there", "seconds_audio": 2.4, "seconds_wall": 0.271, "error": null}
+{"id": "ko-1a-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the audit found a gap in our porn", "seconds_audio": 2.48, "seconds_wall": 0.266, "error": null}
+{"id": "zh-1a-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i lost the receipt for the出租车", "seconds_audio": 2.4, "seconds_wall": 0.274, "error": null}
+{"id": "es-1b-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm the buddy you know what my cousin's wedding next month", "seconds_audio": 2.56, "seconds_wall": 0.283, "error": null}
+{"id": "id-1b-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the whole office does helad be helen after the holidays", "seconds_audio": 3.52, "seconds_wall": 0.325, "error": null}
+{"id": "ja-1b-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i picked up an ekiban for the train right to naagya", "seconds_audio": 2.96, "seconds_wall": 0.303, "error": null}
+{"id": "ko-1b-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "making kiingdown with my aunts takes the whole weekend", "seconds_audio": 3.28, "seconds_wall": 0.325, "error": null}
+{"id": "zh-1b-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we have engineering teams in广州and武汉now", "seconds_audio": 3.44, "seconds_wall": 0.32, "error": null}
+{"id": "es-2a-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "你给dthat that a whodder would give you mumutual traffic", "seconds_audio": 3.2, "seconds_wall": 0.315, "error": null}
+{"id": "id-2a-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "clayming does是more if phicisuicide subluon friday", "seconds_audio": 3.36, "seconds_wall": 0.331, "error": null}
+{"id": "ja-2a-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "妈一摞一摞大个走anyway", "seconds_audio": 2.72, "seconds_wall": 0.278, "error": null}
+{"id": "ko-2a-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "said one one opinion my two gun drum strict other啊", "seconds_audio": 3.28, "seconds_wall": 0.327, "error": null}
+{"id": "zh-2a-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我们的新办公室有一个balcony", "seconds_audio": 2.48, "seconds_wall": 0.264, "error": null}
+{"id": "es-2b-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "a demo event does is the more more develother is demiis", "seconds_audio": 3.12, "seconds_wall": 0.313, "error": null}
+{"id": "id-2b-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "request new would do have who killed him get him i did that a个madden", "seconds_audio": 3.28, "seconds_wall": 0.261, "error": null}
+{"id": "ja-2b-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "不就吸谢你的单位就给大赛", "seconds_audio": 2.56, "seconds_wall": 0.189, "error": null}
+{"id": "ko-2b-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "一般提交音这个本肯定凹数性就更多哦", "seconds_audio": 3.52, "seconds_wall": 0.23, "error": null}
+{"id": "zh-2b-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "这家公司给的package还不错", "seconds_audio": 2.48, "seconds_wall": 0.187, "error": null}
+{"id": "es-3-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "don't forget the team dinner yet i said villa a misup about a lossy", "seconds_audio": 3.44, "seconds_wall": 0.232, "error": null}
+{"id": "id-3-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the quarly review went well mosly had done pull bbang up", "seconds_audio": 4.0, "seconds_wall": 0.242, "error": null}
+{"id": "ja-3-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the deadline is tight血马字母还打了个户多你那里说", "seconds_audio": 4.32, "seconds_wall": 0.252, "error": null}
+{"id": "ko-3-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "that restaurant was amazing can you be a chat of it also", "seconds_audio": 4.8, "seconds_wall": 0.261, "error": null}
+{"id": "zh-3-045", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "thanks for covering for me下次请你吃饭", "seconds_audio": 2.96, "seconds_wall": 0.202, "error": null}
+{"id": "es-1a-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm working from home tomorrow because my kid is unfederal", "seconds_audio": 3.76, "seconds_wall": 0.239, "error": null}
+{"id": "id-1a-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the client wants everything finished suica attia", "seconds_audio": 3.28, "seconds_wall": 0.221, "error": null}
+{"id": "ja-1a-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "can you recent that email with the天赋", "seconds_audio": 2.96, "seconds_wall": 0.201, "error": null}
+{"id": "ko-1a-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "after this launch i really need a sugar", "seconds_audio": 3.44, "seconds_wall": 0.219, "error": null}
+{"id": "zh-1a-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "finances we need more现金", "seconds_audio": 2.56, "seconds_wall": 0.177, "error": null}
+{"id": "es-1b-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we're cutting the roscoof it legies in the breakroom at four", "seconds_audio": 3.04, "seconds_wall": 0.21, "error": null}
+{"id": "id-1b-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "ask mass andy from IT to reset your password", "seconds_audio": 3.68, "seconds_wall": 0.237, "error": null}
+{"id": "ja-1b-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the guilza place near the office is always packed", "seconds_audio": 3.28, "seconds_wall": 0.224, "error": null}
+{"id": "ko-1b-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "that old ballot is so full of hand honestly", "seconds_audio": 3.68, "seconds_wall": 0.237, "error": null}
+{"id": "zh-1b-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the flight from beijing to上海got the late again", "seconds_audio": 3.68, "seconds_wall": 0.238, "error": null}
+{"id": "es-2a-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "but i do not get a matter love is sein a stck gold", "seconds_audio": 2.88, "seconds_wall": 0.212, "error": null}
+{"id": "id-2a-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.6, "seconds_wall": 0.214, "error": null}
+{"id": "ja-2a-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "logo颜色的大变扭wed", "seconds_audio": 4.08, "seconds_wall": 0.244, "error": null}
+{"id": "ko-2a-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "啊起码copy说的说说这个完整录音都得说哦", "seconds_audio": 3.76, "seconds_wall": 0.26, "error": null}
+{"id": "zh-2a-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "客户会议推迟到thursday了", "seconds_audio": 2.56, "seconds_wall": 0.203, "error": null}
+{"id": "es-2b-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "amday day liberity with proprojeor but emphasor", "seconds_audio": 2.4, "seconds_wall": 0.206, "error": null}
+{"id": "id-2b-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.44, "seconds_wall": 0.227, "error": null}
+{"id": "ja-2b-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.12, "seconds_wall": 0.211, "error": null}
+{"id": "ko-2b-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "e killing spect他系统没有注册哦", "seconds_audio": 2.56, "seconds_wall": 0.203, "error": null}
+{"id": "zh-2b-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "quoter这个季度完成了吗", "seconds_audio": 2.64, "seconds_wall": 0.207, "error": null}
+{"id": "es-3-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm leaving early today ding'll see degona in dista", "seconds_audio": 3.44, "seconds_wall": 0.223, "error": null}
+{"id": "id-3-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'll handle the presentation gon on would spoke in luggi stikney i jah", "seconds_audio": 4.08, "seconds_wall": 0.258, "error": null}
+{"id": "ja-3-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "please be on time tomorrow twenty second o it i thought i couldn't got up", "seconds_audio": 4.16, "seconds_wall": 0.261, "error": null}
+{"id": "ko-3-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'll be working remotely tomorrow companiis smmilon cattalk to sale", "seconds_audio": 4.4, "seconds_wall": 0.275, "error": null}
+{"id": "zh-3-046", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the new higher starts monday你帮他开通一下账号", "seconds_audio": 3.76, "seconds_wall": 0.258, "error": null}
+{"id": "es-1a-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "don't forget to bring the charger to the office sina", "seconds_audio": 2.56, "seconds_wall": 0.211, "error": null}
+{"id": "id-1a-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "can we talk about this next week i'm a bit pushing", "seconds_audio": 3.28, "seconds_wall": 0.238, "error": null}
+{"id": "ja-1a-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "traffic is terrible today because of the wee", "seconds_audio": 3.12, "seconds_wall": 0.222, "error": null}
+{"id": "ko-1a-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my mom keeps asking me about cold one", "seconds_audio": 2.72, "seconds_wall": 0.208, "error": null}
+{"id": "zh-1a-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "honestly this sprint has been太难了", "seconds_audio": 3.36, "seconds_wall": 0.228, "error": null}
+{"id": "es-1b-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my colubian coworker cals everyone buttsy", "seconds_audio": 3.12, "seconds_wall": 0.217, "error": null}
+{"id": "id-1b-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "caack could you forward me the signed contract", "seconds_audio": 2.64, "seconds_wall": 0.186, "error": null}
+{"id": "ja-1b-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "their新年会is on the second friday of january", "seconds_audio": 3.28, "seconds_wall": 0.22, "error": null}
+{"id": "ko-1b-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "there's no charge for extra pta at that place", "seconds_audio": 2.8, "seconds_wall": 0.204, "error": null}
+{"id": "zh-1b-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i could be凉皮every single day in summer", "seconds_audio": 3.44, "seconds_wall": 0.216, "error": null}
+{"id": "es-2a-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "it provided the sacled bedizjgg next week", "seconds_audio": 3.12, "seconds_wall": 0.214, "error": null}
+{"id": "id-2a-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "but for故事杀了呢果然sleep", "seconds_audio": 4.16, "seconds_wall": 0.235, "error": null}
+{"id": "ja-2a-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 4.4, "seconds_wall": 0.236, "error": null}
+{"id": "ko-2a-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "一般分就是这个种disappointing ill", "seconds_audio": 4.16, "seconds_wall": 0.207, "error": null}
+{"id": "zh-2a-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "晚上一起去吃dumplings吧", "seconds_audio": 2.24, "seconds_wall": 0.145, "error": null}
+{"id": "es-2b-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "yeah he is checking in the下巴o", "seconds_audio": 2.96, "seconds_wall": 0.165, "error": null}
+{"id": "id-2b-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "keep up up low brain storming blue u bbombean concepcompany company", "seconds_audio": 3.76, "seconds_wall": 0.197, "error": null}
+{"id": "ja-2b-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "你妈妈你是我是个大的男人的事哦", "seconds_audio": 2.56, "seconds_wall": 0.161, "error": null}
+{"id": "ko-2b-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "这哦", "seconds_audio": 3.2, "seconds_wall": 0.165, "error": null}
+{"id": "zh-2b-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我们公司下周五有个offset", "seconds_audio": 2.56, "seconds_wall": 0.154, "error": null}
+{"id": "es-3-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the vendor finally delivered but or let me does with any other any other", "seconds_audio": 4.16, "seconds_wall": 0.2, "error": null}
+{"id": "id-3-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the shimen arrived this morning topic out of dusnia bass last moron", "seconds_audio": 4.0, "seconds_wall": 0.195, "error": null}
+{"id": "ja-3-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm off next week cessibrating ly giganica ianda", "seconds_audio": 4.0, "seconds_wall": 0.191, "error": null}
+{"id": "ko-3-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the meeting run long重西门看你你y是得我哦", "seconds_audio": 4.0, "seconds_wall": 0.191, "error": null}
+{"id": "zh-3-047", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'll be late stand up我孩子今天发烧了", "seconds_audio": 3.52, "seconds_wall": 0.188, "error": null}
+{"id": "es-1a-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the vendor promised the shipment by the end of the mess", "seconds_audio": 3.12, "seconds_wall": 0.18, "error": null}
+{"id": "id-1a-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "remember to lock the office door john and u ba", "seconds_audio": 3.52, "seconds_wall": 0.186, "error": null}
+{"id": "ja-1a-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i still have to clean up my鸡", "seconds_audio": 2.32, "seconds_wall": 0.151, "error": null}
+{"id": "ko-1a-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we should push them for a bigger hudden", "seconds_audio": 2.4, "seconds_wall": 0.152, "error": null}
+{"id": "zh-1a-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "send the slides to everyone in the woman", "seconds_audio": 2.56, "seconds_wall": 0.156, "error": null}
+{"id": "es-1b-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "monday is a point there so plan the release around it", "seconds_audio": 3.52, "seconds_wall": 0.188, "error": null}
+{"id": "id-1b-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "there's a clemeton at the new office before we move in", "seconds_audio": 3.28, "seconds_wall": 0.181, "error": null}
+{"id": "ja-1b-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my whole bay is handling the slides this time", "seconds_audio": 2.96, "seconds_wall": 0.172, "error": null}
+{"id": "ko-1b-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "bring a bottle of soldio to the teen dinner", "seconds_audio": 2.56, "seconds_wall": 0.163, "error": null}
+{"id": "zh-1b-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "their炸酱面is the best i've had outside beijing", "seconds_audio": 3.68, "seconds_wall": 0.191, "error": null}
+{"id": "es-2a-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "yesterday is day thank god", "seconds_audio": 3.68, "seconds_wall": 0.185, "error": null}
+{"id": "id-2a-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "client would have on good at a gmataliine but i come like impatient", "seconds_audio": 4.08, "seconds_wall": 0.194, "error": null}
+{"id": "ja-2a-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.921, "seconds_wall": 0.175, "error": null}
+{"id": "ko-2a-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "exhauusting it", "seconds_audio": 3.44, "seconds_wall": 0.174, "error": null}
+{"id": "zh-2a-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "那些合同都放在左边的里", "seconds_audio": 3.04, "seconds_wall": 0.168, "error": null}
+{"id": "es-2b-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "as she don't brelike it was thought as as家as", "seconds_audio": 3.6, "seconds_wall": 0.183, "error": null}
+{"id": "id-2b-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "audinannthat declliand in i", "seconds_audio": 3.52, "seconds_wall": 0.181, "error": null}
+{"id": "ja-2b-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "so there were conconino school beguidance", "seconds_audio": 2.4, "seconds_wall": 0.152, "error": null}
+{"id": "ko-2b-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "没错的他重不得为了注册哦", "seconds_audio": 3.44, "seconds_wall": 0.178, "error": null}
+{"id": "zh-2b-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我们要找几个KOL推广一下", "seconds_audio": 2.56, "seconds_wall": 0.156, "error": null}
+{"id": "es-3-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we need more people on this dodos just than i go dollars", "seconds_audio": 4.08, "seconds_wall": 0.229, "error": null}
+{"id": "id-3-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we should celebrate the launch you manlike hello nonron bed and i've just got to jet", "seconds_audio": 4.4, "seconds_wall": 0.255, "error": null}
+{"id": "ja-3-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the meeting around long", "seconds_audio": 4.48, "seconds_wall": 0.24, "error": null}
+{"id": "ko-3-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "our biggest clients just turnneled插在里面我们唱话那首sourow", "seconds_audio": 5.2, "seconds_wall": 0.286, "error": null}
+{"id": "zh-3-048", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the starup just raised a series a估值好像有十个亿", "seconds_audio": 4.56, "seconds_wall": 0.258, "error": null}
+{"id": "es-1a-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "honestly this quarter was a total disaster", "seconds_audio": 3.36, "seconds_wall": 0.225, "error": null}
+{"id": "id-1a-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i checked to the warehouse stock and everything is a on", "seconds_audio": 3.12, "seconds_wall": 0.23, "error": null}
+{"id": "ja-1a-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "let's grab lunch near the new积木show", "seconds_audio": 2.16, "seconds_wall": 0.193, "error": null}
+{"id": "ko-1a-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the app crashes every time i opens heart tone", "seconds_audio": 3.12, "seconds_wall": 0.243, "error": null}
+{"id": "zh-1a-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the flight is delayed i'm stuck at the机场", "seconds_audio": 3.04, "seconds_wall": 0.235, "error": null}
+{"id": "es-1b-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "hr says the agrinaldo goes out next week", "seconds_audio": 2.8, "seconds_wall": 0.226, "error": null}
+{"id": "id-1b-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i didn't want to seeen no to my manager i felt sugan", "seconds_audio": 3.68, "seconds_wall": 0.259, "error": null}
+{"id": "ja-1b-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm craving skiming after this long meeting", "seconds_audio": 3.28, "seconds_wall": 0.242, "error": null}
+{"id": "ko-1b-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "rainy days always make me want mgooli", "seconds_audio": 3.36, "seconds_wall": 0.223, "error": null}
+{"id": "zh-1b-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my parents still watch the trin one every lunar new year", "seconds_audio": 3.44, "seconds_wall": 0.231, "error": null}
+{"id": "es-2a-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "it's up a boystandnose whaus a little more expensive", "seconds_audio": 3.2, "seconds_wall": 0.213, "error": null}
+{"id": "id-2a-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "work", "seconds_audio": 3.76, "seconds_wall": 0.215, "error": null}
+{"id": "ja-2a-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "送龙世界多米德摩擦斯p下是那样的", "seconds_audio": 3.52, "seconds_wall": 0.225, "error": null}
+{"id": "ko-2a-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "请在impresss报道", "seconds_audio": 3.44, "seconds_wall": 0.211, "error": null}
+{"id": "zh-2a-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "我们公司的年会在hotel办", "seconds_audio": 2.48, "seconds_wall": 0.181, "error": null}
+{"id": "es-2b-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "levial republic兄the dn a", "seconds_audio": 2.56, "seconds_wall": 0.184, "error": null}
+{"id": "id-2b-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "target sales kittabanini", "seconds_audio": 3.68, "seconds_wall": 0.207, "error": null}
+{"id": "ja-2b-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "zino of ind ststone啊啊三个子mardless", "seconds_audio": 2.88, "seconds_wall": 0.203, "error": null}
+{"id": "ko-2b-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "奎隆克洛斯尼伽TLDI曼的九", "seconds_audio": 3.6, "seconds_wall": 0.224, "error": null}
+{"id": "zh-2b-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "他们公司明年准备ipo", "seconds_audio": 2.4, "seconds_wall": 0.178, "error": null}
+{"id": "es-3-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the app crash during the pitch keve it a windsecond AD end than wivl", "seconds_audio": 4.4, "seconds_wall": 0.261, "error": null}
+{"id": "id-3-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "please double check the address i i'm a mion setings sala", "seconds_audio": 3.68, "seconds_wall": 0.239, "error": null}
+{"id": "ja-3-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 4.32, "seconds_wall": 0.228, "error": null}
+{"id": "ko-3-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the decades due friday putinan 伽玛titikyill", "seconds_audio": 3.6, "seconds_wall": 0.235, "error": null}
+{"id": "zh-3-049", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i finished the slides last night你看看哪里需要调整", "seconds_audio": 4.0, "seconds_wall": 0.24, "error": null}
+{"id": "es-1a-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we'll go over the numbers together plankilo", "seconds_audio": 2.88, "seconds_wall": 0.197, "error": null}
+{"id": "id-1a-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "finance finally approve the budget so everyone is suunnoung", "seconds_audio": 4.56, "seconds_wall": 0.25, "error": null}
+{"id": "ja-1a-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "who's in charge of the tiket", "seconds_audio": 2.08, "seconds_wall": 0.166, "error": null}
+{"id": "ko-1a-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'll finish the slides after tonyyoak", "seconds_audio": 2.48, "seconds_wall": 0.189, "error": null}
+{"id": "zh-1a-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my screen correct i really need a new手机", "seconds_audio": 3.84, "seconds_wall": 0.227, "error": null}
+{"id": "es-1b-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm going to the dangest to grab lunch", "seconds_audio": 2.4, "seconds_wall": 0.177, "error": null}
+{"id": "id-1b-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "our team does good don't royong to clean the office every friday", "seconds_audio": 3.76, "seconds_wall": 0.233, "error": null}
+{"id": "ja-1b-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my manager says guyson is part of everyone's job", "seconds_audio": 4.16, "seconds_wall": 0.239, "error": null}
+{"id": "ko-1b-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my email o is flying ying from LA tomorrow", "seconds_audio": 3.04, "seconds_wall": 0.198, "error": null}
+{"id": "zh-1b-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "we're going to九寨沟for the company trip", "seconds_audio": 2.64, "seconds_wall": 0.156, "error": null}
+{"id": "es-2a-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "logo it's that ugly", "seconds_audio": 3.36, "seconds_wall": 0.173, "error": null}
+{"id": "id-2a-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "hazsel added the martian begins more orrounded physical one one worword", "seconds_audio": 4.64, "seconds_wall": 0.212, "error": null}
+{"id": "ja-2a-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.76, "seconds_wall": 0.181, "error": null}
+{"id": "ko-2a-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "freezing se哦", "seconds_audio": 4.4, "seconds_wall": 0.192, "error": null}
+{"id": "zh-2a-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "天气预报说下午有thunderstorm", "seconds_audio": 3.12, "seconds_wall": 0.17, "error": null}
+{"id": "es-2b-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "melptop civil veyogon he led him blenana hoda", "seconds_audio": 3.28, "seconds_wall": 0.185, "error": null}
+{"id": "id-2b-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "do one like you", "seconds_audio": 2.8, "seconds_wall": 0.157, "error": null}
+{"id": "ja-2b-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "亚斯米亚给你catch up什么时候", "seconds_audio": 2.32, "seconds_wall": 0.152, "error": null}
+{"id": "ko-2b-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "一般的没错的他怎么不报注册哦", "seconds_audio": 2.8, "seconds_wall": 0.167, "error": null}
+{"id": "zh-2b-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "这个timine太紧了能不能往后推", "seconds_audio": 3.36, "seconds_wall": 0.176, "error": null}
+{"id": "es-3-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "my mom is visiting this weekend i see a boyes that of is going to dala exsalo", "seconds_audio": 5.04, "seconds_wall": 0.222, "error": null}
+{"id": "id-3-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i already paid for the hotel think gole jelly to get us us up up near", "seconds_audio": 4.0, "seconds_wall": 0.194, "error": null}
+{"id": "ja-3-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "the proposal looks good come a guy to go to a other than else russ", "seconds_audio": 4.24, "seconds_wall": 0.2, "error": null}
+{"id": "ko-3-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "i'm so nervous about the lunch我在他们喊春都不知道哦", "seconds_audio": 4.8, "seconds_wall": 0.214, "error": null}
+{"id": "zh-3-050", "model": "paraformer-zh", "source": "tts", "hint": "none", "text": "our team won the hackthon奖金有五万块", "seconds_audio": 3.921, "seconds_wall": 0.189, "error": null}
