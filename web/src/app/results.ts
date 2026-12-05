@@ -1,4 +1,4 @@
-export type Voice = 'human' | 'tts'
+export type Voice = 'tts' | 'tts-openai' | 'human'
 export type Access = 'open' | 'closed'
 
 export interface Language {
@@ -20,6 +20,8 @@ export interface Model {
   rows?: number
   humanRows?: number
   ttsRows?: number
+  voiceRows?: Partial<Record<Voice, number>>
+  voiceClips?: Partial<Record<Voice, number>>
   clips?: number
   fullClips?: number
   partial?: boolean
@@ -78,12 +80,20 @@ export interface Agreement {
   haiku_vs_opus: { raters: string[]; verdict_after_guard: AgreementStat; label_after_guard?: AgreementStat }
 }
 
+export interface VoiceInfo {
+  id: Voice
+  name: string
+  clips: number
+  models: number
+}
+
 export interface Results {
   schemaVersion: number
   preview: boolean
   generatedAt: string
   languages: Language[]
   categories: Category[]
+  voices?: VoiceInfo[]
   models: Model[]
   cells: Cell[]
   examples: Example[]
@@ -103,12 +113,16 @@ export interface Filters {
   compare: Compare
 }
 
-export const DEFAULT_FILTERS: Filters = { access: [], langs: [], cats: [], voices: [], hints: [false], scoring: 'strict', compare: 'none' }
+export const DEFAULT_VOICES: Voice[] = ['tts']
+export const DEFAULT_FILTERS: Filters = { access: [], langs: [], cats: [], voices: DEFAULT_VOICES, hints: [false], scoring: 'strict', compare: 'none' }
 
 export const ACCESS_IDS: Access[] = ['closed', 'open']
 export const LANG_IDS = ['id', 'ko', 'zh', 'es', 'ja']
 export const CAT_IDS = ['1a', '1b', '2a', '2b', '3']
-export const VOICE_IDS: Voice[] = ['human', 'tts']
+export const VOICE_IDS: Voice[] = ['tts', 'tts-openai', 'human']
+export const VOICE_LABEL: Record<Voice, string> = { tts: 'ElevenLabs voice', 'tts-openai': 'OpenAI voice', human: 'Human' }
+
+const sameVoices = (a: Voice[], b: Voice[]) => a.length === b.length && a.every((v) => b.includes(v))
 const SCORINGS: Scoring[] = ['strict', 'lenient', 'adjudicated']
 const COMPARES: Compare[] = ['none', 'voice', 'lang', 'category', 'hint']
 
@@ -116,6 +130,14 @@ function list<T extends string>(raw: string | null, allowed: readonly T[]): T[] 
   if (!raw) return []
   const out = raw.split(',').filter((x): x is T => (allowed as readonly string[]).includes(x))
   return out.length === allowed.length ? [] : Array.from(new Set(out))
+}
+
+function parseVoices(raw: string | null): Voice[] {
+  if (raw === null) return DEFAULT_VOICES
+  if (raw === 'all') return []
+  const out = raw.split(',').filter((x): x is Voice => (VOICE_IDS as string[]).includes(x))
+  if (!out.length) return DEFAULT_VOICES
+  return out.length === VOICE_IDS.length ? [] : VOICE_IDS.filter((v) => out.includes(v))
 }
 
 export function parseFilters(q: URLSearchParams): Filters {
@@ -126,7 +148,7 @@ export function parseFilters(q: URLSearchParams): Filters {
     access: list(q.get('weights'), ACCESS_IDS),
     langs: list(q.get('lang'), LANG_IDS),
     cats: list(q.get('cat'), CAT_IDS),
-    voices: list(q.get('voice'), VOICE_IDS),
+    voices: parseVoices(q.get('voice')),
     hints: hint === 'on' ? [true] : hint === 'both' ? [] : [false],
     scoring: scoring && SCORINGS.includes(scoring) ? scoring : 'strict',
     compare: compare && COMPARES.includes(compare) ? compare : 'none',
@@ -139,7 +161,7 @@ export function writeFilters(f: Filters, base: URLSearchParams = new URLSearchPa
   put('weights', f.access.join(','))
   put('lang', f.langs.join(','))
   put('cat', f.cats.join(','))
-  put('voice', f.voices.join(','))
+  put('voice', sameVoices(f.voices, DEFAULT_VOICES) ? null : f.voices.length ? f.voices.join(',') : 'all')
   put('hint', f.hints.length === 0 ? 'both' : f.hints[0] ? 'on' : null)
   put('score', f.scoring === 'strict' ? null : f.scoring)
   put('compare', f.compare === 'none' ? null : f.compare)
@@ -151,10 +173,20 @@ export function filterCount(f: Filters) {
     (f.access.length ? 1 : 0) +
     (f.langs.length ? 1 : 0) +
     (f.cats.length ? 1 : 0) +
-    (f.voices.length ? 1 : 0) +
+    (sameVoices(f.voices, DEFAULT_VOICES) ? 0 : 1) +
     (f.hints.length === 1 && !f.hints[0] ? 0 : 1) +
     (f.scoring !== 'strict' ? 1 : 0)
   )
+}
+
+export function voiceCoverage(data: Results | null, voice: Voice) {
+  const info = data?.voices?.find((v) => v.id === voice)
+  if (!data || !info) return null
+  const have = data.models.map((m) => m.voiceClips?.[voice] ?? 0)
+  const clips = have.reduce((a, b) => a + b, 0)
+  const full = info.clips * data.models.length
+  const done = have.filter((h) => h >= info.clips).length
+  return { clips, full, done, models: data.models.length, partial: clips < full, label: full ? `${Math.floor((clips / full) * 100)}%` : '' }
 }
 
 export function hasAdjudicated(data: Results | null) {

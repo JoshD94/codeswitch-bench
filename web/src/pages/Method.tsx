@@ -29,7 +29,7 @@ export function Method() {
         <MetricCard label="Sentences" value="1,250" />
         <MetricCard label="Languages" value={data?.languages.length ?? 5} />
         <MetricCard label="Categories" value={data?.categories.length ?? 5} />
-        <MetricCard label="Voices per sentence" value={2} />
+        <MetricCard label="Voices per sentence" value={3} />
         <MetricCard label="Models" value={data?.models.length ?? 18} />
       </TileRow>
       <Card>
@@ -80,6 +80,13 @@ export function Method() {
             <li className="grid gap-0.5 rounded-item bg-fill px-3 py-2.5">
               <span className="font-medium text-ink">Two recordings each</span>
               <span className="text-ink-muted">A bilingual speaker reads every sentence, and a TTS voice reads the same text.</span>
+            </li>
+            <li className="grid gap-0.5 rounded-item bg-fill px-3 py-2.5">
+              <span className="font-medium text-ink">Two AI voices</span>
+              <span className="text-ink-muted">
+                Every sentence is also read by two text-to-speech engines: ElevenLabs eleven_v4 (voices Sarah and Eric) and OpenAI gpt-4o-mini-tts (two voices, assigned to the same sentence ids). ElevenLabs Scribe could be advantaged on audio made by
+                ElevenLabs, so the OpenAI voice checks whether each model's score holds on a second synthetic source. The leaderboard defaults to the ElevenLabs voice; pick OpenAI voice under Voice, or compare by Voice, to see both.
+              </span>
             </li>
             <li className="grid gap-0.5 rounded-item bg-fill px-3 py-2.5">
               <span className="font-medium text-ink">Graded by code</span>

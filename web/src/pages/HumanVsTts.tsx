@@ -57,7 +57,7 @@ export function HumanVsTts() {
       </PageHeader>
       <TileRow>
         <MetricCard label="Human voice" value={loading ? '00.0%' : Number.isFinite(human) ? `${(human * 100).toFixed(1)}%` : 'Awaiting recordings'} loading={loading} />
-        <MetricCard label="TTS voice" value={loading ? '00.0%' : `${(tts * 100).toFixed(1)}%`} loading={loading} />
+        <MetricCard label="ElevenLabs voice" value={loading ? '00.0%' : `${(tts * 100).toFixed(1)}%`} loading={loading} />
         <MetricCard label="Gap" value={loading ? '+00.0 pts' : Number.isFinite(human) ? `${pts(tts - human)} pts` : 'Awaiting'} loading={loading} />
       </TileRow>
       <Card>

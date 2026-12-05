@@ -4,7 +4,7 @@ import { Card, CardHeader } from '@/components/ui/card'
 import { Select } from '@/components/ui/select'
 import { useStore } from '@/app/store'
 import { FiltersButton } from '@/app/filters'
-import { CATEGORY_SHORT, score, writeFilters, type Filters, type Results } from '@/app/results'
+import { CATEGORY_SHORT, VOICE_LABEL, score, writeFilters, type Filters, type Results } from '@/app/results'
 import { Heatmap, PageHeader } from '@/app/ui'
 
 const LANGS = ['id', 'ko', 'zh', 'es', 'ja'].map((k) => ({ key: k, label: k }))
@@ -52,7 +52,7 @@ export function HeatmapPage() {
       </PageHeader>
       <div className="grid grid-cols-[minmax(0,1fr)] gap-gap xl:grid-cols-2">
         <Card>
-          <CardHeader title={filters.voices.length !== 1 ? 'Accuracy, both voices' : filters.voices[0] === 'tts' ? 'Accuracy, AI voice' : 'Accuracy, human speaker'} />
+          <CardHeader title={filters.voices.length ? `Accuracy, ${filters.voices.map((v) => VOICE_LABEL[v]).join(' + ')}` : 'Accuracy, all voices'} />
           <div className="mt-2">
             <ModelHeatmap data={data} filters={filters} model={model === 'all' ? undefined : model} onCell={open} />
           </div>

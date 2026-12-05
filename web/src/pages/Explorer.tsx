@@ -15,12 +15,18 @@ import { Highlight, PageHeader, PassDot } from '@/app/ui'
 
 type Hint = 'none' | 'lang'
 type Score = 'strict' | 'adjudicated'
-type IndexRow = [string, string, string[], string, string]
+type Src = 'tts' | 'tts-openai'
+type IndexRow = [string, string, string[], string, string, string?, string?, number?]
 type Index = { models: { id: string; name: string }[]; tasks: IndexRow[] }
-type Detail = { keys: { text: string; gloss: string | null; accept: string[] }[]; none: ([string, string | null] | null)[]; lang: ([string, string | null] | null)[] }
+type Runs = ([string, string | null] | null)[]
+type Detail = { keys: { text: string; gloss: string | null; accept: string[] }[]; none: Runs; lang: Runs; oa_none?: Runs; oa_lang?: Runs }
 type Chunk = Record<string, Detail>
 
-type Task = { id: string; lang: string; cat: string; text: string; keys: string[]; codes: Record<Hint, string>; hay: string }
+type Task = { id: string; lang: string; cat: string; text: string; keys: string[]; codes: Record<Src, Record<Hint, string>>; oaAudio: boolean; hay: string }
+
+const SRC_LABEL: Record<Src, string> = { tts: 'ElevenLabs', 'tts-openai': 'OpenAI' }
+const SRC_OPTIONS = (['tts', 'tts-openai'] as Src[]).map((v) => ({ value: v, label: SRC_LABEL[v] }))
+const runsOf = (d: Detail | undefined, src: Src, hint: Hint) => (d ? (src === 'tts' ? d[hint] : d[hint === 'none' ? 'oa_none' : 'oa_lang']) : undefined)
 
 const chunkCache = new Map<string, Promise<Chunk>>()
 
@@ -49,7 +55,7 @@ function useChunk(lang: string | undefined) {
   return state && state.lang === lang ? state : null
 }
 
-const audioUrl = (t: Task) => `/audio/tts/${t.lang}/${t.id}.mp3`
+const audioUrl = (t: Task, src: Src) => `/audio/${src}/${t.lang}/${t.id}.mp3`
 
 const passOf = (c: string, score: Score) => (score === 'strict' ? c === '1' || c === '3' : c === '2' || c === '3')
 
@@ -92,13 +98,30 @@ function useWindowRange(ref: React.RefObject<HTMLDivElement | null>, count: numb
   return range
 }
 
-function DetailView({ task, index, hint, setHint, score }: { task: Task; index: Index; hint: Hint; setHint: (h: Hint) => void; score: Score }) {
+function DetailView({
+  task,
+  index,
+  hint,
+  setHint,
+  src,
+  setSrc,
+  score,
+}: {
+  task: Task
+  index: Index
+  hint: Hint
+  setHint: (h: Hint) => void
+  src: Src
+  setSrc: (s: Src) => void
+  score: Score
+}) {
   const chunk = useChunk(task.lang)
   const detail = chunk?.data?.[task.id]
   const terms = detail ? detail.keys.flatMap((k) => [k.text, ...k.accept]) : task.keys
-  const code = task.codes[hint]
+  const code = task.codes[src][hint]
+  const runs = runsOf(detail, src, hint)
   const rows = index.models
-    .map((m, i) => ({ model: m, code: code[i], run: detail?.[hint][i] ?? null }))
+    .map((m, i) => ({ model: m, code: code[i] ?? '-', run: runs?.[i] ?? null }))
     .filter((r) => r.code !== '-')
     .sort((a, b) => Number(passOf(b.code, score)) - Number(passOf(a.code, score)))
   const { pass, n } = tally(code, score)
@@ -120,11 +143,23 @@ function DetailView({ task, index, hint, setHint, score }: { task: Task; index: 
           </span>
         ))}
       </div>
-      <audio key={task.id} controls preload="none" src={audioUrl(task)} className="h-10 w-full" />
+      <div className="grid gap-1.5">
+        {(['tts', 'tts-openai'] as Src[]).map((v) => (
+          <div key={v} className="grid grid-cols-[76px_minmax(0,1fr)] items-center gap-2">
+            <span className="text-small text-ink-muted">{SRC_LABEL[v]}</span>
+            {v === 'tts' || task.oaAudio ? (
+              <audio key={`${task.id}-${v}`} controls preload="none" src={audioUrl(task, v)} className="h-10 w-full" />
+            ) : (
+              <span className="text-small text-ink-muted">Audio not generated yet</span>
+            )}
+          </div>
+        ))}
+      </div>
       <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
         <span className="text-body tabular-nums text-ink-muted">
-          {pass} of {n} models pass · {score === 'strict' ? 'strict' : 'adjudicated'}
+          {n ? `${pass} of ${n} models pass · ${score === 'strict' ? 'strict' : 'adjudicated'}` : `No ${SRC_LABEL[src]} transcripts yet`}
         </span>
+        <Segmented aria-label="Voice" value={src} onValueChange={setSrc} options={SRC_OPTIONS} />
         <Segmented
           aria-label="Language hint"
           value={hint}
@@ -178,6 +213,7 @@ function Row({
   playing,
   score,
   hint,
+  src,
   model,
   onSelect,
   onPlay,
@@ -186,25 +222,39 @@ function Row({
   top: number
   height: number
   selected: boolean
-  playing: boolean
+  playing: Src | null
   score: Score
   hint: Hint
+  src: Src
   model: number
   onSelect: (id: string) => void
-  onPlay: (t: Task) => void
+  onPlay: (t: Task, src: Src) => void
 }) {
-  const { pass, n } = tally(task.codes[hint], score)
-  const mc = model >= 0 ? task.codes[hint][model] : null
+  const code = task.codes[src][hint]
+  const { pass, n } = tally(code, score)
+  const mc = model >= 0 ? (code[model] ?? '-') : null
   return (
-    <div className="absolute inset-x-0 flex items-center gap-2 px-1" style={{ top, height }}>
-      <button
-        type="button"
-        aria-label={playing ? `Pause ${task.id}` : `Play ${task.id}`}
-        onClick={() => onPlay(task)}
-        className="flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-control text-ink hover:bg-fill focus-visible:bg-fill [&_svg]:size-[16px]"
-      >
-        {playing ? <Pause /> : <Play />}
-      </button>
+    <div className="absolute inset-x-0 flex items-center gap-1 px-1" style={{ top, height }}>
+      <div className="flex shrink-0 items-center rounded-control border border-line" role="group" aria-label={`Play ${task.id}`}>
+        {(['tts', 'tts-openai'] as Src[]).map((v) => (
+          <button
+            key={v}
+            type="button"
+            disabled={v === 'tts-openai' && !task.oaAudio}
+            aria-label={playing === v ? `Pause ${SRC_LABEL[v]} ${task.id}` : `Play ${SRC_LABEL[v]} ${task.id}`}
+            title={`${SRC_LABEL[v]} voice`}
+            onClick={() => onPlay(task, v)}
+            className={cn(
+              'flex h-8 w-9 cursor-pointer flex-col items-center justify-center gap-px text-ink hover:bg-fill focus-visible:bg-fill disabled:cursor-default disabled:opacity-30 disabled:hover:bg-transparent [&_svg]:size-[12px]',
+              v === 'tts' ? 'rounded-l-control' : 'rounded-r-control border-l border-line',
+              playing === v && 'bg-fill-strong',
+            )}
+          >
+            {playing === v ? <Pause /> : <Play />}
+            <span className="text-[9.5px] leading-none text-ink-muted">{v === 'tts' ? 'EL' : 'OA'}</span>
+          </button>
+        ))}
+      </div>
       <button
         type="button"
         aria-pressed={selected}
@@ -224,7 +274,7 @@ function Row({
         </span>
         <span className="flex items-center gap-2 text-body tabular-nums text-ink-muted">
           {mc && mc !== '-' ? <PassDot pass={passOf(mc, score)} /> : null}
-          {pass}/{n}
+          {n ? `${pass}/${n}` : '–'}
         </span>
       </button>
     </div>
@@ -244,10 +294,10 @@ export function Explorer() {
   const [params, setParams] = useSearchParams()
   const [index, setIndex] = React.useState<Index | null>(null)
   const [failed, setFailed] = React.useState(false)
-  const [playing, setPlaying] = React.useState<string | null>(null)
+  const [playing, setPlaying] = React.useState<{ id: string; src: Src } | null>(null)
   const [sheet, setSheet] = React.useState(false)
   const audio = React.useRef<HTMLAudioElement>(null)
-  const audioId = React.useRef<string | null>(null)
+  const audioId = React.useRef<{ id: string; src: Src } | null>(null)
   const listRef = React.useRef<HTMLDivElement>(null)
 
   React.useEffect(() => {
@@ -264,6 +314,7 @@ export function Explorer() {
   const lang = one('lang', LANG_IDS)
   const cat = one('cat', CAT_IDS)
   const hint: Hint = params.get('hint') === 'on' ? 'lang' : 'none'
+  const src: Src = params.get('voice') === 'openai' ? 'tts-openai' : 'tts'
   const score: Score = params.get('score') === 'adjudicated' ? 'adjudicated' : 'strict'
   const modelId = params.get('model') ?? 'all'
   const result = RESULT_OPTIONS.some((o) => o.value === params.get('result')) ? (params.get('result') as string) : 'any'
@@ -285,12 +336,22 @@ export function Explorer() {
       ),
     [setParams],
   )
+  const setSrc = React.useCallback((v: Src) => put({ voice: v === 'tts-openai' ? 'openai' : null }), [put])
 
   const tasks = React.useMemo<Task[]>(
     () =>
-      index?.tasks.map(([id, text, keys, none, hinted]) => {
+      index?.tasks.map(([id, text, keys, none, hinted, oaNone, oaHinted, oaAudio]) => {
         const [l, c] = id.split('-')
-        return { id, lang: l, cat: c, text, keys, codes: { none, lang: hinted }, hay: `${id} ${text} ${keys.join(' ')}`.toLowerCase() }
+        return {
+          id,
+          lang: l,
+          cat: c,
+          text,
+          keys,
+          codes: { tts: { none, lang: hinted }, 'tts-openai': { none: oaNone ?? '', lang: oaHinted ?? '' } },
+          oaAudio: !!oaAudio,
+          hay: `${id} ${text} ${keys.join(' ')}`.toLowerCase(),
+        }
       }) ?? [],
     [index],
   )
@@ -302,37 +363,37 @@ export function Explorer() {
       if (lang !== 'all' && t.lang !== lang) return false
       if (cat !== 'all' && t.cat !== cat) return false
       if (needle && !t.hay.includes(needle)) return false
-      const code = t.codes[hint]
+      const code = t.codes[src][hint]
       if (result === 'allfail' || result === 'allpass') {
         const { pass, n } = tally(code, score)
         if (!n) return false
         if (result === 'allfail' ? pass !== 0 : pass !== n) return false
       }
       if (model >= 0) {
-        const c = code[model]
+        const c = code[model] ?? '-'
         if (c === '-') return false
         if (result === 'pass' && !passOf(c, score)) return false
         if (result === 'fail' && passOf(c, score)) return false
       }
       return true
     })
-  }, [tasks, lang, cat, q, hint, score, result, model])
+  }, [tasks, lang, cat, q, hint, src, score, result, model])
 
   const rowH = phone ? 64 : 60
   const [start, end] = useWindowRange(listRef, list.length, rowH)
   const current = tasks.find((t) => t.id === selected) ?? (phone ? undefined : list[0])
 
   const onPlay = React.useCallback(
-    (t: Task) => {
+    (t: Task, v: Src) => {
       const el = audio.current
       if (!el) return
-      if (playing === t.id && !el.paused) {
+      if (playing?.id === t.id && playing.src === v && !el.paused) {
         el.pause()
         return
       }
-      const url = audioUrl(t)
+      const url = audioUrl(t, v)
       if (!el.src.endsWith(url)) el.src = url
-      audioId.current = t.id
+      audioId.current = { id: t.id, src: v }
       el.currentTime = 0
       el.play().catch(() => setPlaying(null))
     },
@@ -351,7 +412,7 @@ export function Explorer() {
   const modelOptions = [{ value: 'all', label: 'Any model' }, ...(index?.models.map((m) => ({ value: m.id, label: m.name })) ?? [])]
   const resultOptions = RESULT_OPTIONS.map((o) => ({ ...o, disabled: (o.value === 'pass' || o.value === 'fail') && model < 0 }))
 
-  const detail = current && index ? <DetailView key={current.id} task={current} index={index} hint={hint} setHint={(h) => put({ hint: h === 'lang' ? 'on' : null })} score={score} /> : null
+  const detail = current && index ? <DetailView key={current.id} task={current} index={index} hint={hint} setHint={(h) => put({ hint: h === 'lang' ? 'on' : null })} src={src} setSrc={setSrc} score={score} /> : null
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-gap">
@@ -376,6 +437,7 @@ export function Explorer() {
             { value: 'adjudicated', label: 'Adjudicated' },
           ]}
         />
+        <Segmented aria-label="Voice" value={src} onValueChange={setSrc} options={SRC_OPTIONS} />
         <Segmented
           aria-label="Language hint"
           value={hint}
@@ -386,7 +448,7 @@ export function Explorer() {
           ]}
         />
       </div>
-      <p className="text-small text-ink-muted">TTS audio, every task. Count is models passing with the chosen scoring and hint.</p>
+      <p className="text-small text-ink-muted">AI voice audio, every task. EL and OA play the ElevenLabs and OpenAI voice. Count is models passing on the chosen voice, scoring and hint.</p>
       {failed ? (
         <EmptyState icon={AlertTriangle} title="Explorer data did not load" />
       ) : (
@@ -407,9 +469,10 @@ export function Explorer() {
                     top={(start + i) * rowH}
                     height={rowH - 4}
                     selected={current?.id === t.id}
-                    playing={playing === t.id}
+                    playing={playing?.id === t.id ? playing.src : null}
                     score={score}
                     hint={hint}
+                    src={src}
                     model={model}
                     onSelect={onSelect}
                     onPlay={onPlay}

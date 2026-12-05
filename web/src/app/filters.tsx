@@ -3,7 +3,7 @@ import { RotateCcw, Sliders } from 'react-feather'
 import { cn } from '@/lib/ad'
 import { Sheet } from '@/components/ui/sheet'
 import { useStore } from './store'
-import { ACCESS_IDS, CAT_IDS, CATEGORY_SHORT, DEFAULT_FILTERS, LANG_IDS, LANG_SHORT, VOICE_IDS, filterCount, hasAdjudicated, type Filters, type Scoring } from './results'
+import { ACCESS_IDS, CAT_IDS, CATEGORY_SHORT, DEFAULT_FILTERS, LANG_IDS, LANG_SHORT, VOICE_IDS, VOICE_LABEL, filterCount, hasAdjudicated, voiceCoverage, type Filters, type Scoring } from './results'
 
 function Chip({ on, onClick, children, dot }: { on: boolean; onClick: () => void; children: React.ReactNode; dot?: string }) {
   return (
@@ -101,11 +101,15 @@ export function FilterPanel({ className }: { className?: string }) {
         ))}
       </Group>
       <Group title="Voice" onAll={filters.voices.length ? () => set({ voices: [] }) : undefined}>
-        {VOICE_IDS.map((v) => (
-          <Chip key={v} on={isOn(filters.voices, v)} onClick={() => set({ voices: toggle(filters.voices, VOICE_IDS, v) })}>
-            {v === 'human' ? 'Human speaker' : 'AI voice (TTS)'}
-          </Chip>
-        ))}
+        {VOICE_IDS.map((v) => {
+          const cov = voiceCoverage(data, v)
+          return (
+            <Chip key={v} on={isOn(filters.voices, v)} onClick={() => set({ voices: toggle(filters.voices, VOICE_IDS, v) })}>
+              {VOICE_LABEL[v]}
+              {v === 'tts-openai' && cov && cov.partial ? <span className="tabular-nums text-ink-muted">{cov.label}</span> : null}
+            </Chip>
+          )
+        })}
       </Group>
       <Group title="Language hint">
         {[false, true].map((h) => (
@@ -155,7 +159,7 @@ export function filterSummary(f: Filters, langName: (id: string) => string) {
   if (f.access.length) parts.push(f.access[0] === 'open' ? 'Open weights' : 'Closed')
   parts.push(f.langs.length ? f.langs.map(langName).join(', ') : 'All languages')
   parts.push(f.cats.length ? f.cats.join(', ') : 'All sentence types')
-  parts.push(f.voices.length ? (f.voices[0] === 'human' ? 'Human speaker' : 'AI voice') : 'Human + AI voice')
+  parts.push(f.voices.length ? f.voices.map((v) => VOICE_LABEL[v]).join(' + ') : 'All voices')
   parts.push(f.hints.length ? (f.hints[0] ? 'Hint given' : 'No hint') : 'With and without hint')
   return parts.join(' · ')
 }

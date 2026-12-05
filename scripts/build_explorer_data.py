@@ -7,6 +7,8 @@ from build_site_data import LANGUAGES, MODELS
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "web" / "public" / "explorer-data"
 HINTS = ("none", "lang")
+SOURCES = ("tts", "tts-openai")
+OPENAI_AUDIO = ROOT / "web" / "public" / "audio" / "tts-openai"
 
 
 def load_tasks():
@@ -26,15 +28,15 @@ def main():
         if not line.strip():
             continue
         r = json.loads(line)
-        if r["source"] != "tts" or r["hint"] not in HINTS:
+        if r["source"] not in SOURCES or r["hint"] not in HINTS:
             continue
         seen.add(r["model"])
-        runs[(r["id"], r["hint"])][r["model"]] = r
+        runs[(r["id"], r["source"], r["hint"])][r["model"]] = r
     order = [m for m in MODELS if m in seen] + sorted(seen - set(MODELS))
     models = [{"id": m, "name": MODELS[m][0] if m in MODELS else m} for m in order]
 
-    def code(task_id, hint):
-        got = runs.get((task_id, hint), {})
+    def code(task_id, source, hint):
+        got = runs.get((task_id, source, hint), {})
         out = []
         for m in order:
             r = got.get(m)
@@ -47,11 +49,14 @@ def main():
     index = []
     chunks = defaultdict(dict)
     for t in tasks:
-        index.append([t["id"], t["text"], [k["text"] for k in t["keys"]], code(t["id"], "none"), code(t["id"], "lang")])
+        oa_audio = (OPENAI_AUDIO / t["lang"] / f"{t['id']}.mp3").exists()
+        index.append([t["id"], t["text"], [k["text"] for k in t["keys"]], code(t["id"], "tts", "none"), code(t["id"], "tts", "lang"), code(t["id"], "tts-openai", "none"), code(t["id"], "tts-openai", "lang"), int(oa_audio)])
         detail = {"keys": [{"text": k["text"], "gloss": k.get("gloss"), "accept": k.get("accept", []) + k.get("accept_translit", [])} for k in t["keys"]]}
-        for hint in HINTS:
-            got = runs.get((t["id"], hint), {})
-            detail[hint] = [[got[m]["text"], got[m].get("fail_label")] if m in got else None for m in order]
+        for source in SOURCES:
+            for hint in HINTS:
+                got = runs.get((t["id"], source, hint), {})
+                key = hint if source == "tts" else f"oa_{hint}"
+                detail[key] = [[got[m]["text"], got[m].get("fail_label")] if m in got else None for m in order]
         chunks[t["lang"]][t["id"]] = detail
 
     OUT.mkdir(parents=True, exist_ok=True)

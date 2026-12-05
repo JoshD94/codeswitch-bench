@@ -12,6 +12,12 @@ import grade
 OUT = ROOT / "web" / "public" / "results.json"
 AGREEMENT = ROOT / "results" / "agreement.json"
 MIN_ROWS = 200
+VOICES = [
+    {"id": "tts", "name": "ElevenLabs voice"},
+    {"id": "tts-openai", "name": "OpenAI voice"},
+    {"id": "human", "name": "Human"},
+]
+CORE_SOURCES = {"tts", "human"}
 
 LANGUAGES = [
     {"id": "id", "name": "Indonesian"},
@@ -122,13 +128,16 @@ def main():
     ok_rows = [r for r in raw_rows if r.get("error") is None]
     graded_rows = grade.apply_adjudications([grade.grade_row(r, tasks[r["id"]]) for r in ok_rows], tasks)
 
-    counts = defaultdict(lambda: {"rows": 0, "human": 0, "tts": 0})
+    counts = defaultdict(Counter)
     clips = defaultdict(set)
+    voice_clips = defaultdict(lambda: defaultdict(set))
     for r in graded_rows:
         counts[r["model"]]["rows"] += 1
         counts[r["model"]][r["source"]] += 1
         if r["hint"] == "none":
-            clips[r["model"]].add((r["id"], r["source"]))
+            voice_clips[r["model"]][r["source"]].add(r["id"])
+            if r["source"] in CORE_SOURCES:
+                clips[r["model"]].add((r["id"], r["source"]))
     full_clips = max((len(v) for v in clips.values()), default=0)
     shown = sorted(
         (m for m, c in counts.items() if c["rows"] >= MIN_ROWS and m in MODELS),
@@ -158,6 +167,8 @@ def main():
                 "rows": counts[m]["rows"],
                 "humanRows": counts[m]["human"],
                 "ttsRows": counts[m]["tts"],
+                "voiceRows": {v["id"]: counts[m][v["id"]] for v in VOICES if counts[m][v["id"]]},
+                "voiceClips": {v: len(ids) for v, ids in sorted(voice_clips[m].items())},
                 "clips": n_clips,
                 "fullClips": full_clips,
                 "partial": note is not None,
@@ -229,12 +240,20 @@ def main():
             }
         )
 
+    voices = []
+    for v in VOICES:
+        expected = len(tasks) if v["id"] != "human" else max((len(c.get("human", ())) for c in voice_clips.values()), default=0)
+        have = [len(voice_clips[m].get(v["id"], ())) for m in shown]
+        if any(have):
+            voices.append({**v, "clips": expected, "models": sum(1 for h in have if h)})
+
     result = {
         "schemaVersion": 1,
         "preview": False,
         "generatedAt": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "languages": LANGUAGES,
         "categories": CATEGORIES,
+        "voices": voices,
         "models": models,
         "cells": cells,
         "examples": examples,
@@ -243,7 +262,8 @@ def main():
     OUT.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{OUT}: {len(models)} models, {len(cells)} cells, {len(examples)} examples, {OUT.stat().st_size // 1024} KB")
     for m in models:
-        print(f"  {m['id']:28} {m['access']:6} rows={m['rows']:5} clips={m['clips']:5} cost/h={m['costPerHour']} {m['note'] or ''}")
+        vc = " ".join(f"{k}={v}" for k, v in m["voiceClips"].items())
+        print(f"  {m['id']:28} {m['access']:6} rows={m['rows']:5} clips={m['clips']:5} {vc} cost/h={m['costPerHour']} {m['note'] or ''}")
     skipped = sorted(m for m in counts if m not in shown_set)
     if skipped:
         print(f"hidden (<{MIN_ROWS} rows):", ", ".join(f"{m}={counts[m]['rows']}" for m in skipped))

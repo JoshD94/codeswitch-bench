@@ -10,7 +10,9 @@ import { EmptyState } from '@/components/ui/empty-state'
 import { MobileSheet } from '@/components/ui/mobile-sheet'
 import { useStore } from '@/app/store'
 import { FiltersButton } from '@/app/filters'
-import { CATEGORY_SHORT, passed, type Example, type Filters, type Results, type Voice } from '@/app/results'
+import { CATEGORY_SHORT, VOICE_IDS, passed, type Example, type Filters, type Results, type Voice } from '@/app/results'
+
+const VOICE_SHORT: Record<Voice, string> = { tts: 'ElevenLabs', 'tts-openai': 'OpenAI', human: 'Human' }
 import { Highlight, PageHeader, PassDot } from '@/app/ui'
 
 const allForms = (e: Example) => e.keys.flatMap((k) => [k.text, ...k.accept])
@@ -51,10 +53,7 @@ function Detail({ example, data, filters }: { example: Example; data: Results; f
           aria-label="Voice"
           value={voice}
           onValueChange={setVoice}
-          options={[
-            { value: 'human', label: 'Human' },
-            { value: 'tts', label: 'TTS' },
-          ]}
+          options={VOICE_IDS.filter((v) => v === voice || example.runs.some((r) => r.voice === v)).map((v) => ({ value: v, label: VOICE_SHORT[v] }))}
         />
       </div>
       <ul className="grid gap-1">
