@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T21:56:15Z",
+ "generatedAt": "2026-12-05T21:57:08Z",
  "panel": 21,
  "rows": 66620,
  "human_ids": 61,
@@ -663,7 +663,7 @@
    "id": "hint",
    "chart_idea": "Difference bars per category (hint minus no hint) with CIs; clause switch stands out.",
    "title": "A language hint mostly helps clause switches and a few models",
-   "claim": "Sending the language with the audio changes the overall pass rate by +1.5 pts (95% CI +1.1 to +1.8) across 15 models. Clause switches gain +6.0 pts (95% CI +5.0 to +6.9); single-word categories move by under 1 pt. The hint for 1a and 1b names English only, and it neither helps nor hurts the foreign word on average. A few models react strongly: Google Chirp 3 gains +14 pts on English-frame sentences and AssemblyAI +9 pts on foreign-frame sentences.",
+   "claim": "Sending the language with the audio changes the overall pass rate by +1.5 pts (95% CI +1.1 to +1.8) across 15 models. Clause switches gain +6.0 pts (95% CI +5.0 to +6.9); single-word categories move by at most 0.8 pts. The hint for 1a and 1b names English only, and it neither helps nor hurts the foreign word on average. A few models react strongly: Google Chirp 3 gains +14 pts on English-frame sentences and AssemblyAI +9 pts on foreign-frame sentences.",
    "stat": {
     "value": "+6.0",
     "unit": "pts",
@@ -884,7 +884,7 @@
    "id": "wispr",
    "chart_idea": "Difference bars: Wispr Flow minus each API on the same clips.",
    "title": "Wispr Flow lands mid-table on the clips it was run on",
-   "claim": "On 602 shared clips, Wispr Flow passes 58%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (70%, −12 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API.",
+   "claim": "On 602 shared clips, Wispr Flow passes 58%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (70%, −12 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API. On 4 human clips it passes 50% (too few to compare).",
    "stat": {
     "value": "58%",
     "unit": "",
@@ -901,28 +901,28 @@
      {
       "label": "Azure MAI-Transcribe-2",
       "v": -0.1196,
-      "lo": -0.1561,
-      "hi": -0.0864,
+      "lo": -0.1545,
+      "hi": -0.088,
       "note": null
      },
      {
       "label": "ElevenLabs Scribe v3",
       "v": -0.1013,
-      "lo": -0.1346,
-      "hi": -0.0714,
+      "lo": -0.1329,
+      "hi": -0.0698,
       "note": null
      },
      {
       "label": "Gemini 3.5 Transcribe",
       "v": -0.0847,
       "lo": -0.1213,
-      "hi": -0.0498,
+      "hi": -0.0482,
       "note": null
      },
      {
       "label": "OpenAI gpt-4o-transcribe",
       "v": -0.0847,
-      "lo": -0.1229,
+      "lo": -0.1213,
       "hi": -0.0482,
       "note": null
      },
@@ -930,27 +930,27 @@
       "label": "AssemblyAI Universal 3.7",
       "v": -0.0233,
       "lo": -0.0581,
-      "hi": 0.0133,
+      "hi": 0.015,
       "note": null
      },
      {
       "label": "Whisper large-v3-turbo (Groq API)",
       "v": 0.0126,
-      "lo": -0.0294,
-      "hi": 0.0546,
+      "lo": -0.0273,
+      "hi": 0.0525,
       "note": null
      },
      {
       "label": "OpenAI gpt-transcribe",
       "v": -0.01,
-      "lo": -0.0415,
-      "hi": 0.0216,
+      "lo": -0.0465,
+      "hi": 0.0282,
       "note": null
      },
      {
       "label": "Mistral Voxtral Mini Transcribe",
       "v": -0.0083,
-      "lo": -0.0415,
+      "lo": -0.0449,
       "hi": 0.0249,
       "note": null
      },
@@ -958,35 +958,35 @@
       "label": "Google Chirp 3",
       "v": 0.0083,
       "lo": -0.025,
-      "hi": 0.0383,
+      "hi": 0.0416,
       "note": null
      },
      {
       "label": "Gladia Solaria-1",
       "v": 0.0166,
-      "lo": -0.0199,
-      "hi": 0.0565,
+      "lo": -0.0216,
+      "hi": 0.0532,
       "note": null
      },
      {
       "label": "xAI Grok STT",
       "v": 0.0581,
       "lo": 0.0249,
-      "hi": 0.0897,
+      "hi": 0.093,
       "note": null
      },
      {
       "label": "Speechmatics Melia-1",
       "v": 0.0581,
-      "lo": 0.0216,
-      "hi": 0.098,
+      "lo": 0.0199,
+      "hi": 0.0947,
       "note": null
      },
      {
       "label": "Deepgram Nova-3",
       "v": 0.1628,
-      "lo": 0.1246,
-      "hi": 0.201,
+      "lo": 0.1279,
+      "hi": 0.1977,
       "note": null
      }
     ],

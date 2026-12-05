@@ -1263,7 +1263,7 @@ def build_findings(A, tasks):
             "id": "hint",
             "chart_idea": "Difference bars per category (hint minus no hint) with CIs; clause switch stands out.",
             "title": "A language hint mostly helps clause switches and a few models",
-            "claim": f"Sending the language with the audio changes the overall pass rate by {ci_pts(hi['by_category']['all'], 1)} across {len(hi['models'])} models. Clause switches gain {ci_pts(hi['by_category']['3'], 1)}; single-word categories move by under 1 pt. The hint for 1a and 1b names English only, and it neither helps nor hurts the foreign word on average. A few models react strongly: Google Chirp 3 gains {pt(bm['google-chirp-3|en_frame']['diff'])} pts on English-frame sentences and AssemblyAI {pt(bm['assemblyai-stt-3.7|foreign_frame']['diff'])} pts on foreign-frame sentences.",
+            "claim": f"Sending the language with the audio changes the overall pass rate by {ci_pts(hi['by_category']['all'], 1)} across {len(hi['models'])} models. Clause switches gain {ci_pts(hi['by_category']['3'], 1)}; single-word categories move by at most {max(abs(hi['by_category'][c]['diff']) for c in ('1a', '1b', '2a', '2b')) * 100:.1f} pts. The hint for 1a and 1b names English only, and it neither helps nor hurts the foreign word on average. A few models react strongly: Google Chirp 3 gains {pt(bm['google-chirp-3|en_frame']['diff'])} pts on English-frame sentences and AssemblyAI {pt(bm['assemblyai-stt-3.7|foreign_frame']['diff'])} pts on foreign-frame sentences.",
             "stat": {
                 "value": pt(hi["by_category"]["3"]["diff"], 1),
                 "unit": "pts",
@@ -1291,7 +1291,7 @@ def build_findings(A, tasks):
             "id": "open",
             "chart_idea": "Price (x, log $/h) vs pass rate (y) scatter, open models at x=0 or a separate strip, CI whiskers.",
             "title": f"The best open model trails the best closed API by {ab(bc['diff'])} points",
-            "claim": f"{name_for(A, bc['closed'])} passes {pc(next(m['mean'] for m in models if m['model'] == bc['closed']))} and the best open model, {name_for(A, bc['open'])}, {pc(next(m['mean'] for m in models if m['model'] == bc['open']))}: {ci_pts(bc, 1)}. In Mandarin the gap closes (Paraformer {ab(A['best_by_lang']['zh']['diff'])} pts behind, CI crosses zero). Price and accuracy are unrelated across the {A['price_corr']['n']} priced APIs (Spearman ρ {A['price_corr']['rho']:.2f}, exploratory): {name_for(A, 'mai-transcribe-2')} costs $0.10 per hour and is within CI of first, while the most expensive, Google Chirp 3 at $0.96, places mid-table.",
+            "claim": f"{name_for(A, bc['closed'])} passes {pc(next(m['mean'] for m in models if m['model'] == bc['closed']))} and the best open model, {name_for(A, bc['open'])}, {pc(next(m['mean'] for m in models if m['model'] == bc['open']))}: {ci_pts(bc, 1)}. In Mandarin the gap closes (Paraformer {ab(A['best_by_lang']['zh']['diff'])} pts behind, CI crosses zero). Price and accuracy are {'unrelated' if abs(A['price_corr']['rho']) < 0.3 else 'weakly related'} across the {A['price_corr']['n']} priced APIs (Spearman ρ {A['price_corr']['rho']:.2f}, exploratory): {name_for(A, 'mai-transcribe-2')} costs $0.10 per hour and is within CI of first, while the most expensive, Google Chirp 3 at $0.96, places mid-table.",
             "stat": {
                 "value": pt(bc["diff"], 1),
                 "unit": "pts",
@@ -1323,12 +1323,22 @@ def build_findings(A, tasks):
     if w.get("vs"):
         top = w["vs"][0]
         better = [x for x in w["vs"] if x["hi"] < 0]
+        hn = w["n_by_source"].get("human", 0)
+        human_note = (
+            f" On {hn} human clips it passes {pc(w['by_source']['human'])} (too few to compare)."
+            if 0 < hn < 30
+            else (
+                f" On {hn} human clips it passes {pc(w['by_source']['human'])}."
+                if hn
+                else ""
+            )
+        )
         F.append(
             {
                 "id": "wispr",
                 "chart_idea": "Difference bars: Wispr Flow minus each API on the same clips.",
                 "title": "Wispr Flow lands mid-table on the clips it was run on",
-                "claim": f"On {w['rows']} shared clips, Wispr Flow passes {pc(w['wispr'])}. {len(better)} APIs beat it with a CI clear of zero, led by {top['name']} ({pc(top['rate'])}, {pt(top['diff'])} pts for Wispr). It falls from {pc(w['by_source'].get('tts', 0))} on the ElevenLabs voice to {pc(w['by_source'].get('tts-openai', 0))} on the OpenAI voice, the same direction as every API.",
+                "claim": f"On {w['rows']} shared clips, Wispr Flow passes {pc(w['wispr'])}. {len(better)} APIs beat it with a CI clear of zero, led by {top['name']} ({pc(top['rate'])}, {pt(top['diff'])} pts for Wispr). It falls from {pc(w['by_source'].get('tts', 0))} on the ElevenLabs voice to {pc(w['by_source'].get('tts-openai', 0))} on the OpenAI voice, the same direction as every API.{human_note}",
                 "stat": {
                     "value": pc(w["wispr"]),
                     "unit": "",

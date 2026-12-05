@@ -1,6 +1,6 @@
 # CodeSwitch Bench findings
 
-Generated 2026-12-05T21:56:15Z by `scripts/analyze.py` (seed 20261205, 2000 bootstrap resamples over sentences). Primary metric: adjudicated key pass rate, ElevenLabs voice, no language hint, the 21 models with all 1,250 sentences, unless a finding says otherwise. Paired comparisons average the per-sentence difference over models and bootstrap over sentences; p-values come from a sign-flip permutation test on those per-sentence differences.
+Generated 2026-12-05T21:57:08Z by `scripts/analyze.py` (seed 20261205, 2000 bootstrap resamples over sentences). Primary metric: adjudicated key pass rate, ElevenLabs voice, no language hint, the 21 models with all 1,250 sentences, unless a finding says otherwise. Paired comparisons average the per-sentence difference over models and bootstrap over sentences; p-values come from a sign-flip permutation test on those per-sentence differences.
 
 ## 1. A foreign word inside an English sentence is the hardest switch
 
@@ -73,7 +73,7 @@ Loanwords such as meeting, deadline or KPI (2b) pass 85% against 76% for English
 
 ## 8. A language hint mostly helps clause switches and a few models
 
-Sending the language with the audio changes the overall pass rate by +1.5 pts (95% CI +1.1 to +1.8) across 15 models. Clause switches gain +6.0 pts (95% CI +5.0 to +6.9); single-word categories move by under 1 pt. The hint for 1a and 1b names English only, and it neither helps nor hurts the foreign word on average. A few models react strongly: Google Chirp 3 gains +14 pts on English-frame sentences and AssemblyAI +9 pts on foreign-frame sentences.
+Sending the language with the audio changes the overall pass rate by +1.5 pts (95% CI +1.1 to +1.8) across 15 models. Clause switches gain +6.0 pts (95% CI +5.0 to +6.9); single-word categories move by at most 0.8 pts. The hint for 1a and 1b names English only, and it neither helps nor hurts the foreign word on average. A few models react strongly: Google Chirp 3 gains +14 pts on English-frame sentences and AssemblyAI +9 pts on foreign-frame sentences.
 
 - Number: +6.0 pts Clause switch, hint minus none (95% CI +5.0 to +6.9)
 - n: 1,250 sentences × 15 models, paired
@@ -92,7 +92,7 @@ ElevenLabs Scribe v3 passes 86% and the best open model, Whisper large-v3, 78%: 
 
 ## 10. Wispr Flow lands mid-table on the clips it was run on
 
-On 602 shared clips, Wispr Flow passes 58%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (70%, −12 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API.
+On 602 shared clips, Wispr Flow passes 58%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (70%, −12 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API. On 4 human clips it passes 50% (too few to compare).
 
 - Number: 58% Wispr Flow pass rate
 - n: 602 clips (ElevenLabs + OpenAI voices), paired with each API
