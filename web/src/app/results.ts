@@ -182,11 +182,15 @@ export function filterCount(f: Filters) {
 export function voiceCoverage(data: Results | null, voice: Voice) {
   const info = data?.voices?.find((v) => v.id === voice)
   if (!data || !info) return null
-  const have = data.models.map((m) => m.voiceClips?.[voice] ?? 0)
-  const clips = have.reduce((a, b) => a + b, 0)
-  const full = info.clips * data.models.length
-  const done = have.filter((h) => h >= info.clips).length
-  return { clips, full, done, models: data.models.length, partial: clips < full, label: full ? `${Math.floor((clips / full) * 100)}%` : '' }
+  const running = data.models.filter((m) => (m.voiceClips?.[voice] ?? 0) > 0)
+  const clips = running.reduce((a, m) => a + (m.voiceClips?.[voice] ?? 0), 0)
+  const full = running.reduce((a, m) => a + expectedClips(m, info), 0)
+  const done = running.filter((m) => (m.voiceClips?.[voice] ?? 0) >= expectedClips(m, info)).length
+  return { clips, full, done, models: running.length, partial: clips < full, label: full ? `${Math.floor((clips / full) * 100)}%` : '' }
+}
+
+export function expectedClips(m: Model, info: VoiceInfo) {
+  return info.id === 'human' ? info.clips : Math.min(info.clips, m.voiceClips?.tts ?? info.clips)
 }
 
 export function hasAdjudicated(data: Results | null) {

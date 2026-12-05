@@ -4,7 +4,7 @@ import { Table, TBody, TD, TH, THead, TRow } from '@/components/ui/table'
 import { Skeleton } from '@/components/ui/skeleton'
 import { useMediaQuery } from '@/lib/ad-hooks'
 import { useStore } from '@/app/store'
-import { CATEGORY_SHORT, CAT_IDS, DEFAULT_VOICES, LANG_IDS, LANG_SHORT, VOICE_IDS, VOICE_LABEL, money, pct, rank, score, voiceCoverage, type Compare, type Scope, type Voice } from '@/app/results'
+import { CATEGORY_SHORT, CAT_IDS, DEFAULT_VOICES, LANG_IDS, LANG_SHORT, VOICE_IDS, VOICE_LABEL, expectedClips, money, pct, rank, score, voiceCoverage, type Compare, type Scope, type Voice } from '@/app/results'
 import { ModelBars, type BarDatum, type BarSeries } from '@/app/ModelBars'
 import { FilterPanel, FiltersButton, filterSummary } from '@/app/filters'
 import { AccessTag, TextTabs } from '@/app/ui'
@@ -86,7 +86,7 @@ export function Leaderboard() {
   const scoringLabel = filters.scoring === 'strict' ? 'strict' : filters.scoring === 'lenient' ? 'lenient' : 'adjudicated'
   const shownVoices: Voice[] = filters.compare === 'voice' ? ((series ?? []).map((s) => s.key) as Voice[]) : filters.voices.length ? filters.voices : VOICE_IDS
   const oa = shownVoices.includes('tts-openai') ? voiceCoverage(data, 'tts-openai') : null
-  const oaFull = data?.voices?.find((v) => v.id === 'tts-openai')?.clips ?? 0
+  const oaInfo = data?.voices?.find((v) => v.id === 'tts-openai')
   const legend = series ?? [
     { label: 'Closed', color: 'var(--cs-closed)' },
     { label: 'Open weights', color: 'var(--cs-open)' },
@@ -124,7 +124,7 @@ export function Leaderboard() {
           <p className="text-[12px] text-ink-muted">{data ? filterSummary(filters.compare === 'voice' ? { ...filters, voices: shownVoices } : filters, (id) => data.languages.find((l) => l.id === id)?.name ?? id) : ' '}</p>
           {oa && oa.partial ? (
             <p className="text-[12px] text-ink-muted">
-              OpenAI voice still running: {oa.clips.toLocaleString()} of {oa.full.toLocaleString()} no-hint clips graded, {oa.done} of {oa.models} models complete. Hover a bar for its row count.
+              OpenAI voice still running: {oa.clips.toLocaleString()} of {oa.full.toLocaleString()} no-hint clips graded so far, {oa.done} of {oa.models} models on it complete. Hover a bar for its row count.
             </p>
           ) : null}
           {data && !bars.length ? (
@@ -166,9 +166,9 @@ export function Leaderboard() {
                             <span className="size-2 shrink-0 rounded-full" style={{ background: r.model.access === 'open' ? 'var(--cs-open)' : 'var(--cs-closed)' }} />
                             {r.model.name}
                             {r.model.note ? <span className="whitespace-nowrap text-[11.5px] text-ink-muted">{phone ? `${(r.model.clips ?? 0).toLocaleString()} clips` : r.model.note}</span> : null}
-                            {oa && oaFull && filters.compare !== 'voice' && (r.model.voiceClips?.['tts-openai'] ?? 0) < oaFull ? (
+                            {oa && oaInfo && filters.compare !== 'voice' && (r.model.voiceClips?.['tts-openai'] ?? 0) < expectedClips(r.model, oaInfo) ? (
                               <span className="whitespace-nowrap text-[11.5px] text-ink-muted">
-                                OpenAI {(r.model.voiceClips?.['tts-openai'] ?? 0).toLocaleString()}/{oaFull.toLocaleString()}
+                                OpenAI {(r.model.voiceClips?.['tts-openai'] ?? 0).toLocaleString()}/{expectedClips(r.model, oaInfo).toLocaleString()}
                               </span>
                             ) : null}
                           </span>
