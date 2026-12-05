@@ -32,6 +32,7 @@ export interface Cell {
   strict: number
   lenient: number
   mer: number
+  adjudicated?: number
 }
 
 export interface ExampleKey {
@@ -48,6 +49,7 @@ export interface Run {
   transcript: string
   strict: boolean
   lenient: boolean
+  adjudicated?: boolean
 }
 
 export interface Example {
@@ -70,44 +72,113 @@ export interface Results {
   examples: Example[]
 }
 
-export type VoiceFilter = Voice | 'both'
-export type Scoring = 'strict' | 'lenient'
+export type Scoring = 'strict' | 'lenient' | 'adjudicated'
+export type Compare = 'none' | 'voice' | 'lang' | 'category' | 'hint'
 
 export interface Filters {
+  access: Access[]
   langs: string[]
   cats: string[]
-  voice: VoiceFilter
-  hint: boolean
+  voices: Voice[]
+  hints: boolean[]
   scoring: Scoring
+  compare: Compare
 }
 
-export const DEFAULT_FILTERS: Filters = { langs: [], cats: [], voice: 'human', hint: false, scoring: 'strict' }
+export const DEFAULT_FILTERS: Filters = { access: [], langs: [], cats: [], voices: [], hints: [false], scoring: 'strict', compare: 'none' }
 
-export function filterCount(f: Filters, defaults: Filters = DEFAULT_FILTERS) {
+export const ACCESS_IDS: Access[] = ['closed', 'open']
+export const LANG_IDS = ['id', 'ko', 'zh', 'es', 'ja']
+export const CAT_IDS = ['1a', '1b', '2a', '2b', '3']
+export const VOICE_IDS: Voice[] = ['human', 'tts']
+const SCORINGS: Scoring[] = ['strict', 'lenient', 'adjudicated']
+const COMPARES: Compare[] = ['none', 'voice', 'lang', 'category', 'hint']
+
+function list<T extends string>(raw: string | null, allowed: readonly T[]): T[] {
+  if (!raw) return []
+  const out = raw.split(',').filter((x): x is T => (allowed as readonly string[]).includes(x))
+  return out.length === allowed.length ? [] : Array.from(new Set(out))
+}
+
+export function parseFilters(q: URLSearchParams): Filters {
+  const hint = q.get('hint')
+  const scoring = q.get('score') as Scoring | null
+  const compare = q.get('compare') as Compare | null
+  return {
+    access: list(q.get('weights'), ACCESS_IDS),
+    langs: list(q.get('lang'), LANG_IDS),
+    cats: list(q.get('cat'), CAT_IDS),
+    voices: list(q.get('voice'), VOICE_IDS),
+    hints: hint === 'on' ? [true] : hint === 'both' ? [] : [false],
+    scoring: scoring && SCORINGS.includes(scoring) ? scoring : 'strict',
+    compare: compare && COMPARES.includes(compare) ? compare : 'none',
+  }
+}
+
+export function writeFilters(f: Filters, base: URLSearchParams = new URLSearchParams()) {
+  const q = new URLSearchParams(base)
+  const put = (k: string, v: string | null) => (v ? q.set(k, v) : q.delete(k))
+  put('weights', f.access.join(','))
+  put('lang', f.langs.join(','))
+  put('cat', f.cats.join(','))
+  put('voice', f.voices.join(','))
+  put('hint', f.hints.length === 0 ? 'both' : f.hints[0] ? 'on' : null)
+  put('score', f.scoring === 'strict' ? null : f.scoring)
+  put('compare', f.compare === 'none' ? null : f.compare)
+  return q
+}
+
+export function filterCount(f: Filters) {
   return (
+    (f.access.length ? 1 : 0) +
     (f.langs.length ? 1 : 0) +
     (f.cats.length ? 1 : 0) +
-    (f.voice !== defaults.voice ? 1 : 0) +
-    (f.hint !== defaults.hint ? 1 : 0) +
-    (f.scoring !== defaults.scoring ? 1 : 0)
+    (f.voices.length ? 1 : 0) +
+    (f.hints.length === 1 && !f.hints[0] ? 0 : 1) +
+    (f.scoring !== 'strict' ? 1 : 0)
   )
+}
+
+export function hasAdjudicated(data: Results | null) {
+  return !!data && data.cells.some((c) => typeof c.adjudicated === 'number')
 }
 
 export interface Score {
   rate: number
   mer: number
   n: number
+  pass: number
+  lo: number
+  hi: number
 }
 
 export interface Scope {
   model?: string
   lang?: string
   category?: string
-  voice?: VoiceFilter
+  voice?: Voice
+  hint?: boolean
+  access?: Access
+}
+
+const EMPTY: Score = { rate: NaN, mer: NaN, n: 0, pass: 0, lo: NaN, hi: NaN }
+
+export function wilson(pass: number, n: number) {
+  if (!n) return [NaN, NaN] as const
+  const z = 1.96
+  const p = pass / n
+  const d = 1 + (z * z) / n
+  const c = (p + (z * z) / (2 * n)) / d
+  const h = (z * Math.sqrt((p * (1 - p)) / n + (z * z) / (4 * n * n))) / d
+  return [Math.max(0, c - h), Math.min(1, c + h)] as const
+}
+
+function passes(c: Cell, scoring: Scoring) {
+  if (scoring === 'adjudicated') return typeof c.adjudicated === 'number' ? c.adjudicated : c.lenient
+  return scoring === 'strict' ? c.strict : c.lenient
 }
 
 export function score(cells: Cell[], f: Filters, scope: Scope = {}): Score {
-  const voice = scope.voice ?? f.voice
   let pass = 0
   let n = 0
   let mer = 0
@@ -115,13 +186,15 @@ export function score(cells: Cell[], f: Filters, scope: Scope = {}): Score {
     if (scope.model && c.model !== scope.model) continue
     if (scope.lang ? c.lang !== scope.lang : f.langs.length && !f.langs.includes(c.lang)) continue
     if (scope.category ? c.category !== scope.category : f.cats.length && !f.cats.includes(c.category)) continue
-    if (voice !== 'both' && c.voice !== voice) continue
-    if (c.hint !== f.hint) continue
-    pass += f.scoring === 'strict' ? c.strict : c.lenient
+    if (scope.voice ? c.voice !== scope.voice : f.voices.length && !f.voices.includes(c.voice)) continue
+    if (scope.hint !== undefined ? c.hint !== scope.hint : f.hints.length && !f.hints.includes(c.hint)) continue
+    pass += passes(c, f.scoring)
     mer += c.mer * c.n
     n += c.n
   }
-  return n ? { rate: pass / n, mer: mer / n, n } : { rate: NaN, mer: NaN, n: 0 }
+  if (!n) return EMPTY
+  const [lo, hi] = wilson(pass, n)
+  return { rate: pass / n, mer: mer / n, n, pass, lo, hi }
 }
 
 export interface Ranked {
@@ -134,6 +207,7 @@ export interface Ranked {
 
 export function rank(data: Results, f: Filters): Ranked[] {
   return data.models
+    .filter((model) => !f.access.length || f.access.includes(model.access))
     .map((model) => ({
       model,
       rank: 0,
@@ -141,6 +215,7 @@ export function rank(data: Results, f: Filters): Ranked[] {
       human: score(data.cells, f, { model: model.id, voice: 'human' }).rate,
       tts: score(data.cells, f, { model: model.id, voice: 'tts' }).rate,
     }))
+    .filter((r) => r.score.n > 0)
     .sort((a, b) => b.score.rate - a.score.rate)
     .map((r, i) => ({ ...r, rank: i + 1 }))
 }
@@ -158,13 +233,11 @@ export const CATEGORY_SHORT: Record<string, string> = {
 }
 
 export function passed(run: Run, scoring: Scoring) {
+  if (scoring === 'adjudicated') return run.adjudicated ?? run.lenient
   return scoring === 'strict' ? run.strict : run.lenient
 }
 
-export function defaultVoice(data: Results): VoiceFilter {
-  const have = data.models.filter((m) => (m.humanRows ?? 0) >= 200).length
-  return data.models.length && have * 2 >= data.models.length ? 'human' : 'tts'
-}
+export const LANG_SHORT: Record<string, string> = { id: 'Indonesian', ko: 'Korean', zh: 'Mandarin', es: 'Spanish', ja: 'Japanese' }
 
 const ET = new Intl.DateTimeFormat('en-US', {
   timeZone: 'America/New_York',

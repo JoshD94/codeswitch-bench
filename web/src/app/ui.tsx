@@ -1,74 +1,38 @@
 import * as React from 'react'
 import { cn } from '@/lib/ad'
 import { useMediaQuery } from '@/lib/ad-hooks'
-import { FilterButton, FilterChecks, FilterPick } from '@/components/ui/filter-button'
-import { Pill } from '@/components/ui/status'
 import { Tooltip } from '@/components/ui/tooltip'
 import { Skeleton } from '@/components/ui/skeleton'
-import { filterCount, pct, pts, type Access, type Filters, type Results, type Scoring, type VoiceFilter } from './results'
-import { useStore } from './store'
+import { pct, pts, type Access } from './results'
 
 export function PageHeader({ title, children }: { title: React.ReactNode; children?: React.ReactNode }) {
   return (
-    <div className="flex min-h-control items-center justify-between gap-3">
-      <h1 className="min-w-0 truncate text-heading font-semibold text-ink">{title}</h1>
+    <div className="flex min-h-control items-center justify-between gap-3 pt-4">
+      <h1 className="min-w-0 truncate text-[22px] font-medium tracking-[-0.01em] text-ink md:text-[26px]">{title}</h1>
       {children ? <div className="flex shrink-0 items-center gap-2">{children}</div> : null}
     </div>
   )
 }
 
-export function FilterMenu({ voice = true, data }: { voice?: boolean; data: Results | null }) {
-  const { filters, defaults, setFilters } = useStore()
-  const set = (patch: Partial<Filters>) => setFilters({ ...filters, ...patch })
-  const count = filterCount(voice ? filters : { ...filters, voice: defaults.voice }, defaults)
+export function TextTabs<T extends string>({ value, onValueChange, options, ...aria }: { value: T; onValueChange: (v: T) => void; options: { value: T; label: string }[]; 'aria-label'?: string }) {
   return (
-    <FilterButton
-      count={count}
-      onClear={() => setFilters(voice ? defaults : { ...defaults, voice: filters.voice })}
-    >
-      <FilterChecks
-        label="Language"
-        value={filters.langs}
-        onValueChange={(langs) => set({ langs })}
-        options={(data?.languages ?? []).map((l) => ({ value: l.id, label: l.name }))}
-      />
-      <FilterChecks
-        label="Category"
-        value={filters.cats}
-        onValueChange={(cats) => set({ cats })}
-        options={(data?.categories ?? []).map((c) => ({ value: c.id, label: c.id }))}
-      />
-      {voice ? (
-        <FilterPick<VoiceFilter>
-          label="Voice"
-          value={filters.voice}
-          onValueChange={(v) => set({ voice: v })}
-          options={[
-            { value: 'human', label: 'Human' },
-            { value: 'tts', label: 'TTS' },
-            { value: 'both', label: 'Both' },
-          ]}
-        />
-      ) : null}
-      <FilterPick<'off' | 'on'>
-        label="Language hint"
-        value={filters.hint ? 'on' : 'off'}
-        onValueChange={(v) => set({ hint: v === 'on' })}
-        options={[
-          { value: 'off', label: 'No hint' },
-          { value: 'on', label: 'With hint' },
-        ]}
-      />
-      <FilterPick<Scoring>
-        label="Scoring"
-        value={filters.scoring}
-        onValueChange={(v) => set({ scoring: v })}
-        options={[
-          { value: 'strict', label: 'Strict' },
-          { value: 'lenient', label: 'Lenient' },
-        ]}
-      />
-    </FilterButton>
+    <div role="radiogroup" aria-label={aria['aria-label']} className="flex flex-wrap items-center gap-x-3 gap-y-1">
+      {options.map((o) => (
+        <button
+          key={o.value}
+          type="button"
+          role="radio"
+          aria-checked={o.value === value}
+          onClick={() => onValueChange(o.value)}
+          className={cn(
+            'h-7 cursor-pointer border-b text-[12.5px] transition-colors',
+            o.value === value ? 'border-ink text-ink' : 'border-transparent text-ink-muted hover:text-ink',
+          )}
+        >
+          {o.label}
+        </button>
+      ))}
+    </div>
   )
 }
 
@@ -78,9 +42,10 @@ export function TileRow({ children }: { children: React.ReactNode }) {
 
 export function AccessTag({ access }: { access: Access }) {
   return (
-    <Pill tone="neutral" className="min-w-14 justify-center">
+    <span className="inline-flex items-center gap-1.5 text-[12.5px] text-ink-muted">
+      <span className="size-1.5 rounded-full" style={{ background: access === 'open' ? 'var(--cs-open)' : 'var(--cs-closed)' }} />
       {access === 'open' ? 'Open' : 'Closed'}
-    </Pill>
+    </span>
   )
 }
 

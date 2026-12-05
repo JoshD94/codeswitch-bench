@@ -14,7 +14,7 @@ export function Card({ interactive, inset = "pad", className, ...props }: CardPr
   return (
     <div
       className={cn(
-        "rounded-card bg-surface shadow-card",
+        "rounded-card border border-line bg-surface",
         inset === "pad" && "p-pad",
         inset === "nest" && "p-[calc(var(--ad-nest)*2)]",
         interactive && "cursor-pointer transition-[translate,scale,box-shadow] duration-[150ms] ease-ad hover:-translate-y-0.5 hover:shadow-raised focus-visible:-translate-y-0.5 focus-visible:shadow-raised active:scale-[0.99]",

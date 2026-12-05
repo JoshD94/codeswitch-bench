@@ -33,15 +33,18 @@ function applyTheme(t: 'light' | 'dark') {
 }
 
 function Wordmark() {
+  const { search } = useLocation()
   return (
-    <NavLink to="/" className="flex shrink-0 items-center gap-2 rounded-item text-title font-semibold tracking-[-0.01em] text-ink">
+    <NavLink to={{ pathname: '/', search }} className="flex shrink-0 items-center gap-2 text-[19px] font-medium tracking-[-0.03em] text-ink">
       <span aria-hidden className="flex h-4 items-end gap-[2px]">
-        <span className="h-2 w-[3px] rounded-full bg-chart-3" />
-        <span className="h-4 w-[3px] rounded-full bg-chart-1" />
-        <span className="h-3 w-[3px] rounded-full bg-chart-3" />
-        <span className="h-1.5 w-[3px] rounded-full bg-chart-1" />
+        <span className="h-2 w-[3px] rounded-full bg-ink" />
+        <span className="h-4 w-[3px] rounded-full bg-open" />
+        <span className="h-3 w-[3px] rounded-full bg-ink" />
+        <span className="h-1.5 w-[3px] rounded-full bg-open" />
       </span>
-      CodeSwitch Bench
+      <span>
+        codeswitch<span className="text-ink-muted">bench</span>
+      </span>
     </NavLink>
   )
 }
@@ -52,8 +55,12 @@ export function Shell() {
   const { data } = useStore()
   const location = useLocation()
   const navigate = useNavigate()
-  React.useEffect(() => applyTheme(theme), [theme])
-  React.useEffect(() => window.scrollTo(0, 0), [location.pathname])
+  React.useEffect(() => {
+    applyTheme(theme)
+  }, [theme])
+  React.useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [location.pathname])
   const onTheme = (v: ThemeChoice) => {
     const t = v === 'light' ? 'light' : 'dark'
     applyTheme(t)
@@ -67,39 +74,44 @@ export function Shell() {
   const active = (to: string) => (to === '/' ? location.pathname === '/' || location.pathname.startsWith('/models') : location.pathname.startsWith(to))
   return (
     <div className="min-h-dvh bg-page text-body text-ink">
-      <header className="sticky top-0 z-30 bg-page">
-        <div className="mx-auto flex h-14 max-w-[1280px] items-center gap-6 px-4 md:px-6">
+      <header className="sticky top-0 z-30 border-b border-line bg-page/90 backdrop-blur">
+        <div className="mx-auto flex h-14 max-w-[1440px] items-center gap-8 px-4 md:px-7">
           <Wordmark />
           {phone ? null : (
-            <nav className="flex min-w-0 items-center gap-1">
+            <nav className="flex h-full min-w-0 items-stretch gap-6">
               {NAV.map((n) => (
                 <NavLink
                   key={n.to}
-                  to={n.to}
+                  to={{ pathname: n.to, search: location.search }}
                   className={cn(
-                    'inline-flex h-item items-center gap-2 whitespace-nowrap rounded-control px-2.5 text-body ad-press active:scale-[0.97] [&_svg]:size-4',
-                    active(n.to) ? 'bg-fill-strong font-medium text-ink' : 'text-ink-muted hover:bg-fill hover:text-ink',
+                    'inline-flex items-center whitespace-nowrap border-b text-[13px] transition-colors',
+                    active(n.to) ? 'border-ink text-ink' : 'border-transparent text-ink-muted hover:text-ink',
                   )}
                 >
-                  <n.icon />
                   {n.label}
                 </NavLink>
               ))}
             </nav>
           )}
-          <div className="ml-auto flex items-center gap-2">
-            {data?.preview ? <Pill>Preview data</Pill> : data ? <span className="hidden whitespace-nowrap text-small text-ink-muted sm:inline">{updatedLabel(data.generatedAt)}</span> : null}
+          <div className="ml-auto flex items-center gap-3">
+            {data?.preview ? <Pill>Preview data</Pill> : data ? <span className="hidden whitespace-nowrap text-[12px] text-ink-muted sm:inline">{updatedLabel(data.generatedAt)}</span> : null}
             <ThemeSwitch value={theme} onValueChange={onTheme} system={false} iconOnly />
           </div>
         </div>
       </header>
-      <main className={cn('mx-auto max-w-[1280px] px-4 pt-2 md:px-6', phone ? 'pb-28' : 'pb-10')}>
+      <main className={cn('mx-auto max-w-[1440px] px-4 md:px-7', phone ? 'pb-28' : 'pb-10')}>
         <Outlet />
       </main>
+      <footer className={cn('mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-2 border-t border-line px-4 py-4 text-[12px] text-ink-muted md:px-7', phone && 'mb-24')}>
+        <span>CodeSwitch Bench · speech-to-text on code-switched speech</span>
+        <a className="hover:text-ink" href="https://github.com/JoshD94/codeswitch-bench" target="_blank" rel="noreferrer">
+          Source on GitHub
+        </a>
+      </footer>
       {phone ? (
         <MobileTabBar aria-label="Pages">
           {NAV.map((n) => (
-            <MobileTab key={n.to} icon={n.icon} label={n.short} active={active(n.to)} onClick={() => navigate(n.to)} />
+            <MobileTab key={n.to} icon={n.icon} label={n.short} active={active(n.to)} onClick={() => navigate({ pathname: n.to, search: location.search })} />
           ))}
         </MobileTabBar>
       ) : null}
