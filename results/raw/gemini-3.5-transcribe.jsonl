@@ -11,7 +11,6 @@
 {"id": "ko-3-029", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Can you review my PR? 오늘 안에 배포해야 돼서.", "seconds_audio": 3.736, "seconds_wall": 1.443, "error": null}
 {"id": "zh-2b-036", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "这个需求很 urgent，今天要做完。", "seconds_audio": 3.187, "seconds_wall": 1.474, "error": null}
 {"id": "zh-2a-050", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "天气预报说下午有 thunderstorm。", "seconds_audio": 3.187, "seconds_wall": 1.138, "error": null}
-{"id": "es-1a-004", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Bueno, let's start the meeting without him.", "seconds_audio": 2.612, "seconds_wall": 1.2, "error": null}
 {"id": "ko-1a-026", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Our team needs a better 전략 for next year.", "seconds_audio": 2.952, "seconds_wall": 1.265, "error": null}
 {"id": "zh-1a-049", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The flight is delayed. I'm stuck at the 机场.", "seconds_audio": 3.109, "seconds_wall": 1.26, "error": null}
 {"id": "zh-1a-020", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Looks like the FTSE went down again last night.", "seconds_audio": 3.109, "seconds_wall": 1.371, "error": null}
@@ -254,7 +253,6 @@
 {"id": "ko-2a-041", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "그 고객 요청은 좀 unreasonable 한 것 같아요.", "seconds_audio": 3.736, "seconds_wall": 1.14, "error": null}
 {"id": "ko-2b-007", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "코드 리뷰 끝나면 바로 스테이징에 배포할게요.", "seconds_audio": 3.187, "seconds_wall": 1.265, "error": null}
 {"id": "ko-1a-031", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "My manager said our metro dropped last month.", "seconds_audio": 3.422, "seconds_wall": 1.157, "error": null}
-{"id": "es-1a-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Claro, I can join the call at three.", "seconds_audio": 2.534, "seconds_wall": 1.344, "error": null}
 {"id": "id-2b-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Budgetnya cuma cukup buat 2 bulan lagi.", "seconds_audio": 3.109, "seconds_wall": 2.829, "error": null}
 {"id": "id-2a-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Para apa tadi? Aku enggak fokus, soalnya kurang sleep.", "seconds_audio": 4.232, "seconds_wall": 1.441, "error": null}
 {"id": "ko-1b-013", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "We had gamja-tang at 2:00 a.m. after the deadline.", "seconds_audio": 3.187, "seconds_wall": 1.324, "error": null}
@@ -391,7 +389,6 @@
 {"id": "id-1b-036", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The shipment is stuck at Tanjung Priok again.", "seconds_audio": 2.952, "seconds_wall": 1.033, "error": null}
 {"id": "id-2a-018", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Tolong taruh kontraknya di drawer paling bawah ya.", "seconds_audio": 2.952, "seconds_wall": 1.008, "error": null}
 {"id": "zh-1a-028", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "For this trip, my 预算 is pretty tight.", "seconds_audio": 3.187, "seconds_wall": 1.319, "error": null}
-{"id": "es-2b-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Te paso el link de la llamada por WhatsApp.", "seconds_audio": 2.456, "seconds_wall": 1.162, "error": null}
 {"id": "id-3-040", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I'll be late to the office. Ban motor aku bocor.", "seconds_audio": 4.075, "seconds_wall": 1.234, "error": null}
 {"id": "ko-1b-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "We're holding the workshop on Jeju-do in April.", "seconds_audio": 3.187, "seconds_wall": 1.437, "error": null}
 {"id": "ko-3-042", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The numbers don't add up. 회계팀에 다시 물어봐야겠어.", "seconds_audio": 4.545, "seconds_wall": 1.096, "error": null}
@@ -555,7 +552,6 @@
 {"id": "ko-2b-010", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "그거는 제가 follow up 할게요.", "seconds_audio": 2.299, "seconds_wall": 1.199, "error": null}
 {"id": "zh-2b-031", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "我晚上要 debug 一下这个接口。", "seconds_audio": 2.534, "seconds_wall": 1.262, "error": null}
 {"id": "es-1b-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The Madrid team took us out for salmorejo after the pitch.", "seconds_audio": 3.422, "seconds_wall": 1.375, "error": null}
-{"id": "es-1a-004", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Bueno, let's start the meeting without him.", "seconds_audio": 2.612, "seconds_wall": 1.131, "error": null}
 {"id": "id-3-003", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Rapatnya diundur ke sore, so I'll grab lunch first.", "seconds_audio": 3.892, "seconds_wall": 1.236, "error": null}
 {"id": "ja-1b-003", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Let's grab takoyaki near the station after work.", "seconds_audio": 2.952, "seconds_wall": 1.247, "error": null}
 {"id": "ko-2b-001", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "내일 미팅 몇 시야? 나 오전에 병원 가야 돼.", "seconds_audio": 3.5, "seconds_wall": 1.144, "error": null}
@@ -912,7 +908,6 @@
 {"id": "id-2a-041", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Jangan lupa bawa payung, kayaknya mau storm.", "seconds_audio": 3.187, "seconds_wall": 1.254, "error": null}
 {"id": "id-1a-020", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Can you ask the vendor for the harga before we decide?", "seconds_audio": 3.422, "seconds_wall": 1.14, "error": null}
 {"id": "id-3-050", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I already paid for the hotel. Tinggal cari tiket pesawatnya.", "seconds_audio": 4.075, "seconds_wall": 1.383, "error": null}
-{"id": "es-2b-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Te paso el link de la llamada por WhatsApp.", "seconds_audio": 2.456, "seconds_wall": 1.197, "error": null}
 {"id": "ko-1a-035", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Let's talk about it over 점심.", "seconds_audio": 2.456, "seconds_wall": 1.113, "error": null}
 {"id": "zh-2b-041", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "我们来 brainstorm 一下新名字。", "seconds_audio": 2.456, "seconds_wall": 1.108, "error": null}
 {"id": "id-2a-050", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Hasil audit kemarin bikin semua orang di divisi keuangan worried.", "seconds_audio": 4.702, "seconds_wall": 1.189, "error": null}
@@ -931,7 +926,6 @@
 {"id": "ko-2b-002", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "이 숫자들 오늘까지 한 번만 체크해 주세요.", "seconds_audio": 3.657, "seconds_wall": 1.211, "error": null}
 {"id": "id-1b-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The client sent the whole team a box of klepon.", "seconds_audio": 3.265, "seconds_wall": 1.178, "error": null}
 {"id": "ja-1a-001", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "The资料 for tomorrow's client call isn't ready yet.", "seconds_audio": 3.344, "seconds_wall": 1.257, "error": null}
-{"id": "es-1a-003", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Mira, the numbers are actually better than last quarter.", "seconds_audio": 3.187, "seconds_wall": 1.145, "error": null}
 {"id": "ko-3-009", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "지하철이 갑자기 멈춰서 I'll be about 10 minutes late.", "seconds_audio": 4.153, "seconds_wall": 1.274, "error": null}
 {"id": "id-1a-045", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I submitted the reimbursement form tadi pagi.", "seconds_audio": 2.612, "seconds_wall": 1.206, "error": null}
 {"id": "es-1b-001", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Let's grab chilaquiles before the client meeting.", "seconds_audio": 2.534, "seconds_wall": 1.089, "error": null}
@@ -943,7 +937,6 @@
 {"id": "id-2a-007", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Angri banget dia pas klien batalin kontraknya.", "seconds_audio": 3.579, "seconds_wall": 1.15, "error": null}
 {"id": "zh-1a-026", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Did you eat 早饭 before the stand-up?", "seconds_audio": 2.534, "seconds_wall": 0.963, "error": null}
 {"id": "ko-2a-038", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "오늘 오후 회의는 진짜 너무 boring했어.", "seconds_audio": 3.579, "seconds_wall": 1.135, "error": null}
-{"id": "es-1a-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Claro, I can join the call at three.", "seconds_audio": 2.534, "seconds_wall": 1.176, "error": null}
 {"id": "ko-1b-040", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "We're flying home for Seollal next week.", "seconds_audio": 2.456, "seconds_wall": 1.115, "error": null}
 {"id": "ko-1b-026", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I took the KTX from Seoul to Daegu for the pitch.", "seconds_audio": 3.736, "seconds_wall": 1.218, "error": null}
 {"id": "zh-2b-007", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "我明天再 follow up 一下这个客户。", "seconds_audio": 2.534, "seconds_wall": 1.296, "error": null}
@@ -1126,7 +1119,6 @@
 {"id": "ko-2a-007", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "콘서트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.187, "seconds_wall": 1.172, "error": null}
 {"id": "zh-1a-045", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I lost the receipt for the 出租车.", "seconds_audio": 2.456, "seconds_wall": 1.173, "error": null}
 {"id": "ja-2a-007", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "コウラカが今日休みだから、代わりに出るよ。", "seconds_audio": 3.109, "seconds_wall": 1.143, "error": null}
-{"id": "es-2b-034", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Vamos a hacer un webinar para los clientes nuevos.", "seconds_audio": 3.03, "seconds_wall": 1.276, "error": null}
 {"id": "ja-2a-043", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "あの新人、すごくポライトだね。", "seconds_audio": 2.952, "seconds_wall": 1.295, "error": null}
 {"id": "es-1a-040", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Send me the final version when it's ready, por favor.", "seconds_audio": 2.717, "seconds_wall": 1.305, "error": null}
 {"id": "es-2b-020", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "El performance del equipo mejoró mucho este trimestre.", "seconds_audio": 3.579, "seconds_wall": 1.379, "error": null}
@@ -1147,7 +1139,6 @@
 {"id": "zh-3-043", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I'm working remotely today. 有事给我发消息。", "seconds_audio": 3.422, "seconds_wall": 1.23, "error": null}
 {"id": "es-2a-028", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "No encuentro las llaves de la oficina por ningún lado.", "seconds_audio": 3.265, "seconds_wall": 1.267, "error": null}
 {"id": "ja-2b-049", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "次のマイルストーンは3月末です。", "seconds_audio": 2.952, "seconds_wall": 1.151, "error": null}
-{"id": "es-2b-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Hay que hacer el deploy antes de las seis.", "seconds_audio": 2.612, "seconds_wall": 1.239, "error": null}
 {"id": "ja-2a-022", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "部長のハンドライティング、読めないんだけど。", "seconds_audio": 3.422, "seconds_wall": 1.039, "error": null}
 {"id": "id-2b-021", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Aplikasi nya nge-crash terus kalau dibuka di HP lama.", "seconds_audio": 3.657, "seconds_wall": 1.014, "error": null}
 {"id": "ja-2a-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "この引き出しに予備の鍵が入ってます。", "seconds_audio": 2.795, "seconds_wall": 0.994, "error": null}
@@ -1175,7 +1166,6 @@
 {"id": "ko-1b-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.344, "seconds_wall": 1.321, "error": null}
 {"id": "es-2b-030", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "El freelancer entrega los diseños mañana.", "seconds_audio": 2.873, "seconds_wall": 1.036, "error": null}
 {"id": "ja-2a-028", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "新しい同僚、すごく優秀なんです。", "seconds_audio": 3.344, "seconds_wall": 1.048, "error": null}
-{"id": "es-1a-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "La verdad, I didn't read the whole proposal.", "seconds_audio": 3.344, "seconds_wall": 1.191, "error": null}
 {"id": "id-2a-043", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Kantor kita pindah ke lantai lima, sebelah elevator.", "seconds_audio": 3.422, "seconds_wall": 1.205, "error": null}
 {"id": "ja-2a-031", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "このシップメント、いつ届く予定ですか？", "seconds_audio": 3.109, "seconds_wall": 1.086, "error": null}
 {"id": "es-3-023", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Tengo que recoger a mi hija a las cuatro, so I'll leave early.", "seconds_audio": 4.075, "seconds_wall": 1.258, "error": null}
@@ -1248,7 +1238,6 @@
 {"id": "ko-3-023", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "택배 상자가 아직 안 왔어. Can you check the tracking number?", "seconds_audio": 3.814, "seconds_wall": 1.344, "error": null}
 {"id": "ja-2a-045", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "まあ、いろいろあったけど、anyway", "seconds_audio": 2.795, "seconds_wall": 1.054, "error": null}
 {"id": "es-1a-040", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Send me the final version when it's ready, por favor.", "seconds_audio": 2.717, "seconds_wall": 1.075, "error": null}
-{"id": "es-2b-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Ya está listo el dashboard de ventas.", "seconds_audio": 2.377, "seconds_wall": 0.99, "error": null}
 {"id": "ja-1b-033", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I'm staying in Namba for the Osaka trip.", "seconds_audio": 2.873, "seconds_wall": 1.12, "error": null}
 {"id": "ja-1b-049", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I'm craving skimming after this long meeting.", "seconds_audio": 3.344, "seconds_wall": 1.064, "error": null}
 {"id": "ko-1a-046", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "After this launch, I really need a 휴가.", "seconds_audio": 3.5, "seconds_wall": 1.152, "error": null}
@@ -1267,7 +1256,6 @@
 {"id": "ja-3-039", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I'll resend the contract tonight. 印鑑を押して返送してください。", "seconds_audio": 4.78, "seconds_wall": 1.389, "error": null}
 {"id": "ja-3-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "契約の更新は来月だから、we still have time to negotiate.", "seconds_audio": 4.624, "seconds_wall": 1.056, "error": null}
 {"id": "es-2a-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "El proveedor dice que el pedido llega next week.", "seconds_audio": 3.187, "seconds_wall": 1.081, "error": null}
-{"id": "es-2b-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Ya está listo el dashboard de ventas.", "seconds_audio": 2.377, "seconds_wall": 1.145, "error": null}
 {"id": "id-1b-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Is there any sambal matah left from the team lunch?", "seconds_audio": 3.03, "seconds_wall": 1.065, "error": null}
 {"id": "zh-1b-022", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The tan tan mein at the place near work is really spicy.", "seconds_audio": 3.892, "seconds_wall": 1.072, "error": null}
 {"id": "es-1a-030", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "We're still waiting on the firma from legal.", "seconds_audio": 2.534, "seconds_wall": 1.02, "error": null}
@@ -1282,8 +1270,6 @@
 {"id": "id-2b-040", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Karyawan barunya lagi di-onboard sama tim HR.", "seconds_audio": 3.344, "seconds_wall": 1.047, "error": null}
 {"id": "ja-1b-021", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The proposal still needs a 登记 from three departments.", "seconds_audio": 3.579, "seconds_wall": 1.274, "error": null}
 {"id": "ja-1a-034", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I can't find my 年糕 anywhere today.", "seconds_audio": 2.873, "seconds_wall": 1.976, "error": null}
-{"id": "es-2b-026", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Ya les mandé el reminder a todos los asistentes.", "seconds_audio": 3.344, "seconds_wall": 1.174, "error": null}
-{"id": "es-1a-003", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Mira, the numbers are actually better than last quarter.", "seconds_audio": 3.187, "seconds_wall": 1.123, "error": null}
 {"id": "zh-3-049", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I finished the slides last night. 你看看哪里需要调整。", "seconds_audio": 4.075, "seconds_wall": 1.007, "error": null}
 {"id": "id-3-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The shipment arrived this morning, tapi kardusnya basah semua.", "seconds_audio": 4.075, "seconds_wall": 1.506, "error": null}
 {"id": "ja-2b-037", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "本番でまたバグが出たみたい。", "seconds_audio": 2.717, "seconds_wall": 1.503, "error": null}
@@ -1353,7 +1339,6 @@
 {"id": "ja-2b-035", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "テスト通ったらマージしちゃっていいよ。", "seconds_audio": 2.456, "seconds_wall": 1.26, "error": null}
 {"id": "ko-2a-050", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "어제 회식 끝나고 나왔는데 밖에 완전 freezing이었어.", "seconds_audio": 4.467, "seconds_wall": 1.211, "error": null}
 {"id": "zh-2a-029", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "会议室的 chairs 不够了，再搬几个吧。", "seconds_audio": 3.03, "seconds_wall": 1.324, "error": null}
-{"id": "es-1b-021", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "We're opening a second office in Medellín next year.", "seconds_audio": 3.109, "seconds_wall": 1.643, "error": null}
 {"id": "ja-1b-041", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Learning proper keigo is the hardest part of my new job.", "seconds_audio": 3.997, "seconds_wall": 1.127, "error": null}
 {"id": "ja-3-021", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "この提案は悪くないけど, the pricing feels a bit high.", "seconds_audio": 4.624, "seconds_wall": 1.397, "error": null}
 {"id": "ja-2b-044", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "FYI、明日オフィス閉まってます。", "seconds_audio": 3.265, "seconds_wall": 1.053, "error": null}
@@ -1385,7 +1370,6 @@
 {"id": "ko-2b-004", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "팀장님이 내일까지 기획안에 피드백 주실 거예요.", "seconds_audio": 3.814, "seconds_wall": 1.121, "error": null}
 {"id": "es-1a-039", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The new intern is honestly very trabajador.", "seconds_audio": 3.344, "seconds_wall": 1.18, "error": null}
 {"id": "es-1b-017", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I brought agua de Jamaica for the afternoon workshop.", "seconds_audio": 2.952, "seconds_wall": 0.953, "error": null}
-{"id": "es-1b-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Our team offsite is in Oaxaca this spring.", "seconds_audio": 2.873, "seconds_wall": 1.011, "error": null}
 {"id": "ja-1a-017", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The interview with the new candidate starts at 3:00.", "seconds_audio": 2.795, "seconds_wall": 1.259, "error": null}
 {"id": "ja-3-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I'm off next week. 久しぶりに実家に帰るんだ。", "seconds_audio": 4.075, "seconds_wall": 1.154, "error": null}
 {"id": "zh-3-037", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I already pushed the fix. 你重新部署一下试试。", "seconds_audio": 3.892, "seconds_wall": 1.141, "error": null}
@@ -1452,7 +1436,6 @@
 {"id": "ja-3-036", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The flight got delayed. 到着は夜10時くらいになります。", "seconds_audio": 4.702, "seconds_wall": 1.174, "error": null}
 {"id": "ko-1b-046", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "That old ballad is so full of han, honestly.", "seconds_audio": 3.736, "seconds_wall": 1.046, "error": null}
 {"id": "ja-1b-012", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "My senpai showed me how the expense system works.", "seconds_audio": 3.5, "seconds_wall": 1.105, "error": null}
-{"id": "es-1a-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "La verdad, I didn't read the whole proposal.", "seconds_audio": 3.344, "seconds_wall": 1.209, "error": null}
 {"id": "id-1b-038", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "My mom can't make it this Sunday. She has a risan.", "seconds_audio": 3.422, "seconds_wall": 1.093, "error": null}
 {"id": "es-2a-012", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Ojalá nos aprueben el presupuesto el lunes.", "seconds_audio": 3.187, "seconds_wall": 1.556, "error": null}
 {"id": "zh-1b-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I could eat 凉皮 every single day in summer.", "seconds_audio": 3.5, "seconds_wall": 1.082, "error": null}
@@ -1506,7 +1489,6 @@
 {"id": "ja-1b-037", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "The team trip is to Osaka this year.", "seconds_audio": 2.534, "seconds_wall": 1.082, "error": null}
 {"id": "zh-2b-017", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "我帮你 schedule 一下下周的时间。", "seconds_audio": 2.717, "seconds_wall": 1.08, "error": null}
 {"id": "id-1a-050", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Finance finally approved the budget, so everyone is senang.", "seconds_audio": 4.624, "seconds_wall": 1.066, "error": null}
-{"id": "es-1a-015", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Afortunadamente, the client liked the demo.", "seconds_audio": 2.795, "seconds_wall": 1.356, "error": null}
 {"id": "ko-3-044", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "We need more people on this. 신입 한 명 더 뽑을까요?", "seconds_audio": 4.075, "seconds_wall": 1.049, "error": null}
 {"id": "es-1b-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "My Colombian co-worker calls everyone parce.", "seconds_audio": 3.187, "seconds_wall": 1.062, "error": null}
 {"id": "ja-2b-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "この案件、山田さんにアサインしました。", "seconds_audio": 3.03, "seconds_wall": 1.046, "error": null}
@@ -1587,7 +1569,6 @@
 {"id": "ko-2b-046", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 2.612, "seconds_wall": 1.207, "error": null}
 {"id": "zh-2b-015", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "invoice 我已经发给财务了。", "seconds_audio": 2.612, "seconds_wall": 1.274, "error": null}
 {"id": "zh-3-023", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "You 银行卡被冻结了, I can't pay the vendor today.", "seconds_audio": 3.736, "seconds_wall": 1.482, "error": null}
-{"id": "es-2b-034", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Vamos a hacer un webinar para los clientes nuevos.", "seconds_audio": 3.03, "seconds_wall": 1.377, "error": null}
 {"id": "ja-2b-027", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "送る前に1回チェックしてもらえる？", "seconds_audio": 2.795, "seconds_wall": 1.262, "error": null}
 {"id": "ja-3-033", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Before you sign anything, 条件をしっかり読んでね。", "seconds_audio": 3.814, "seconds_wall": 1.418, "error": null}
 {"id": "ja-2b-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "新人のオンボーディング、誰が担当する？", "seconds_audio": 3.344, "seconds_wall": 1.225, "error": null}
@@ -1603,7 +1584,6 @@
 {"id": "ko-1b-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "We walked along Cheonggyecheon after the client lunch.", "seconds_audio": 3.265, "seconds_wall": 1.446, "error": null}
 {"id": "ko-1b-011", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "There's a great bibimbap spot near the client's office.", "seconds_audio": 3.109, "seconds_wall": 1.248, "error": null}
 {"id": "ja-2a-020", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "明日、空港まで迎えに行くね。", "seconds_audio": 2.534, "seconds_wall": 0.992, "error": null}
-{"id": "es-3-046", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I'm leaving early today. Tengo cita con el dentista.", "seconds_audio": 3.5, "seconds_wall": 1.187, "error": null}
 {"id": "zh-3-025", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "这个设计稿还要改，the client hated the colors.", "seconds_audio": 4.232, "seconds_wall": 1.207, "error": null}
 {"id": "ja-3-020", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "子供が熱を出したので、I'm going to log off early today.", "seconds_audio": 4.232, "seconds_wall": 1.018, "error": null}
 {"id": "es-2a-021", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Tengo que ir al bank antes de que cierre.", "seconds_audio": 2.456, "seconds_wall": 1.199, "error": null}
@@ -1611,7 +1591,6 @@
 {"id": "id-2b-038", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Bos minta report-nya dikirim sebelum jam 05.00.", "seconds_audio": 3.187, "seconds_wall": 1.125, "error": null}
 {"id": "ko-3-038", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Thanks for covering for me. 다음에 밥 살게.", "seconds_audio": 2.952, "seconds_wall": 1.433, "error": null}
 {"id": "ko-2b-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "투자자 피치가 갑자기 다음 주로 잡혔어요.", "seconds_audio": 3.265, "seconds_wall": 1.021, "error": null}
-{"id": "es-1b-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Our team offsite is in Oaxaca this spring.", "seconds_audio": 2.873, "seconds_wall": 1.02, "error": null}
 {"id": "ja-1a-021", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I'm going on a shutchou to Singapore next week.", "seconds_audio": 2.952, "seconds_wall": 1.046, "error": null}
 {"id": "es-2b-046", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Manda el brief del proyecto para empezar.", "seconds_audio": 2.456, "seconds_wall": 1.163, "error": null}
 {"id": "ko-2b-050", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "이번 달 매출 데이터 좀 뽑아주세요.", "seconds_audio": 2.873, "seconds_wall": 1.019, "error": null}
@@ -1634,7 +1613,6 @@
 {"id": "es-2a-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "¿Alguien me presta una pen para firmar?", "seconds_audio": 2.299, "seconds_wall": 1.09, "error": null}
 {"id": "ja-1a-041", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "My flight leaves early, so I'm going straight to the クーコル.", "seconds_audio": 3.579, "seconds_wall": 1.12, "error": null}
 {"id": "id-2a-040", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Kantor klien baru kita ada di pinggir river.", "seconds_audio": 3.03, "seconds_wall": 1.084, "error": null}
-{"id": "es-3-046", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I'm leaving early today. Tengo cita con el dentista.", "seconds_audio": 3.5, "seconds_wall": 1.284, "error": null}
 {"id": "ko-2a-021", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "그 회사 작년에 employees가 거의 다 그만뒀대.", "seconds_audio": 3.997, "seconds_wall": 1.219, "error": null}
 {"id": "ko-1b-028", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Shopping in Myeongdong is a nightmare on weekends.", "seconds_audio": 3.657, "seconds_wall": 1.907, "error": null}
 {"id": "ja-3-045", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The deadline is tight. 週末も働くことになりそう。", "seconds_audio": 4.389, "seconds_wall": 1.08, "error": null}
@@ -1674,7 +1652,6 @@
 {"id": "zh-3-028", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "The server is down again. 你能不能帮我看一下日志？", "seconds_audio": 4.153, "seconds_wall": 1.161, "error": null}
 {"id": "es-2b-031", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "¿Me pasas el password del servidor de pruebas?", "seconds_audio": 2.795, "seconds_wall": 128.271, "error": null}
 {"id": "zh-3-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I'll be late to stand up. 我孩子今天发烧了。", "seconds_audio": 3.579, "seconds_wall": 127.932, "error": null}
-{"id": "es-2b-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Hay que hacer el deploy antes de las seis.", "seconds_audio": 2.612, "seconds_wall": 128.197, "error": null}
 {"id": "ja-2b-023", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "キックオフは来週の月曜にしましょう。", "seconds_audio": 2.952, "seconds_wall": 127.934, "error": null}
 {"id": "es-1a-033", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Don't worry, I'll send you the file ahorita.", "seconds_audio": 2.795, "seconds_wall": 127.808, "error": null}
 {"id": "es-1b-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I'm meeting the client for coffee in Coyoacán.", "seconds_audio": 2.534, "seconds_wall": 127.789, "error": null}
@@ -1765,7 +1742,6 @@
 {"id": "id-3-039", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The client loved the design, cuma warnanya minta diganti.", "seconds_audio": 4.31, "seconds_wall": 1.186, "error": null}
 {"id": "es-2b-037", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Necesito que me forwardees el correo del cliente.", "seconds_audio": 3.187, "seconds_wall": 1.36, "error": null}
 {"id": "es-2a-011", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Luckily, el servidor no se cayó durante la demo.", "seconds_audio": 3.344, "seconds_wall": 1.063, "error": null}
-{"id": "es-3-042", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "We hit our sales target. Vamos a celebrar el viernes.", "seconds_audio": 3.657, "seconds_wall": 1.36, "error": null}
 {"id": "es-3-041", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The printer is broken again. Que alguien llame al técnico.", "seconds_audio": 3.814, "seconds_wall": 1.194, "error": null}
 {"id": "id-2a-013", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Harganya udah cheap kok dibanding vendor lain.", "seconds_audio": 3.187, "seconds_wall": 1.091, "error": null}
 {"id": "ja-2b-020", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "今週のタスクが多すぎて終わらない。", "seconds_audio": 3.03, "seconds_wall": 1.171, "error": null}
@@ -1782,7 +1758,6 @@
 {"id": "es-2b-020", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "El performance del equipo mejoró mucho este trimestre.", "seconds_audio": 3.579, "seconds_wall": 1.439, "error": null}
 {"id": "zh-3-013", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "这份报告写得太长了， can you cut it to one page?", "seconds_audio": 4.232, "seconds_wall": 1.301, "error": null}
 {"id": "ja-2a-050", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "部長の説明、全然コンビンシングじゃなかった。", "seconds_audio": 3.814, "seconds_wall": 1.2, "error": null}
-{"id": "es-1a-013", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Rápido, send me the contract before five.", "seconds_audio": 2.873, "seconds_wall": 1.129, "error": null}
 {"id": "ko-1b-043", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I spent all Sunday at a jjimjilbang to recover.", "seconds_audio": 3.344, "seconds_wall": 1.134, "error": null}
 {"id": "id-1b-042", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "P'ak Boodi from procurement still hasn't signed the PO.", "seconds_audio": 3.657, "seconds_wall": 1.103, "error": null}
 {"id": "ja-1a-040", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Please loop in the whole 部署.", "seconds_audio": 2.612, "seconds_wall": 1.213, "error": null}
@@ -1884,7 +1859,6 @@
 {"id": "zh-3-018", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "数据库连不上了，did someone change the password?", "seconds_audio": 3.814, "seconds_wall": 1.312, "error": null}
 {"id": "ja-2a-050", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "部長の説明、全然コンビンシングじゃなかった。", "seconds_audio": 3.814, "seconds_wall": 1.003, "error": null}
 {"id": "ja-2a-022", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "部長のハンドライティング、読めないんだけど。", "seconds_audio": 3.422, "seconds_wall": 1.082, "error": null}
-{"id": "es-2a-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Again se cayó el internet en la oficina.", "seconds_audio": 2.952, "seconds_wall": 1.136, "error": null}
 {"id": "es-1b-049", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "HR says the aguinaldo goes out next week.", "seconds_audio": 2.873, "seconds_wall": 0.996, "error": null}
 {"id": "id-2b-029", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Laporannya udah aku submit tadi pagi lewat sistem.", "seconds_audio": 3.265, "seconds_wall": 1.135, "error": null}
 {"id": "zh-1a-023", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Looks like our revenue dropped a lot this quarter.", "seconds_audio": 3.265, "seconds_wall": 1.369, "error": null}
@@ -1946,7 +1920,6 @@
 {"id": "ko-1b-038", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Our bujangnim wants the deck by tomorrow morning.", "seconds_audio": 3.109, "seconds_wall": 1.136, "error": null}
 {"id": "es-2a-038", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "La presentación del lunes salió really well.", "seconds_audio": 3.344, "seconds_wall": 1.316, "error": null}
 {"id": "ko-2a-037", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "그 계획은 솔직히 좀 dangerous해 보여요.", "seconds_audio": 3.997, "seconds_wall": 1.215, "error": null}
-{"id": "es-2b-026", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Ya les mandé el reminder a todos los asistentes.", "seconds_audio": 3.344, "seconds_wall": 1.243, "error": null}
 {"id": "ja-2a-013", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "シグネチャーがまだもらえてないんです。", "seconds_audio": 2.873, "seconds_wall": 1.165, "error": null}
 {"id": "ja-2b-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "バジェットがもう残ってないんですよ。", "seconds_audio": 2.873, "seconds_wall": 1.016, "error": null}
 {"id": "zh-3-014", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "利率又涨了，so refinancing makes no sense now.", "seconds_audio": 4.702, "seconds_wall": 1.113, "error": null}
@@ -1972,7 +1945,6 @@
 {"id": "ja-1b-048", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "My hope I is handling the slides this time.", "seconds_audio": 3.03, "seconds_wall": 0.981, "error": null}
 {"id": "zh-2a-022", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "老板的 husband 也来参加年会了。", "seconds_audio": 3.109, "seconds_wall": 1.204, "error": null}
 {"id": "es-2b-012", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "El KPI principal este trimestre es la retención.", "seconds_audio": 3.736, "seconds_wall": 1.144, "error": null}
-{"id": "es-2b-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Ya hice el check-in en el hotel. Nos vemos abajo.", "seconds_audio": 3.03, "seconds_wall": 1.161, "error": null}
 {"id": "ko-2a-048", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "그 회사랑 협상하는 거 너무 exhausting해.", "seconds_audio": 3.5, "seconds_wall": 1.123, "error": null}
 {"id": "es-2b-033", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "El león de la página no convence al cliente.", "seconds_audio": 3.187, "seconds_wall": 1.315, "error": null}
 {"id": "es-1b-050", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I'm going to the tianguis to grab lunch.", "seconds_audio": 2.456, "seconds_wall": 1.15, "error": null}
@@ -1992,9 +1964,7 @@
 {"id": "es-2a-037", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Hoy salgo temprano, tengo cita con el doctor y estoy tired.", "seconds_audio": 4.78, "seconds_wall": 1.246, "error": null}
 {"id": "ja-1b-017", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Our bone in kai is booked for the 20th.", "seconds_audio": 2.612, "seconds_wall": 1.251, "error": null}
 {"id": "id-1b-025", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Traffic from Bekasi to Sudirman took me two hours today.", "seconds_audio": 3.997, "seconds_wall": 1.037, "error": null}
-{"id": "es-1a-013", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Rápido, send me the contract before five.", "seconds_audio": 2.873, "seconds_wall": 1.191, "error": null}
 {"id": "ja-2b-036", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "金曜の夜にデプロイするのはやめよう。", "seconds_audio": 2.873, "seconds_wall": 1.305, "error": null}
-{"id": "es-1b-021", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "We're opening a second office in Medellín next year.", "seconds_audio": 3.109, "seconds_wall": 1.174, "error": null}
 {"id": "ja-1b-049", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I'm craving skimming after this long meeting.", "seconds_audio": 3.344, "seconds_wall": 1.001, "error": null}
 {"id": "id-2a-002", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Tomorrow kita presentasi ke client jam 9 pagi.", "seconds_audio": 3.657, "seconds_wall": 1.052, "error": null}
 {"id": "id-1b-045", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "The whole office does halal bi halal after the holidays.", "seconds_audio": 3.579, "seconds_wall": 1.334, "error": null}
@@ -2200,7 +2170,6 @@
 {"id": "ko-1b-043", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I spent all Sunday at a jjimjilbang to recover.", "seconds_audio": 3.344, "seconds_wall": 1.106, "error": null}
 {"id": "zh-3-014", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "利率又涨了，so refinancing makes no sense now.", "seconds_audio": 4.702, "seconds_wall": 1.073, "error": null}
 {"id": "es-1a-038", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Everyone stayed late fixing that bug. ¡Qué pena!", "seconds_audio": 3.814, "seconds_wall": 1.07, "error": null}
-{"id": "es-1a-015", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Afortunadamente, the client liked the demo.", "seconds_audio": 2.795, "seconds_wall": 1.192, "error": null}
 {"id": "es-1b-005", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I'm bringing tlayudas to the Friday team lunch.", "seconds_audio": 2.612, "seconds_wall": 1.122, "error": null}
 {"id": "es-3-039", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The design is almost done. No más faltan los colores.", "seconds_audio": 3.579, "seconds_wall": 1.326, "error": null}
 {"id": "es-2b-041", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "El checklist de lanzamiento ya está en la carpeta.", "seconds_audio": 3.03, "seconds_wall": 1.091, "error": null}
@@ -2212,7 +2181,6 @@
 {"id": "es-1b-012", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "We ordered ajiaco for the whole team today.", "seconds_audio": 2.873, "seconds_wall": 1.429, "error": null}
 {"id": "ja-2a-044", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "このバグ、たぶん簡単に直せる、hopefully。", "seconds_audio": 3.892, "seconds_wall": 1.112, "error": null}
 {"id": "zh-2a-035", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "他每天早上骑 bicycle 上班。", "seconds_audio": 2.795, "seconds_wall": 1.01, "error": null}
-{"id": "es-3-042", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "We hit our sales target. Vamos a celebrar el viernes.", "seconds_audio": 3.657, "seconds_wall": 1.223, "error": null}
 {"id": "zh-2b-032", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "你先把代码 merge 进去吧。", "seconds_audio": 2.299, "seconds_wall": 0.966, "error": null}
 {"id": "ja-2b-022", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "クライアントから急ぎの連絡が来てます。", "seconds_audio": 3.03, "seconds_wall": 1.028, "error": null}
 {"id": "ja-1a-030", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The client loved the 발표 you gave yesterday.", "seconds_audio": 3.187, "seconds_wall": 1.053, "error": null}
@@ -2238,7 +2206,6 @@
 {"id": "ja-1b-029", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Let's just get a naengmyeon before the flight.", "seconds_audio": 2.299, "seconds_wall": 1.322, "error": null}
 {"id": "es-3-028", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "We can launch on Monday si el equipo termina las pruebas.", "seconds_audio": 3.657, "seconds_wall": 1.029, "error": null}
 {"id": "id-2a-034", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Gue ketemu klien itu di train pas berangkat kerja.", "seconds_audio": 3.265, "seconds_wall": 1.067, "error": null}
-{"id": "es-2a-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Ayer se cayó el internet en la oficina.", "seconds_audio": 2.952, "seconds_wall": 1.121, "error": null}
 {"id": "es-2a-049", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Esa propuesta nos va a salir muy expensive.", "seconds_audio": 3.265, "seconds_wall": 1.122, "error": null}
 {"id": "id-3-023", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Penjualan bulan ini naik, so the bonus should be bigger.", "seconds_audio": 3.736, "seconds_wall": 1.115, "error": null}
 {"id": "es-2b-013", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Manda el deck antes de la presentación.", "seconds_audio": 2.534, "seconds_wall": 1.163, "error": null}
@@ -2269,7 +2236,6 @@
 {"id": "id-2a-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Aku udah kirim semua dokumennya kemarin afternoon ke kantor mereka.", "seconds_audio": 4.232, "seconds_wall": 1.445, "error": null}
 {"id": "ja-3-021", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "この提案は悪くないけど, the pricing feels a bit high.", "seconds_audio": 4.624, "seconds_wall": 1.22, "error": null}
 {"id": "ja-2a-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "週末ずっと雨で外に出られなかった。ボーリング。", "seconds_audio": 4.467, "seconds_wall": 1.103, "error": null}
-{"id": "es-2b-011", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "¿Ya subiste las slides a la carpeta compartida?", "seconds_audio": 2.873, "seconds_wall": 1.074, "error": null}
 {"id": "ja-2a-048", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "昨日の飲み会楽しかったけど、今日は二日酔い。", "seconds_audio": 3.997, "seconds_wall": 1.101, "error": null}
 {"id": "ja-2b-048", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "それは今回のスコープ外です。", "seconds_audio": 2.456, "seconds_wall": 1.201, "error": null}
 {"id": "ko-2b-041", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "그 디자인 이슈 아직 해결 안 됐어요.", "seconds_audio": 3.109, "seconds_wall": 1.25, "error": null}
@@ -2319,7 +2285,6 @@
 {"id": "es-2b-050", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Mi laptop se volvió a congelar en plena junta.", "seconds_audio": 3.344, "seconds_wall": 1.025, "error": null}
 {"id": "es-1b-042", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The whole team went to the office posada last night.", "seconds_audio": 3.109, "seconds_wall": 1.052, "error": null}
 {"id": "ja-1b-041", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Learning proper keigo is the hardest part of my new job.", "seconds_audio": 3.997, "seconds_wall": 0.951, "error": null}
-{"id": "es-1b-033", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Our Colombian devs are mostly in Cali and Barranquilla.", "seconds_audio": 3.422, "seconds_wall": 1.215, "error": null}
 {"id": "id-3-036", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "The server is down again. Coba telepon tim IT dulu.", "seconds_audio": 4.075, "seconds_wall": 1.112, "error": null}
 {"id": "ja-3-034", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The new hire seems great. すごく真面目だし。", "seconds_audio": 3.997, "seconds_wall": 1.039, "error": null}
 {"id": "es-2b-007", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Déjame chequear el calendario y te confirmo.", "seconds_audio": 2.717, "seconds_wall": 1.32, "error": null}
@@ -2365,7 +2330,6 @@
 {"id": "es-1b-014", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "We should cater chiles en nogada for the client dinner.", "seconds_audio": 3.187, "seconds_wall": 1.325, "error": null}
 {"id": "es-2b-005", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "¿Le puedes hacer el follow-up al cliente?", "seconds_audio": 2.456, "seconds_wall": 1.27, "error": null}
 {"id": "ja-2b-017", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "クライアントには私からフォローアップしておきます。", "seconds_audio": 3.187, "seconds_wall": 1.09, "error": null}
-{"id": "es-2b-011", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "¿Ya subiste las slides a la carpeta compartida?", "seconds_audio": 2.873, "seconds_wall": 1.053, "error": null}
 {"id": "ko-2a-049", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "출시 일정 맞춘 거 진짜 impressive 하다.", "seconds_audio": 3.5, "seconds_wall": 1.002, "error": null}
 {"id": "ja-1b-043", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "We always send osso buco to our biggest clients.", "seconds_audio": 3.344, "seconds_wall": 1.153, "error": null}
 {"id": "es-2a-040", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "No puedo con este cliente, está crazy.", "seconds_audio": 3.265, "seconds_wall": 1.082, "error": null}
@@ -2421,7 +2385,6 @@
 {"id": "es-2a-040", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "No puedo con este cliente, está crazy.", "seconds_audio": 3.265, "seconds_wall": 1.197, "error": null}
 {"id": "ja-3-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "出張の日程が変わったので、I need to rebook my flight.", "seconds_audio": 4.075, "seconds_wall": 1.174, "error": null}
 {"id": "zh-1b-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Have you tried the 肉夹馍 at the new food court?", "seconds_audio": 3.03, "seconds_wall": 1.195, "error": null}
-{"id": "es-2b-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Ya hice el check-in en el hotel. Nos vemos abajo.", "seconds_audio": 3.03, "seconds_wall": 1.188, "error": null}
 {"id": "ja-2b-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "その資料、チームにシェアしといて。", "seconds_audio": 2.534, "seconds_wall": 1.091, "error": null}
 {"id": "id-1a-041", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Could you finish the slides? I'm really sibuk.", "seconds_audio": 2.952, "seconds_wall": 1.294, "error": null}
 {"id": "id-2a-026", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Kita harus kerja together sama tim gudang minggu ini.", "seconds_audio": 3.579, "seconds_wall": 0.953, "error": null}
@@ -2450,7 +2413,6 @@
 {"id": "id-1a-009", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Awas, the staging database is shared with QA.", "seconds_audio": 3.657, "seconds_wall": 1.145, "error": null}
 {"id": "es-2a-034", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Mañana es el birthday de Lucía, compremos pastel.", "seconds_audio": 3.265, "seconds_wall": 1.16, "error": null}
 {"id": "es-1a-018", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I left the cuaderno with all my notes at the office.", "seconds_audio": 3.265, "seconds_wall": 1.188, "error": null}
-{"id": "es-1b-033", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Our Colombian devs are mostly in Cali and Barranquilla.", "seconds_audio": 3.422, "seconds_wall": 1.168, "error": null}
 {"id": "ko-3-043", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I already sent the files. 받은 편지함 한번 확인해 보세요.", "seconds_audio": 4.389, "seconds_wall": 1.232, "error": null}
 {"id": "zh-3-049", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I finished the slides last night. 你看看哪里需要调整。", "seconds_audio": 4.075, "seconds_wall": 1.218, "error": null}
 {"id": "zh-3-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "我是有在家, so we can't do the call at my place.", "seconds_audio": 3.892, "seconds_wall": 1.164, "error": null}
@@ -2495,3 +2457,41 @@
 {"id": "ja-3-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "昼ご飯まだなら、want to two gravelly run downstairs?", "seconds_audio": 3.997, "seconds_wall": 1.225, "error": null}
 {"id": "ja-2a-033", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "あの会議、本当にオークワードだったね。", "seconds_audio": 3.187, "seconds_wall": 1.205, "error": null}
 {"id": "zh-3-015", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "地铁晚点了，I'll be there in 10 minutes.", "seconds_audio": 3.03, "seconds_wall": 1.548, "error": null}
+{"id": "es-2b-034", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Para los clientes nuevos vamos a hacer un webinar.", "seconds_audio": 3.422, "seconds_wall": 1.77, "error": null}
+{"id": "es-2b-034", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Para los clientes nuevos vamos a hacer un webinar.", "seconds_audio": 3.422, "seconds_wall": 1.77, "error": null}
+{"id": "es-1a-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "El contador needs all the receipts by Friday.", "seconds_audio": 3.109, "seconds_wall": 1.852, "error": null}
+{"id": "es-1a-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "El contador needs all the receipts by Friday.", "seconds_audio": 3.109, "seconds_wall": 1.852, "error": null}
+{"id": "es-1a-004", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "El jueves, we present the roadmap to the board.", "seconds_audio": 3.109, "seconds_wall": 1.939, "error": null}
+{"id": "es-1a-004", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "El jueves, we present the roadmap to the board.", "seconds_audio": 3.109, "seconds_wall": 1.939, "error": null}
+{"id": "es-2b-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Por WhatsApp te paso el link.", "seconds_audio": 1.907, "seconds_wall": 1.969, "error": null}
+{"id": "es-2b-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Por WhatsApp te paso el link.", "seconds_audio": 1.907, "seconds_wall": 1.969, "error": null}
+{"id": "es-1a-015", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Ayr, the server crashed twice during the demo.", "seconds_audio": 3.265, "seconds_wall": 2.105, "error": null}
+{"id": "es-1a-015", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Ayr, the server crashed twice during the demo.", "seconds_audio": 3.265, "seconds_wall": 2.105, "error": null}
+{"id": "es-1b-033", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Our Colombian devs are mostly in Pereira and Manizales.", "seconds_audio": 3.657, "seconds_wall": 2.112, "error": null}
+{"id": "es-1b-033", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Our Colombian devs are mostly in Pereira and Manizales.", "seconds_audio": 3.657, "seconds_wall": 2.112, "error": null}
+{"id": "es-1a-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Los recibos from the trip are in my backpack.", "seconds_audio": 2.795, "seconds_wall": 0.937, "error": null}
+{"id": "es-1a-008", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Los recibos from the trip are in my backpack.", "seconds_audio": 2.795, "seconds_wall": 0.937, "error": null}
+{"id": "es-3-042", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "We hit our sales target. Hay que festejar con el equipo.", "seconds_audio": 3.736, "seconds_wall": 1.209, "error": null}
+{"id": "es-3-042", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "We hit our sales target. Hay que festejar con el equipo.", "seconds_audio": 3.736, "seconds_wall": 1.209, "error": null}
+{"id": "es-2b-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Ventas ya tiene listo su dashboard.", "seconds_audio": 2.534, "seconds_wall": 1.226, "error": null}
+{"id": "es-2b-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Ventas ya tiene listo su dashboard.", "seconds_audio": 2.534, "seconds_wall": 1.226, "error": null}
+{"id": "es-2b-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Nos vemos abajo, ya hice el check-in.", "seconds_audio": 2.612, "seconds_wall": 1.445, "error": null}
+{"id": "es-2b-047", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Nos vemos abajo, ya hice el check-in.", "seconds_audio": 2.612, "seconds_wall": 1.445, "error": null}
+{"id": "es-1a-013", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "The almacén is running low on shipping boxes.", "seconds_audio": 2.952, "seconds_wall": 1.643, "error": null}
+{"id": "es-1a-013", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "The almacén is running low on shipping boxes.", "seconds_audio": 2.952, "seconds_wall": 1.643, "error": null}
+{"id": "es-2b-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Antes de las 6 tiene que salir el deploy.", "seconds_audio": 2.612, "seconds_wall": 0.964, "error": null}
+{"id": "es-2b-019", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Antes de las 6 tiene que salir el deploy.", "seconds_audio": 2.612, "seconds_wall": 0.964, "error": null}
+{"id": "es-3-046", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I'm leaving early today. Me duele muchísimo la muela.", "seconds_audio": 3.814, "seconds_wall": 1.058, "error": null}
+{"id": "es-3-046", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "I'm leaving early today. Me duele muchísimo la muela.", "seconds_audio": 3.814, "seconds_wall": 1.058, "error": null}
+{"id": "es-2b-026", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "A todos los asistentes ya les mandé el reminder.", "seconds_audio": 3.265, "seconds_wall": 0.966, "error": null}
+{"id": "es-2b-026", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "A todos los asistentes ya les mandé el reminder.", "seconds_audio": 3.265, "seconds_wall": 0.966, "error": null}
+{"id": "es-1b-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Our team offsite is in Tepoztlán this spring.", "seconds_audio": 3.03, "seconds_wall": 1.267, "error": null}
+{"id": "es-1b-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Our team offsite is in Tepoztlán this spring.", "seconds_audio": 3.03, "seconds_wall": 1.267, "error": null}
+{"id": "es-1b-021", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "We're opening a second office in Bucaramanga next year.", "seconds_audio": 3.109, "seconds_wall": 1.096, "error": null}
+{"id": "es-1b-021", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "We're opening a second office in Bucaramanga next year.", "seconds_audio": 3.109, "seconds_wall": 1.096, "error": null}
+{"id": "es-2a-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "Se cayó el internet en la oficina. Again.", "seconds_audio": 3.344, "seconds_wall": 1.276, "error": null}
+{"id": "es-2a-016", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "Se cayó el internet en la oficina. Again.", "seconds_audio": 3.344, "seconds_wall": 1.276, "error": null}
+{"id": "es-1a-003", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "La junta got moved to 3:00.", "seconds_audio": 2.22, "seconds_wall": 1.044, "error": null}
+{"id": "es-1a-003", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "La junta got moved to 3:00.", "seconds_audio": 2.22, "seconds_wall": 1.044, "error": null}
+{"id": "es-2b-011", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "¿Ya están listas las slides?", "seconds_audio": 1.985, "seconds_wall": 4.252, "error": null}
+{"id": "es-2b-011", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "¿Ya están listas las slides?", "seconds_audio": 1.985, "seconds_wall": 4.252, "error": null}
