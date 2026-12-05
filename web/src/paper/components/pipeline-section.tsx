@@ -1,7 +1,6 @@
 import { pipeline } from "@/paper/content/pipeline-grader";
 import { modelName } from "@/paper/lib/model-names";
 import { roundOneData, type RoundOneData } from "@/paper/lib/round-one-data";
-import { StatusBadge, UnderConstruction } from "@/paper/components/research-primitives";
 import "./pipeline-grader.css";
 
 const count = (value: number) => value.toLocaleString("en-US");
@@ -65,20 +64,19 @@ function PipelineFigure({
           </svg>
           <span>Select cases that split models</span>
         </div>
-        <div className="pipeline-stage pipeline-stage-pending">
+        <div className="pipeline-stage">
           <h3>
             <small>Stage 2</small>Final benchmark
-            <StatusBadge status="in-progress" />
           </h3>
           <div className="pipeline-audio-pair" aria-label="Two subsets of the full benchmark">
-            <p className="pipeline-pending-node">
+            <p className="pipeline-subset-node">
               Human set<small>101 sentences · human and both synthetic voices</small>
             </p>
-            <p className="pipeline-pending-node">
+            <p className="pipeline-subset-node">
               Mini-50<small>50 sentences · ElevenLabs voice</small>
             </p>
           </div>
-          <p className="pipeline-pending-node">Same models, same grader</p>
+          <p className="pipeline-subset-node">Same models, same grader</p>
         </div>
       </div>
       <figcaption>{pipeline.figureCaption}</figcaption>
@@ -166,11 +164,7 @@ export function PipelineSection() {
 
       <div className="pg-subsection">
         <h3>Stage 2: Final benchmark</h3>
-        <UnderConstruction
-          title={pipeline.finalStage.title}
-          description={pipeline.finalStage.description}
-          items={[...pipeline.finalStage.steps]}
-        />
+        <p>{pipeline.finalStage}</p>
         <div
           className="pg-table-scroll"
           role="region"

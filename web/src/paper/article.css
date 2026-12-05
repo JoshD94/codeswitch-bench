@@ -117,11 +117,8 @@
 :where(.paper-report) .text-links,
 :where(.paper-report) .small-note,
 :where(.paper-report) figcaption,
-:where(.paper-report) .status-badge,
-:where(.paper-report) .placeholder-chip,
 :where(.paper-report) .outcome-label,
 :where(.paper-report) .problem-stats,
-:where(.paper-report) .construction-checklist,
 :where(.paper-report) .team-list,
 :where(.paper-report) .showcase-footer {
   font-family: var(--font-sans);
@@ -156,30 +153,6 @@
   padding-left: 16px;
   border-left: 2px solid var(--border);
   margin-block: 20px;
-}
-:where(.paper-report) .placeholder-chip {
-  display: inline;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-  padding: 3px 7px;
-  border-radius: 4px;
-  color: #656c66;
-  background: #eaece7;
-  font-size: 12px;
-  font-weight: 400;
-  line-height: 1.8;
-  vertical-align: baseline;
-}
-:where(.paper-report) .status-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 3px 9px;
-  background: #f3eddd;
-  color: #80652d;
-  font-size: 10px;
-  line-height: 1.6;
-  border-radius: 20px;
 }
 :where(.paper-report) .transcript-diff {
   padding: 24px 0;
@@ -343,31 +316,6 @@
   line-height: 1.9;
   margin: 12px 0;
 }
-:where(.paper-report) .figure-slot {
-  margin-top: 34px;
-}
-:where(.paper-report) .figure-space {
-  aspect-ratio: 16/9;
-  border: 1px dashed #d6d9d1;
-  border-radius: 6px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  padding: 24px;
-  text-align: center;
-}
-:where(.paper-report) .figure-space h3 {
-  font-size: 16px;
-  font-weight: 400;
-  margin: 0;
-  color: #5c655c;
-}
-:where(.paper-report) .figure-space p {
-  font-size: 11px;
-  color: var(--muted-foreground);
-}
 :where(.paper-report) .figure-id {
   font-family: var(--font-mono);
   font-size: 10px;
@@ -375,10 +323,6 @@
 }
 :where(.paper-report) figcaption .figure-id {
   margin-right: 5px;
-}
-:where(.paper-report) .figure-table-space {
-  aspect-ratio: auto;
-  min-height: 180px;
 }
 :where(.paper-report) .figure-featured {
   width: min(1000px, calc(100vw - 64px));
@@ -389,48 +333,6 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
-}
-:where(.paper-report) .construction-block {
-  border-left: 2px solid #d9cda9;
-  padding: 8px 0 8px 20px;
-  margin-top: 30px;
-}
-:where(.paper-report) .construction-block h3 {
-  margin: 17px 0 12px;
-  font-size: 18px;
-}
-:where(.paper-report) .construction-block p {
-  font-size: 14px;
-  line-height: 1.85;
-  color: #70664f;
-  margin-top: 12px;
-}
-:where(.paper-report) .construction-checklist {
-  display: grid;
-  gap: 11px;
-  margin-top: 20px;
-  padding: 0;
-  list-style: none;
-}
-:where(.paper-report) .construction-checklist li {
-  display: flex;
-  gap: 10px;
-  font-size: 13px;
-  line-height: 1.7;
-  color: #70664f;
-}
-:where(.paper-report) .check-square {
-  flex: 0 0 12px;
-  height: 12px;
-  margin-top: 5px;
-  border: 1px solid #c7b989;
-  border-radius: 2px;
-  line-height: 10px;
-  font-size: 10px;
-  text-align: center;
-}
-:where(.paper-report) .check-square.is-done {
-  background: #e9e3d3;
 }
 :where(.paper-report) .table-scroll {
   overflow-x: auto;
@@ -558,15 +460,6 @@
     grid-template-columns: 1fr;
     gap: 0;
   }
-  :where(.paper-report) .figure-space {
-    padding: 18px;
-  }
-  :where(.paper-report) .figure-space h3 {
-    font-size: 14px;
-  }
-  :where(.paper-report) .construction-block {
-    padding: 8px 0 8px 18px;
-  }
   :where(.paper-report) .team-list {
     grid-template-columns: 1fr;
     gap: 15px;
@@ -659,7 +552,6 @@
     transform: none;
   }
   :where(.paper-report) figure,
-  :where(.paper-report) .construction-block,
   :where(.paper-report) .grader-card,
   :where(.paper-report) .pg-table-scroll {
     break-inside: avoid;
@@ -687,10 +579,6 @@
   }
   :where(.paper-report) .grader-card + .grader-card {
     margin-top: 16px;
-  }
-  :where(.paper-report) .figure-space {
-    min-height: 0;
-    aspect-ratio: auto;
   }
   :where(.paper-report) h2,
   :where(.paper-report) h3 {

@@ -26,30 +26,8 @@ export const pipeline = {
     "Stage 1 screens model performance on synthetic speech. Stage 2 evaluates the same models on human recordings of the human set and selects Mini-50, the submitted test set.",
   screeningFinding:
     "Screening identified patterns for which model performance differed. Translations and phonetic substitutions both fail target recovery but receive distinct failure labels.",
-  finalStage: {
-    title: "Human set and Mini-50",
-    description:
-      "The human set and Mini-50 are separate subsets of the full benchmark. Their results are being added to this page.",
-    steps: [
-      { label: "Five patterns × five languages defined", done: true },
-      { label: "Round 1 screening complete", done: true },
-      {
-        label: "Select the human set: 2 hard and 2 easy sentences per pattern per language",
-        done: true,
-      },
-      { label: "Record human audio for the 101 sentences of the human set", done: true },
-      {
-        label: "Run all models on human audio and both synthetic voices for the human set",
-        done: true,
-      },
-      {
-        label:
-          "Select Mini-50: 2 sentences per pattern per language that preserve the full ranking",
-        done: true,
-      },
-      { label: "Publish human-set and Mini-50 results on this page", done: false },
-    ],
-  },
+  finalStage:
+    "The human set and Mini-50 are separate subsets of the full benchmark. The same models were evaluated on human recordings and both synthetic voices for the human set. Mini-50 uses two sentences per language and pattern, selected to preserve the full benchmark ranking.",
   speakers: [
     { language: "Indonesian", speaker: "Josh" },
     { language: "Korean", speaker: "Junghoon" },

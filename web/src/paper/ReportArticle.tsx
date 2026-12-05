@@ -32,7 +32,7 @@ export function ReportArticle() {
             CodeSwitch Bench compares speech-to-text models on their ability to recover switched
             words and phrases separately from overall transcription accuracy. The full benchmark
             uses 1,250 sentences with two synthetic voices, supplemented by a 101-sentence human
-            set. Mini-50 is the submitted 50-sentence subset. Semantic grading remains in progress.
+            set. Mini-50 is the submitted 50-sentence subset.
           </p>
           {topModels.length > 0 && (
             <>

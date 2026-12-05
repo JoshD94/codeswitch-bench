@@ -106,8 +106,7 @@ export function RoundOneSection() {
             Independent comparison of LLM judgments:{" "}
             {percent(data.figures.agreement.verdict_agreement, 0)} pass/fail agreement after
             applying deterministic checks (κ = {data.figures.agreement.kappa.toFixed(2)}, n ={" "}
-            {data.figures.agreement.sample}). This comparison is between Haiku and Opus. Human
-            agreement is still pending.
+            {data.figures.agreement.sample}). This comparison is between Haiku and Opus.
           </p>
         </>
       ) : (

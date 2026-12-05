@@ -71,7 +71,7 @@ export const benchmarkLimitations = [
   },
   {
     title: "Availability of human audio.",
-    body: "The human recordings are not yet in the public repository, so the human-speech results cannot be reproduced independently.",
+    body: "The human recordings are not in the public repository, so the human-speech results cannot be reproduced independently.",
   },
 ] as const;
 

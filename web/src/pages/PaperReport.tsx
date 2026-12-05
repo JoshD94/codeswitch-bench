@@ -28,7 +28,7 @@ export default function PaperReport() {
       </nav>
       <main><ReportArticle /></main>
       <footer className="paper-report-footer">
-        <p>CodeSwitch Bench · Work in progress</p>
+        <p>CodeSwitch Bench</p>
         <a href={site.repo}>Source on GitHub</a>
       </footer>
     </div>

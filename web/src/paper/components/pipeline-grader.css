@@ -121,13 +121,7 @@
   color: var(--primary);
 }
 
-:where(.paper-report) .pipeline-stage-pending h3 > span {
-  display: block;
-  width: fit-content;
-  margin-top: 0.6rem;
-}
-
-:where(.paper-report) .pipeline-stage-pending .pipeline-pending-node {
+:where(.paper-report) .pipeline-subset-node {
   margin: 0.65rem 0 0;
   padding: 0.7rem 0.8rem;
   border: 1px dashed var(--border);
@@ -136,7 +130,7 @@
   line-height: 1.5;
 }
 
-:where(.paper-report) .pipeline-pending-node small {
+:where(.paper-report) .pipeline-subset-node small {
   display: block;
   margin-top: 0.25rem;
   color: var(--muted-foreground);
