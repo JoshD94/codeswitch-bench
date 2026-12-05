@@ -86,12 +86,12 @@
    "mean_latency_s": 0.292
   },
   "groq-whisper-large-v3-turbo": {
-   "rows_ok": 2069,
-   "rows_error": 59,
-   "seconds_audio": 6841.6,
-   "mean_mer": 0.1828,
+   "rows_ok": 2095,
+   "rows_error": 82,
+   "seconds_audio": 6915.5,
+   "mean_mer": 0.1834,
    "cost_estimate_usd": null,
-   "mean_latency_s": 6.442
+   "mean_latency_s": 6.374
   },
   "mai-transcribe-2": {
    "rows_ok": 3952,
@@ -182,12 +182,12 @@
    "mean_latency_s": 1.434
   },
   "wispr-flow": {
-   "rows_ok": 710,
+   "rows_ok": 758,
    "rows_error": 0,
-   "seconds_audio": 2358.0,
-   "mean_mer": 0.188,
+   "seconds_audio": 2515.7,
+   "mean_mer": 0.1791,
    "cost_estimate_usd": null,
-   "mean_latency_s": 5.889
+   "mean_latency_s": 5.888
   }
  },
  "groups": [
@@ -747,19 +747,18 @@
     0.4096,
     0.4656
    ],
-   "pass_adjudicated": 0.4384,
+   "pass_adjudicated": 0.444,
    "pass_adjudicated_ci95": [
-    0.4104,
-    0.4664
+    0.416,
+    0.4712
    ],
    "fail_labels": {
-    "dropped": 4,
-    "other": 4,
-    "partial": 3,
-    "phonetic": 42,
-    "translated": 1,
-    "unadjudicated": 645,
-    "wrong_word": 3
+    "dropped": 45,
+    "other": 53,
+    "partial": 12,
+    "phonetic": 552,
+    "translated": 12,
+    "wrong_word": 21
    },
    "mean_mer": 0.302
   },
@@ -1716,32 +1715,32 @@
    "category": "all",
    "source": "tts-openai",
    "hint": "none",
-   "n": 490,
-   "pass_strict": 0.3408,
+   "n": 516,
+   "pass_strict": 0.3391,
    "pass_strict_ci95": [
-    0.302,
-    0.3816
+    0.3004,
+    0.3779
    ],
-   "pass_lenient": 0.4429,
+   "pass_lenient": 0.436,
    "pass_lenient_ci95": [
-    0.402,
-    0.4898
+    0.3934,
+    0.4767
    ],
-   "pass_adjudicated": 0.449,
+   "pass_adjudicated": 0.4419,
    "pass_adjudicated_ci95": [
-    0.4082,
-    0.4959
+    0.4012,
+    0.4826
    ],
    "fail_labels": {
-    "dropped": 28,
+    "dropped": 30,
     "other": 3,
     "partial": 8,
-    "phonetic": 209,
+    "phonetic": 214,
     "translated": 5,
-    "unadjudicated": 7,
+    "unadjudicated": 18,
     "wrong_word": 10
    },
-   "mean_mer": 0.2913
+   "mean_mer": 0.2883
   },
   {
    "model": "mai-transcribe-2",
@@ -1973,16 +1972,18 @@
     0.1472,
     0.1888
    ],
-   "pass_adjudicated": 0.1672,
+   "pass_adjudicated": 0.1808,
    "pass_adjudicated_ci95": [
-    0.1472,
-    0.1888
+    0.1608,
+    0.2024
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 87,
-    "unadjudicated": 952,
-    "wrong_word": 1
+    "dropped": 22,
+    "other": 12,
+    "partial": 15,
+    "phonetic": 959,
+    "translated": 1,
+    "wrong_word": 15
    },
    "mean_mer": 0.4589
   },
@@ -2066,19 +2067,18 @@
     0.2264,
     0.2768
    ],
-   "pass_adjudicated": 0.252,
+   "pass_adjudicated": 0.2608,
    "pass_adjudicated_ci95": [
-    0.2264,
-    0.2768
+    0.236,
+    0.2864
    ],
    "fail_labels": {
-    "dropped": 9,
-    "other": 4,
-    "partial": 3,
-    "phonetic": 58,
-    "translated": 1,
-    "unadjudicated": 852,
-    "wrong_word": 8
+    "dropped": 78,
+    "other": 56,
+    "partial": 28,
+    "phonetic": 725,
+    "translated": 6,
+    "wrong_word": 31
    },
    "mean_mer": 0.5523
   },
@@ -2225,19 +2225,18 @@
     0.3664,
     0.42
    ],
-   "pass_adjudicated": 0.3928,
+   "pass_adjudicated": 0.3976,
    "pass_adjudicated_ci95": [
-    0.3664,
-    0.42
+    0.372,
+    0.4248
    ],
    "fail_labels": {
-    "dropped": 6,
-    "other": 3,
-    "partial": 1,
-    "phonetic": 45,
-    "translated": 7,
-    "unadjudicated": 693,
-    "wrong_word": 4
+    "dropped": 44,
+    "other": 47,
+    "partial": 10,
+    "phonetic": 604,
+    "translated": 28,
+    "wrong_word": 20
    },
    "mean_mer": 0.2951
   },
@@ -2386,18 +2385,18 @@
     0.4224,
     0.4776
    ],
-   "pass_adjudicated": 0.4488,
+   "pass_adjudicated": 0.4512,
    "pass_adjudicated_ci95": [
-    0.4224,
-    0.4776
+    0.4248,
+    0.48
    ],
    "fail_labels": {
-    "dropped": 3,
-    "other": 5,
-    "phonetic": 44,
-    "translated": 7,
-    "unadjudicated": 628,
-    "wrong_word": 2
+    "dropped": 45,
+    "other": 45,
+    "partial": 8,
+    "phonetic": 519,
+    "translated": 46,
+    "wrong_word": 23
    },
    "mean_mer": 0.2792
   },
@@ -2482,18 +2481,19 @@
     0.216,
     0.2608
    ],
-   "pass_adjudicated": 0.2376,
+   "pass_adjudicated": 0.244,
    "pass_adjudicated_ci95": [
-    0.216,
-    0.2608
+    0.2224,
+    0.268
    ],
    "fail_labels": {
-    "dropped": 7,
-    "other": 5,
-    "partial": 3,
-    "phonetic": 64,
-    "unadjudicated": 872,
-    "wrong_word": 2
+    "dropped": 82,
+    "other": 25,
+    "partial": 20,
+    "phonetic": 768,
+    "translated": 4,
+    "unadjudicated": 23,
+    "wrong_word": 23
    },
    "mean_mer": 0.4148
   },
@@ -3110,19 +3110,19 @@
     0.5048,
     0.5592
    ],
-   "pass_adjudicated": 0.532,
+   "pass_adjudicated": 0.5328,
    "pass_adjudicated_ci95": [
-    0.5048,
-    0.5592
+    0.5056,
+    0.5608
    ],
    "fail_labels": {
-    "dropped": 3,
-    "other": 2,
-    "partial": 2,
-    "phonetic": 35,
-    "translated": 3,
-    "unadjudicated": 537,
-    "wrong_word": 3
+    "dropped": 7,
+    "other": 17,
+    "partial": 6,
+    "phonetic": 125,
+    "translated": 9,
+    "unadjudicated": 412,
+    "wrong_word": 8
    },
    "mean_mer": 0.2597
   },
@@ -3322,21 +3322,21 @@
    "category": "all",
    "source": "tts",
    "hint": "none",
-   "n": 409,
-   "pass_strict": 0.4352,
+   "n": 457,
+   "pass_strict": 0.4551,
    "pass_strict_ci95": [
-    0.3888,
-    0.4817
+    0.4092,
+    0.4989
    ],
-   "pass_lenient": 0.6308,
+   "pass_lenient": 0.6324,
    "pass_lenient_ci95": [
-    0.5868,
-    0.6748
+    0.5886,
+    0.674
    ],
-   "pass_adjudicated": 0.6333,
+   "pass_adjudicated": 0.6346,
    "pass_adjudicated_ci95": [
-    0.5917,
-    0.6773
+    0.5908,
+    0.6783
    ],
    "fail_labels": {
     "dropped": 1,
@@ -3344,10 +3344,10 @@
     "partial": 1,
     "phonetic": 117,
     "translated": 10,
-    "unadjudicated": 1,
+    "unadjudicated": 18,
     "wrong_word": 2
    },
-   "mean_mer": 0.1656
+   "mean_mer": 0.1532
   },
   {
    "model": "wispr-flow",
@@ -5703,19 +5703,18 @@
     0.56,
     0.676
    ],
-   "pass_adjudicated": 0.62,
+   "pass_adjudicated": 0.624,
    "pass_adjudicated_ci95": [
     0.56,
-    0.676
+    0.68
    ],
    "fail_labels": {
-    "dropped": 2,
-    "other": 1,
-    "partial": 1,
-    "phonetic": 4,
-    "translated": 1,
-    "unadjudicated": 85,
-    "wrong_word": 1
+    "dropped": 3,
+    "other": 9,
+    "partial": 2,
+    "phonetic": 67,
+    "translated": 8,
+    "wrong_word": 5
    },
    "mean_mer": 0.162
   },
@@ -5795,16 +5794,18 @@
     0.44,
     0.568
    ],
-   "pass_adjudicated": 0.504,
+   "pass_adjudicated": 0.52,
    "pass_adjudicated_ci95": [
-    0.44,
-    0.568
+    0.452,
+    0.584
    ],
    "fail_labels": {
-    "other": 2,
-    "partial": 2,
-    "phonetic": 6,
-    "unadjudicated": 114
+    "dropped": 7,
+    "other": 15,
+    "partial": 8,
+    "phonetic": 82,
+    "translated": 1,
+    "wrong_word": 7
    },
    "mean_mer": 0.3203
   },
@@ -5886,16 +5887,18 @@
     0.232,
     0.348
    ],
-   "pass_adjudicated": 0.292,
+   "pass_adjudicated": 0.296,
    "pass_adjudicated_ci95": [
-    0.236,
-    0.352
+    0.24,
+    0.356
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 9,
-    "unadjudicated": 165,
-    "wrong_word": 2
+    "dropped": 14,
+    "other": 21,
+    "partial": 1,
+    "phonetic": 132,
+    "translated": 2,
+    "wrong_word": 6
    },
    "mean_mer": 0.4049
   },
@@ -5980,8 +5983,10 @@
     0.36
    ],
    "fail_labels": {
-    "phonetic": 13,
-    "unadjudicated": 161
+    "dropped": 9,
+    "other": 3,
+    "phonetic": 161,
+    "wrong_word": 1
    },
    "mean_mer": 0.3431
   },
@@ -6061,16 +6066,18 @@
     0.408,
     0.536
    ],
-   "pass_adjudicated": 0.472,
+   "pass_adjudicated": 0.476,
    "pass_adjudicated_ci95": [
-    0.408,
-    0.536
+    0.412,
+    0.54
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 1,
-    "phonetic": 10,
-    "unadjudicated": 120
+    "dropped": 12,
+    "other": 5,
+    "partial": 1,
+    "phonetic": 110,
+    "translated": 1,
+    "wrong_word": 2
    },
    "mean_mer": 0.2799
   },
@@ -10545,30 +10552,30 @@
    "category": "all",
    "source": "tts-openai",
    "hint": "none",
-   "n": 28,
-   "pass_strict": 0.4286,
+   "n": 54,
+   "pass_strict": 0.3704,
    "pass_strict_ci95": [
-    0.25,
-    0.6429
+    0.2407,
+    0.5
    ],
-   "pass_lenient": 0.4286,
+   "pass_lenient": 0.3704,
    "pass_lenient_ci95": [
-    0.25,
-    0.6429
+    0.2407,
+    0.5
    ],
-   "pass_adjudicated": 0.4286,
+   "pass_adjudicated": 0.3704,
    "pass_adjudicated_ci95": [
-    0.25,
-    0.6429
+    0.2407,
+    0.5
    ],
    "fail_labels": {
-    "dropped": 1,
+    "dropped": 3,
     "other": 1,
-    "phonetic": 6,
-    "unadjudicated": 7,
+    "phonetic": 11,
+    "unadjudicated": 18,
     "wrong_word": 1
    },
-   "mean_mer": 0.3625
+   "mean_mer": 0.2993
   },
   {
    "model": "mai-transcribe-2",
@@ -11359,15 +11366,16 @@
     0.276,
     0.396
    ],
-   "pass_adjudicated": 0.34,
+   "pass_adjudicated": 0.372,
    "pass_adjudicated_ci95": [
-    0.276,
-    0.396
+    0.308,
+    0.432
    ],
    "fail_labels": {
-    "phonetic": 17,
-    "unadjudicated": 147,
-    "wrong_word": 1
+    "other": 1,
+    "partial": 2,
+    "phonetic": 148,
+    "wrong_word": 6
    },
    "mean_mer": 0.2919
   },
@@ -11445,15 +11453,18 @@
     0.156,
     0.256
    ],
-   "pass_adjudicated": 0.204,
+   "pass_adjudicated": 0.22,
    "pass_adjudicated_ci95": [
-    0.156,
-    0.256
+    0.172,
+    0.276
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 14,
-    "unadjudicated": 184
+    "dropped": 11,
+    "other": 3,
+    "partial": 4,
+    "phonetic": 171,
+    "translated": 1,
+    "wrong_word": 5
    },
    "mean_mer": 0.4602
   },
@@ -11538,8 +11549,11 @@
     0.104
    ],
    "fail_labels": {
-    "phonetic": 19,
-    "unadjudicated": 213
+    "dropped": 5,
+    "other": 3,
+    "partial": 3,
+    "phonetic": 220,
+    "wrong_word": 1
    },
    "mean_mer": 0.5748
   },
@@ -11618,14 +11632,17 @@
     0.068,
     0.144
    ],
-   "pass_adjudicated": 0.104,
+   "pass_adjudicated": 0.112,
    "pass_adjudicated_ci95": [
-    0.068,
-    0.144
+    0.076,
+    0.156
    ],
    "fail_labels": {
-    "phonetic": 20,
-    "unadjudicated": 204
+    "dropped": 2,
+    "other": 4,
+    "partial": 3,
+    "phonetic": 212,
+    "wrong_word": 1
    },
    "mean_mer": 0.4536
   },
@@ -11706,14 +11723,17 @@
     0.076,
     0.156
    ],
-   "pass_adjudicated": 0.116,
+   "pass_adjudicated": 0.128,
    "pass_adjudicated_ci95": [
-    0.076,
-    0.156
+    0.084,
+    0.168
    ],
    "fail_labels": {
-    "phonetic": 17,
-    "unadjudicated": 204
+    "dropped": 4,
+    "other": 1,
+    "partial": 3,
+    "phonetic": 208,
+    "wrong_word": 2
    },
    "mean_mer": 0.5139
   },
@@ -11794,16 +11814,17 @@
     0.2,
     0.304
    ],
-   "pass_adjudicated": 0.252,
+   "pass_adjudicated": 0.26,
    "pass_adjudicated_ci95": [
-    0.2,
-    0.304
+    0.204,
+    0.316
    ],
    "fail_labels": {
-    "dropped": 4,
-    "phonetic": 10,
-    "unadjudicated": 170,
-    "wrong_word": 3
+    "dropped": 14,
+    "other": 8,
+    "phonetic": 146,
+    "translated": 6,
+    "wrong_word": 11
    },
    "mean_mer": 0.6718
   },
@@ -11883,17 +11904,17 @@
     0.076,
     0.16
    ],
-   "pass_adjudicated": 0.116,
+   "pass_adjudicated": 0.124,
    "pass_adjudicated_ci95": [
-    0.076,
-    0.16
+    0.084,
+    0.168
    ],
    "fail_labels": {
-    "dropped": 4,
-    "other": 2,
-    "partial": 1,
-    "phonetic": 11,
-    "unadjudicated": 203
+    "dropped": 23,
+    "other": 14,
+    "partial": 20,
+    "phonetic": 159,
+    "wrong_word": 3
    },
    "mean_mer": 0.6503
   },
@@ -11972,15 +11993,17 @@
     0.144,
     0.244
    ],
-   "pass_adjudicated": 0.196,
+   "pass_adjudicated": 0.204,
    "pass_adjudicated_ci95": [
-    0.144,
-    0.244
+    0.152,
+    0.256
    ],
    "fail_labels": {
-    "phonetic": 15,
-    "unadjudicated": 183,
-    "wrong_word": 3
+    "dropped": 17,
+    "other": 21,
+    "partial": 2,
+    "phonetic": 153,
+    "wrong_word": 6
    },
    "mean_mer": 0.638
   },
@@ -12062,16 +12085,17 @@
     0.156,
     0.26
    ],
-   "pass_adjudicated": 0.208,
+   "pass_adjudicated": 0.228,
    "pass_adjudicated_ci95": [
-    0.156,
-    0.26
+    0.176,
+    0.28
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 2,
-    "phonetic": 15,
-    "unadjudicated": 180
+    "dropped": 16,
+    "other": 13,
+    "partial": 3,
+    "phonetic": 156,
+    "wrong_word": 5
    },
    "mean_mer": 0.6302
   },
@@ -12157,11 +12181,10 @@
     0.548
    ],
    "fail_labels": {
-    "partial": 2,
-    "phonetic": 7,
-    "translated": 1,
-    "unadjudicated": 116,
-    "wrong_word": 2
+    "dropped": 8,
+    "partial": 3,
+    "phonetic": 111,
+    "wrong_word": 6
    },
    "mean_mer": 0.1714
   },
@@ -12305,17 +12328,18 @@
     0.516,
     0.64
    ],
-   "pass_adjudicated": 0.58,
+   "pass_adjudicated": 0.584,
    "pass_adjudicated_ci95": [
-    0.516,
-    0.64
+    0.52,
+    0.644
    ],
    "fail_labels": {
+    "dropped": 4,
+    "other": 6,
     "partial": 1,
-    "phonetic": 6,
-    "translated": 3,
-    "unadjudicated": 93,
-    "wrong_word": 2
+    "phonetic": 80,
+    "translated": 9,
+    "wrong_word": 4
    },
    "mean_mer": 0.1751
   },
@@ -12450,16 +12474,18 @@
     0.316,
     0.44
    ],
-   "pass_adjudicated": 0.38,
+   "pass_adjudicated": 0.388,
    "pass_adjudicated_ci95": [
-    0.316,
-    0.44
+    0.324,
+    0.448
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 8,
-    "translated": 1,
-    "unadjudicated": 145
+    "dropped": 8,
+    "other": 18,
+    "partial": 5,
+    "phonetic": 111,
+    "translated": 7,
+    "wrong_word": 4
    },
    "mean_mer": 0.3417
   },
@@ -12600,17 +12626,18 @@
     0.208,
     0.316
    ],
-   "pass_adjudicated": 0.26,
+   "pass_adjudicated": 0.264,
    "pass_adjudicated_ci95": [
-    0.208,
-    0.316
+    0.212,
+    0.32
    ],
    "fail_labels": {
-    "other": 2,
-    "phonetic": 10,
-    "translated": 1,
-    "unadjudicated": 171,
-    "wrong_word": 1
+    "dropped": 10,
+    "other": 11,
+    "partial": 1,
+    "phonetic": 151,
+    "translated": 5,
+    "wrong_word": 6
    },
    "mean_mer": 0.418
   },
@@ -12759,10 +12786,12 @@
     0.376
    ],
    "fail_labels": {
-    "dropped": 3,
-    "phonetic": 11,
-    "translated": 1,
-    "unadjudicated": 155
+    "dropped": 4,
+    "other": 10,
+    "partial": 2,
+    "phonetic": 146,
+    "translated": 3,
+    "wrong_word": 5
    },
    "mean_mer": 0.2842
   },
@@ -12905,16 +12934,17 @@
     0.36,
     0.488
    ],
-   "pass_adjudicated": 0.424,
+   "pass_adjudicated": 0.432,
    "pass_adjudicated_ci95": [
-    0.36,
-    0.488
+    0.364,
+    0.496
    ],
    "fail_labels": {
-    "dropped": 3,
-    "phonetic": 10,
-    "translated": 1,
-    "unadjudicated": 129,
+    "dropped": 18,
+    "other": 2,
+    "partial": 1,
+    "phonetic": 116,
+    "translated": 4,
     "wrong_word": 1
    },
    "mean_mer": 0.2563
@@ -13062,12 +13092,12 @@
     0.704
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 2,
-    "phonetic": 3,
-    "translated": 4,
-    "unadjudicated": 77,
-    "wrong_word": 1
+    "dropped": 7,
+    "other": 7,
+    "partial": 2,
+    "phonetic": 50,
+    "translated": 17,
+    "wrong_word": 5
    },
    "mean_mer": 0.1347
   },
@@ -13203,15 +13233,18 @@
     0.38,
     0.496
    ],
-   "pass_adjudicated": 0.436,
+   "pass_adjudicated": 0.444,
    "pass_adjudicated_ci95": [
-    0.38,
-    0.496
+    0.388,
+    0.504
    ],
    "fail_labels": {
-    "other": 2,
-    "phonetic": 8,
-    "unadjudicated": 131
+    "dropped": 10,
+    "other": 17,
+    "partial": 5,
+    "phonetic": 100,
+    "translated": 3,
+    "wrong_word": 4
    },
    "mean_mer": 0.3249
   },
@@ -13352,17 +13385,18 @@
     0.292,
     0.416
    ],
-   "pass_adjudicated": 0.352,
+   "pass_adjudicated": 0.356,
    "pass_adjudicated_ci95": [
-    0.292,
-    0.416
+    0.3,
+    0.42
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 1,
-    "phonetic": 10,
-    "unadjudicated": 149,
-    "wrong_word": 1
+    "dropped": 5,
+    "other": 13,
+    "partial": 1,
+    "phonetic": 130,
+    "translated": 4,
+    "wrong_word": 8
    },
    "mean_mer": 0.4116
   },
@@ -13510,9 +13544,11 @@
     0.436
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 12,
-    "unadjudicated": 142
+    "dropped": 13,
+    "other": 4,
+    "phonetic": 128,
+    "translated": 9,
+    "wrong_word": 1
    },
    "mean_mer": 0.2748
   },
@@ -13658,9 +13694,11 @@
     0.488
    ],
    "fail_labels": {
-    "phonetic": 11,
-    "translated": 3,
-    "unadjudicated": 129
+    "dropped": 10,
+    "other": 4,
+    "phonetic": 111,
+    "translated": 13,
+    "wrong_word": 5
    },
    "mean_mer": 0.2501
   },
@@ -13743,16 +13781,18 @@
     0.22,
     0.332
    ],
-   "pass_adjudicated": 0.276,
+   "pass_adjudicated": 0.288,
    "pass_adjudicated_ci95": [
-    0.22,
-    0.332
+    0.232,
+    0.344
    ],
    "fail_labels": {
-    "dropped": 2,
-    "partial": 1,
-    "phonetic": 13,
-    "unadjudicated": 165
+    "dropped": 15,
+    "other": 4,
+    "partial": 2,
+    "phonetic": 152,
+    "translated": 2,
+    "wrong_word": 3
    },
    "mean_mer": 0.5232
   },
@@ -13832,18 +13872,17 @@
     0.092,
     0.18
    ],
-   "pass_adjudicated": 0.136,
+   "pass_adjudicated": 0.148,
    "pass_adjudicated_ci95": [
-    0.092,
-    0.18
+    0.108,
+    0.196
    ],
    "fail_labels": {
-    "dropped": 2,
-    "other": 1,
-    "partial": 1,
-    "phonetic": 13,
-    "unadjudicated": 198,
-    "wrong_word": 1
+    "dropped": 37,
+    "other": 8,
+    "partial": 14,
+    "phonetic": 146,
+    "wrong_word": 8
    },
    "mean_mer": 0.5376
   },
@@ -13932,10 +13971,12 @@
     0.264
    ],
    "fail_labels": {
-    "dropped": 3,
-    "other": 2,
-    "phonetic": 12,
-    "unadjudicated": 180
+    "dropped": 17,
+    "other": 11,
+    "partial": 2,
+    "phonetic": 164,
+    "translated": 1,
+    "wrong_word": 2
    },
    "mean_mer": 0.3789
   },
@@ -14014,17 +14055,18 @@
     0.164,
     0.268
    ],
-   "pass_adjudicated": 0.216,
+   "pass_adjudicated": 0.22,
    "pass_adjudicated_ci95": [
-    0.164,
-    0.268
+    0.168,
+    0.272
    ],
    "fail_labels": {
+    "dropped": 6,
     "other": 1,
     "partial": 1,
-    "phonetic": 13,
-    "unadjudicated": 180,
-    "wrong_word": 1
+    "phonetic": 178,
+    "translated": 1,
+    "wrong_word": 8
    },
    "mean_mer": 0.2896
   },
@@ -14106,15 +14148,18 @@
     0.284,
     0.408
    ],
-   "pass_adjudicated": 0.348,
+   "pass_adjudicated": 0.352,
    "pass_adjudicated_ci95": [
-    0.284,
-    0.408
+    0.292,
+    0.412
    ],
    "fail_labels": {
+    "dropped": 7,
     "other": 1,
-    "phonetic": 13,
-    "unadjudicated": 149
+    "partial": 1,
+    "phonetic": 128,
+    "unadjudicated": 23,
+    "wrong_word": 2
    },
    "mean_mer": 0.3446
   },
@@ -16477,17 +16522,18 @@
     0.72,
     0.828
    ],
-   "pass_adjudicated": 0.776,
+   "pass_adjudicated": 0.78,
    "pass_adjudicated_ci95": [
-    0.72,
-    0.828
+    0.724,
+    0.832
    ],
    "fail_labels": {
+    "dropped": 3,
+    "other": 3,
     "partial": 1,
-    "phonetic": 4,
-    "translated": 1,
-    "unadjudicated": 48,
-    "wrong_word": 2
+    "phonetic": 40,
+    "translated": 5,
+    "wrong_word": 3
    },
    "mean_mer": 0.0985
   },
@@ -16627,11 +16673,13 @@
     0.516
    ],
    "fail_labels": {
-    "other": 2,
-    "partial": 1,
-    "phonetic": 3,
-    "translated": 1,
-    "unadjudicated": 128
+    "dropped": 1,
+    "other": 14,
+    "partial": 5,
+    "phonetic": 38,
+    "translated": 3,
+    "unadjudicated": 70,
+    "wrong_word": 4
    },
    "mean_mer": 0.3197
   },
@@ -16774,8 +16822,8 @@
     0.456
    ],
    "fail_labels": {
-    "phonetic": 11,
-    "unadjudicated": 140
+    "phonetic": 30,
+    "unadjudicated": 121
    },
    "mean_mer": 0.3978
   },
@@ -17938,26 +17986,27 @@
    "category": "all",
    "source": "tts",
    "hint": "none",
-   "n": 40,
-   "pass_strict": 0.525,
+   "n": 87,
+   "pass_strict": 0.5747,
    "pass_strict_ci95": [
-    0.375,
-    0.675
+    0.4713,
+    0.6782
    ],
-   "pass_lenient": 0.55,
+   "pass_lenient": 0.5977,
    "pass_lenient_ci95": [
-    0.4,
-    0.7
+    0.4943,
+    0.7011
    ],
-   "pass_adjudicated": 0.575,
+   "pass_adjudicated": 0.6092,
    "pass_adjudicated_ci95": [
-    0.425,
-    0.725
+    0.5057,
+    0.7126
    ],
    "fail_labels": {
-    "phonetic": 17
+    "phonetic": 17,
+    "unadjudicated": 17
    },
-   "mean_mer": 0.121
+   "mean_mer": 0.0819
   },
   {
    "model": "wispr-flow",
@@ -18110,21 +18159,21 @@
    "category": "all",
    "source": "tts",
    "hint": "none",
-   "n": 249,
-   "pass_strict": 0.3896,
+   "n": 250,
+   "pass_strict": 0.392,
    "pass_strict_ci95": [
-    0.3293,
-    0.4498
+    0.332,
+    0.452
    ],
-   "pass_lenient": 0.6707,
+   "pass_lenient": 0.672,
    "pass_lenient_ci95": [
-    0.6104,
-    0.7229
+    0.616,
+    0.728
    ],
-   "pass_adjudicated": 0.6707,
+   "pass_adjudicated": 0.672,
    "pass_adjudicated_ci95": [
-    0.6104,
-    0.7229
+    0.616,
+    0.728
    ],
    "fail_labels": {
     "dropped": 1,
@@ -18134,7 +18183,7 @@
     "unadjudicated": 1,
     "wrong_word": 1
    },
-   "mean_mer": 0.1822
+   "mean_mer": 0.1814
   },
   {
    "model": "wispr-flow",
@@ -20564,12 +20613,11 @@
     0.204
    ],
    "fail_labels": {
-    "dropped": 1,
-    "partial": 1,
-    "phonetic": 15,
-    "translated": 1,
-    "unadjudicated": 191,
-    "wrong_word": 2
+    "dropped": 7,
+    "other": 6,
+    "phonetic": 187,
+    "translated": 6,
+    "wrong_word": 5
    },
    "mean_mer": 0.2061
   },
@@ -20649,15 +20697,17 @@
     0.208,
     0.316
    ],
-   "pass_adjudicated": 0.26,
+   "pass_adjudicated": 0.268,
    "pass_adjudicated_ci95": [
-    0.208,
-    0.316
+    0.212,
+    0.328
    ],
    "fail_labels": {
-    "partial": 2,
-    "phonetic": 13,
-    "unadjudicated": 170
+    "dropped": 4,
+    "other": 2,
+    "partial": 4,
+    "phonetic": 168,
+    "wrong_word": 5
    },
    "mean_mer": 0.1952
   },
@@ -20739,16 +20789,18 @@
     0.492,
     0.612
    ],
-   "pass_adjudicated": 0.552,
+   "pass_adjudicated": 0.556,
    "pass_adjudicated_ci95": [
-    0.492,
-    0.612
+    0.496,
+    0.616
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 1,
-    "phonetic": 5,
-    "unadjudicated": 105
+    "dropped": 8,
+    "other": 17,
+    "partial": 1,
+    "phonetic": 77,
+    "translated": 4,
+    "wrong_word": 4
    },
    "mean_mer": 0.3577
   },
@@ -20828,16 +20880,17 @@
     0.664,
     0.78
    ],
-   "pass_adjudicated": 0.728,
+   "pass_adjudicated": 0.74,
    "pass_adjudicated_ci95": [
-    0.672,
-    0.784
+    0.684,
+    0.792
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 2,
-    "phonetic": 3,
-    "unadjudicated": 62
+    "dropped": 3,
+    "other": 15,
+    "partial": 5,
+    "phonetic": 39,
+    "wrong_word": 3
    },
    "mean_mer": 0.3752
   },
@@ -20918,17 +20971,18 @@
     0.432,
     0.56
    ],
-   "pass_adjudicated": 0.496,
+   "pass_adjudicated": 0.5,
    "pass_adjudicated_ci95": [
-    0.432,
-    0.56
+    0.436,
+    0.564
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 1,
-    "phonetic": 6,
-    "unadjudicated": 117,
-    "wrong_word": 1
+    "dropped": 23,
+    "other": 13,
+    "partial": 2,
+    "phonetic": 81,
+    "translated": 2,
+    "wrong_word": 4
    },
    "mean_mer": 0.3761
   },
@@ -25157,30 +25211,30 @@
    "category": "1a",
    "source": "tts-openai",
    "hint": "none",
-   "n": 98,
-   "pass_strict": 0.1429,
+   "n": 103,
+   "pass_strict": 0.1359,
    "pass_strict_ci95": [
-    0.0714,
-    0.2245
+    0.0777,
+    0.2039
    ],
-   "pass_lenient": 0.1429,
+   "pass_lenient": 0.1359,
    "pass_lenient_ci95": [
-    0.0714,
-    0.2245
+    0.0777,
+    0.2039
    ],
-   "pass_adjudicated": 0.1429,
+   "pass_adjudicated": 0.1359,
    "pass_adjudicated_ci95": [
-    0.0714,
-    0.2245
+    0.0777,
+    0.2039
    ],
    "fail_labels": {
-    "dropped": 1,
+    "dropped": 2,
     "partial": 2,
-    "phonetic": 73,
-    "unadjudicated": 3,
+    "phonetic": 75,
+    "unadjudicated": 5,
     "wrong_word": 5
    },
-   "mean_mer": 0.1872
+   "mean_mer": 0.192
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -25245,29 +25299,29 @@
    "category": "1b",
    "source": "tts-openai",
    "hint": "none",
-   "n": 97,
-   "pass_strict": 0.299,
+   "n": 105,
+   "pass_strict": 0.2762,
    "pass_strict_ci95": [
-    0.2062,
-    0.4021
+    0.2,
+    0.3619
    ],
-   "pass_lenient": 0.3299,
+   "pass_lenient": 0.3048,
    "pass_lenient_ci95": [
-    0.2371,
-    0.433
+    0.219,
+    0.3905
    ],
-   "pass_adjudicated": 0.3402,
+   "pass_adjudicated": 0.3143,
    "pass_adjudicated_ci95": [
-    0.2474,
-    0.433
+    0.2286,
+    0.4
    ],
    "fail_labels": {
     "partial": 1,
-    "phonetic": 61,
-    "unadjudicated": 1,
+    "phonetic": 62,
+    "unadjudicated": 8,
     "wrong_word": 1
    },
-   "mean_mer": 0.1964
+   "mean_mer": 0.1962
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -25331,29 +25385,28 @@
    "category": "2a",
    "source": "tts-openai",
    "hint": "none",
-   "n": 100,
-   "pass_strict": 0.42,
+   "n": 103,
+   "pass_strict": 0.4369,
    "pass_strict_ci95": [
-    0.33,
-    0.52
+    0.3398,
+    0.534
    ],
-   "pass_lenient": 0.57,
+   "pass_lenient": 0.5825,
    "pass_lenient_ci95": [
-    0.47,
-    0.67
+    0.4951,
+    0.6699
    ],
-   "pass_adjudicated": 0.57,
+   "pass_adjudicated": 0.5825,
    "pass_adjudicated_ci95": [
-    0.47,
-    0.67
+    0.4951,
+    0.6699
    ],
    "fail_labels": {
     "dropped": 10,
     "other": 1,
-    "phonetic": 30,
-    "unadjudicated": 2
+    "phonetic": 32
    },
-   "mean_mer": 0.3747
+   "mean_mer": 0.3638
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -25420,21 +25473,21 @@
    "category": "2b",
    "source": "tts-openai",
    "hint": "none",
-   "n": 96,
-   "pass_strict": 0.375,
+   "n": 100,
+   "pass_strict": 0.4,
    "pass_strict_ci95": [
-    0.2812,
-    0.4688
+    0.31,
+    0.5
    ],
-   "pass_lenient": 0.7083,
+   "pass_lenient": 0.72,
    "pass_lenient_ci95": [
-    0.6146,
-    0.7917
+    0.63,
+    0.81
    ],
-   "pass_adjudicated": 0.7083,
+   "pass_adjudicated": 0.72,
    "pass_adjudicated_ci95": [
-    0.6146,
-    0.7917
+    0.63,
+    0.81
    ],
    "fail_labels": {
     "dropped": 5,
@@ -25443,7 +25496,7 @@
     "phonetic": 15,
     "wrong_word": 1
    },
-   "mean_mer": 0.4539
+   "mean_mer": 0.4368
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -25510,30 +25563,30 @@
    "category": "3",
    "source": "tts-openai",
    "hint": "none",
-   "n": 99,
-   "pass_strict": 0.4646,
+   "n": 105,
+   "pass_strict": 0.4476,
    "pass_strict_ci95": [
-    0.3737,
-    0.5556
+    0.3524,
+    0.5429
    ],
-   "pass_lenient": 0.4646,
+   "pass_lenient": 0.4476,
    "pass_lenient_ci95": [
-    0.3737,
-    0.5556
+    0.3524,
+    0.5429
    ],
-   "pass_adjudicated": 0.4848,
+   "pass_adjudicated": 0.4667,
    "pass_adjudicated_ci95": [
-    0.3838,
-    0.5859
+    0.3714,
+    0.5619
    ],
    "fail_labels": {
-    "dropped": 12,
+    "dropped": 13,
     "phonetic": 30,
     "translated": 5,
-    "unadjudicated": 1,
+    "unadjudicated": 5,
     "wrong_word": 3
    },
-   "mean_mer": 0.2453
+   "mean_mer": 0.2593
   },
   {
    "model": "mai-transcribe-2",
@@ -26322,15 +26375,17 @@
     0.076,
     0.152
    ],
-   "pass_adjudicated": 0.112,
+   "pass_adjudicated": 0.12,
    "pass_adjudicated_ci95": [
-    0.076,
-    0.152
+    0.08,
+    0.164
    ],
    "fail_labels": {
-    "phonetic": 18,
-    "unadjudicated": 203,
-    "wrong_word": 1
+    "dropped": 5,
+    "other": 2,
+    "partial": 2,
+    "phonetic": 207,
+    "wrong_word": 4
    },
    "mean_mer": 0.2473
   },
@@ -26408,14 +26463,16 @@
     0.064,
     0.136
    ],
-   "pass_adjudicated": 0.1,
+   "pass_adjudicated": 0.116,
    "pass_adjudicated_ci95": [
-    0.064,
-    0.136
+    0.08,
+    0.156
    ],
    "fail_labels": {
-    "phonetic": 20,
-    "unadjudicated": 205
+    "dropped": 2,
+    "partial": 1,
+    "phonetic": 217,
+    "wrong_word": 1
    },
    "mean_mer": 0.2776
   },
@@ -26496,15 +26553,16 @@
     0.236,
     0.348
    ],
-   "pass_adjudicated": 0.292,
+   "pass_adjudicated": 0.312,
    "pass_adjudicated_ci95": [
-    0.236,
-    0.348
+    0.256,
+    0.372
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 13,
-    "unadjudicated": 163
+    "dropped": 6,
+    "partial": 3,
+    "phonetic": 159,
+    "wrong_word": 4
    },
    "mean_mer": 0.6185
   },
@@ -26582,14 +26640,17 @@
     0.192,
     0.3
    ],
-   "pass_adjudicated": 0.244,
+   "pass_adjudicated": 0.256,
    "pass_adjudicated_ci95": [
-    0.192,
-    0.3
+    0.204,
+    0.312
    ],
    "fail_labels": {
-    "phonetic": 17,
-    "unadjudicated": 172
+    "dropped": 4,
+    "other": 3,
+    "partial": 7,
+    "phonetic": 171,
+    "wrong_word": 1
    },
    "mean_mer": 0.6088
   },
@@ -26670,14 +26731,18 @@
     0.056,
     0.12
    ],
-   "pass_adjudicated": 0.088,
+   "pass_adjudicated": 0.1,
    "pass_adjudicated_ci95": [
-    0.056,
-    0.12
+    0.068,
+    0.136
    ],
    "fail_labels": {
-    "phonetic": 19,
-    "unadjudicated": 209
+    "dropped": 5,
+    "other": 7,
+    "partial": 2,
+    "phonetic": 205,
+    "translated": 1,
+    "wrong_word": 5
    },
    "mean_mer": 0.5421
   },
@@ -26764,8 +26829,10 @@
    ],
    "fail_labels": {
     "dropped": 1,
-    "phonetic": 19,
-    "unadjudicated": 219,
+    "other": 2,
+    "partial": 3,
+    "phonetic": 231,
+    "translated": 2,
     "wrong_word": 1
    },
    "mean_mer": 0.2374
@@ -26850,9 +26917,11 @@
     0.048
    ],
    "fail_labels": {
+    "dropped": 1,
+    "other": 2,
     "partial": 1,
-    "phonetic": 19,
-    "unadjudicated": 223
+    "phonetic": 238,
+    "translated": 1
    },
    "mean_mer": 0.2779
   },
@@ -26932,17 +27001,17 @@
     0.572,
     0.692
    ],
-   "pass_adjudicated": 0.632,
+   "pass_adjudicated": 0.644,
    "pass_adjudicated_ci95": [
-    0.572,
-    0.692
+    0.588,
+    0.704
    ],
    "fail_labels": {
-    "dropped": 2,
-    "other": 2,
-    "phonetic": 2,
-    "unadjudicated": 84,
-    "wrong_word": 2
+    "dropped": 13,
+    "other": 32,
+    "partial": 2,
+    "phonetic": 27,
+    "wrong_word": 15
    },
    "mean_mer": 0.8477
   },
@@ -27023,19 +27092,18 @@
     0.36,
     0.48
    ],
-   "pass_adjudicated": 0.42,
+   "pass_adjudicated": 0.452,
    "pass_adjudicated_ci95": [
-    0.36,
-    0.48
+    0.392,
+    0.512
    ],
    "fail_labels": {
-    "dropped": 2,
-    "other": 2,
-    "partial": 1,
-    "phonetic": 6,
+    "dropped": 35,
+    "other": 18,
+    "partial": 21,
+    "phonetic": 50,
     "translated": 1,
-    "unadjudicated": 128,
-    "wrong_word": 5
+    "wrong_word": 12
    },
    "mean_mer": 0.8527
   },
@@ -27121,10 +27189,12 @@
     0.184
    ],
    "fail_labels": {
-    "dropped": 4,
+    "dropped": 28,
+    "other": 2,
     "partial": 1,
-    "phonetic": 12,
-    "unadjudicated": 198
+    "phonetic": 179,
+    "translated": 2,
+    "wrong_word": 3
    },
    "mean_mer": 0.546
   },
@@ -27273,10 +27343,10 @@
     0.188
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 15,
-    "translated": 1,
-    "unadjudicated": 196,
+    "dropped": 5,
+    "other": 8,
+    "phonetic": 195,
+    "translated": 5,
     "wrong_word": 1
    },
    "mean_mer": 0.1937
@@ -27419,16 +27489,16 @@
     0.184,
     0.292
    ],
-   "pass_adjudicated": 0.236,
+   "pass_adjudicated": 0.24,
    "pass_adjudicated_ci95": [
-    0.184,
-    0.292
+    0.192,
+    0.296
    ],
    "fail_labels": {
+    "dropped": 2,
     "partial": 1,
-    "phonetic": 16,
-    "translated": 1,
-    "unadjudicated": 173
+    "phonetic": 186,
+    "wrong_word": 1
    },
    "mean_mer": 0.1999
   },
@@ -27568,17 +27638,17 @@
     0.512,
     0.636
    ],
-   "pass_adjudicated": 0.572,
+   "pass_adjudicated": 0.584,
    "pass_adjudicated_ci95": [
-    0.512,
-    0.636
+    0.524,
+    0.648
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 3,
-    "translated": 4,
-    "unadjudicated": 98,
-    "wrong_word": 1
+    "other": 16,
+    "partial": 1,
+    "phonetic": 70,
+    "translated": 13,
+    "wrong_word": 4
    },
    "mean_mer": 0.3243
   },
@@ -27722,10 +27792,12 @@
     0.772
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 6,
-    "unadjudicated": 63,
-    "wrong_word": 1
+    "dropped": 1,
+    "other": 20,
+    "partial": 6,
+    "phonetic": 38,
+    "translated": 1,
+    "wrong_word": 5
    },
    "mean_mer": 0.3657
   },
@@ -27868,18 +27940,18 @@
     0.24,
     0.352
    ],
-   "pass_adjudicated": 0.296,
+   "pass_adjudicated": 0.304,
    "pass_adjudicated_ci95": [
-    0.24,
-    0.352
+    0.248,
+    0.364
    ],
    "fail_labels": {
-    "dropped": 5,
-    "other": 1,
-    "phonetic": 5,
-    "translated": 1,
-    "unadjudicated": 163,
-    "wrong_word": 1
+    "dropped": 36,
+    "other": 3,
+    "partial": 2,
+    "phonetic": 115,
+    "translated": 9,
+    "wrong_word": 9
    },
    "mean_mer": 0.3917
   },
@@ -28025,9 +28097,11 @@
     0.204
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 16,
-    "unadjudicated": 194
+    "dropped": 5,
+    "other": 3,
+    "phonetic": 194,
+    "translated": 2,
+    "wrong_word": 7
    },
    "mean_mer": 0.1907
   },
@@ -28169,15 +28243,16 @@
     0.272,
     0.384
    ],
-   "pass_adjudicated": 0.328,
+   "pass_adjudicated": 0.336,
    "pass_adjudicated_ci95": [
-    0.272,
-    0.384
+    0.28,
+    0.396
    ],
    "fail_labels": {
-    "phonetic": 12,
-    "translated": 1,
-    "unadjudicated": 155
+    "dropped": 2,
+    "partial": 1,
+    "phonetic": 158,
+    "wrong_word": 5
    },
    "mean_mer": 0.192
   },
@@ -28317,11 +28392,12 @@
     0.684
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 1,
-    "phonetic": 4,
-    "translated": 2,
-    "unadjudicated": 87
+    "dropped": 5,
+    "other": 15,
+    "partial": 1,
+    "phonetic": 53,
+    "translated": 18,
+    "wrong_word": 3
    },
    "mean_mer": 0.3149
   },
@@ -28464,10 +28540,12 @@
     0.784
    ],
    "fail_labels": {
-    "other": 3,
-    "phonetic": 5,
-    "translated": 1,
-    "unadjudicated": 59
+    "dropped": 6,
+    "other": 18,
+    "partial": 3,
+    "phonetic": 36,
+    "translated": 2,
+    "wrong_word": 3
    },
    "mean_mer": 0.3549
   },
@@ -28603,17 +28681,18 @@
     0.352,
     0.476
    ],
-   "pass_adjudicated": 0.412,
+   "pass_adjudicated": 0.416,
    "pass_adjudicated_ci95": [
-    0.352,
-    0.476
+    0.356,
+    0.484
    ],
    "fail_labels": {
-    "dropped": 2,
-    "phonetic": 7,
-    "translated": 3,
-    "unadjudicated": 133,
-    "wrong_word": 2
+    "dropped": 27,
+    "other": 9,
+    "partial": 3,
+    "phonetic": 78,
+    "translated": 24,
+    "wrong_word": 5
    },
    "mean_mer": 0.3437
   },
@@ -28701,9 +28780,12 @@
     0.096
    ],
    "fail_labels": {
-    "phonetic": 20,
-    "unadjudicated": 213,
-    "wrong_word": 1
+    "dropped": 6,
+    "other": 5,
+    "partial": 1,
+    "phonetic": 214,
+    "translated": 2,
+    "wrong_word": 6
    },
    "mean_mer": 0.2106
   },
@@ -28781,15 +28863,18 @@
     0.052,
     0.12
    ],
-   "pass_adjudicated": 0.084,
+   "pass_adjudicated": 0.092,
    "pass_adjudicated_ci95": [
-    0.052,
-    0.12
+    0.06,
+    0.132
    ],
    "fail_labels": {
-    "partial": 1,
-    "phonetic": 18,
-    "unadjudicated": 210
+    "dropped": 3,
+    "other": 1,
+    "partial": 4,
+    "phonetic": 217,
+    "translated": 1,
+    "wrong_word": 1
    },
    "mean_mer": 0.2233
   },
@@ -28869,17 +28954,17 @@
     0.452,
     0.576
    ],
-   "pass_adjudicated": 0.516,
+   "pass_adjudicated": 0.524,
    "pass_adjudicated_ci95": [
-    0.452,
-    0.576
+    0.46,
+    0.584
    ],
    "fail_labels": {
-    "dropped": 2,
-    "other": 1,
-    "phonetic": 5,
-    "unadjudicated": 112,
-    "wrong_word": 1
+    "dropped": 27,
+    "other": 9,
+    "partial": 3,
+    "phonetic": 72,
+    "wrong_word": 8
    },
    "mean_mer": 0.5636
   },
@@ -28960,17 +29045,18 @@
     0.372,
     0.496
    ],
-   "pass_adjudicated": 0.432,
+   "pass_adjudicated": 0.444,
    "pass_adjudicated_ci95": [
-    0.372,
-    0.496
+    0.384,
+    0.508
    ],
    "fail_labels": {
-    "dropped": 4,
-    "other": 1,
-    "partial": 1,
-    "phonetic": 7,
-    "unadjudicated": 129
+    "dropped": 22,
+    "other": 9,
+    "partial": 11,
+    "phonetic": 93,
+    "translated": 1,
+    "wrong_word": 3
    },
    "mean_mer": 0.6012
   },
@@ -29052,17 +29138,18 @@
     0.056,
     0.128
    ],
-   "pass_adjudicated": 0.092,
+   "pass_adjudicated": 0.096,
    "pass_adjudicated_ci95": [
-    0.056,
-    0.128
+    0.06,
+    0.132
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 3,
+    "dropped": 24,
+    "other": 1,
     "partial": 1,
-    "phonetic": 14,
-    "unadjudicated": 208
+    "phonetic": 172,
+    "unadjudicated": 23,
+    "wrong_word": 5
    },
    "mean_mer": 0.4751
   },
@@ -31411,14 +31498,17 @@
     0.172,
     0.272
    ],
-   "pass_adjudicated": 0.22,
+   "pass_adjudicated": 0.224,
    "pass_adjudicated_ci95": [
-    0.172,
-    0.272
+    0.176,
+    0.276
    ],
    "fail_labels": {
-    "phonetic": 15,
-    "unadjudicated": 180
+    "partial": 1,
+    "phonetic": 74,
+    "translated": 1,
+    "unadjudicated": 114,
+    "wrong_word": 4
    },
    "mean_mer": 0.185
   },
@@ -31561,9 +31651,9 @@
     0.444
    ],
    "fail_labels": {
-    "partial": 2,
-    "phonetic": 10,
-    "unadjudicated": 143
+    "partial": 4,
+    "phonetic": 28,
+    "unadjudicated": 123
    },
    "mean_mer": 0.1869
   },
@@ -31704,10 +31794,11 @@
     0.708
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 3,
-    "translated": 2,
-    "unadjudicated": 82
+    "other": 14,
+    "phonetic": 15,
+    "translated": 5,
+    "unadjudicated": 53,
+    "wrong_word": 1
    },
    "mean_mer": 0.3412
   },
@@ -31851,9 +31942,11 @@
     0.832
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 5,
-    "unadjudicated": 48,
+    "dropped": 2,
+    "other": 3,
+    "partial": 1,
+    "phonetic": 6,
+    "unadjudicated": 42,
     "wrong_word": 1
    },
    "mean_mer": 0.3574
@@ -31994,10 +32087,10 @@
     0.692
    ],
    "fail_labels": {
-    "dropped": 3,
+    "dropped": 5,
     "phonetic": 2,
-    "translated": 1,
-    "unadjudicated": 84,
+    "translated": 3,
+    "unadjudicated": 80,
     "wrong_word": 2
    },
    "mean_mer": 0.2281
@@ -32772,29 +32865,30 @@
    "category": "1a",
    "source": "tts",
    "hint": "none",
-   "n": 82,
-   "pass_strict": 0.1098,
+   "n": 124,
+   "pass_strict": 0.2661,
    "pass_strict_ci95": [
-    0.0488,
-    0.1829
+    0.1935,
+    0.3387
    ],
-   "pass_lenient": 0.1098,
+   "pass_lenient": 0.2742,
    "pass_lenient_ci95": [
-    0.0488,
-    0.1829
+    0.2016,
+    0.3468
    ],
-   "pass_adjudicated": 0.1098,
+   "pass_adjudicated": 0.2742,
    "pass_adjudicated_ci95": [
-    0.0488,
-    0.1829
+    0.2016,
+    0.3468
    ],
    "fail_labels": {
     "dropped": 1,
     "other": 12,
     "phonetic": 54,
-    "translated": 6
+    "translated": 6,
+    "unadjudicated": 17
    },
-   "mean_mer": 0.2108
+   "mean_mer": 0.1578
   },
   {
    "model": "wispr-flow",
@@ -32861,21 +32955,21 @@
    "category": "1b",
    "source": "tts",
    "hint": "none",
-   "n": 82,
-   "pass_strict": 0.5244,
+   "n": 87,
+   "pass_strict": 0.5517,
    "pass_strict_ci95": [
-    0.4146,
-    0.622
+    0.4483,
+    0.6552
    ],
-   "pass_lenient": 0.5366,
+   "pass_lenient": 0.5632,
    "pass_lenient_ci95": [
-    0.4268,
-    0.6463
+    0.4598,
+    0.6667
    ],
-   "pass_adjudicated": 0.5488,
+   "pass_adjudicated": 0.5747,
    "pass_adjudicated_ci95": [
-    0.439,
-    0.6463
+    0.4713,
+    0.6667
    ],
    "fail_labels": {
     "other": 3,
@@ -32883,7 +32977,7 @@
     "phonetic": 32,
     "wrong_word": 1
    },
-   "mean_mer": 0.205
+   "mean_mer": 0.1932
   },
   {
    "model": "wispr-flow",
@@ -33119,21 +33213,21 @@
    "category": "3",
    "source": "tts",
    "hint": "none",
-   "n": 81,
-   "pass_strict": 0.9506,
+   "n": 82,
+   "pass_strict": 0.9512,
    "pass_strict_ci95": [
-    0.9012,
-    0.9877
+    0.8902,
+    0.9878
    ],
-   "pass_lenient": 0.9506,
+   "pass_lenient": 0.9512,
    "pass_lenient_ci95": [
-    0.9012,
-    0.9877
+    0.8902,
+    0.9878
    ],
-   "pass_adjudicated": 0.9506,
+   "pass_adjudicated": 0.9512,
    "pass_adjudicated_ci95": [
-    0.9012,
-    0.9877
+    0.8902,
+    0.9878
    ],
    "fail_labels": {
     "other": 1,
@@ -33141,7 +33235,7 @@
     "unadjudicated": 1,
     "wrong_word": 1
    },
-   "mean_mer": 0.0265
+   "mean_mer": 0.0262
   },
   {
    "model": "wispr-flow",
@@ -43615,9 +43709,8 @@
    ],
    "fail_labels": {
     "dropped": 1,
-    "phonetic": 1,
-    "translated": 1,
-    "unadjudicated": 27,
+    "phonetic": 25,
+    "translated": 4,
     "wrong_word": 1
    },
    "mean_mer": 0.1103
@@ -43702,9 +43795,8 @@
     0.62
    ],
    "fail_labels": {
-    "partial": 1,
-    "phonetic": 1,
-    "unadjudicated": 24
+    "partial": 2,
+    "phonetic": 24
    },
    "mean_mer": 0.103
   },
@@ -43790,8 +43882,11 @@
     0.76
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 18
+    "dropped": 2,
+    "other": 3,
+    "phonetic": 9,
+    "translated": 3,
+    "wrong_word": 2
    },
    "mean_mer": 0.246
   },
@@ -43867,15 +43962,14 @@
     0.66,
     0.88
    ],
-   "pass_adjudicated": 0.78,
+   "pass_adjudicated": 0.8,
    "pass_adjudicated_ci95": [
-    0.66,
-    0.88
+    0.7,
+    0.9
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 1,
-    "unadjudicated": 9
+    "other": 5,
+    "phonetic": 5
    },
    "mean_mer": 0.2343
   },
@@ -43959,8 +44053,10 @@
     0.94
    ],
    "fail_labels": {
-    "dropped": 1,
-    "unadjudicated": 7
+    "other": 1,
+    "phonetic": 4,
+    "translated": 1,
+    "wrong_word": 2
    },
    "mean_mer": 0.1165
   },
@@ -44041,9 +44137,9 @@
     0.42
    ],
    "fail_labels": {
-    "partial": 1,
-    "phonetic": 2,
-    "unadjudicated": 32
+    "dropped": 1,
+    "phonetic": 33,
+    "wrong_word": 1
    },
    "mean_mer": 0.1485
   },
@@ -44121,15 +44217,15 @@
     0.32,
     0.6
    ],
-   "pass_adjudicated": 0.46,
+   "pass_adjudicated": 0.5,
    "pass_adjudicated_ci95": [
-    0.32,
-    0.6
+    0.36,
+    0.64
    ],
    "fail_labels": {
     "partial": 1,
-    "phonetic": 3,
-    "unadjudicated": 23
+    "phonetic": 23,
+    "wrong_word": 1
    },
    "mean_mer": 0.0967
   },
@@ -44212,8 +44308,11 @@
     0.74
    ],
    "fail_labels": {
-    "other": 1,
-    "unadjudicated": 19
+    "dropped": 1,
+    "other": 10,
+    "phonetic": 7,
+    "translated": 1,
+    "wrong_word": 1
    },
    "mean_mer": 0.5269
   },
@@ -44290,15 +44389,17 @@
     0.34,
     0.6
    ],
-   "pass_adjudicated": 0.46,
+   "pass_adjudicated": 0.48,
    "pass_adjudicated_ci95": [
     0.34,
-    0.6
+    0.64
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 1,
-    "unadjudicated": 25
+    "dropped": 1,
+    "other": 4,
+    "partial": 5,
+    "phonetic": 13,
+    "wrong_word": 3
    },
    "mean_mer": 0.6021
   },
@@ -44372,13 +44473,17 @@
     0.58,
     0.82
    ],
-   "pass_adjudicated": 0.7,
+   "pass_adjudicated": 0.72,
    "pass_adjudicated_ci95": [
-    0.58,
-    0.82
+    0.6,
+    0.84
    ],
    "fail_labels": {
-    "unadjudicated": 15
+    "dropped": 4,
+    "other": 1,
+    "partial": 2,
+    "phonetic": 6,
+    "wrong_word": 1
    },
    "mean_mer": 0.2273
   },
@@ -44461,9 +44566,11 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 46,
-    "wrong_word": 1
+    "dropped": 3,
+    "other": 5,
+    "phonetic": 38,
+    "translated": 2,
+    "wrong_word": 2
    },
    "mean_mer": 0.2501
   },
@@ -44547,8 +44654,10 @@
     0.1
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 45
+    "dropped": 2,
+    "partial": 1,
+    "phonetic": 41,
+    "wrong_word": 4
    },
    "mean_mer": 0.2767
   },
@@ -44631,9 +44740,9 @@
     0.56
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 2,
-    "unadjudicated": 26
+    "dropped": 3,
+    "other": 3,
+    "phonetic": 23
    },
    "mean_mer": 0.4753
   },
@@ -44708,13 +44817,15 @@
     0.54,
     0.8
    ],
-   "pass_adjudicated": 0.68,
+   "pass_adjudicated": 0.7,
    "pass_adjudicated_ci95": [
-    0.56,
-    0.8
+    0.58,
+    0.82
    ],
    "fail_labels": {
-    "unadjudicated": 16
+    "dropped": 1,
+    "other": 5,
+    "phonetic": 9
    },
    "mean_mer": 0.5849
   },
@@ -44798,9 +44909,9 @@
     0.46
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 32,
-    "wrong_word": 1
+    "dropped": 5,
+    "other": 8,
+    "phonetic": 21
    },
    "mean_mer": 0.4372
   },
@@ -44883,8 +44994,8 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 5,
-    "unadjudicated": 45
+    "phonetic": 49,
+    "wrong_word": 1
    },
    "mean_mer": 0.2392
   },
@@ -44966,8 +45077,8 @@
     0.28
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 39
+    "dropped": 1,
+    "phonetic": 40
    },
    "mean_mer": 0.2649
   },
@@ -45048,8 +45159,9 @@
     0.32
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 38
+    "dropped": 1,
+    "other": 1,
+    "phonetic": 38
    },
    "mean_mer": 0.2635
   },
@@ -45131,8 +45243,9 @@
     0.88
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 11
+    "dropped": 1,
+    "other": 1,
+    "phonetic": 10
    },
    "mean_mer": 0.3038
   },
@@ -45215,8 +45328,9 @@
     0.52
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 28
+    "dropped": 6,
+    "other": 1,
+    "phonetic": 24
    },
    "mean_mer": 0.6442
   },
@@ -45299,8 +45413,9 @@
     0.18
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 41
+    "dropped": 2,
+    "other": 1,
+    "phonetic": 42
    },
    "mean_mer": 0.2822
   },
@@ -45383,8 +45498,9 @@
     0.24
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 39
+    "dropped": 1,
+    "other": 2,
+    "phonetic": 40
    },
    "mean_mer": 0.2346
   },
@@ -45455,13 +45571,15 @@
     0.84,
     0.98
    ],
-   "pass_adjudicated": 0.92,
+   "pass_adjudicated": 0.94,
    "pass_adjudicated_ci95": [
-    0.84,
-    0.98
+    0.88,
+    1.0
    ],
    "fail_labels": {
-    "unadjudicated": 4
+    "dropped": 1,
+    "partial": 1,
+    "wrong_word": 1
    },
    "mean_mer": 0.2767
   },
@@ -45543,8 +45661,7 @@
     1.0
    ],
    "fail_labels": {
-    "dropped": 1,
-    "unadjudicated": 1
+    "phonetic": 2
    },
    "mean_mer": 0.1506
   },
@@ -45624,9 +45741,11 @@
     0.36
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 2,
-    "unadjudicated": 35
+    "dropped": 8,
+    "other": 2,
+    "phonetic": 26,
+    "translated": 1,
+    "wrong_word": 1
    },
    "mean_mer": 0.4552
   },
@@ -66169,27 +66288,28 @@
    "category": "1a",
    "source": "tts-openai",
    "hint": "none",
-   "n": 5,
-   "pass_strict": 0.2,
+   "n": 10,
+   "pass_strict": 0.1,
    "pass_strict_ci95": [
     0.0,
-    0.6
+    0.3
    ],
-   "pass_lenient": 0.2,
+   "pass_lenient": 0.1,
    "pass_lenient_ci95": [
     0.0,
-    0.6
+    0.3
    ],
-   "pass_adjudicated": 0.2,
+   "pass_adjudicated": 0.1,
    "pass_adjudicated_ci95": [
     0.0,
-    0.6
+    0.3
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 3
+    "dropped": 1,
+    "phonetic": 3,
+    "unadjudicated": 5
    },
-   "mean_mer": 0.2622
+   "mean_mer": 0.2736
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -66225,28 +66345,28 @@
    "category": "1b",
    "source": "tts-openai",
    "hint": "none",
-   "n": 7,
-   "pass_strict": 0.4286,
+   "n": 15,
+   "pass_strict": 0.2,
    "pass_strict_ci95": [
-    0.1429,
-    0.8571
+    0.0,
+    0.4
    ],
-   "pass_lenient": 0.4286,
+   "pass_lenient": 0.2,
    "pass_lenient_ci95": [
-    0.1429,
-    0.8571
+    0.0,
+    0.4
    ],
-   "pass_adjudicated": 0.4286,
+   "pass_adjudicated": 0.2,
    "pass_adjudicated_ci95": [
-    0.1429,
-    0.8571
+    0.0,
+    0.4
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 1,
+    "phonetic": 3,
+    "unadjudicated": 8,
     "wrong_word": 1
    },
-   "mean_mer": 0.2455
+   "mean_mer": 0.2179
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -66282,27 +66402,27 @@
    "category": "2a",
    "source": "tts-openai",
    "hint": "none",
-   "n": 8,
-   "pass_strict": 0.625,
+   "n": 11,
+   "pass_strict": 0.7273,
    "pass_strict_ci95": [
-    0.25,
+    0.4545,
     1.0
    ],
-   "pass_lenient": 0.625,
+   "pass_lenient": 0.7273,
    "pass_lenient_ci95": [
-    0.25,
+    0.4545,
     1.0
    ],
-   "pass_adjudicated": 0.625,
+   "pass_adjudicated": 0.7273,
    "pass_adjudicated_ci95": [
-    0.25,
+    0.4545,
     1.0
    ],
    "fail_labels": {
     "other": 1,
-    "unadjudicated": 2
+    "phonetic": 2
    },
-   "mean_mer": 0.4569
+   "mean_mer": 0.3323
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -66337,26 +66457,26 @@
    "category": "2b",
    "source": "tts-openai",
    "hint": "none",
-   "n": 2,
-   "pass_strict": 0.5,
+   "n": 6,
+   "pass_strict": 0.8333,
    "pass_strict_ci95": [
-    0.0,
+    0.5,
     1.0
    ],
-   "pass_lenient": 0.5,
+   "pass_lenient": 0.8333,
    "pass_lenient_ci95": [
-    0.0,
+    0.5,
     1.0
    ],
-   "pass_adjudicated": 0.5,
+   "pass_adjudicated": 0.8333,
    "pass_adjudicated_ci95": [
-    0.0,
+    0.5,
     1.0
    ],
    "fail_labels": {
     "phonetic": 1
    },
-   "mean_mer": 0.6111
+   "mean_mer": 0.2204
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -66393,28 +66513,28 @@
    "category": "3",
    "source": "tts-openai",
    "hint": "none",
-   "n": 6,
-   "pass_strict": 0.3333,
+   "n": 12,
+   "pass_strict": 0.25,
    "pass_strict_ci95": [
     0.0,
-    0.6667
+    0.5
    ],
-   "pass_lenient": 0.3333,
+   "pass_lenient": 0.25,
    "pass_lenient_ci95": [
     0.0,
-    0.6667
+    0.5
    ],
-   "pass_adjudicated": 0.3333,
+   "pass_adjudicated": 0.25,
    "pass_adjudicated_ci95": [
     0.0,
-    0.6667
+    0.5
    ],
    "fail_labels": {
-    "dropped": 1,
+    "dropped": 2,
     "phonetic": 2,
-    "unadjudicated": 1
+    "unadjudicated": 5
    },
-   "mean_mer": 0.3738
+   "mean_mer": 0.4317
   },
   {
    "model": "mai-transcribe-2",
@@ -69846,15 +69966,15 @@
     0.08,
     0.3
    ],
-   "pass_adjudicated": 0.18,
+   "pass_adjudicated": 0.22,
    "pass_adjudicated_ci95": [
-    0.08,
-    0.3
+    0.1,
+    0.34
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 38,
-    "wrong_word": 1
+    "partial": 1,
+    "phonetic": 36,
+    "wrong_word": 2
    },
    "mean_mer": 0.1922
   },
@@ -69936,8 +70056,9 @@
     0.34
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 35
+    "partial": 1,
+    "phonetic": 37,
+    "wrong_word": 1
    },
    "mean_mer": 0.2058
   },
@@ -70015,14 +70136,14 @@
     0.38,
     0.66
    ],
-   "pass_adjudicated": 0.52,
+   "pass_adjudicated": 0.56,
    "pass_adjudicated_ci95": [
-    0.38,
-    0.66
+    0.42,
+    0.7
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 21
+    "phonetic": 20,
+    "wrong_word": 2
    },
    "mean_mer": 0.335
   },
@@ -70097,14 +70218,13 @@
     0.3,
     0.58
    ],
-   "pass_adjudicated": 0.44,
+   "pass_adjudicated": 0.46,
    "pass_adjudicated_ci95": [
-    0.3,
-    0.58
+    0.32,
+    0.6
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 24
+    "phonetic": 27
    },
    "mean_mer": 0.4036
   },
@@ -70182,14 +70302,15 @@
     0.22,
     0.46
    ],
-   "pass_adjudicated": 0.34,
+   "pass_adjudicated": 0.4,
    "pass_adjudicated_ci95": [
-    0.22,
-    0.46
+    0.26,
+    0.52
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 29
+    "other": 1,
+    "phonetic": 28,
+    "wrong_word": 1
    },
    "mean_mer": 0.3229
   },
@@ -70272,8 +70393,10 @@
     0.46
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 31
+    "other": 1,
+    "partial": 1,
+    "phonetic": 30,
+    "wrong_word": 2
    },
    "mean_mer": 0.1597
   },
@@ -70350,14 +70473,13 @@
     0.06,
     0.24
    ],
-   "pass_adjudicated": 0.14,
+   "pass_adjudicated": 0.18,
    "pass_adjudicated_ci95": [
-    0.06,
-    0.24
+    0.08,
+    0.3
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 39
+    "phonetic": 41
    },
    "mean_mer": 0.1901
   },
@@ -70432,14 +70554,15 @@
     0.28,
     0.54
    ],
-   "pass_adjudicated": 0.4,
+   "pass_adjudicated": 0.44,
    "pass_adjudicated_ci95": [
-    0.28,
-    0.54
+    0.32,
+    0.58
    ],
    "fail_labels": {
-    "other": 1,
-    "unadjudicated": 29
+    "dropped": 6,
+    "phonetic": 20,
+    "wrong_word": 2
    },
    "mean_mer": 0.7088
   },
@@ -70522,8 +70645,9 @@
     0.24
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 40
+    "dropped": 4,
+    "partial": 3,
+    "phonetic": 36
    },
    "mean_mer": 0.7874
   },
@@ -70603,8 +70727,11 @@
     0.06
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 45
+    "dropped": 1,
+    "other": 2,
+    "phonetic": 44,
+    "translated": 1,
+    "wrong_word": 1
    },
    "mean_mer": 0.4551
   },
@@ -70686,8 +70813,9 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "dropped": 3,
+    "other": 1,
+    "phonetic": 46
    },
    "mean_mer": 0.2973
   },
@@ -70770,8 +70898,8 @@
     0.06
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 45
+    "dropped": 1,
+    "phonetic": 48
    },
    "mean_mer": 0.3329
   },
@@ -70853,8 +70981,8 @@
     0.26
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 38
+    "partial": 1,
+    "phonetic": 41
    },
    "mean_mer": 0.8351
   },
@@ -70937,8 +71065,8 @@
     0.28
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 39
+    "other": 1,
+    "phonetic": 41
    },
    "mean_mer": 0.7364
   },
@@ -71022,8 +71150,11 @@
     0.06
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 45
+    "dropped": 1,
+    "other": 1,
+    "partial": 2,
+    "phonetic": 44,
+    "wrong_word": 1
    },
    "mean_mer": 0.6722
   },
@@ -71105,8 +71236,8 @@
     0.1
    ],
    "fail_labels": {
-    "phonetic": 5,
-    "unadjudicated": 43
+    "dropped": 1,
+    "phonetic": 47
    },
    "mean_mer": 0.2586
   },
@@ -71182,14 +71313,13 @@
     0.04,
     0.22
    ],
-   "pass_adjudicated": 0.12,
+   "pass_adjudicated": 0.16,
    "pass_adjudicated_ci95": [
-    0.04,
-    0.22
+    0.06,
+    0.26
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 40
+    "phonetic": 42
    },
    "mean_mer": 0.322
   },
@@ -71271,8 +71401,7 @@
     0.24
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 39
+    "phonetic": 43
    },
    "mean_mer": 0.5318
   },
@@ -71353,8 +71482,10 @@
     0.26
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 38
+    "other": 2,
+    "partial": 3,
+    "phonetic": 36,
+    "wrong_word": 1
    },
    "mean_mer": 0.5073
   },
@@ -71439,8 +71570,9 @@
     0.12
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 44
+    "dropped": 1,
+    "other": 2,
+    "phonetic": 44
    },
    "mean_mer": 0.6484
   },
@@ -71522,8 +71654,8 @@
     0.06
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 45
+    "dropped": 1,
+    "phonetic": 48
    },
    "mean_mer": 0.3288
   },
@@ -71606,8 +71738,8 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "dropped": 1,
+    "phonetic": 49
    },
    "mean_mer": 0.3372
   },
@@ -71685,14 +71817,14 @@
     0.12,
     0.36
    ],
-   "pass_adjudicated": 0.24,
+   "pass_adjudicated": 0.26,
    "pass_adjudicated_ci95": [
-    0.12,
-    0.36
+    0.14,
+    0.38
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 36
+    "partial": 2,
+    "phonetic": 35
    },
    "mean_mer": 0.6819
   },
@@ -71769,14 +71901,14 @@
     0.2,
     0.46
    ],
-   "pass_adjudicated": 0.32,
+   "pass_adjudicated": 0.36,
    "pass_adjudicated_ci95": [
-    0.2,
-    0.46
+    0.24,
+    0.5
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 31
+    "partial": 1,
+    "phonetic": 31
    },
    "mean_mer": 0.6096
   },
@@ -71862,8 +71994,10 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "dropped": 2,
+    "other": 1,
+    "phonetic": 45,
+    "wrong_word": 2
    },
    "mean_mer": 0.6117
   },
@@ -71946,8 +72080,8 @@
     0.16
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 42,
+    "phonetic": 43,
+    "translated": 2,
     "wrong_word": 1
    },
    "mean_mer": 0.2121
@@ -72031,8 +72165,8 @@
     0.1
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 44
+    "phonetic": 47,
+    "translated": 1
    },
    "mean_mer": 0.2958
   },
@@ -72117,8 +72251,10 @@
     0.8
    ],
    "fail_labels": {
-    "dropped": 1,
-    "unadjudicated": 15
+    "dropped": 2,
+    "other": 5,
+    "phonetic": 3,
+    "wrong_word": 6
    },
    "mean_mer": 1.0965
   },
@@ -72196,16 +72332,17 @@
     0.32,
     0.62
    ],
-   "pass_adjudicated": 0.46,
+   "pass_adjudicated": 0.5,
    "pass_adjudicated_ci95": [
-    0.32,
-    0.62
+    0.36,
+    0.64
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 1,
-    "unadjudicated": 23,
-    "wrong_word": 2
+    "dropped": 5,
+    "other": 3,
+    "phonetic": 12,
+    "translated": 1,
+    "wrong_word": 4
    },
    "mean_mer": 1.1134
   },
@@ -72288,9 +72425,9 @@
     0.0
    ],
    "fail_labels": {
-    "dropped": 2,
-    "phonetic": 2,
-    "unadjudicated": 46
+    "dropped": 7,
+    "phonetic": 41,
+    "translated": 2
    },
    "mean_mer": 0.6414
   },
@@ -72371,8 +72508,8 @@
     0.06
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 45
+    "partial": 1,
+    "phonetic": 48
    },
    "mean_mer": 0.2006
   },
@@ -72453,8 +72590,7 @@
     0.06
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 45
+    "phonetic": 49
    },
    "mean_mer": 0.2136
   },
@@ -72532,15 +72668,16 @@
     0.32,
     0.6
    ],
-   "pass_adjudicated": 0.46,
+   "pass_adjudicated": 0.48,
    "pass_adjudicated_ci95": [
-    0.32,
-    0.6
+    0.34,
+    0.62
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 1,
-    "unadjudicated": 25
+    "dropped": 5,
+    "other": 8,
+    "phonetic": 10,
+    "wrong_word": 3
    },
    "mean_mer": 1.1144
   },
@@ -72620,17 +72757,16 @@
     0.02,
     0.16
    ],
-   "pass_adjudicated": 0.08,
+   "pass_adjudicated": 0.1,
    "pass_adjudicated_ci95": [
     0.02,
-    0.16
+    0.2
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 1,
-    "partial": 1,
-    "phonetic": 1,
-    "unadjudicated": 42
+    "dropped": 13,
+    "other": 4,
+    "partial": 19,
+    "phonetic": 9
    },
    "mean_mer": 1.1127
   },
@@ -72712,9 +72848,9 @@
     0.0
    ],
    "fail_labels": {
-    "dropped": 2,
-    "phonetic": 2,
-    "unadjudicated": 46
+    "dropped": 5,
+    "other": 2,
+    "phonetic": 43
    },
    "mean_mer": 0.6104
   },
@@ -72798,8 +72934,8 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "partial": 1,
+    "phonetic": 49
    },
    "mean_mer": 0.256
   },
@@ -72881,8 +73017,9 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "other": 2,
+    "partial": 1,
+    "phonetic": 47
    },
    "mean_mer": 0.3174
   },
@@ -72966,8 +73103,9 @@
     0.7
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 19,
+    "dropped": 2,
+    "other": 11,
+    "phonetic": 7,
     "wrong_word": 2
    },
    "mean_mer": 0.9544
@@ -73047,15 +73185,16 @@
     0.28,
     0.56
    ],
-   "pass_adjudicated": 0.42,
+   "pass_adjudicated": 0.46,
    "pass_adjudicated_ci95": [
-    0.28,
-    0.56
+    0.32,
+    0.6
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 26,
-    "wrong_word": 1
+    "dropped": 5,
+    "other": 8,
+    "phonetic": 10,
+    "wrong_word": 4
    },
    "mean_mer": 0.975
   },
@@ -73138,8 +73277,8 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "dropped": 10,
+    "phonetic": 40
    },
    "mean_mer": 0.6871
   },
@@ -73224,9 +73363,8 @@
     0.0
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 4,
-    "unadjudicated": 45
+    "other": 2,
+    "phonetic": 48
    },
    "mean_mer": 0.2569
   },
@@ -73307,8 +73445,7 @@
     0.1
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 44
+    "phonetic": 48
    },
    "mean_mer": 0.3008
   },
@@ -73386,15 +73523,17 @@
     0.42,
     0.68
    ],
-   "pass_adjudicated": 0.56,
+   "pass_adjudicated": 0.6,
    "pass_adjudicated_ci95": [
-    0.42,
-    0.68
+    0.46,
+    0.72
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 1,
-    "unadjudicated": 20
+    "dropped": 3,
+    "other": 8,
+    "partial": 2,
+    "phonetic": 3,
+    "wrong_word": 4
    },
    "mean_mer": 0.9618
   },
@@ -73474,15 +73613,17 @@
     0.32,
     0.58
    ],
-   "pass_adjudicated": 0.44,
+   "pass_adjudicated": 0.5,
    "pass_adjudicated_ci95": [
-    0.32,
-    0.58
+    0.36,
+    0.64
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 2,
-    "unadjudicated": 25
+    "dropped": 11,
+    "other": 3,
+    "partial": 1,
+    "phonetic": 9,
+    "wrong_word": 1
    },
    "mean_mer": 0.9669
   },
@@ -73566,8 +73707,8 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "dropped": 2,
+    "phonetic": 48
    },
    "mean_mer": 0.6645
   },
@@ -73649,8 +73790,9 @@
     0.18
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 41
+    "dropped": 1,
+    "partial": 1,
+    "phonetic": 43
    },
    "mean_mer": 0.2615
   },
@@ -73732,9 +73874,8 @@
     0.1
    ],
    "fail_labels": {
-    "partial": 1,
-    "phonetic": 3,
-    "unadjudicated": 44
+    "dropped": 1,
+    "phonetic": 47
    },
    "mean_mer": 0.262
   },
@@ -73816,7 +73957,8 @@
     0.98
    ],
    "fail_labels": {
-    "unadjudicated": 5
+    "dropped": 1,
+    "phonetic": 4
    },
    "mean_mer": 0.1115
   },
@@ -73898,9 +74040,10 @@
     0.82
    ],
    "fail_labels": {
-    "translated": 1,
-    "unadjudicated": 12,
-    "wrong_word": 2
+    "dropped": 1,
+    "partial": 1,
+    "phonetic": 10,
+    "wrong_word": 3
    },
    "mean_mer": 0.0953
   },
@@ -73980,8 +74123,10 @@
     0.82
    ],
    "fail_labels": {
+    "dropped": 4,
     "partial": 1,
-    "unadjudicated": 14
+    "phonetic": 7,
+    "wrong_word": 3
    },
    "mean_mer": 0.1265
   },
@@ -74125,10 +74270,8 @@
     0.44
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "translated": 1,
-    "unadjudicated": 31,
-    "wrong_word": 1
+    "phonetic": 30,
+    "translated": 4
    },
    "mean_mer": 0.1162
   },
@@ -74274,8 +74417,7 @@
    ],
    "fail_labels": {
     "partial": 1,
-    "phonetic": 2,
-    "unadjudicated": 20
+    "phonetic": 22
    },
    "mean_mer": 0.1012
   },
@@ -74417,8 +74559,10 @@
     0.7
    ],
    "fail_labels": {
-    "translated": 2,
-    "unadjudicated": 20
+    "other": 2,
+    "phonetic": 16,
+    "translated": 3,
+    "wrong_word": 1
    },
    "mean_mer": 0.2399
   },
@@ -74555,8 +74699,9 @@
     0.9
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 8
+    "other": 4,
+    "phonetic": 5,
+    "translated": 1
    },
    "mean_mer": 0.2587
   },
@@ -74687,15 +74832,16 @@
     0.54,
     0.8
    ],
-   "pass_adjudicated": 0.68,
+   "pass_adjudicated": 0.7,
    "pass_adjudicated_ci95": [
-    0.54,
-    0.8
+    0.58,
+    0.82
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 14,
-    "wrong_word": 1
+    "dropped": 4,
+    "phonetic": 7,
+    "translated": 1,
+    "wrong_word": 3
    },
    "mean_mer": 0.1593
   },
@@ -74833,8 +74979,8 @@
     0.44
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 32
+    "phonetic": 33,
+    "wrong_word": 1
    },
    "mean_mer": 0.1165
   },
@@ -74965,14 +75111,13 @@
     0.18,
     0.46
    ],
-   "pass_adjudicated": 0.32,
+   "pass_adjudicated": 0.34,
    "pass_adjudicated_ci95": [
-    0.18,
-    0.46
+    0.22,
+    0.48
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 30
+    "phonetic": 33
    },
    "mean_mer": 0.1226
   },
@@ -75101,14 +75246,15 @@
     0.48,
     0.74
    ],
-   "pass_adjudicated": 0.6,
+   "pass_adjudicated": 0.62,
    "pass_adjudicated_ci95": [
-    0.48,
-    0.74
+    0.5,
+    0.76
    ],
    "fail_labels": {
-    "other": 1,
-    "unadjudicated": 19
+    "other": 10,
+    "phonetic": 8,
+    "translated": 1
    },
    "mean_mer": 0.5278
   },
@@ -75247,8 +75393,10 @@
     0.58
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 26
+    "other": 8,
+    "partial": 5,
+    "phonetic": 12,
+    "wrong_word": 3
    },
    "mean_mer": 0.5857
   },
@@ -75385,8 +75533,9 @@
     0.32
    ],
    "fail_labels": {
-    "translated": 1,
-    "unadjudicated": 38
+    "dropped": 8,
+    "phonetic": 25,
+    "translated": 6
    },
    "mean_mer": 0.3562
   },
@@ -75527,8 +75676,9 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "dropped": 3,
+    "phonetic": 46,
+    "translated": 1
    },
    "mean_mer": 0.2415
   },
@@ -75666,9 +75816,8 @@
     0.12
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "translated": 1,
-    "unadjudicated": 44
+    "dropped": 1,
+    "phonetic": 46
    },
    "mean_mer": 0.2778
   },
@@ -75803,8 +75952,9 @@
     0.6
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 24,
+    "other": 4,
+    "phonetic": 18,
+    "translated": 4,
     "wrong_word": 1
    },
    "mean_mer": 0.4544
@@ -75940,8 +76090,9 @@
     0.8
    ],
    "fail_labels": {
-    "other": 1,
-    "unadjudicated": 16
+    "other": 6,
+    "phonetic": 9,
+    "wrong_word": 2
    },
    "mean_mer": 0.5673
   },
@@ -76078,15 +76229,17 @@
     0.04,
     0.22
    ],
-   "pass_adjudicated": 0.12,
+   "pass_adjudicated": 0.14,
    "pass_adjudicated_ci95": [
-    0.04,
-    0.22
+    0.06,
+    0.24
    ],
    "fail_labels": {
+    "dropped": 6,
     "other": 1,
-    "phonetic": 2,
-    "unadjudicated": 41
+    "partial": 1,
+    "phonetic": 32,
+    "wrong_word": 3
    },
    "mean_mer": 0.5488
   },
@@ -76229,8 +76382,8 @@
    ],
    "fail_labels": {
     "dropped": 1,
-    "phonetic": 4,
-    "unadjudicated": 44
+    "other": 6,
+    "phonetic": 42
    },
    "mean_mer": 0.2383
   },
@@ -76368,8 +76521,8 @@
     0.26
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 38
+    "phonetic": 41,
+    "wrong_word": 1
    },
    "mean_mer": 0.2573
   },
@@ -76510,9 +76663,10 @@
     0.5
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "translated": 1,
-    "unadjudicated": 30
+    "partial": 1,
+    "phonetic": 27,
+    "translated": 2,
+    "wrong_word": 2
    },
    "mean_mer": 0.2001
   },
@@ -76650,8 +76804,9 @@
     0.88
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 11
+    "other": 2,
+    "partial": 1,
+    "phonetic": 9
    },
    "mean_mer": 0.2812
   },
@@ -76789,9 +76944,11 @@
     0.42
    ],
    "fail_labels": {
-    "dropped": 2,
-    "phonetic": 1,
-    "unadjudicated": 32
+    "dropped": 3,
+    "other": 2,
+    "phonetic": 27,
+    "translated": 1,
+    "wrong_word": 2
    },
    "mean_mer": 0.4441
   },
@@ -76931,8 +77088,9 @@
     0.14
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 43
+    "dropped": 1,
+    "other": 2,
+    "phonetic": 44
    },
    "mean_mer": 0.256
   },
@@ -77074,8 +77232,8 @@
     0.18
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 41
+    "dropped": 1,
+    "phonetic": 44
    },
    "mean_mer": 0.2405
   },
@@ -77200,14 +77358,14 @@
     0.78,
     0.96
    ],
-   "pass_adjudicated": 0.88,
+   "pass_adjudicated": 0.92,
    "pass_adjudicated_ci95": [
-    0.78,
-    0.96
+    0.84,
+    0.98
    ],
    "fail_labels": {
-    "translated": 1,
-    "unadjudicated": 5
+    "phonetic": 1,
+    "translated": 3
    },
    "mean_mer": 0.1995
   },
@@ -77344,9 +77502,8 @@
     0.98
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 2,
-    "wrong_word": 1
+    "dropped": 1,
+    "phonetic": 3
    },
    "mean_mer": 0.1355
   },
@@ -77487,9 +77644,11 @@
     0.26
    ],
    "fail_labels": {
-    "dropped": 3,
-    "phonetic": 1,
-    "unadjudicated": 38
+    "dropped": 15,
+    "partial": 1,
+    "phonetic": 24,
+    "translated": 1,
+    "wrong_word": 1
    },
    "mean_mer": 0.45
   },
@@ -77630,8 +77789,10 @@
     0.52
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 29
+    "dropped": 1,
+    "phonetic": 27,
+    "translated": 1,
+    "wrong_word": 2
    },
    "mean_mer": 0.0953
   },
@@ -77770,9 +77931,9 @@
     0.8
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "translated": 1,
-    "unadjudicated": 14
+    "partial": 1,
+    "phonetic": 14,
+    "wrong_word": 1
    },
    "mean_mer": 0.068
   },
@@ -77909,9 +78070,12 @@
     0.72
    ],
    "fail_labels": {
-    "dropped": 1,
-    "translated": 1,
-    "unadjudicated": 19
+    "dropped": 2,
+    "other": 2,
+    "partial": 1,
+    "phonetic": 5,
+    "translated": 10,
+    "wrong_word": 1
    },
    "mean_mer": 0.1747
   },
@@ -78048,9 +78212,10 @@
     0.92
    ],
    "fail_labels": {
-    "other": 2,
-    "translated": 1,
-    "unadjudicated": 6
+    "dropped": 3,
+    "other": 3,
+    "phonetic": 2,
+    "translated": 1
    },
    "mean_mer": 0.1762
   },
@@ -78182,8 +78347,10 @@
     0.88
    ],
    "fail_labels": {
-    "translated": 1,
-    "unadjudicated": 9,
+    "dropped": 1,
+    "other": 2,
+    "phonetic": 2,
+    "translated": 5,
     "wrong_word": 1
    },
    "mean_mer": 0.1594
@@ -78325,8 +78492,8 @@
     0.4
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 33
+    "phonetic": 35,
+    "wrong_word": 1
    },
    "mean_mer": 0.1245
   },
@@ -78457,14 +78624,13 @@
     0.28,
     0.56
    ],
-   "pass_adjudicated": 0.42,
+   "pass_adjudicated": 0.46,
    "pass_adjudicated_ci95": [
-    0.28,
-    0.56
+    0.32,
+    0.6
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 28
+    "phonetic": 27
    },
    "mean_mer": 0.1097
   },
@@ -78602,8 +78768,11 @@
     0.78
    ],
    "fail_labels": {
-    "other": 1,
-    "unadjudicated": 16
+    "dropped": 2,
+    "other": 9,
+    "phonetic": 2,
+    "translated": 3,
+    "wrong_word": 1
    },
    "mean_mer": 0.5305
   },
@@ -78739,9 +78908,11 @@
     0.54
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 2,
-    "unadjudicated": 27
+    "dropped": 3,
+    "other": 8,
+    "partial": 3,
+    "phonetic": 14,
+    "wrong_word": 2
    },
    "mean_mer": 0.6157
   },
@@ -78872,8 +79043,9 @@
     0.56
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 27
+    "dropped": 5,
+    "partial": 2,
+    "phonetic": 22
    },
    "mean_mer": 0.2442
   },
@@ -79012,9 +79184,10 @@
     0.06
    ],
    "fail_labels": {
+    "dropped": 3,
     "other": 1,
-    "phonetic": 2,
-    "unadjudicated": 46
+    "phonetic": 43,
+    "wrong_word": 2
    },
    "mean_mer": 0.2411
   },
@@ -79152,8 +79325,9 @@
     0.14
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 44
+    "dropped": 1,
+    "phonetic": 44,
+    "wrong_word": 2
    },
    "mean_mer": 0.282
   },
@@ -79290,8 +79464,8 @@
     0.8
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 14
+    "other": 2,
+    "phonetic": 14
    },
    "mean_mer": 0.4981
   },
@@ -79426,8 +79600,9 @@
     0.82
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 14
+    "other": 5,
+    "phonetic": 9,
+    "wrong_word": 1
    },
    "mean_mer": 0.5788
   },
@@ -79562,16 +79737,18 @@
     0.18,
     0.42
    ],
-   "pass_adjudicated": 0.3,
+   "pass_adjudicated": 0.32,
    "pass_adjudicated_ci95": [
-    0.18,
-    0.42
+    0.2,
+    0.46
    ],
    "fail_labels": {
     "dropped": 1,
-    "phonetic": 2,
-    "unadjudicated": 31,
-    "wrong_word": 1
+    "other": 5,
+    "partial": 1,
+    "phonetic": 20,
+    "translated": 4,
+    "wrong_word": 3
    },
    "mean_mer": 0.4583
   },
@@ -79716,8 +79893,10 @@
     0.1
    ],
    "fail_labels": {
-    "phonetic": 5,
-    "unadjudicated": 43
+    "other": 2,
+    "phonetic": 44,
+    "translated": 1,
+    "wrong_word": 1
    },
    "mean_mer": 0.2367
   },
@@ -79858,8 +80037,7 @@
     0.4
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 33
+    "phonetic": 36
    },
    "mean_mer": 0.2671
   },
@@ -79996,8 +80174,9 @@
     0.44
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 32
+    "dropped": 1,
+    "phonetic": 30,
+    "translated": 3
    },
    "mean_mer": 0.2208
   },
@@ -80132,8 +80311,8 @@
     0.92
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 8
+    "other": 2,
+    "phonetic": 7
    },
    "mean_mer": 0.2811
   },
@@ -80268,9 +80447,9 @@
     0.58
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 1,
-    "unadjudicated": 26
+    "dropped": 12,
+    "phonetic": 11,
+    "translated": 5
    },
    "mean_mer": 0.3686
   },
@@ -80408,8 +80587,9 @@
     0.14
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 43
+    "dropped": 1,
+    "phonetic": 45,
+    "wrong_word": 1
    },
    "mean_mer": 0.2559
   },
@@ -80550,8 +80730,9 @@
     0.32
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 36
+    "dropped": 1,
+    "phonetic": 37,
+    "wrong_word": 2
    },
    "mean_mer": 0.2332
   },
@@ -80680,8 +80861,10 @@
     0.94
    ],
    "fail_labels": {
-    "translated": 1,
-    "unadjudicated": 6
+    "other": 2,
+    "phonetic": 2,
+    "translated": 2,
+    "wrong_word": 1
    },
    "mean_mer": 0.1505
   },
@@ -80820,8 +81003,8 @@
     0.98
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 4
+    "phonetic": 4,
+    "translated": 1
    },
    "mean_mer": 0.1228
   },
@@ -80951,9 +81134,11 @@
     0.22
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "translated": 2,
-    "unadjudicated": 40
+    "dropped": 8,
+    "other": 2,
+    "phonetic": 23,
+    "translated": 10,
+    "wrong_word": 1
    },
    "mean_mer": 0.4879
   },
@@ -81038,8 +81223,10 @@
     0.22
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 40
+    "dropped": 1,
+    "phonetic": 41,
+    "translated": 1,
+    "wrong_word": 1
    },
    "mean_mer": 0.1455
   },
@@ -81124,8 +81311,8 @@
    ],
    "fail_labels": {
     "partial": 1,
-    "phonetic": 3,
-    "unadjudicated": 38
+    "phonetic": 40,
+    "translated": 1
    },
    "mean_mer": 0.1712
   },
@@ -81206,9 +81393,11 @@
     0.74
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 1,
-    "unadjudicated": 18
+    "dropped": 5,
+    "other": 2,
+    "partial": 1,
+    "phonetic": 10,
+    "wrong_word": 2
    },
    "mean_mer": 0.8939
   },
@@ -81287,15 +81476,15 @@
     0.38,
     0.64
    ],
-   "pass_adjudicated": 0.5,
+   "pass_adjudicated": 0.54,
    "pass_adjudicated_ci95": [
-    0.38,
-    0.64
+    0.4,
+    0.68
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 1,
-    "unadjudicated": 23
+    "dropped": 6,
+    "other": 2,
+    "phonetic": 15
    },
    "mean_mer": 0.8953
   },
@@ -81375,14 +81564,14 @@
     0.0,
     0.0
    ],
-   "pass_adjudicated": 0.0,
+   "pass_adjudicated": 0.02,
    "pass_adjudicated_ci95": [
     0.0,
-    0.0
+    0.06
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "dropped": 3,
+    "phonetic": 46
    },
    "mean_mer": 0.51
   },
@@ -81466,9 +81655,9 @@
     0.22
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 40,
-    "wrong_word": 1
+    "partial": 1,
+    "phonetic": 39,
+    "wrong_word": 4
    },
    "mean_mer": 0.1488
   },
@@ -81543,14 +81732,15 @@
     0.04,
     0.22
    ],
-   "pass_adjudicated": 0.12,
+   "pass_adjudicated": 0.16,
    "pass_adjudicated_ci95": [
-    0.04,
-    0.22
+    0.06,
+    0.26
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 40
+    "partial": 1,
+    "phonetic": 40,
+    "wrong_word": 1
    },
    "mean_mer": 0.1488
   },
@@ -81629,15 +81819,17 @@
     0.22,
     0.48
    ],
-   "pass_adjudicated": 0.34,
+   "pass_adjudicated": 0.36,
    "pass_adjudicated_ci95": [
     0.22,
-    0.48
+    0.5
    ],
    "fail_labels": {
-    "other": 1,
-    "phonetic": 1,
-    "unadjudicated": 31
+    "dropped": 18,
+    "other": 7,
+    "partial": 2,
+    "phonetic": 2,
+    "wrong_word": 3
    },
    "mean_mer": 0.9925
   },
@@ -81723,10 +81915,10 @@
     0.2
    ],
    "fail_labels": {
-    "dropped": 2,
-    "partial": 1,
-    "phonetic": 1,
-    "unadjudicated": 41
+    "dropped": 13,
+    "other": 1,
+    "partial": 10,
+    "phonetic": 21
    },
    "mean_mer": 0.9685
   },
@@ -81808,8 +82000,8 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "dropped": 6,
+    "phonetic": 44
    },
    "mean_mer": 0.4294
   },
@@ -81893,8 +82085,11 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "dropped": 1,
+    "other": 4,
+    "phonetic": 43,
+    "translated": 1,
+    "wrong_word": 1
    },
    "mean_mer": 0.2327
   },
@@ -81978,8 +82173,10 @@
     0.06
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 45
+    "dropped": 2,
+    "other": 1,
+    "partial": 1,
+    "phonetic": 45
    },
    "mean_mer": 0.2807
   },
@@ -82060,9 +82257,8 @@
     0.6
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 2,
-    "unadjudicated": 24
+    "dropped": 4,
+    "phonetic": 23
    },
    "mean_mer": 0.3759
   },
@@ -82146,9 +82342,9 @@
    ],
    "fail_labels": {
     "dropped": 1,
-    "other": 1,
-    "phonetic": 1,
-    "unadjudicated": 28
+    "other": 6,
+    "phonetic": 23,
+    "wrong_word": 1
    },
    "mean_mer": 0.5379
   },
@@ -82231,10 +82427,9 @@
     0.32
    ],
    "fail_labels": {
-    "dropped": 1,
-    "other": 1,
-    "phonetic": 1,
-    "unadjudicated": 37
+    "dropped": 9,
+    "partial": 1,
+    "phonetic": 30
    },
    "mean_mer": 0.467
   },
@@ -82317,8 +82512,8 @@
     0.06
    ],
    "fail_labels": {
-    "phonetic": 5,
-    "unadjudicated": 44
+    "other": 1,
+    "phonetic": 48
    },
    "mean_mer": 0.2409
   },
@@ -82400,8 +82595,8 @@
     0.16
    ],
    "fail_labels": {
-    "phonetic": 3,
-    "unadjudicated": 43
+    "partial": 1,
+    "phonetic": 45
    },
    "mean_mer": 0.2671
   },
@@ -82483,9 +82678,8 @@
     0.5
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 30,
-    "wrong_word": 1
+    "phonetic": 30,
+    "wrong_word": 2
    },
    "mean_mer": 0.1871
   },
@@ -82561,14 +82755,16 @@
     0.32,
     0.58
    ],
-   "pass_adjudicated": 0.44,
+   "pass_adjudicated": 0.46,
    "pass_adjudicated_ci95": [
-    0.32,
-    0.58
+    0.34,
+    0.6
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 26
+    "dropped": 2,
+    "phonetic": 23,
+    "translated": 1,
+    "wrong_word": 1
    },
    "mean_mer": 0.3008
   },
@@ -82648,10 +82844,9 @@
     0.3
    ],
    "fail_labels": {
-    "other": 1,
-    "partial": 1,
-    "phonetic": 2,
-    "unadjudicated": 37
+    "dropped": 4,
+    "phonetic": 32,
+    "wrong_word": 5
    },
    "mean_mer": 0.4522
   },
@@ -82736,8 +82931,8 @@
     0.12
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 43
+    "dropped": 4,
+    "phonetic": 43
    },
    "mean_mer": 0.2852
   },
@@ -82818,8 +83013,8 @@
     0.1
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 44
+    "dropped": 1,
+    "phonetic": 47
    },
    "mean_mer": 0.2486
   },
@@ -82896,13 +83091,14 @@
     0.72,
     0.92
    ],
-   "pass_adjudicated": 0.82,
+   "pass_adjudicated": 0.84,
    "pass_adjudicated_ci95": [
-    0.72,
-    0.92
+    0.74,
+    0.94
    ],
    "fail_labels": {
-    "unadjudicated": 9
+    "phonetic": 7,
+    "wrong_word": 1
    },
    "mean_mer": 0.3685
   },
@@ -82985,8 +83181,9 @@
     0.86
    ],
    "fail_labels": {
-    "phonetic": 2,
-    "unadjudicated": 11
+    "partial": 1,
+    "phonetic": 11,
+    "wrong_word": 1
    },
    "mean_mer": 0.3034
   },
@@ -83070,9 +83267,10 @@
     0.16
    ],
    "fail_labels": {
+    "dropped": 2,
     "other": 1,
-    "phonetic": 3,
-    "unadjudicated": 42
+    "phonetic": 20,
+    "unadjudicated": 23
    },
    "mean_mer": 0.5171
   },
@@ -93515,14 +93713,14 @@
     0.52,
     0.78
    ],
-   "pass_adjudicated": 0.66,
+   "pass_adjudicated": 0.68,
    "pass_adjudicated_ci95": [
-    0.52,
-    0.78
+    0.54,
+    0.8
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 16
+    "phonetic": 15,
+    "translated": 1
    },
    "mean_mer": 0.0486
   },
@@ -93660,8 +93858,7 @@
    ],
    "fail_labels": {
     "partial": 1,
-    "phonetic": 1,
-    "unadjudicated": 13
+    "phonetic": 14
    },
    "mean_mer": 0.0618
   },
@@ -93798,9 +93995,10 @@
     0.82
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "translated": 1,
-    "unadjudicated": 13
+    "other": 1,
+    "phonetic": 9,
+    "translated": 4,
+    "wrong_word": 1
    },
    "mean_mer": 0.1552
   },
@@ -93936,8 +94134,9 @@
     0.94
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 5,
+    "dropped": 2,
+    "other": 2,
+    "phonetic": 2,
     "wrong_word": 1
    },
    "mean_mer": 0.1904
@@ -94069,7 +94268,7 @@
     1.0
    ],
    "fail_labels": {
-    "unadjudicated": 1,
+    "dropped": 1,
     "wrong_word": 1
    },
    "mean_mer": 0.0366
@@ -94203,8 +94402,10 @@
     0.48
    ],
    "fail_labels": {
-    "phonetic": 1,
-    "unadjudicated": 32
+    "partial": 1,
+    "phonetic": 27,
+    "unadjudicated": 1,
+    "wrong_word": 4
    },
    "mean_mer": 0.113
   },
@@ -94341,8 +94542,9 @@
     0.52
    ],
    "fail_labels": {
-    "partial": 1,
-    "unadjudicated": 30
+    "partial": 3,
+    "phonetic": 5,
+    "unadjudicated": 23
    },
    "mean_mer": 0.0965
   },
@@ -94477,8 +94679,8 @@
     0.78
    ],
    "fail_labels": {
-    "other": 1,
-    "unadjudicated": 16
+    "other": 13,
+    "phonetic": 4
    },
    "mean_mer": 0.5404
   },
@@ -94616,8 +94818,9 @@
    ],
    "fail_labels": {
     "other": 1,
+    "partial": 1,
     "phonetic": 1,
-    "unadjudicated": 22
+    "unadjudicated": 21
    },
    "mean_mer": 0.5575
   },
@@ -94746,9 +94949,10 @@
     0.52
    ],
    "fail_labels": {
+    "dropped": 1,
     "phonetic": 1,
-    "translated": 1,
-    "unadjudicated": 28
+    "translated": 3,
+    "unadjudicated": 25
    },
    "mean_mer": 0.291
   },
@@ -94885,8 +95089,8 @@
     0.0
    ],
    "fail_labels": {
-    "phonetic": 4,
-    "unadjudicated": 46
+    "phonetic": 23,
+    "unadjudicated": 27
    },
    "mean_mer": 0.2426
   },
@@ -100674,26 +100878,27 @@
    "category": "1a",
    "source": "tts",
    "hint": "none",
-   "n": 8,
-   "pass_strict": 0.25,
+   "n": 50,
+   "pass_strict": 0.52,
    "pass_strict_ci95": [
-    0.0,
-    0.625
+    0.38,
+    0.66
    ],
-   "pass_lenient": 0.25,
+   "pass_lenient": 0.54,
    "pass_lenient_ci95": [
-    0.0,
-    0.625
+    0.4,
+    0.68
    ],
-   "pass_adjudicated": 0.25,
+   "pass_adjudicated": 0.54,
    "pass_adjudicated_ci95": [
-    0.0,
-    0.625
+    0.4,
+    0.68
    ],
    "fail_labels": {
-    "phonetic": 6
+    "phonetic": 6,
+    "unadjudicated": 17
    },
-   "mean_mer": 0.1697
+   "mean_mer": 0.0729
   },
   {
    "model": "wispr-flow",
@@ -100753,26 +100958,26 @@
    "category": "1b",
    "source": "tts",
    "hint": "none",
-   "n": 8,
-   "pass_strict": 0.125,
+   "n": 13,
+   "pass_strict": 0.4615,
    "pass_strict_ci95": [
-    0.0,
-    0.375
+    0.1538,
+    0.6923
    ],
-   "pass_lenient": 0.25,
+   "pass_lenient": 0.5385,
    "pass_lenient_ci95": [
-    0.0,
-    0.5
+    0.2308,
+    0.7692
    ],
-   "pass_adjudicated": 0.375,
+   "pass_adjudicated": 0.6154,
    "pass_adjudicated_ci95": [
-    0.0,
-    0.75
+    0.3077,
+    0.8462
    ],
    "fail_labels": {
     "phonetic": 5
    },
-   "mean_mer": 0.1404
+   "mean_mer": 0.0864
   },
   {
    "model": "wispr-flow",
@@ -101815,26 +102020,26 @@
    "category": "3",
    "source": "tts",
    "hint": "none",
-   "n": 49,
-   "pass_strict": 0.9796,
+   "n": 50,
+   "pass_strict": 0.98,
    "pass_strict_ci95": [
-    0.9388,
+    0.94,
     1.0
    ],
-   "pass_lenient": 0.9796,
+   "pass_lenient": 0.98,
    "pass_lenient_ci95": [
-    0.9388,
+    0.94,
     1.0
    ],
-   "pass_adjudicated": 0.9796,
+   "pass_adjudicated": 0.98,
    "pass_adjudicated_ci95": [
-    0.9388,
+    0.94,
     1.0
    ],
    "fail_labels": {
     "unadjudicated": 1
    },
-   "mean_mer": 0.0212
+   "mean_mer": 0.0208
   },
   {
    "model": "wispr-flow",
