@@ -1,0 +1,34 @@
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { Search as SearchIcon } from 'react-feather'
+import { TooltipProvider } from '@/components/ui/tooltip'
+import { EmptyState } from '@/components/ui/empty-state'
+import { StoreProvider } from '@/app/store'
+import { Shell } from '@/app/Shell'
+import { Leaderboard } from '@/pages/Leaderboard'
+import { HumanVsTts } from '@/pages/HumanVsTts'
+import { HeatmapPage } from '@/pages/HeatmapPage'
+import { ModelPage } from '@/pages/ModelPage'
+import { Examples } from '@/pages/Examples'
+import { Method } from '@/pages/Method'
+
+export default function App() {
+  return (
+    <TooltipProvider>
+      <StoreProvider>
+        <BrowserRouter>
+          <Routes>
+            <Route element={<Shell />}>
+              <Route index element={<Leaderboard />} />
+              <Route path="human-vs-tts" element={<HumanVsTts />} />
+              <Route path="heatmap" element={<HeatmapPage />} />
+              <Route path="models/:id" element={<ModelPage />} />
+              <Route path="examples" element={<Examples />} />
+              <Route path="method" element={<Method />} />
+              <Route path="*" element={<EmptyState icon={SearchIcon} title="Page not found" className="py-24" />} />
+            </Route>
+          </Routes>
+        </BrowserRouter>
+      </StoreProvider>
+    </TooltipProvider>
+  )
+}
