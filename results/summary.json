@@ -182,12 +182,12 @@
    "mean_latency_s": 2.052
   },
   "wispr-flow": {
-   "rows_ok": 160,
+   "rows_ok": 200,
    "rows_error": 0,
-   "seconds_audio": 529.1,
-   "mean_mer": 0.172,
+   "seconds_audio": 657.7,
+   "mean_mer": 0.1495,
    "cost_estimate_usd": null,
-   "mean_latency_s": 5.862
+   "mean_latency_s": 5.83
   }
  },
  "groups": [
@@ -1370,20 +1370,20 @@
    "category": "all",
    "source": "tts",
    "hint": "none",
-   "n": 160,
-   "pass_strict": 0.4375,
+   "n": 200,
+   "pass_strict": 0.465,
    "pass_strict_ci95": [
-    0.3625,
-    0.5125
+    0.395,
+    0.535
    ],
-   "pass_lenient": 0.5437,
+   "pass_lenient": 0.55,
    "pass_lenient_ci95": [
-    0.4688,
-    0.6188
+    0.48,
+    0.62
    ],
-   "pass_adjudicated": 0.55,
+   "pass_adjudicated": 0.555,
    "pass_adjudicated_ci95": [
-    0.475,
+    0.485,
     0.625
    ],
    "fail_labels": {
@@ -1391,9 +1391,10 @@
     "partial": 1,
     "phonetic": 55,
     "translated": 3,
+    "unadjudicated": 17,
     "wrong_word": 1
    },
-   "mean_mer": 0.172
+   "mean_mer": 0.1495
   },
   {
    "model": "assemblyai-stt-3.7",
@@ -6777,6 +6778,33 @@
     "wrong_word": 2
    },
    "mean_mer": 0.1275
+  },
+  {
+   "model": "wispr-flow",
+   "lang": "es",
+   "category": "all",
+   "source": "tts",
+   "hint": "none",
+   "n": 40,
+   "pass_strict": 0.575,
+   "pass_strict_ci95": [
+    0.425,
+    0.725
+   ],
+   "pass_lenient": 0.575,
+   "pass_lenient_ci95": [
+    0.425,
+    0.725
+   ],
+   "pass_adjudicated": 0.575,
+   "pass_adjudicated_ci95": [
+    0.425,
+    0.725
+   ],
+   "fail_labels": {
+    "unadjudicated": 17
+   },
+   "mean_mer": 0.0594
   },
   {
    "model": "wispr-flow",
@@ -12336,28 +12364,29 @@
    "category": "1a",
    "source": "tts",
    "hint": "none",
-   "n": 32,
-   "pass_strict": 0.125,
+   "n": 40,
+   "pass_strict": 0.15,
    "pass_strict_ci95": [
-    0.0312,
-    0.25
+    0.05,
+    0.275
    ],
-   "pass_lenient": 0.125,
+   "pass_lenient": 0.15,
    "pass_lenient_ci95": [
-    0.0312,
-    0.25
+    0.05,
+    0.275
    ],
-   "pass_adjudicated": 0.125,
+   "pass_adjudicated": 0.15,
    "pass_adjudicated_ci95": [
-    0.0312,
-    0.25
+    0.05,
+    0.275
    ],
    "fail_labels": {
     "other": 8,
     "phonetic": 17,
-    "translated": 3
+    "translated": 3,
+    "unadjudicated": 6
    },
-   "mean_mer": 0.2084
+   "mean_mer": 0.1858
   },
   {
    "model": "wispr-flow",
@@ -12365,28 +12394,29 @@
    "category": "1b",
    "source": "tts",
    "hint": "none",
-   "n": 32,
-   "pass_strict": 0.2188,
+   "n": 40,
+   "pass_strict": 0.325,
    "pass_strict_ci95": [
-    0.0938,
-    0.375
+    0.2,
+    0.475
    ],
-   "pass_lenient": 0.25,
+   "pass_lenient": 0.35,
    "pass_lenient_ci95": [
-    0.0938,
-    0.4062
+    0.2,
+    0.5
    ],
-   "pass_adjudicated": 0.2812,
+   "pass_adjudicated": 0.375,
    "pass_adjudicated_ci95": [
-    0.125,
-    0.4688
+    0.225,
+    0.525
    ],
    "fail_labels": {
     "other": 1,
     "partial": 1,
-    "phonetic": 21
+    "phonetic": 21,
+    "unadjudicated": 2
    },
-   "mean_mer": 0.1963
+   "mean_mer": 0.1633
   },
   {
    "model": "wispr-flow",
@@ -12394,27 +12424,28 @@
    "category": "2a",
    "source": "tts",
    "hint": "none",
-   "n": 32,
-   "pass_strict": 0.4062,
+   "n": 40,
+   "pass_strict": 0.4,
    "pass_strict_ci95": [
     0.25,
-    0.5625
+    0.55
    ],
-   "pass_lenient": 0.5938,
+   "pass_lenient": 0.55,
    "pass_lenient_ci95": [
-    0.4062,
-    0.75
+    0.4,
+    0.7
    ],
-   "pass_adjudicated": 0.5938,
+   "pass_adjudicated": 0.55,
    "pass_adjudicated_ci95": [
-    0.4062,
-    0.75
+    0.4,
+    0.7
    ],
    "fail_labels": {
     "other": 1,
-    "phonetic": 12
+    "phonetic": 12,
+    "unadjudicated": 5
    },
-   "mean_mer": 0.2255
+   "mean_mer": 0.1961
   },
   {
    "model": "wispr-flow",
@@ -12422,27 +12453,28 @@
    "category": "2b",
    "source": "tts",
    "hint": "none",
-   "n": 32,
-   "pass_strict": 0.5312,
+   "n": 40,
+   "pass_strict": 0.525,
    "pass_strict_ci95": [
     0.375,
-    0.6875
+    0.675
    ],
-   "pass_lenient": 0.8438,
+   "pass_lenient": 0.775,
    "pass_lenient_ci95": [
-    0.6875,
-    0.9688
+    0.65,
+    0.9
    ],
-   "pass_adjudicated": 0.8438,
+   "pass_adjudicated": 0.775,
    "pass_adjudicated_ci95": [
-    0.6875,
-    0.9688
+    0.65,
+    0.9
    ],
    "fail_labels": {
     "other": 1,
-    "phonetic": 4
+    "phonetic": 4,
+    "unadjudicated": 4
    },
-   "mean_mer": 0.19
+   "mean_mer": 0.1638
   },
   {
    "model": "wispr-flow",
@@ -12450,20 +12482,20 @@
    "category": "3",
    "source": "tts",
    "hint": "none",
-   "n": 32,
-   "pass_strict": 0.9062,
+   "n": 40,
+   "pass_strict": 0.925,
    "pass_strict_ci95": [
-    0.7812,
+    0.825,
     1.0
    ],
-   "pass_lenient": 0.9062,
+   "pass_lenient": 0.925,
    "pass_lenient_ci95": [
-    0.7812,
+    0.825,
     1.0
    ],
-   "pass_adjudicated": 0.9062,
+   "pass_adjudicated": 0.925,
    "pass_adjudicated_ci95": [
-    0.7812,
+    0.825,
     1.0
    ],
    "fail_labels": {
@@ -12471,7 +12503,7 @@
     "phonetic": 1,
     "wrong_word": 1
    },
-   "mean_mer": 0.0397
+   "mean_mer": 0.0384
   },
   {
    "model": "assemblyai-stt-3.7",
@@ -37167,6 +37199,139 @@
     "wrong_word": 2
    },
    "mean_mer": 0.1672
+  },
+  {
+   "model": "wispr-flow",
+   "lang": "es",
+   "category": "1a",
+   "source": "tts",
+   "hint": "none",
+   "n": 8,
+   "pass_strict": 0.25,
+   "pass_strict_ci95": [
+    0.0,
+    0.625
+   ],
+   "pass_lenient": 0.25,
+   "pass_lenient_ci95": [
+    0.0,
+    0.625
+   ],
+   "pass_adjudicated": 0.25,
+   "pass_adjudicated_ci95": [
+    0.0,
+    0.625
+   ],
+   "fail_labels": {
+    "unadjudicated": 6
+   },
+   "mean_mer": 0.0951
+  },
+  {
+   "model": "wispr-flow",
+   "lang": "es",
+   "category": "1b",
+   "source": "tts",
+   "hint": "none",
+   "n": 8,
+   "pass_strict": 0.75,
+   "pass_strict_ci95": [
+    0.375,
+    1.0
+   ],
+   "pass_lenient": 0.75,
+   "pass_lenient_ci95": [
+    0.375,
+    1.0
+   ],
+   "pass_adjudicated": 0.75,
+   "pass_adjudicated_ci95": [
+    0.375,
+    1.0
+   ],
+   "fail_labels": {
+    "unadjudicated": 2
+   },
+   "mean_mer": 0.0312
+  },
+  {
+   "model": "wispr-flow",
+   "lang": "es",
+   "category": "2a",
+   "source": "tts",
+   "hint": "none",
+   "n": 8,
+   "pass_strict": 0.375,
+   "pass_strict_ci95": [
+    0.0,
+    0.75
+   ],
+   "pass_lenient": 0.375,
+   "pass_lenient_ci95": [
+    0.0,
+    0.75
+   ],
+   "pass_adjudicated": 0.375,
+   "pass_adjudicated_ci95": [
+    0.0,
+    0.75
+   ],
+   "fail_labels": {
+    "unadjudicated": 5
+   },
+   "mean_mer": 0.0786
+  },
+  {
+   "model": "wispr-flow",
+   "lang": "es",
+   "category": "2b",
+   "source": "tts",
+   "hint": "none",
+   "n": 8,
+   "pass_strict": 0.5,
+   "pass_strict_ci95": [
+    0.125,
+    0.875
+   ],
+   "pass_lenient": 0.5,
+   "pass_lenient_ci95": [
+    0.125,
+    0.875
+   ],
+   "pass_adjudicated": 0.5,
+   "pass_adjudicated_ci95": [
+    0.125,
+    0.875
+   ],
+   "fail_labels": {
+    "unadjudicated": 4
+   },
+   "mean_mer": 0.059
+  },
+  {
+   "model": "wispr-flow",
+   "lang": "es",
+   "category": "3",
+   "source": "tts",
+   "hint": "none",
+   "n": 8,
+   "pass_strict": 1.0,
+   "pass_strict_ci95": [
+    1.0,
+    1.0
+   ],
+   "pass_lenient": 1.0,
+   "pass_lenient_ci95": [
+    1.0,
+    1.0
+   ],
+   "pass_adjudicated": 1.0,
+   "pass_adjudicated_ci95": [
+    1.0,
+    1.0
+   ],
+   "fail_labels": {},
+   "mean_mer": 0.0331
   },
   {
    "model": "wispr-flow",
