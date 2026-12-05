@@ -72,7 +72,22 @@ function canRecord() {
 }
 
 function streamLive() {
-  return !!stream && stream.getAudioTracks().some((t) => t.readyState === "live");
+  return !!stream && stream.getAudioTracks().some((t) => t.readyState === "live" && !t.muted);
+}
+
+async function inspect(blob) {
+  try {
+    const Ctx = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    const buf = await new Ctx(1, 44100, 44100).decodeAudioData(await blob.arrayBuffer());
+    let peak = 0;
+    for (let c = 0; c < buf.numberOfChannels; c++) {
+      const d = buf.getChannelData(c);
+      for (let i = 0; i < d.length; i += 4) { const v = Math.abs(d[i]); if (v > peak) peak = v; }
+    }
+    return { duration: buf.duration, peak };
+  } catch {
+    return null;
+  }
 }
 
 function pauseAi() {
@@ -200,7 +215,7 @@ function renderRecord() {
   } else {
     const audio = el("audio", { controls: "", src: clip.url, id: "playback" });
     actions.append(
-      el("div", { class: "full", style: "grid-column:1/-1;min-height:0;font-size:16px" }, audio),
+      el("div", { class: "full", style: "grid-column:1/-1;min-height:0;font-size:16px" }, audio, clip.duration ? el("div", { class: "muted", id: "clip-len" }, `${clip.duration.toFixed(1)} s recorded`) : null),
       el("button", { onclick: reRecord, disabled: busy ? "" : null }, "↺ Re-record"),
       el("button", { class: "primary", id: "save", onclick: save, disabled: busy ? "" : null }, busy ? "Saving…" : "Save & next →"),
     );
@@ -263,6 +278,7 @@ async function startRec() {
   pauseAi();
   if (!canRecord()) { blocked = true; render(); setMsg("This browser can't record audio.", "err"); return; }
   try {
+    try { if (navigator.audioSession) navigator.audioSession.type = "play-and-record"; } catch {}
     if (!streamLive()) {
       releaseStream();
       stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: true } });
@@ -275,12 +291,24 @@ async function startRec() {
     chunks = [];
     const started = Date.now();
     rec.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
-    rec.onstop = () => {
+    rec.onstop = async () => {
       const raw = (chunks[0] && chunks[0].type) || rec.mimeType || mime;
       const type = normType(raw);
       const blob = new Blob(chunks, { type });
+      const took = (Date.now() - started) / 1000;
       chunks = [];
-      releaseStream();
+      if (document.visibilityState === "hidden") releaseStream();
+      const info = blob.size >= 1000 ? await inspect(blob) : null;
+      const short = info ? info.duration < Math.max(1, took * 0.5) : blob.size < 3000 * took;
+      const silent = info ? info.peak < 0.003 : false;
+      if (blob.size >= 1000 && took >= 1 && (short || silent)) {
+        clip = null;
+        state = "idle";
+        releaseStream();
+        render();
+        setMsg(silent ? "Recording failed: the mic gave silence. Tap Record and try again. If it keeps happening, close other apps using the mic and reload." : `Recording failed: only ${info ? info.duration.toFixed(1) + " s" : "part"} of ${took.toFixed(1)} s was saved. Tap Record and try again.`, "err");
+        return;
+      }
       if (blob.size < 1000) {
         clip = null;
         state = "idle";
@@ -288,7 +316,7 @@ async function startRec() {
         setMsg(Date.now() - started < 800 ? "Too short. Tap Record, read the sentence, then tap Stop." : "Nothing was recorded. Tap Record and try again. If it keeps happening, reload the page.", "err");
         return;
       }
-      clip = { blob, type, ext: extFor(type), url: URL.createObjectURL(blob) };
+      clip = { blob, type, ext: extFor(type), url: URL.createObjectURL(blob), duration: info ? info.duration : null };
       state = "review";
       message = { text: document.visibilityState === "hidden" ? "Recording stopped when you left the page. Listen back, then save or re-record." : "Listen back, then save or re-record.", kind: "" };
       render();
@@ -296,7 +324,7 @@ async function startRec() {
       if (pb) { try { pb.load(); } catch {} }
     };
     rec.onerror = () => { setMsg("Recording error. Tap Record again.", "err"); };
-    rec.start(1000);
+    if (APPLE_WEBKIT) rec.start(); else rec.start(1000);
     blocked = false;
     state = "recording";
     render();
@@ -333,7 +361,7 @@ async function save() {
   try {
     const base = `human/${lang}/${slug(speaker)}/${t.id}`;
     await upload(`${base}.${clip.ext}`, clip.blob, { access: "private", handleUploadUrl: "/api/upload", contentType: clip.type });
-    const side = new Blob([JSON.stringify({ id: t.id, lang, speaker, ext: clip.ext, type: clip.type, bytes: clip.blob.size, recorded_at: new Date().toISOString() })], { type: "application/json" });
+    const side = new Blob([JSON.stringify({ id: t.id, lang, speaker, ext: clip.ext, type: clip.type, bytes: clip.blob.size, duration: clip.duration, recorded_at: new Date().toISOString() })], { type: "application/json" });
     await upload(`${base}.json`, side, { access: "private", handleUploadUrl: "/api/upload", contentType: "application/json" });
     done.add(t.id);
     saveLocalDone();
