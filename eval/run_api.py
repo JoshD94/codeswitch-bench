@@ -30,6 +30,7 @@ GATEWAY_MODELS = {
     "voxtral-mini-transcribe-3": "mistral/voxtral-mini-transcribe-3",
     "grok-stt": "spacexai/grok-stt",
 }
+HINT_IGNORED = {"gemini-3.5-transcribe"}
 DIRECT_MODELS = ["elevenlabs-scribe-v3", "deepgram-nova-3"]
 ALL_MODELS = list(GATEWAY_MODELS) + DIRECT_MODELS
 
@@ -89,8 +90,6 @@ def gateway_options(slug, task):
         return {"openai": {"languages": both}}
     if slug == "gpt-4o-transcribe":
         return {"openai": {"language": matrix}}
-    if slug == "gemini-3.5-transcribe":
-        return {"google": {"languageCode": matrix}}
     if slug == "assemblyai-stt-3.7":
         return {"assemblyai": {"languageCode": matrix}}
     if slug == "mai-transcribe-2":
@@ -230,6 +229,8 @@ class Runner:
                     if path is None:
                         continue
                     for hint in self.args.hints:
+                        if hint == "lang" and slug in HINT_IGNORED:
+                            continue
                         if (t["id"], source, hint) not in done:
                             todo.append((t, source, hint, path))
             if self.args.limit:

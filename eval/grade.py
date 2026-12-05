@@ -28,6 +28,12 @@ PRICE_PER_SECOND = {
     "deepgram-nova-3": 0.0000917,
 }
 
+HINT_IGNORED = {"gemini-3.5-transcribe"}
+NOTES = [
+    "gemini-3.5-transcribe: the AI Gateway accepted no language option (languageCode, language, languageCodes, prompt all left the request unchanged), so only hint=none is reported.",
+    "Hint lang: gpt-transcribe gets [en, task language]; mai-transcribe-2 accepts one locale only; all others get the matrix language (en for 1a/1b, task language for 2a/2b/3).",
+    "Costs are estimates from seconds of audio times list price per second.",
+]
 T2S = opencc.OpenCC("t2s")
 CJK_RE = re.compile(r"[ᄀ-ᇿ぀-ヿ㄰-㆏ㇰ-ㇿ㐀-䶿一-鿿가-힯豈-﫿ｦ-ﾟ]")
 SEP_RE = re.compile(r"[\s\-‐‑‒–—_]+")
@@ -230,7 +236,7 @@ def summarize(graded, raw_rows):
             "cost_estimate_usd": round(m["seconds_audio"] * price, 4) if price else None,
             "mean_latency_s": round(m["seconds_wall"] / m["rows_ok"], 3) if m["rows_ok"] else None,
         }
-    return {"models": per_model, "groups": groups}
+    return {"notes": NOTES, "models": per_model, "groups": groups}
 
 
 def main():
@@ -238,7 +244,7 @@ def main():
     ap.add_argument("--models", nargs="+")
     args = ap.parse_args()
     tasks = load_tasks()
-    raw_rows = [r for r in load_raw() if r["id"] in tasks and (not args.models or r["model"] in args.models)]
+    raw_rows = [r for r in load_raw() if r["id"] in tasks and (not args.models or r["model"] in args.models) and not (r["model"] in HINT_IGNORED and r["hint"] == "lang")]
     graded = [grade_row(r, tasks[r["id"]]) for r in raw_rows if r.get("error") is None]
     graded.sort(key=lambda x: (x["model"], x["source"], x["hint"], x["id"]))
     with OUT_GRADED.open("w", encoding="utf-8") as f:

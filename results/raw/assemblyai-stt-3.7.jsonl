@@ -191,3 +191,531 @@
 {"id": "ko-2b-018", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "다음 주 프레젠테이션 준비 다 했어?", "seconds_audio": 2.795, "seconds_wall": 3.709, "error": null}
 {"id": "id-3-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We should celebrate the launch. Gimana kalau nongkrong bareng habis kerja?", "seconds_audio": 4.467, "seconds_wall": 3.47, "error": null}
 {"id": "ko-3-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The demo went great. 투자자들이 엄청 좋아했어.", "seconds_audio": 4.389, "seconds_wall": 3.545, "error": null}
+{"id": "ko-2b-046", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 2.612, "seconds_wall": 3.493, "error": null}
+{"id": "zh-1b-018", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I grabbed some baozi on the way to the office.", "seconds_audio": 2.952, "seconds_wall": 3.46, "error": null}
+{"id": "zh-1a-022", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I left my 钥匙 at the office again.", "seconds_audio": 2.795, "seconds_wall": 3.486, "error": null}
+{"id": "id-1b-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The hotel breakfast had bubur ayam and fresh fruit.", "seconds_audio": 3.5, "seconds_wall": 3.514, "error": null}
+{"id": "zh-2b-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "你先把代码 merge 进去吧。", "seconds_audio": 2.299, "seconds_wall": 3.492, "error": null}
+{"id": "es-1a-002", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Pasado mañana, I'll send you the updated invoice.", "seconds_audio": 3.5, "seconds_wall": 3.478, "error": null}
+{"id": "es-2b-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "¿Le puedes hacer el follow-up al cliente?", "seconds_audio": 2.456, "seconds_wall": 3.507, "error": null}
+{"id": "id-1a-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Make sure the ANKA in column C match the receipts.", "seconds_audio": 3.892, "seconds_wall": 3.564, "error": null}
+{"id": "ko-1a-004", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Um, 고객 just called about the delayed shipment.", "seconds_audio": 3.344, "seconds_wall": 3.654, "error": null}
+{"id": "zh-2a-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Keyboard 坏了，我现在打不了字。", "seconds_audio": 3.344, "seconds_wall": 3.523, "error": null}
+{"id": "id-3-050", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I already paid for the hotel. Tinggal cari tiket pesawatnya.", "seconds_audio": 4.075, "seconds_wall": 3.537, "error": null}
+{"id": "id-1b-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The whole office does halal bi halal after the holidays.", "seconds_audio": 3.579, "seconds_wall": 3.592, "error": null}
+{"id": "ko-1b-049", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Rainy days always make me want makgeolli.", "seconds_audio": 3.422, "seconds_wall": 3.573, "error": null}
+{"id": "ko-1b-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Making kimjang with my aunts takes the whole weekend.", "seconds_audio": 3.344, "seconds_wall": 3.736, "error": null}
+{"id": "ko-3-002", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "고객이 가격을 다시 물어봤어. So, can you send the updated quote?", "seconds_audio": 5.094, "seconds_wall": 3.858, "error": null}
+{"id": "id-1b-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Kak, could you forward me the signed contract?", "seconds_audio": 2.717, "seconds_wall": 3.827, "error": null}
+{"id": "ko-2a-007", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.187, "seconds_wall": 3.512, "error": null}
+{"id": "id-2b-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Aku udah nggak push kodinya ke branch develop.", "seconds_audio": 2.873, "seconds_wall": 3.46, "error": null}
+{"id": "id-3-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "My flight got cancelled. Jadi aku pulang nai kreta.", "seconds_audio": 3.814, "seconds_wall": 3.694, "error": null}
+{"id": "zh-1b-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Let's do huo guo with the team after the offsite tonight.", "seconds_audio": 2.952, "seconds_wall": 3.67, "error": null}
+{"id": "id-2a-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Klian min takita datang labih early besok pagi.", "seconds_audio": 3.109, "seconds_wall": 3.463, "error": null}
+{"id": "zh-2a-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Yesterday， 那个会开了3个小时。", "seconds_audio": 2.795, "seconds_wall": 3.489, "error": null}
+{"id": "zh-1a-008", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "算 了，just push the release to next week.", "seconds_audio": 2.952, "seconds_wall": 3.651, "error": null}
+{"id": "id-2b-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "To long forward email itu ke aku ya, aku belum terima.", "seconds_audio": 3.657, "seconds_wall": 4.137, "error": null}
+{"id": "zh-1b-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Their cha jiang mian is the best I've had outside Beijing.", "seconds_audio": 3.736, "seconds_wall": 3.53, "error": null}
+{"id": "ko-3-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Thanks for covering for me. 다음에 밥 살게.", "seconds_audio": 2.952, "seconds_wall": 3.491, "error": null}
+{"id": "es-1b-006", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The Argentine team always brings medialunas to stand-up.", "seconds_audio": 3.814, "seconds_wall": 3.497, "error": null}
+{"id": "zh-1a-011", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "股票 dropped like 10% today.", "seconds_audio": 2.795, "seconds_wall": 3.706, "error": null}
+{"id": "id-1b-027", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We're hosting this year's offsite in Bandung.", "seconds_audio": 2.612, "seconds_wall": 3.735, "error": null}
+{"id": "zh-2b-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "PPT， 我今晚做完发给你。", "seconds_audio": 2.612, "seconds_wall": 3.716, "error": null}
+{"id": "id-2a-029", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Gue nemu kucing di parking lot kantor tadi pagi.", "seconds_audio": 2.952, "seconds_wall": 3.467, "error": null}
+{"id": "ko-1b-040", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We're flying home for 설날 next week.", "seconds_audio": 2.456, "seconds_wall": 3.511, "error": null}
+{"id": "zh-2b-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "我刚给你发了 email， 你看一下。", "seconds_audio": 2.456, "seconds_wall": 3.465, "error": null}
+{"id": "ko-1a-037", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The client wants everything in one 보고서.", "seconds_audio": 2.952, "seconds_wall": 3.489, "error": null}
+{"id": "id-2a-046", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Gaji Bulan ini telat, dompet aku dah em ti.", "seconds_audio": 3.657, "seconds_wall": 3.571, "error": null}
+{"id": "ko-2b-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "이번 달 리포트는 누가 쓰기로 했어요?", "seconds_audio": 2.612, "seconds_wall": 3.595, "error": null}
+{"id": "zh-2a-027", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "他上周在 hospital 住了3天。", "seconds_audio": 2.873, "seconds_wall": 3.47, "error": null}
+{"id": "zh-1b-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We're flying to Chongqing for the client visit next week.", "seconds_audio": 3.109, "seconds_wall": 3.463, "error": null}
+{"id": "ko-3-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "발표 자료 아직 못 받았는데. Did you upload it somewhere?", "seconds_audio": 4.153, "seconds_wall": 3.541, "error": null}
+{"id": "id-2b-026", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Gue udah necet dia dari pagi, tapi belum dibales.", "seconds_audio": 3.579, "seconds_wall": 3.479, "error": null}
+{"id": "zh-1b-025", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'm so done with work. I just want to Tang Ping this weekend.", "seconds_audio": 3.997, "seconds_wall": 3.473, "error": null}
+{"id": "es-2b-007", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Déjame chequear el calendario y te confirmo.", "seconds_audio": 2.717, "seconds_wall": 3.476, "error": null}
+{"id": "id-2a-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Harga nhau được chip cọ thì bản đinh phen đột lai in.", "seconds_audio": 3.187, "seconds_wall": 3.551, "error": null}
+{"id": "ko-2a-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "새로운 대표님 말투가 좀 스트릭트하더라.", "seconds_audio": 3.344, "seconds_wall": 3.484, "error": null}
+{"id": "ko-2b-010", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "그거는 제가 팔로업 할게요.", "seconds_audio": 2.299, "seconds_wall": 3.506, "error": null}
+{"id": "ko-2a-025", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "월급 들어와도 이번 달 빌스 다 내고 나면 남는 게 없어.", "seconds_audio": 4.624, "seconds_wall": 3.534, "error": null}
+{"id": "id-1b-016", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The client sent the whole team a box of Klepon.", "seconds_audio": 3.265, "seconds_wall": 3.524, "error": null}
+{"id": "ja-2b-004", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "来週のスケジュール、もう共有しました。", "seconds_audio": 2.952, "seconds_wall": 3.478, "error": null}
+{"id": "id-1a-046", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The client wants everything finished sa kapatnya.", "seconds_audio": 3.344, "seconds_wall": 3.486, "error": null}
+{"id": "ko-3-021", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "환율이 너무 올라서. The supplier wants to raise prices.", "seconds_audio": 4.624, "seconds_wall": 3.524, "error": null}
+{"id": "zh-2a-010", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Printer 又卡纸了，烦死了。", "seconds_audio": 3.109, "seconds_wall": 3.579, "error": null}
+{"id": "zh-2a-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "天气这么好，我们周末去 beach 吧。", "seconds_audio": 2.873, "seconds_wall": 3.482, "error": null}
+{"id": "es-2a-001", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Honestly, no creo que el cliente pague a tiempo.", "seconds_audio": 3.422, "seconds_wall": 3.572, "error": null}
+{"id": "id-3-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "रपात्निया दी उंदुर कसोरे So I'll grab lunch first.", "seconds_audio": 3.892, "seconds_wall": 3.533, "error": null}
+{"id": "zh-2b-001", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "我们开个 meeting 讨论一下。", "seconds_audio": 2.142, "seconds_wall": 3.676, "error": null}
+{"id": "ja-1b-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'm taking the bullet train to Kyoto for the client visit.", "seconds_audio": 3.109, "seconds_wall": 3.751, "error": null}
+{"id": "ko-1a-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "My manager said our metrue dropped last month.", "seconds_audio": 3.422, "seconds_wall": 3.478, "error": null}
+{"id": "zh-2a-016", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Traffic 太堵了，我会晚到10分钟。", "seconds_audio": 3.657, "seconds_wall": 3.535, "error": null}
+{"id": "zh-3-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "明天的面试准备好了吗？ Or do you need more time?", "seconds_audio": 4.232, "seconds_wall": 3.479, "error": null}
+{"id": "zh-1b-039", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Let's grab drinks in Sunnytwin after the client dinner.", "seconds_audio": 2.952, "seconds_wall": 3.479, "error": null}
+{"id": "zh-2a-026", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "这家的 noodles 特别好吃。", "seconds_audio": 2.456, "seconds_wall": 3.506, "error": null}
+{"id": "zh-1b-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We have engineering teams in Guangzhou and Wuhan now.", "seconds_audio": 3.5, "seconds_wall": 3.567, "error": null}
+{"id": "ko-2a-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "죄송해요. 저 지금 트래픽에 갇혀서 좀 늦을 것 같아요.", "seconds_audio": 4.545, "seconds_wall": 3.647, "error": null}
+{"id": "id-2b-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Rapat sama klien di reschedule ke hari Senin.", "seconds_audio": 3.187, "seconds_wall": 3.482, "error": null}
+{"id": "ko-1b-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We ordered cimex to celebrate the launch.", "seconds_audio": 2.717, "seconds_wall": 3.491, "error": null}
+{"id": "zh-1a-050", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "My screen cracked. I really need a new 手机.", "seconds_audio": 3.892, "seconds_wall": 3.58, "error": null}
+{"id": "id-2b-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Ordernya dari klien naik dua kali lipat bulan ini.", "seconds_audio": 3.579, "seconds_wall": 3.501, "error": null}
+{"id": "ko-3-024", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "세금 신고 마감이 다음 주라서, I need all your receipts.", "seconds_audio": 4.389, "seconds_wall": 3.579, "error": null}
+{"id": "ko-2a-018", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "오늘 저녁에 집에 가서 런들이 좀 돌려야 돼.", "seconds_audio": 3.344, "seconds_wall": 3.76, "error": null}
+{"id": "zh-2b-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Bug 太多了，这版先别发。", "seconds_audio": 3.03, "seconds_wall": 3.54, "error": null}
+{"id": "id-1b-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Nothing beats a cold Sendol after a long site visit.", "seconds_audio": 3.736, "seconds_wall": 3.716, "error": null}
+{"id": "ko-1b-018", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Let's meet at Itaewon Station at 7.", "seconds_audio": 2.795, "seconds_wall": 3.5, "error": null}
+{"id": "ko-3-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The invoice is overdue. 거래처에 다시 연락해 볼게요.", "seconds_audio": 4.467, "seconds_wall": 3.525, "error": null}
+{"id": "ko-3-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We need more people on this. 신입 한 명 더 뽑을까요?", "seconds_audio": 4.075, "seconds_wall": 3.757, "error": null}
+{"id": "ko-1a-043", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Finance keeps asking about the travel bill.", "seconds_audio": 2.795, "seconds_wall": 3.482, "error": null}
+{"id": "es-1b-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'm bringing tlayudas to the Friday team lunch.", "seconds_audio": 2.612, "seconds_wall": 3.517, "error": null}
+{"id": "ko-3-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "예산이 부족하니까, let's cut the travel costs first.", "seconds_audio": 3.814, "seconds_wall": 3.558, "error": null}
+{"id": "ko-2a-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "점심 먹고 나니까 갑자기 너무 슬리키해.", "seconds_audio": 3.579, "seconds_wall": 3.536, "error": null}
+{"id": "id-2b-050", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Ruông ra pạt nhau để đi bút kinh quật dầm đua.", "seconds_audio": 2.873, "seconds_wall": 3.687, "error": null}
+{"id": "id-2a-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Aku udah bilang ke klien kalau harganya nggak bisa lower lagi.", "seconds_audio": 4.153, "seconds_wall": 3.489, "error": null}
+{"id": "zh-2b-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "这个方案我觉得不太 make sense。", "seconds_audio": 3.109, "seconds_wall": 3.716, "error": null}
+{"id": "id-1a-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'll send you the revised quote, Nancy.", "seconds_audio": 2.22, "seconds_wall": 3.499, "error": null}
+{"id": "ko-1b-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Shopping in Myeongdong is a nightmare on weekends.", "seconds_audio": 3.657, "seconds_wall": 3.708, "error": null}
+{"id": "id-2a-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Kiruan arsip dibawa sih apa ya?", "seconds_audio": 2.142, "seconds_wall": 3.644, "error": null}
+{"id": "id-3-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The meeting ran really long. Mahanya aku belum sempat sarapan.", "seconds_audio": 4.78, "seconds_wall": 3.863, "error": null}
+{"id": "zh-1b-004", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "My mom made zongzi for the Dragon Boat Festival.", "seconds_audio": 3.265, "seconds_wall": 3.519, "error": null}
+{"id": "id-2b-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Tolong forward email itu ke aku ya. Aku belum terima.", "seconds_audio": 3.657, "seconds_wall": 3.563, "error": null}
+{"id": "ko-2a-029", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "이번 주말에 마트 가서 그로스리지 좀 사와야 돼.", "seconds_audio": 3.579, "seconds_wall": 3.496, "error": null}
+{"id": "ko-1a-026", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Our team needs a better 전략 for next year.", "seconds_audio": 2.952, "seconds_wall": 3.658, "error": null}
+{"id": "id-2b-029", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Laporannya sudah aku submit tadi pagi lewat sistem.", "seconds_audio": 3.265, "seconds_wall": 3.545, "error": null}
+{"id": "ko-1b-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I can't skip the hesed tonight. My boss is going.", "seconds_audio": 3.344, "seconds_wall": 3.473, "error": null}
+{"id": "id-2a-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Harganya udah cheap kok dibanding vendor lain.", "seconds_audio": 3.187, "seconds_wall": 3.51, "error": null}
+{"id": "zh-2b-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Dashboard 每天早上自动更新。", "seconds_audio": 3.109, "seconds_wall": 3.515, "error": null}
+{"id": "id-3-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Our new hire starts Monday. Talong siya pinmay je sa malapto niya.", "seconds_audio": 4.31, "seconds_wall": 3.587, "error": null}
+{"id": "id-3-037", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "If the budget gets approved, kita bisa nambah dua orang lagi.", "seconds_audio": 3.814, "seconds_wall": 3.47, "error": null}
+{"id": "ja-2b-006", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "アジェンダを事前に送っておきますね。", "seconds_audio": 2.534, "seconds_wall": 3.462, "error": null}
+{"id": "zh-2a-039", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "下班以后，我要去超市买 vegetables。", "seconds_audio": 3.187, "seconds_wall": 3.531, "error": null}
+{"id": "ko-2b-041", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "그 디자인 이슈 아직 해결 안 됐어요.", "seconds_audio": 3.109, "seconds_wall": 3.47, "error": null}
+{"id": "ko-3-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The invoice is overdue. 거래처에 다시 연락해 볼게요.", "seconds_audio": 4.467, "seconds_wall": 3.533, "error": null}
+{"id": "id-3-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Palangan kita makin banyak. So, we need to hire more support staff.", "seconds_audio": 4.859, "seconds_wall": 3.886, "error": null}
+{"id": "zh-2a-006", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Weekend， 你有什么安排？要不要一起出去？", "seconds_audio": 3.579, "seconds_wall": 3.817, "error": null}
+{"id": "zh-2a-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Salary 这个月还没到账。", "seconds_audio": 2.612, "seconds_wall": 3.473, "error": null}
+{"id": "es-3-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Cuando llegue el contrato firmado, let me know right away.", "seconds_audio": 3.5, "seconds_wall": 3.789, "error": null}
+{"id": "ko-2b-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "다음 주 워크숍 장소는 아직 안 정해졌어요?", "seconds_audio": 3.265, "seconds_wall": 3.575, "error": null}
+{"id": "ko-2a-007", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.187, "seconds_wall": 3.484, "error": null}
+{"id": "ko-1b-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We had gamjatang at 2 AM after the deadline.", "seconds_audio": 3.187, "seconds_wall": 3.468, "error": null}
+{"id": "zh-1a-026", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Did you eat 早饭 before the stand-up?", "seconds_audio": 2.534, "seconds_wall": 3.55, "error": null}
+{"id": "id-1a-011", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Samoga, the client signs the proposal this week.", "seconds_audio": 3.109, "seconds_wall": 3.793, "error": null}
+{"id": "ko-1b-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "There's no charge for extra banchan at that place.", "seconds_audio": 2.873, "seconds_wall": 4.153, "error": null}
+{"id": "id-3-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Server sudah turun lagi. Coba telpon tim IT dulu.", "seconds_audio": 4.075, "seconds_wall": 4.921, "error": null}
+{"id": "ko-3-027", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The client's cold again. 내일 약속 시간 바꾸고 싶대요.", "seconds_audio": 4.624, "seconds_wall": 3.714, "error": null}
+{"id": "ja-1a-007", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "My toro covered for me during the stand-up.", "seconds_audio": 2.795, "seconds_wall": 3.497, "error": null}
+{"id": "ko-2a-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "로이어한테 계약서 먼저 보내주세요. 검토받게요.", "seconds_audio": 3.736, "seconds_wall": 3.79, "error": null}
+{"id": "ko-1b-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "You really need some 눈치 in client meetings.", "seconds_audio": 3.344, "seconds_wall": 3.532, "error": null}
+{"id": "id-2a-014", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Tijar anakum intakat temmu hari sabtu.", "seconds_audio": 2.717, "seconds_wall": 3.486, "error": null}
+{"id": "id-2b-004", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Rapat sama fan dorbe sok di cancel, mereka ada urusan mendadak.", "seconds_audio": 4.389, "seconds_wall": 3.566, "error": null}
+{"id": "ja-1b-006", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Sinjuk Station is a maze during rush hour.", "seconds_audio": 3.422, "seconds_wall": 3.491, "error": null}
+{"id": "zh-1a-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Qaida, send me the invoice before lunch, please.", "seconds_audio": 3.187, "seconds_wall": 3.5, "error": null}
+{"id": "zh-2b-046", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Quote， 这个季度完成了吗？", "seconds_audio": 2.717, "seconds_wall": 3.45, "error": null}
+{"id": "id-2b-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Tolong di si si inburina di email ka client.", "seconds_audio": 3.109, "seconds_wall": 3.453, "error": null}
+{"id": "ko-1b-037", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "As the mangne, I always order food for the team.", "seconds_audio": 3.344, "seconds_wall": 3.536, "error": null}
+{"id": "ko-3-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Don't worry about it. 내가 부장님한테 말해볼게.", "seconds_audio": 3.422, "seconds_wall": 3.471, "error": null}
+{"id": "ko-1a-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We should hire another 개발자 for the backend.", "seconds_audio": 2.952, "seconds_wall": 3.472, "error": null}
+{"id": "id-1a-029", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Let's grab some makan siang after the review.", "seconds_audio": 2.717, "seconds_wall": 3.475, "error": null}
+{"id": "id-2b-006", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Bisa tolong nge-review proposal aku sebelum dikirim?", "seconds_audio": 3.187, "seconds_wall": 3.462, "error": null}
+{"id": "zh-2b-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "这家公司给的 package 还不错。", "seconds_audio": 2.534, "seconds_wall": 3.5, "error": null}
+{"id": "zh-1b-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Everyone at Baidu seems to rent near Xi Er Qi.", "seconds_audio": 3.422, "seconds_wall": 3.625, "error": null}
+{"id": "ko-2a-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "어제 회의 끝나고 컬렉이랑 둘이서 술 한잔 했어.", "seconds_audio": 4.075, "seconds_wall": 3.676, "error": null}
+{"id": "ko-1a-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The SORUs still need a signature from legal.", "seconds_audio": 2.873, "seconds_wall": 3.492, "error": null}
+{"id": "ja-1b-007", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Our Osaka team wants to meet near Muetta.", "seconds_audio": 3.03, "seconds_wall": 3.457, "error": null}
+{"id": "es-3-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "El servidor se cayó anoche, so the demo is postponed.", "seconds_audio": 4.467, "seconds_wall": 4.064, "error": null}
+{"id": "ko-1b-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The team always ends up at a norebang after dinner.", "seconds_audio": 3.422, "seconds_wall": 3.54, "error": null}
+{"id": "id-2a-049", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Kantor baru kita di ketrumah, jadi tiap hari aku walk.", "seconds_audio": 3.814, "seconds_wall": 3.487, "error": null}
+{"id": "id-3-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Kala hujanya dirres, we should all just work from home.", "seconds_audio": 3.736, "seconds_wall": 3.506, "error": null}
+{"id": "zh-2a-041", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "我的笔记本电脑快没 battery 了。", "seconds_audio": 3.03, "seconds_wall": 3.49, "error": null}
+{"id": "ja-1b-001", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I just grabbed an onigiri for lunch at my desk.", "seconds_audio": 2.952, "seconds_wall": 3.515, "error": null}
+{"id": "zh-1a-010", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Gongzi finally came in this morning. Thank God.", "seconds_audio": 3.5, "seconds_wall": 3.568, "error": null}
+{"id": "zh-2b-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "他拿到了谷歌的 offer。", "seconds_audio": 1.907, "seconds_wall": 3.466, "error": null}
+{"id": "ko-2b-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "다음 주 신입 온보딩 자료 미리 준비해 주세요.", "seconds_audio": 3.5, "seconds_wall": 3.488, "error": null}
+{"id": "zh-2b-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "今晚10点， Deploy， 大家先别走。", "seconds_audio": 2.795, "seconds_wall": 3.637, "error": null}
+{"id": "id-1a-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Can we talk about this next week? I'm a bit poosing.", "seconds_audio": 3.344, "seconds_wall": 3.617, "error": null}
+{"id": "id-2b-037", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Sistemnya lagi maintenance, jadi nggak bisa login dulu.", "seconds_audio": 3.579, "seconds_wall": 3.465, "error": null}
+{"id": "zh-1b-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The client sent us a whole box of Yuebing for mid-autumn.", "seconds_audio": 3.736, "seconds_wall": 3.682, "error": null}
+{"id": "zh-2b-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "这个方案我觉得不太 make sense。", "seconds_audio": 3.109, "seconds_wall": 3.461, "error": null}
+{"id": "ja-1b-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Let's grab takoyaki near the station after work.", "seconds_audio": 2.952, "seconds_wall": 3.533, "error": null}
+{"id": "ko-1a-016", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.109, "seconds_wall": 3.709, "error": null}
+{"id": "id-3-046", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'll handle the presentation. Kamu urus bagian logistiknya aja?", "seconds_audio": 4.153, "seconds_wall": 3.475, "error": null}
+{"id": "ja-3-006", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "予算が足りないなら、 We should talk to finance first.", "seconds_audio": 3.892, "seconds_wall": 3.464, "error": null}
+{"id": "ko-1b-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We had gamjatang at 2 AM after the deadline.", "seconds_audio": 3.187, "seconds_wall": 3.705, "error": null}
+{"id": "es-2a-007", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Wait, ¿quién aprobó este gasto tan grande?", "seconds_audio": 3.109, "seconds_wall": 3.476, "error": null}
+{"id": "ko-2b-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "그 아이디어로 브레인스토밍 한번 해봐요.", "seconds_audio": 2.717, "seconds_wall": 3.511, "error": null}
+{"id": "zh-3-001", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "我今天要加班， so I'll call you tomorrow.", "seconds_audio": 3.422, "seconds_wall": 3.521, "error": null}
+{"id": "ko-1a-021", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Let me grab my usan before we head out.", "seconds_audio": 2.612, "seconds_wall": 3.484, "error": null}
+{"id": "id-1a-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Our server bills this month are way too mahal.", "seconds_audio": 3.265, "seconds_wall": 3.461, "error": null}
+{"id": "zh-2b-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "有任何问题，直接聘我就行。", "seconds_audio": 2.534, "seconds_wall": 3.484, "error": null}
+{"id": "zh-1b-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The ai at the cafeteria always gives me extra rice.", "seconds_audio": 3.997, "seconds_wall": 3.485, "error": null}
+{"id": "id-2b-029", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Laporanya udah aku sap metadi pagi lewat sistem.", "seconds_audio": 3.265, "seconds_wall": 3.508, "error": null}
+{"id": "ko-1b-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Our 부장님 wants the deck by tomorrow morning.", "seconds_audio": 3.109, "seconds_wall": 3.701, "error": null}
+{"id": "es-2a-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Basically, el proyecto está atrasado 2 semanas.", "seconds_audio": 3.892, "seconds_wall": 3.483, "error": null}
+{"id": "zh-2a-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "他每天早上骑 bicycle 上班。", "seconds_audio": 2.795, "seconds_wall": 3.459, "error": null}
+{"id": "zh-2b-015", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Invoice 我已经发给财务了。", "seconds_audio": 2.612, "seconds_wall": 3.459, "error": null}
+{"id": "zh-1a-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Uh, guess what? My fangzhu went up again.", "seconds_audio": 3.814, "seconds_wall": 3.989, "error": null}
+{"id": "ko-2a-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "회의 끝나고 나서 미니츠 정리해서 메일로 보내줄래요?", "seconds_audio": 3.892, "seconds_wall": 3.565, "error": null}
+{"id": "id-1b-006", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We had soto betawi at the client lunch yesterday.", "seconds_audio": 3.03, "seconds_wall": 3.519, "error": null}
+{"id": "zh-1a-049", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The flight is delayed. I'm stuck at the 机场.", "seconds_audio": 3.109, "seconds_wall": 3.477, "error": null}
+{"id": "zh-3-008", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "股市今天大跌， I'm not even opening my portfolio.", "seconds_audio": 4.31, "seconds_wall": 3.56, "error": null}
+{"id": "id-1a-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Our server bills this month are way too mahal.", "seconds_audio": 3.265, "seconds_wall": 3.542, "error": null}
+{"id": "id-2a-027", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Servernya mati karena kabanya kanau otar gari AC.", "seconds_audio": 3.657, "seconds_wall": 3.475, "error": null}
+{"id": "ko-1a-050", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'll finish the slides after 저녁.", "seconds_audio": 2.534, "seconds_wall": 3.701, "error": null}
+{"id": "ko-2a-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "팀장님이 금요일까지 우리 팀 프로그레스를 한번 확인하고 싶대요.", "seconds_audio": 4.702, "seconds_wall": 3.55, "error": null}
+{"id": "zh-1b-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "My grandma still gives me a 红包 every New Year.", "seconds_audio": 3.5, "seconds_wall": 3.482, "error": null}
+{"id": "ko-2b-008", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "발표 슬라이드 아직 몇 장 남았어? 도와줄까?", "seconds_audio": 3.344, "seconds_wall": 3.617, "error": null}
+{"id": "ko-2a-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "이번에 새로운 인턴 진짜 딜리전트예요.", "seconds_audio": 3.422, "seconds_wall": 3.534, "error": null}
+{"id": "id-2a-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Aku udah kirim semuah dokumentnya kemarin afternoon ke kantor mereka.", "seconds_audio": 4.232, "seconds_wall": 3.488, "error": null}
+{"id": "ko-3-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "더 numbers don't add up. 회계팀에 다시 물어봐야겠어.", "seconds_audio": 4.545, "seconds_wall": 3.669, "error": null}
+{"id": "ko-3-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The meeting ran long. 점심은 그냥 편의점에서 때웠어.", "seconds_audio": 4.075, "seconds_wall": 3.514, "error": null}
+{"id": "id-1b-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Rendang from that place near the office is amazing.", "seconds_audio": 3.422, "seconds_wall": 3.575, "error": null}
+{"id": "zh-2a-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "那些合同都放在左边的 drawer 里。", "seconds_audio": 3.109, "seconds_wall": 3.85, "error": null}
+{"id": "ko-2a-024", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "우리 집 주방에 있는 레프리게이터가 또 고장났어.", "seconds_audio": 3.736, "seconds_wall": 3.494, "error": null}
+{"id": "zh-2a-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "天气这么好，我们周末去 beach 吧。", "seconds_audio": 2.873, "seconds_wall": 3.506, "error": null}
+{"id": "es-1a-007", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Ojalá the budget gets approved this week.", "seconds_audio": 3.03, "seconds_wall": 3.5, "error": null}
+{"id": "ko-1b-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'm craving hotteok from the street stalls.", "seconds_audio": 3.03, "seconds_wall": 3.48, "error": null}
+{"id": "ko-3-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "이번 달 매출이 많이 떨어졌어. So, we need a new plan.", "seconds_audio": 4.545, "seconds_wall": 3.523, "error": null}
+{"id": "ko-1a-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'm so tired. All this yagun is killing me.", "seconds_audio": 3.892, "seconds_wall": 3.468, "error": null}
+{"id": "es-1a-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Yasay, the numbers don't look great this month.", "seconds_audio": 3.187, "seconds_wall": 3.606, "error": null}
+{"id": "id-1a-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The office Wi-Fi is lummoxed again this afternoon.", "seconds_audio": 3.579, "seconds_wall": 3.483, "error": null}
+{"id": "ko-2b-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "이 문서 열어보니까 포맷이 다 깨졌어요.", "seconds_audio": 3.344, "seconds_wall": 3.514, "error": null}
+{"id": "id-2b-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Kita perlu brainstorming dulu sebelum bikin konsep kampanye.", "seconds_audio": 3.814, "seconds_wall": 3.598, "error": null}
+{"id": "zh-2b-010", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "有什么 update， 随时告诉我。", "seconds_audio": 2.534, "seconds_wall": 3.502, "error": null}
+{"id": "zh-2a-001", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Tomorrow， 我们要去见客户。", "seconds_audio": 2.456, "seconds_wall": 3.487, "error": null}
+{"id": "ko-2b-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "올해 상반기 퍼포먼스 평가는 언제 시작해요?", "seconds_audio": 3.736, "seconds_wall": 3.539, "error": null}
+{"id": "ko-1b-021", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "That startup is based in Pangyo, like everyone else.", "seconds_audio": 3.265, "seconds_wall": 3.518, "error": null}
+{"id": "es-1a-037", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I can't make the call. I'm stuck in traffic.", "seconds_audio": 3.109, "seconds_wall": 3.663, "error": null}
+{"id": "ja-1a-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The client loved the hapbyeo you gave yesterday.", "seconds_audio": 3.187, "seconds_wall": 3.707, "error": null}
+{"id": "ja-2a-022", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "部長のハンドライティング読めないんだけど。", "seconds_audio": 3.422, "seconds_wall": 3.72, "error": null}
+{"id": "es-2a-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "No encuentro las keys de la oficina por ningún lado.", "seconds_audio": 3.265, "seconds_wall": 3.73, "error": null}
+{"id": "ja-3-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We are landing rate. 先に始めててください。", "seconds_audio": 3.422, "seconds_wall": 3.737, "error": null}
+{"id": "es-2b-049", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Le di like a la publicación del cliente.", "seconds_audio": 2.612, "seconds_wall": 3.741, "error": null}
+{"id": "ja-1b-025", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'll ask my kacho if we can extend the deadline.", "seconds_audio": 3.03, "seconds_wall": 3.745, "error": null}
+{"id": "ja-1b-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Should we stay in Pinakawa or Marunouchi for the conference?", "seconds_audio": 3.892, "seconds_wall": 3.788, "error": null}
+{"id": "ja-2a-023", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "そのファイル、ウェアハウスの人に送っといて。", "seconds_audio": 3.03, "seconds_wall": 3.798, "error": null}
+{"id": "es-1b-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We ordered ahiako for the whole team today.", "seconds_audio": 2.873, "seconds_wall": 4.199, "error": null}
+{"id": "ja-1b-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Let's grab takoyaki near the station after work.", "seconds_audio": 2.952, "seconds_wall": 3.504, "error": null}
+{"id": "id-1a-050", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Finance finally approved the budget, so everyone is sunung!", "seconds_audio": 4.624, "seconds_wall": 3.592, "error": null}
+{"id": "id-3-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Hargaan ya ka mahalan, so let's look for another vendor.", "seconds_audio": 3.657, "seconds_wall": 3.565, "error": null}
+{"id": "es-2b-004", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Ya te mandé el email con la propuesta.", "seconds_audio": 2.299, "seconds_wall": 3.465, "error": null}
+{"id": "zh-1a-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Tell the client the new timeline is. 没问题", "seconds_audio": 3.579, "seconds_wall": 3.507, "error": null}
+{"id": "es-1a-022", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Sorry I'm late. The reunion ran over by 40 minutes.", "seconds_audio": 4.075, "seconds_wall": 3.513, "error": null}
+{"id": "ja-1b-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The client loves yakiniku, so book somewhere good.", "seconds_audio": 3.997, "seconds_wall": 3.506, "error": null}
+{"id": "ja-1a-041", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "My flight leaves early, so I'm going straight to the Kukul.", "seconds_audio": 3.579, "seconds_wall": 3.49, "error": null}
+{"id": "ja-3-040", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The office is freezing today. ウエンドを上げてもいい？", "seconds_audio": 4.232, "seconds_wall": 3.557, "error": null}
+{"id": "ja-1a-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I can't find my Nien Gang anywhere today.", "seconds_audio": 2.873, "seconds_wall": 3.696, "error": null}
+{"id": "es-2b-024", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Ya está listo el dashboard de ventas.", "seconds_audio": 2.377, "seconds_wall": 3.926, "error": null}
+{"id": "ja-3-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'm off next week. 久しぶりに実家に帰るんだ。", "seconds_audio": 4.075, "seconds_wall": 3.917, "error": null}
+{"id": "ja-1b-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I picked up an ekiben for the train ride to Nagoya.", "seconds_audio": 3.03, "seconds_wall": 3.859, "error": null}
+{"id": "ja-3-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "出張の日程が変わったので、 I need to rebook my flight.", "seconds_audio": 4.075, "seconds_wall": 3.519, "error": null}
+{"id": "zh-2b-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Report， 周五之前交给我。", "seconds_audio": 2.612, "seconds_wall": 3.47, "error": null}
+{"id": "es-3-037", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The numbers look good, pero todavía falta la aprobación de finanzas.", "seconds_audio": 4.545, "seconds_wall": 4.555, "error": null}
+{"id": "ko-3-023", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "택배 상자가 아직 안 왔어. Can you check the tracking number?", "seconds_audio": 3.814, "seconds_wall": 4.047, "error": null}
+{"id": "ko-1a-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Can you send me the 자료 before the call?", "seconds_audio": 2.377, "seconds_wall": 6.814, "error": null}
+{"id": "ko-1a-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Let's talk about it over 점심.", "seconds_audio": 2.456, "seconds_wall": 3.455, "error": null}
+{"id": "es-3-006", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "No me gusta el nuevo diseño. It feels too busy.", "seconds_audio": 3.892, "seconds_wall": 3.507, "error": null}
+{"id": "id-2b-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Tolong disisiin Gurina di email ke klien.", "seconds_audio": 3.109, "seconds_wall": 3.489, "error": null}
+{"id": "ja-3-039", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'll send the contract tonight. 印鑑を押して返送してください。", "seconds_audio": 4.78, "seconds_wall": 3.491, "error": null}
+{"id": "ja-3-024", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "昼ごはんまだなら、 Why not to gravely run downstairs?", "seconds_audio": 3.997, "seconds_wall": 3.47, "error": null}
+{"id": "es-2a-041", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "La nueva oficina tiene una vista beautiful.", "seconds_audio": 3.344, "seconds_wall": 3.569, "error": null}
+{"id": "zh-3-041", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "This apartment is way too expensive. 房租一个月要四千", "seconds_audio": 4.937, "seconds_wall": 3.544, "error": null}
+{"id": "es-1b-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'm taking Friday off for my niece's quinceañera.", "seconds_audio": 2.952, "seconds_wall": 3.763, "error": null}
+{"id": "zh-3-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "If you're free this weekend, 我们一起去爬山吧", "seconds_audio": 3.187, "seconds_wall": 3.455, "error": null}
+{"id": "ja-2a-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "週末ずっと雨で外に出られなかった。ボーリング。", "seconds_audio": 4.467, "seconds_wall": 3.528, "error": null}
+{"id": "zh-3-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We missed the deadline. 领导肯定会生气", "seconds_audio": 3.736, "seconds_wall": 3.526, "error": null}
+{"id": "es-2a-050", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "No me gusta cómo quedó el logo, está ugly.", "seconds_audio": 3.422, "seconds_wall": 3.706, "error": null}
+{"id": "zh-1b-015", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'm grabbing Ma La Tang for lunch, want anything?", "seconds_audio": 2.717, "seconds_wall": 3.476, "error": null}
+{"id": "ja-2a-024", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "うちのグランドマザーが来週遊びに来るの。", "seconds_audio": 3.187, "seconds_wall": 3.498, "error": null}
+{"id": "zh-3-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "这个月的预算不够了， We need to cut something.", "seconds_audio": 3.579, "seconds_wall": 3.579, "error": null}
+{"id": "ko-1a-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The payment still hasn't hit our Kejua.", "seconds_audio": 2.717, "seconds_wall": 3.873, "error": null}
+{"id": "ja-2b-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "ごめん、明日の打ち合わせリスケジュールしてもいい？", "seconds_audio": 3.736, "seconds_wall": 3.823, "error": null}
+{"id": "ko-3-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "지하철이 갑자기 멈춰서, I'll be about ten minutes late.", "seconds_audio": 4.153, "seconds_wall": 3.498, "error": null}
+{"id": "zh-2a-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "我在 Kitchen 做饭呢，等会儿回你。", "seconds_audio": 2.873, "seconds_wall": 3.512, "error": null}
+{"id": "ja-3-023", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "納期に間に合わないかもしれないので、 Let's want the client now.", "seconds_audio": 4.31, "seconds_wall": 3.512, "error": null}
+{"id": "es-2a-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "El cliente no contesta y ya estoy muy worried.", "seconds_audio": 3.814, "seconds_wall": 3.54, "error": null}
+{"id": "es-2b-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "La agencia se encarga del branding de la nueva marca.", "seconds_audio": 3.422, "seconds_wall": 3.572, "error": null}
+{"id": "ja-1a-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The mensetsu with the new candidate starts at 3.", "seconds_audio": 2.795, "seconds_wall": 3.506, "error": null}
+{"id": "ja-2b-018", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "明日の朝、もう1回リマインドしてください。", "seconds_audio": 3.03, "seconds_wall": 3.537, "error": null}
+{"id": "ja-1a-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Before we hire anyone, we need a real 計画。", "seconds_audio": 3.997, "seconds_wall": 3.551, "error": null}
+{"id": "ja-2a-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "このホテル、思ったよりエクスペンシブ。", "seconds_audio": 3.344, "seconds_wall": 3.563, "error": null}
+{"id": "es-1b-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Our Argentine partners grilled choripán for everyone.", "seconds_audio": 3.344, "seconds_wall": 3.568, "error": null}
+{"id": "ja-1b-024", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The 社長 is joining the call at 4.", "seconds_audio": 2.795, "seconds_wall": 3.466, "error": null}
+{"id": "id-2b-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Aku udah nge-push kodenya ke branch develop.", "seconds_audio": 2.873, "seconds_wall": 3.473, "error": null}
+{"id": "id-2a-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Aku udah-tanya ke-neighbors belakan torso alapar kira.", "seconds_audio": 3.5, "seconds_wall": 3.537, "error": null}
+{"id": "ja-2a-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "今週はずっと会議で、正直タイヤード。", "seconds_audio": 3.892, "seconds_wall": 3.917, "error": null}
+{"id": "id-2a-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Tim kita butuh habibannya people buat proyek ini.", "seconds_audio": 3.109, "seconds_wall": 3.516, "error": null}
+{"id": "id-2b-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Planning-nya harus mateng sebelum kita mulai proyek.", "seconds_audio": 3.344, "seconds_wall": 3.552, "error": null}
+{"id": "ko-2b-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "릴리즈 전에 Q&A 한 번 더 돌려요.", "seconds_audio": 3.187, "seconds_wall": 3.468, "error": null}
+{"id": "zh-1b-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We always make jiaozi together on New Year's Eve.", "seconds_audio": 3.187, "seconds_wall": 3.464, "error": null}
+{"id": "es-3-050", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "My mom is visiting this weekend, así que voy a estar desconectada el sábado.", "seconds_audio": 5.094, "seconds_wall": 3.474, "error": null}
+{"id": "ja-1a-023", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "She did so much zangyo this month, it's insane.", "seconds_audio": 3.579, "seconds_wall": 3.478, "error": null}
+{"id": "es-1b-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Monday is a puente, so plan the release around it.", "seconds_audio": 3.579, "seconds_wall": 3.477, "error": null}
+{"id": "zh-3-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Thanks for covering for me. 下次请你吃饭", "seconds_audio": 3.03, "seconds_wall": 3.475, "error": null}
+{"id": "es-3-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Ya pagaron la última factura, so we're finally even.", "seconds_audio": 3.814, "seconds_wall": 3.474, "error": null}
+{"id": "ja-2a-049", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "その数字、どう見てもサスピシャスだよね。", "seconds_audio": 3.579, "seconds_wall": 3.489, "error": null}
+{"id": "es-2b-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Mañana tenemos el review trimestral con dirección.", "seconds_audio": 3.03, "seconds_wall": 3.496, "error": null}
+{"id": "zh-3-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The server is down again. 你能不能帮我看一下日志", "seconds_audio": 4.153, "seconds_wall": 3.555, "error": null}
+{"id": "zh-3-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The demo went really well. 投资人都很满意", "seconds_audio": 4.153, "seconds_wall": 3.491, "error": null}
+{"id": "ja-1b-010", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "You need to do some ganamashi before the board meeting.", "seconds_audio": 3.344, "seconds_wall": 3.515, "error": null}
+{"id": "ko-2a-002", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "랜드로드가 다음 달부터 월세 또 올린대.", "seconds_audio": 3.657, "seconds_wall": 3.488, "error": null}
+{"id": "es-2b-022", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Tenemos que mejorar el engagement en redes sociales.", "seconds_audio": 3.5, "seconds_wall": 3.58, "error": null}
+{"id": "id-1b-027", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We're hosting this year's offsite in Bandung.", "seconds_audio": 2.612, "seconds_wall": 3.467, "error": null}
+{"id": "id-2b-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Presentați-ne o de-a diperi pere de-a ramingul alu.", "seconds_audio": 2.795, "seconds_wall": 3.697, "error": null}
+{"id": "zh-3-006", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "服务器又挂 了，Can someone restart it?", "seconds_audio": 3.422, "seconds_wall": 3.509, "error": null}
+{"id": "ko-1a-014", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Every 아침, I check my email before coffee.", "seconds_audio": 3.657, "seconds_wall": 3.56, "error": null}
+{"id": "ja-2a-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "3日連続で残業して、もうエグゾースト。", "seconds_audio": 3.736, "seconds_wall": 3.485, "error": null}
+{"id": "es-2b-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Hay que hacer el upgrade del plan antes de fin de mes.", "seconds_audio": 3.344, "seconds_wall": 3.66, "error": null}
+{"id": "es-1a-023", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Please check the presupuesto before we send it to finance.", "seconds_audio": 3.187, "seconds_wall": 3.51, "error": null}
+{"id": "zh-3-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "我室友在 家，so we can't do the call at my place.", "seconds_audio": 3.892, "seconds_wall": 3.491, "error": null}
+{"id": "ja-1a-014", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The uriaage numbers for November look solid.", "seconds_audio": 2.952, "seconds_wall": 3.638, "error": null}
+{"id": "es-2a-027", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "El jefe está bien happy con los resultados.", "seconds_audio": 3.109, "seconds_wall": 3.457, "error": null}
+{"id": "es-1b-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We ordered ahiako for the whole team today.", "seconds_audio": 2.873, "seconds_wall": 3.489, "error": null}
+{"id": "ja-3-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The flight got delayed. 到着は夜10時くらいになります。", "seconds_audio": 4.702, "seconds_wall": 3.477, "error": null}
+{"id": "zh-3-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Thanks for covering for me. 下次请你吃饭", "seconds_audio": 3.03, "seconds_wall": 3.584, "error": null}
+{"id": "zh-2b-040", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Sprint 结束前必须修完。", "seconds_audio": 2.717, "seconds_wall": 3.467, "error": null}
+{"id": "es-1b-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The whole team went to the office posada last night.", "seconds_audio": 3.109, "seconds_wall": 3.454, "error": null}
+{"id": "ko-3-016", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "날씨가 너무 추워서, Let's just order delivery tonight.", "seconds_audio": 4.232, "seconds_wall": 3.782, "error": null}
+{"id": "ja-2a-010", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "イエスタデーの打ち合わせ録画ある？", "seconds_audio": 2.952, "seconds_wall": 3.571, "error": null}
+{"id": "zh-2a-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "这家 restaurant 周末要排队吗？", "seconds_audio": 2.717, "seconds_wall": 3.66, "error": null}
+{"id": "id-1b-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The client's headquarters moved to Königin last month.", "seconds_audio": 3.265, "seconds_wall": 3.477, "error": null}
+{"id": "ko-3-015", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "영수증 꼭 챙겨. Otherwise, finances won't reimburse it.", "seconds_audio": 4.31, "seconds_wall": 3.541, "error": null}
+{"id": "ja-3-041", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'm stuck on the highway. 重体で全然動かない。", "seconds_audio": 4.075, "seconds_wall": 3.512, "error": null}
+{"id": "zh-3-023", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "银行卡被冻结了。 I can't pay the vendor today.", "seconds_audio": 3.736, "seconds_wall": 3.463, "error": null}
+{"id": "ja-2b-029", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "投資家へのピッチ、来週に決まりました。", "seconds_audio": 3.265, "seconds_wall": 3.831, "error": null}
+{"id": "ja-1a-026", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Our new Sha-in starts on Monday, so be nice.", "seconds_audio": 3.344, "seconds_wall": 3.478, "error": null}
+{"id": "ja-1a-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Make sure the demo works on the new 화면.", "seconds_audio": 3.03, "seconds_wall": 3.658, "error": null}
+{"id": "zh-3-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "My flight got delayed. 今晚可能到不了", "seconds_audio": 3.5, "seconds_wall": 3.483, "error": null}
+{"id": "es-1b-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The client's factory is in Ciudad Juárez.", "seconds_audio": 2.952, "seconds_wall": 3.485, "error": null}
+{"id": "es-1a-014", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Menos mal the server came back up before the demo.", "seconds_audio": 3.5, "seconds_wall": 3.478, "error": null}
+{"id": "ja-2b-043", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "ASAP で返事もらえると助かります。", "seconds_audio": 2.952, "seconds_wall": 3.503, "error": null}
+{"id": "id-3-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Pembayarannya udah masuk, so we can ship the order today.", "seconds_audio": 3.579, "seconds_wall": 3.704, "error": null}
+{"id": "es-1a-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We need a new contrato before the client signs anything.", "seconds_audio": 3.657, "seconds_wall": 3.469, "error": null}
+{"id": "zh-2b-007", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "我明天再 follow up 一下这个客户。", "seconds_audio": 2.534, "seconds_wall": 3.486, "error": null}
+{"id": "ko-3-039", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The contract looks fine. 그런데 위약금 조항은 다시 봐야 해요.", "seconds_audio": 5.016, "seconds_wall": 3.633, "error": null}
+{"id": "ja-3-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "資料を印刷しておいたので、 Grab a copy before the meeting.", "seconds_audio": 4.153, "seconds_wall": 3.475, "error": null}
+{"id": "ja-3-010", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "梅が降りそうだから、 Let's just eat at the office today.", "seconds_audio": 3.814, "seconds_wall": 3.453, "error": null}
+{"id": "ja-2b-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "スペックがまだ固まってないんです。", "seconds_audio": 2.534, "seconds_wall": 3.496, "error": null}
+{"id": "ja-2a-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "昨日の飲み会楽しかったけど、今日はハングオーバー。", "seconds_audio": 3.997, "seconds_wall": 3.575, "error": null}
+{"id": "es-1a-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Rápido, send me the contract before 5.", "seconds_audio": 2.873, "seconds_wall": 3.513, "error": null}
+{"id": "ja-2b-011", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "金額をもう一度コンファームしてもらえますか？", "seconds_audio": 3.03, "seconds_wall": 3.49, "error": null}
+{"id": "ja-1b-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'm staying in Namba for the Osaka trip.", "seconds_audio": 2.873, "seconds_wall": 3.511, "error": null}
+{"id": "es-2a-025", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Hay que ponerle el price correcto a la cotización.", "seconds_audio": 3.03, "seconds_wall": 3.466, "error": null}
+{"id": "es-3-023", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Tengo que recoger a mi hija a las 4, so I'll leave early.", "seconds_audio": 4.075, "seconds_wall": 3.524, "error": null}
+{"id": "es-3-049", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The app crashed during the pitch. ¡Qué vergüenza con el cliente nuevo!", "seconds_audio": 4.467, "seconds_wall": 3.742, "error": null}
+{"id": "ja-1a-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The mensetsu with the new candidate starts at 3.", "seconds_audio": 2.795, "seconds_wall": 3.558, "error": null}
+{"id": "ko-1b-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "In summer, the whole team goes out for naengmyeon.", "seconds_audio": 2.952, "seconds_wall": 3.496, "error": null}
+{"id": "es-1b-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'm flying from Ciudad de México to Bogotá on Monday.", "seconds_audio": 3.814, "seconds_wall": 3.669, "error": null}
+{"id": "zh-2a-040", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "明天早上8点，在公司 Entrance 见。", "seconds_audio": 3.109, "seconds_wall": 3.497, "error": null}
+{"id": "id-3-011", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Laporan keuangannya belum selesai, but I'll send a draft tonight.", "seconds_audio": 4.31, "seconds_wall": 3.479, "error": null}
+{"id": "ko-2b-046", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 2.612, "seconds_wall": 3.726, "error": null}
+{"id": "zh-1b-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "A lot of Korean companies have offices in Wangjing.", "seconds_audio": 3.579, "seconds_wall": 3.489, "error": null}
+{"id": "zh-2b-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "这个需求很 urgent， 今天要做完。", "seconds_audio": 3.187, "seconds_wall": 6.552, "error": null}
+{"id": "es-1a-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I think we should push the launch to next week.", "seconds_audio": 3.5, "seconds_wall": 3.516, "error": null}
+{"id": "ja-1a-046", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Can you resend that email with the \"篇幅\"?", "seconds_audio": 3.03, "seconds_wall": 3.553, "error": null}
+{"id": "es-3-027", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The meeting ran long, así que llegó tarde a la comida.", "seconds_audio": 4.075, "seconds_wall": 3.513, "error": null}
+{"id": "ja-1a-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'll meet you at the Eki after work.", "seconds_audio": 2.534, "seconds_wall": 3.551, "error": null}
+{"id": "es-3-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We can launch on Monday si el equipo termina las pruebas.", "seconds_audio": 3.657, "seconds_wall": 3.506, "error": null}
+{"id": "ja-1a-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The client loved the hapbyo you gave yesterday.", "seconds_audio": 3.187, "seconds_wall": 3.48, "error": null}
+{"id": "ja-1b-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "My senpai showed me how the expense system works.", "seconds_audio": 3.5, "seconds_wall": 3.73, "error": null}
+{"id": "ja-2b-043", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "ASAP で返事もらえると助かります。", "seconds_audio": 2.952, "seconds_wall": 3.488, "error": null}
+{"id": "es-1b-022", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Traffic on Periférico made me late for the demo.", "seconds_audio": 3.344, "seconds_wall": 3.732, "error": null}
+{"id": "ko-2b-024", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "다음 스프린트에 이 티켓 넣어주세요.", "seconds_audio": 3.03, "seconds_wall": 3.498, "error": null}
+{"id": "ja-1b-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The office closes for Obon in mid-August.", "seconds_audio": 3.657, "seconds_wall": 3.565, "error": null}
+{"id": "id-1a-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'm still waiting for the laparang from the regional team.", "seconds_audio": 2.952, "seconds_wall": 3.755, "error": null}
+{"id": "ko-2a-004", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "커스터머 쪽에서 아직 답장이 하나도 없어요.", "seconds_audio": 3.657, "seconds_wall": 3.546, "error": null}
+{"id": "ko-1b-010", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Let's do 부대찌개 for the team lunch.", "seconds_audio": 2.717, "seconds_wall": 3.547, "error": null}
+{"id": "zh-1a-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "报告 is due at five. Can you check it?", "seconds_audio": 2.952, "seconds_wall": 3.504, "error": null}
+{"id": "id-2b-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Deadline nih hari jum'at, jangan sampai telat ya.", "seconds_audio": 3.109, "seconds_wall": 3.524, "error": null}
+{"id": "es-2a-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Probable llego tarde a la junta de hoy.", "seconds_audio": 2.456, "seconds_wall": 3.468, "error": null}
+{"id": "es-1a-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The vendor promised the shipment by the end of the mes.", "seconds_audio": 3.187, "seconds_wall": 3.496, "error": null}
+{"id": "ja-1b-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Sapporo in winter is beautiful, but freezing.", "seconds_audio": 3.997, "seconds_wall": 3.547, "error": null}
+{"id": "es-3-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We missed the deadline, pero el licenciado fue muy comprensivo.", "seconds_audio": 4.389, "seconds_wall": 3.661, "error": null}
+{"id": "ja-2a-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "新しいコリーグ、すごく優秀なんです。", "seconds_audio": 3.344, "seconds_wall": 3.477, "error": null}
+{"id": "es-1a-029", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I told the client we'd have a draft by Monday.", "seconds_audio": 2.717, "seconds_wall": 3.509, "error": null}
+{"id": "ja-1a-046", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Can you resend that email with the \"篇幅\"?", "seconds_audio": 3.03, "seconds_wall": 3.464, "error": null}
+{"id": "ja-2a-039", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "このプロジェクト、思ったよりディフィカルと。", "seconds_audio": 3.265, "seconds_wall": 3.697, "error": null}
+{"id": "ja-1b-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Their Xinyan Hui is on the second Friday of January.", "seconds_audio": 3.344, "seconds_wall": 3.46, "error": null}
+{"id": "zh-2a-023", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "我把 umbrella 忘在会议室了。", "seconds_audio": 2.534, "seconds_wall": 4.202, "error": null}
+{"id": "id-2b-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Aku nge-print kontraknya dulu sebelum ke kantor klien.", "seconds_audio": 3.265, "seconds_wall": 3.48, "error": null}
+{"id": "ko-2a-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "오늘 오후 회의는 진짜 너무 보랭했어.", "seconds_audio": 3.579, "seconds_wall": 3.554, "error": null}
+{"id": "zh-1b-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We're flying to Chongqing for the client visit next week.", "seconds_audio": 3.109, "seconds_wall": 4.133, "error": null}
+{"id": "es-1a-015", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Afortunadamente, the client liked the demo.", "seconds_audio": 2.795, "seconds_wall": 4.34, "error": null}
+{"id": "ko-1b-039", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Everyone stood up when the 회장님 walked in.", "seconds_audio": 2.717, "seconds_wall": 3.481, "error": null}
+{"id": "ja-3-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "電車が遅れてて、 I will be about 10 minutes late.", "seconds_audio": 3.892, "seconds_wall": 3.653, "error": null}
+{"id": "es-3-040", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Send me the file when you can. Lo necesito antes del almuerzo.", "seconds_audio": 4.075, "seconds_wall": 3.463, "error": null}
+{"id": "es-1a-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Can you call me back in un ratito?", "seconds_audio": 2.612, "seconds_wall": 3.462, "error": null}
+{"id": "ja-1b-022", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "In Japan, bo rensho is basically rule number one.", "seconds_audio": 4.545, "seconds_wall": 3.52, "error": null}
+{"id": "es-1b-029", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Take the metro to Insurgentes and I'll meet you there.", "seconds_audio": 3.187, "seconds_wall": 3.499, "error": null}
+{"id": "es-3-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "My flight got canceled, así que me quedo en Bogotá otra noche.", "seconds_audio": 4.31, "seconds_wall": 3.86, "error": null}
+{"id": "zh-3-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Let's wrap this up. 我六点要去机场", "seconds_audio": 3.03, "seconds_wall": 3.78, "error": null}
+{"id": "es-1b-040", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We're closed Monday for Día de Muertos.", "seconds_audio": 2.717, "seconds_wall": 3.458, "error": null}
+{"id": "ja-2a-018", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "昨日ホスピタルに行ってきたから、今日はゆっくりする。", "seconds_audio": 3.657, "seconds_wall": 3.465, "error": null}
+{"id": "es-1a-027", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Can you leave the paquete at the front desk?", "seconds_audio": 2.299, "seconds_wall": 3.507, "error": null}
+{"id": "zh-1a-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Just put the 文件 in the shared drive.", "seconds_audio": 2.534, "seconds_wall": 3.457, "error": null}
+{"id": "id-3-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Pembayarannya udah masuk, so we can ship the order today.", "seconds_audio": 3.579, "seconds_wall": 3.648, "error": null}
+{"id": "zh-2b-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "我们下周要 launch 新功能。", "seconds_audio": 2.377, "seconds_wall": 3.477, "error": null}
+{"id": "zh-3-021", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "会议改到3点了。 Please update your calendar.", "seconds_audio": 3.422, "seconds_wall": 3.466, "error": null}
+{"id": "ko-3-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "할머니 생신이라서, I'm taking Friday off.", "seconds_audio": 3.344, "seconds_wall": 3.493, "error": null}
+{"id": "zh-2a-037", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "报销单上还需要你的 signature。", "seconds_audio": 2.717, "seconds_wall": 3.522, "error": null}
+{"id": "ko-1a-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "My mom keeps asking me about 결혼.", "seconds_audio": 2.795, "seconds_wall": 3.488, "error": null}
+{"id": "zh-3-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The printer is broken again. 我去楼下打印", "seconds_audio": 3.814, "seconds_wall": 129.6, "error": null}
+{"id": "es-2b-011", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "¿Ya subiste las slides a la carpeta compartida?", "seconds_audio": 2.873, "seconds_wall": 129.629, "error": null}
+{"id": "ja-1b-050", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "My manager says, \"Gai Shan is part of everyone's job.\"", "seconds_audio": 4.232, "seconds_wall": 129.785, "error": null}
+{"id": "es-2b-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "La agencia se encarga del branding de la nueva marca.", "seconds_audio": 3.422, "seconds_wall": 129.482, "error": null}
+{"id": "es-3-049", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The app crashed during the pitch. ¡Qué vergüenza con el cliente nuevo!", "seconds_audio": 4.467, "seconds_wall": 129.399, "error": null}
+{"id": "es-3-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Mi jefe quiere los reportes listos before he flies to Chicago.", "seconds_audio": 4.232, "seconds_wall": 129.369, "error": null}
+{"id": "es-1b-025", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Half the team lives in La Condesa now.", "seconds_audio": 2.377, "seconds_wall": 129.149, "error": null}
+{"id": "es-3-014", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Nos falta gente en el equipo, so the launch might slip.", "seconds_audio": 4.153, "seconds_wall": 129.432, "error": null}
+{"id": "es-2a-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "¿Alguien me presta una pen para firmar?", "seconds_audio": 2.299, "seconds_wall": 129.207, "error": null}
+{"id": "ja-3-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "If you finish early, 会議室の片付けを手伝ってください。", "seconds_audio": 4.31, "seconds_wall": 127.45, "error": null}
+{"id": "ja-1b-026", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The kickoff dinner is at an izakaya near the office.", "seconds_audio": 3.422, "seconds_wall": 3.691, "error": null}
+{"id": "es-1b-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We had such a long sobremesa that I missed my next call.", "seconds_audio": 4.075, "seconds_wall": 3.725, "error": null}
+{"id": "zh-3-022", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "我昨天睡得太晚， so I'm kind of out of it today.", "seconds_audio": 4.31, "seconds_wall": 3.726, "error": null}
+{"id": "ja-1a-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We have a shimekiri on Friday for the pitch deck.", "seconds_audio": 3.03, "seconds_wall": 3.751, "error": null}
+{"id": "ja-2b-026", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "コードのレビュー、今日中にお願いできますか？", "seconds_audio": 3.422, "seconds_wall": 3.925, "error": null}
+{"id": "es-1b-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'm flying from Ciudad de México to Bogotá on Monday.", "seconds_audio": 3.814, "seconds_wall": 3.943, "error": null}
+{"id": "ja-2b-041", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "まずチーム内でアラインしておきたいです。", "seconds_audio": 3.109, "seconds_wall": 3.958, "error": null}
+{"id": "ja-2b-040", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "解決しなかったら、上にエスカレートします。", "seconds_audio": 3.344, "seconds_wall": 3.986, "error": null}
+{"id": "es-2a-011", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Luckily, el servidor no se cayó durante la demo.", "seconds_audio": 3.344, "seconds_wall": 4.014, "error": null}
+{"id": "ja-1b-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Just, ganbatte. You're going to crush the pitch.", "seconds_audio": 3.997, "seconds_wall": 4.095, "error": null}
+{"id": "id-3-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Let's take a short break. Kepala aku pusing banget.", "seconds_audio": 3.997, "seconds_wall": 3.615, "error": null}
+{"id": "zh-1b-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "My 表哥 just got a return offer from ByteDance.", "seconds_audio": 3.344, "seconds_wall": 3.552, "error": null}
+{"id": "zh-1b-016", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Have you tried the 肉夹馍 at the new food court?", "seconds_audio": 3.03, "seconds_wall": 3.62, "error": null}
+{"id": "ja-1b-001", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I just grabbed an onigiri for lunch at my desk.", "seconds_audio": 2.952, "seconds_wall": 4.071, "error": null}
+{"id": "ko-2b-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "신제품 런칭 날짜 아직 확정 안 됐어요?", "seconds_audio": 3.265, "seconds_wall": 3.611, "error": null}
+{"id": "id-3-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The deadline is Friday.", "seconds_audio": 4.31, "seconds_wall": 3.864, "error": null}
+{"id": "zh-3-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The market opened higher， 但是下午又跌回去了。", "seconds_audio": 3.997, "seconds_wall": 3.524, "error": null}
+{"id": "es-1b-029", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Take the metro to Insurgentes and I'll meet you there.", "seconds_audio": 3.187, "seconds_wall": 3.636, "error": null}
+{"id": "es-2a-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Pidamos de comer, todos están starving.", "seconds_audio": 3.657, "seconds_wall": 3.693, "error": null}
+{"id": "ja-1a-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I still have to clean up my chi.", "seconds_audio": 2.377, "seconds_wall": 3.474, "error": null}
+{"id": "es-2b-021", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Mi manager no me aprobó las vacaciones.", "seconds_audio": 2.795, "seconds_wall": 3.494, "error": null}
+{"id": "es-2a-039", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Terminamos el proyecto antes de lo planeado. So proud.", "seconds_audio": 4.075, "seconds_wall": 3.733, "error": null}
+{"id": "ja-2b-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "それは今回のスコープ外です。", "seconds_audio": 2.456, "seconds_wall": 3.487, "error": null}
+{"id": "ja-2a-012", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "レベニューは先月より2割も落ちてる。", "seconds_audio": 3.109, "seconds_wall": 3.558, "error": null}
+{"id": "es-3-011", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "El vuelo sale a las 6, so I'll join the call from the airport.", "seconds_audio": 3.892, "seconds_wall": 3.511, "error": null}
+{"id": "ja-2b-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "ゆべだから今日の撮影はキャンセルになった。", "seconds_audio": 3.265, "seconds_wall": 3.722, "error": null}
+{"id": "id-2b-040", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Kariawan barunya lagi di onboard sama tim HR.", "seconds_audio": 3.344, "seconds_wall": 3.504, "error": null}
+{"id": "ko-1b-008", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Can we get 짜장면 delivered to the office?", "seconds_audio": 2.873, "seconds_wall": 3.458, "error": null}
+{"id": "zh-1a-014", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Xiao Wu, I'm stuck in back-to-back calls.", "seconds_audio": 3.344, "seconds_wall": 3.596, "error": null}
+{"id": "ko-1a-031", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "My manager said our metrue dropped last month.", "seconds_audio": 3.422, "seconds_wall": 3.495, "error": null}
+{"id": "id-1a-023", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Please double-check the Jumla on the second invoice.", "seconds_audio": 3.03, "seconds_wall": 3.501, "error": null}
+{"id": "ko-1b-018", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Let's meet at Itaewon Station at 7.", "seconds_audio": 2.795, "seconds_wall": 3.585, "error": null}
+{"id": "es-3-041", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The printer is broken again. Que alguien llame al técnico.", "seconds_audio": 3.814, "seconds_wall": 3.508, "error": null}
+{"id": "es-2b-040", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Tenemos que trabajar el storytelling de la marca.", "seconds_audio": 3.109, "seconds_wall": 3.468, "error": null}
+{"id": "es-2a-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Llegué tarde a la junta porque había mucho tráfico.", "seconds_audio": 3.265, "seconds_wall": 3.565, "error": null}
+{"id": "es-1a-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We're still waiting on the firma from legal.", "seconds_audio": 2.534, "seconds_wall": 3.496, "error": null}
+{"id": "ja-1a-029", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Don't forget the shikudai from the training session.", "seconds_audio": 2.612, "seconds_wall": 3.518, "error": null}
+{"id": "ja-3-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The numbers look off. 計算をもう一回やり直してもらえる？", "seconds_audio": 4.389, "seconds_wall": 3.575, "error": null}
+{"id": "es-1a-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Don't worry, I'll send you the file ahorita.", "seconds_audio": 2.795, "seconds_wall": 3.705, "error": null}
+{"id": "es-1b-027", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Our Madrid office is right by Atocha Station.", "seconds_audio": 2.952, "seconds_wall": 3.533, "error": null}
+{"id": "es-2a-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Probable llego tarde a la junta de hoy.", "seconds_audio": 2.456, "seconds_wall": 3.492, "error": null}
+{"id": "es-2a-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Ya mandé la factura, todo está fine.", "seconds_audio": 2.377, "seconds_wall": 3.902, "error": null}
+{"id": "id-2a-039", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Gue gak sempet sarapan, jadi sekarang starving.", "seconds_audio": 3.814, "seconds_wall": 3.591, "error": null}
+{"id": "ja-2b-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "ごめん、明日の打ち合わせリスケジュールしてもいい？", "seconds_audio": 3.736, "seconds_wall": 3.485, "error": null}
+{"id": "ko-3-021", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "환율이 너무 올라서. The supplier wants to raise prices.", "seconds_audio": 4.624, "seconds_wall": 3.457, "error": null}
+{"id": "ko-1b-015", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Our first offsite is in Busan next month.", "seconds_audio": 2.795, "seconds_wall": 3.5, "error": null}
+{"id": "es-1b-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Let's get Sopes near the office after the sprint review.", "seconds_audio": 3.109, "seconds_wall": 3.838, "error": null}
+{"id": "ko-1b-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "My 선배 helped me fix the deployment script.", "seconds_audio": 3.109, "seconds_wall": 3.772, "error": null}
+{"id": "ja-1b-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The lunch place downstairs has amazing kareage.", "seconds_audio": 3.814, "seconds_wall": 3.492, "error": null}
+{"id": "es-2a-050", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "No me gusta cómo quedó el logo, está ugly.", "seconds_audio": 3.422, "seconds_wall": 3.483, "error": null}
+{"id": "es-1b-023", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The product launch is at the Zócalo this year.", "seconds_audio": 2.534, "seconds_wall": 3.508, "error": null}
+{"id": "es-3-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The vendor finally delivered, pero la mitad venía dañada.", "seconds_audio": 4.232, "seconds_wall": 3.575, "error": null}
+{"id": "es-2b-037", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Necesito que me forwardees el correo del cliente.", "seconds_audio": 3.187, "seconds_wall": 3.483, "error": null}
+{"id": "ja-1a-011", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The tenki looks bad for the offsite tomorrow.", "seconds_audio": 3.422, "seconds_wall": 3.665, "error": null}
+{"id": "zh-3-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'll be late to stand up. 我孩子今天发烧了", "seconds_audio": 3.579, "seconds_wall": 3.684, "error": null}
+{"id": "ja-1b-043", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We always send oseibo to our biggest clients.", "seconds_audio": 3.344, "seconds_wall": 3.508, "error": null}
+{"id": "ja-2b-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "クライアントには私からフォローアップしておきます。", "seconds_audio": 3.187, "seconds_wall": 3.759, "error": null}
+{"id": "ja-1a-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The whole team is waiting on your henji.", "seconds_audio": 2.873, "seconds_wall": 3.677, "error": null}
+{"id": "id-1b-025", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Traffic from Bakasi to Sudirman took me 2 hours today.", "seconds_audio": 3.997, "seconds_wall": 3.491, "error": null}
+{"id": "zh-2b-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "你先把代码 merge 进去吧。", "seconds_audio": 2.299, "seconds_wall": 3.526, "error": null}
+{"id": "es-3-003", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "El servidor se cayó anoche, so the demo is postponed.", "seconds_audio": 4.467, "seconds_wall": 3.691, "error": null}
+{"id": "id-1a-043", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I owe you for covering that client call, Benaran.", "seconds_audio": 3.03, "seconds_wall": 3.479, "error": null}
+{"id": "ko-1b-007", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "My mom always makes 미역국 on my birthday.", "seconds_audio": 2.952, "seconds_wall": 3.498, "error": null}
+{"id": "zh-2a-018", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "这个月的 electricity 账单好贵。", "seconds_audio": 3.187, "seconds_wall": 3.479, "error": null}
+{"id": "ja-2a-015", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "ネイバーの工事がうるさくて集中できない。", "seconds_audio": 3.265, "seconds_wall": 3.49, "error": null}
+{"id": "es-2a-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "El cliente no contesta y ya estoy muy worried.", "seconds_audio": 3.814, "seconds_wall": 3.482, "error": null}
+{"id": "ja-3-042", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "If the client calls, 折り返し電話するって伝えて。", "seconds_audio": 4.153, "seconds_wall": 3.472, "error": null}
+{"id": "ja-2a-014", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "ブレックファースト食べる時間なかった。", "seconds_audio": 3.03, "seconds_wall": 3.623, "error": null}
+{"id": "ja-1a-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We should talk about your kyoryo at the review.", "seconds_audio": 2.612, "seconds_wall": 3.674, "error": null}
+{"id": "ja-1a-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Text me your banho so we can coordinate.", "seconds_audio": 2.612, "seconds_wall": 3.485, "error": null}
+{"id": "es-1b-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'm the padrino at my cousin's wedding next month.", "seconds_audio": 2.612, "seconds_wall": 3.552, "error": null}
+{"id": "es-2a-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Ahorita te mando la dirección del cliente por WhatsApp.", "seconds_audio": 2.952, "seconds_wall": 3.63, "error": null}
+{"id": "es-2a-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Llegué tarde a la junta porque había mucho tráfico.", "seconds_audio": 3.265, "seconds_wall": 3.481, "error": null}
+{"id": "zh-3-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The startup just raised a Series A. 股值好像有十个亿", "seconds_audio": 4.624, "seconds_wall": 3.451, "error": null}
+{"id": "zh-2b-043", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "这个数据要再 double check 一下。", "seconds_audio": 2.534, "seconds_wall": 3.466, "error": null}
+{"id": "ko-2b-011", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "이번 분기 KPI 달성 못할 것 같아요.", "seconds_audio": 3.422, "seconds_wall": 3.509, "error": null}
+{"id": "ja-2a-004", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "トゥモローの会議、何時からだっけ？", "seconds_audio": 3.187, "seconds_wall": 3.482, "error": null}
+{"id": "id-2b-010", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Aku udah di-approve sama Pak Budi buat cuti minggu depan.", "seconds_audio": 3.579, "seconds_wall": 3.597, "error": null}
+{"id": "zh-2b-039", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "这个 proposal 你看过了吗？", "seconds_audio": 2.299, "seconds_wall": 3.497, "error": null}
+{"id": "id-2b-002", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Mitingnya diundur jadi jam 3 sore.", "seconds_audio": 3.03, "seconds_wall": 3.585, "error": null}
+{"id": "es-2b-026", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Ya les mandé el reminder a todos los asistentes.", "seconds_audio": 3.344, "seconds_wall": 3.608, "error": null}
+{"id": "ja-2a-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "このバグ、多分簡単に直せる。 Hopefully.", "seconds_audio": 3.892, "seconds_wall": 3.55, "error": null}
+{"id": "es-1b-026", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Let's do the teen dinner on Paseo de la Reforma.", "seconds_audio": 3.03, "seconds_wall": 3.475, "error": null}
+{"id": "es-3-025", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "No encuentro la contraseña del correo. Can you reset it?", "seconds_audio": 3.892, "seconds_wall": 3.549, "error": null}
+{"id": "es-3-024", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "El contador dice que debemos impuestos, so don't spend anything yet.", "seconds_audio": 5.016, "seconds_wall": 3.586, "error": null}
+{"id": "ja-1b-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'm commuting from Yokohama to Akihabara every day now.", "seconds_audio": 3.892, "seconds_wall": 3.678, "error": null}
+{"id": "es-2b-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "El timo de ventas está muy motivado este mes.", "seconds_audio": 3.187, "seconds_wall": 3.498, "error": null}
+{"id": "ja-1a-021", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'm going on a shuto to Singapore next week.", "seconds_audio": 2.952, "seconds_wall": 3.522, "error": null}
+{"id": "ja-3-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The deadline is tight. 週末も働くことになりそう。", "seconds_audio": 4.389, "seconds_wall": 3.74, "error": null}
+{"id": "ko-1a-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "This Jum'ah, I'm finally catching up on sleep.", "seconds_audio": 3.265, "seconds_wall": 3.502, "error": null}
+{"id": "zh-3-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Let's wrap this up. 我六点要去机场", "seconds_audio": 3.03, "seconds_wall": 3.669, "error": null}
+{"id": "id-2b-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Kita perlu brainstorming dulu sebelum bikin konsep kampanya.", "seconds_audio": 3.814, "seconds_wall": 3.49, "error": null}
+{"id": "zh-1a-046", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Finance says we need more 现金.", "seconds_audio": 2.612, "seconds_wall": 3.545, "error": null}
+{"id": "zh-2b-009", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "他拿到了谷歌的 offer。", "seconds_audio": 1.907, "seconds_wall": 3.499, "error": null}
+{"id": "zh-2b-023", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "代码写完了，帮我 review 一下。", "seconds_audio": 2.377, "seconds_wall": 3.491, "error": null}
+{"id": "id-1a-007", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "PlanPlan, explain the pricing model to me again.", "seconds_audio": 3.422, "seconds_wall": 3.509, "error": null}
+{"id": "ja-2b-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "それは今回のスコープ外です。", "seconds_audio": 2.456, "seconds_wall": 3.73, "error": null}
+{"id": "es-2a-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "La presentación del lunes salió really well.", "seconds_audio": 3.344, "seconds_wall": 3.553, "error": null}
+{"id": "ja-2a-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "週末はマウンテンに行ってた。", "seconds_audio": 2.377, "seconds_wall": 3.524, "error": null}
+{"id": "ja-1b-015", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We need to address the letter to Shanata-sama.", "seconds_audio": 2.952, "seconds_wall": 3.519, "error": null}
+{"id": "ko-1a-046", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "After this launch, I really need a hygge.", "seconds_audio": 3.5, "seconds_wall": 3.637, "error": null}
+{"id": "es-2b-015", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "El onboarding de los nuevos empieza el lunes.", "seconds_audio": 2.952, "seconds_wall": 3.69, "error": null}
+{"id": "ja-3-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "ログイン画面が表示されないんだけど、 Is it just me?", "seconds_audio": 3.736, "seconds_wall": 3.706, "error": null}
+{"id": "ja-1a-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Before we hire anyone, we need a real 計画。", "seconds_audio": 3.997, "seconds_wall": 3.583, "error": null}
+{"id": "es-2b-027", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Tuvimos que hacer rollback de la última versión.", "seconds_audio": 2.873, "seconds_wall": 3.59, "error": null}
+{"id": "ja-3-010", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "梅が降りそうだから、 Let's just eat at the office today.", "seconds_audio": 3.814, "seconds_wall": 3.529, "error": null}
+{"id": "es-3-037", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The numbers look good, pero todavía falta la aprobación de finanzas.", "seconds_audio": 4.545, "seconds_wall": 3.503, "error": null}
+{"id": "es-3-002", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Ya terminé la presentación, but I still need your feedback.", "seconds_audio": 4.232, "seconds_wall": 3.545, "error": null}
+{"id": "id-1a-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Make sure the ANKA in column C match the receipts.", "seconds_audio": 3.892, "seconds_wall": 3.476, "error": null}
+{"id": "zh-2a-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Stocks 今天全线下跌，我亏惨了。", "seconds_audio": 3.997, "seconds_wall": 3.498, "error": null}
+{"id": "id-1b-040", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Don't forget to bring ole-ole for the Singapore team.", "seconds_audio": 3.03, "seconds_wall": 3.485, "error": null}
+{"id": "zh-2a-049", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "我们公司的年会在 Hotel 办。", "seconds_audio": 2.534, "seconds_wall": 3.491, "error": null}
+{"id": "zh-3-013", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "这份报告写得太长了。 Can you cut it to one page?", "seconds_audio": 4.232, "seconds_wall": 3.53, "error": null}
+{"id": "ja-1a-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We have a shimekiri on Friday for the pitch deck.", "seconds_audio": 3.03, "seconds_wall": 3.555, "error": null}
+{"id": "es-3-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'm working from home today porque mi carro no prende.", "seconds_audio": 3.344, "seconds_wall": 3.494, "error": null}
+{"id": "es-1b-033", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Our Colombian devs are mostly in Cali and Barranquilla.", "seconds_audio": 3.422, "seconds_wall": 3.501, "error": null}
+{"id": "es-3-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The new hire starts Monday. Ya le preparé la computadora.", "seconds_audio": 3.736, "seconds_wall": 3.696, "error": null}
+{"id": "ja-1b-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We're flying into Boato for the Fukuoka client.", "seconds_audio": 3.109, "seconds_wall": 3.496, "error": null}
+{"id": "ja-1a-039", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We finally hit this quarter's mokyo.", "seconds_audio": 2.456, "seconds_wall": 3.464, "error": null}
+{"id": "es-2b-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "El performance del equipo mejoró mucho este trimestre.", "seconds_audio": 3.579, "seconds_wall": 3.685, "error": null}
+{"id": "ja-3-044", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Let's celebrate after the launch. やきにくでも行こうよ。", "seconds_audio": 3.892, "seconds_wall": 3.632, "error": null}
+{"id": "id-1a-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "We still need the Tandetangan from their finance director.", "seconds_audio": 3.422, "seconds_wall": 3.553, "error": null}
+{"id": "es-3-050", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "My mom is visiting this weekend, así que voy a estar desconectada el sábado.", "seconds_audio": 5.094, "seconds_wall": 3.652, "error": null}
+{"id": "ko-1b-028", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Shopping in Myeongdong is a nightmare on weekends.", "seconds_audio": 3.657, "seconds_wall": 3.461, "error": null}
+{"id": "ko-2b-040", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "이번 주 컨퍼런스 콜 몇 시에요?", "seconds_audio": 2.717, "seconds_wall": 3.543, "error": null}
+{"id": "id-1a-020", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Can you ask the vendor for the hargeh before we decide?", "seconds_audio": 3.422, "seconds_wall": 3.921, "error": null}
+{"id": "ko-2a-005", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "웨어하우스에 재고 지금 얼마나 남았는지 알아요?", "seconds_audio": 3.997, "seconds_wall": 3.477, "error": null}
+{"id": "id-2a-025", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Jangan lupa matikan lampu ruang rapat sebelum pulang.", "seconds_audio": 3.187, "seconds_wall": 3.47, "error": null}
+{"id": "ja-1b-032", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Their new office is right by Biaosan Dao.", "seconds_audio": 3.03, "seconds_wall": 3.493, "error": null}
+{"id": "ja-1b-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I'm commuting from Yokohama to Akihabara every day now.", "seconds_audio": 3.892, "seconds_wall": 3.471, "error": null}
+{"id": "ja-1b-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The client loves yakiniku, so book somewhere good.", "seconds_audio": 3.997, "seconds_wall": 3.485, "error": null}
+{"id": "ja-1a-050", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Who's in charge of the kaikai?", "seconds_audio": 2.142, "seconds_wall": 3.441, "error": null}
+{"id": "zh-3-043", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I'm working remotely today. 有事给我发消息", "seconds_audio": 3.422, "seconds_wall": 3.49, "error": null}
+{"id": "ja-2a-045", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "まあいろいろあったけど、 Anyway。", "seconds_audio": 2.795, "seconds_wall": 3.56, "error": null}
+{"id": "es-2b-030", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "El freelancer entrega los diseños mañana.", "seconds_audio": 2.873, "seconds_wall": 3.501, "error": null}
+{"id": "es-2b-047", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Ya hice el check-in en el hotel. Nos vemos abajo.", "seconds_audio": 3.03, "seconds_wall": 3.604, "error": null}
+{"id": "es-1a-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Tell the team that Jefe wants it by Friday.", "seconds_audio": 2.534, "seconds_wall": 3.468, "error": null}
+{"id": "ko-2a-049", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "출시 일정 맞춘 거 진짜 임프레시브하다.", "seconds_audio": 3.5, "seconds_wall": 3.47, "error": null}
+{"id": "zh-3-038", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "My mom keeps calling me. 他又问我什么时候结婚", "seconds_audio": 4.389, "seconds_wall": 3.46, "error": null}
+{"id": "id-3-048", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "We should celebrate the launch. Gimanakala o nonkrong berang abiskerje?", "seconds_audio": 4.467, "seconds_wall": 3.474, "error": null}
+{"id": "id-2b-034", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Ge debrief dulu sama manager sebelum ketemu klien.", "seconds_audio": 3.5, "seconds_wall": 3.529, "error": null}
+{"id": "zh-1a-025", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I had to pay for 40 minutes at the bank.", "seconds_audio": 3.109, "seconds_wall": 3.483, "error": null}
+{"id": "es-1a-001", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "Oi, did you see the email from the client?", "seconds_audio": 2.873, "seconds_wall": 3.489, "error": null}
+{"id": "ko-2b-006", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.657, "seconds_wall": 3.45, "error": null}
+{"id": "ja-3-036", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "The flight got delayed. 到着は夜10時くらいになります。", "seconds_audio": 4.702, "seconds_wall": 3.483, "error": null}
+{"id": "zh-3-024", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "期中考试考砸了， I really need to study harder.", "seconds_audio": 4.31, "seconds_wall": 3.484, "error": null}
+{"id": "zh-3-037", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "I already pushed the fix. 你重新部署一下试试", "seconds_audio": 3.892, "seconds_wall": 3.474, "error": null}
+{"id": "zh-3-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "这个甲方特别难搞， Just be patient with them.", "seconds_audio": 3.814, "seconds_wall": 3.581, "error": null}
+{"id": "es-1a-039", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "The new intern is honestly very trabajador.", "seconds_audio": 3.344, "seconds_wall": 3.462, "error": null}
+{"id": "es-2b-017", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "Necesitamos agendar el kickoff con el cliente.", "seconds_audio": 3.03, "seconds_wall": 3.485, "error": null}
+{"id": "es-1a-035", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "none", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.873, "seconds_wall": 3.482, "error": null}
+{"id": "ja-2b-019", "model": "assemblyai-stt-3.7", "source": "tts", "hint": "lang", "text": "その資料、チームにシェアしといて。", "seconds_audio": 2.534, "seconds_wall": 3.494, "error": null}

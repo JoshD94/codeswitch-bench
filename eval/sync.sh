@@ -8,7 +8,7 @@ while true; do
   uv run python eval/grade.py > results/tmp/grade.log 2>&1 || true
   git add eval pyproject.toml uv.lock results/raw results/summary.json results/graded.jsonl 2>/dev/null
   git commit -q -m "Update API model results $(date +%H:%M)" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || true
-  pids=$(pgrep -f "eval/run_api.py" || true)
+  pids=$(pgrep -f "^[^ ]*[.]venv/bin/python eval/run_api[.]py" || true)
   [ -n "$pids" ] && kill -STOP $pids
   git pull -q --rebase --autostash || git rebase --abort
   [ -n "$pids" ] && kill -CONT $pids
