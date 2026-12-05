@@ -413,3 +413,986 @@
 {"id": "ko-1a-024", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We have to fix that audio before the demo.", "seconds_audio": 2.952, "seconds_wall": 45.709, "error": null}
 {"id": "ko-1b-041", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We're visiting family for Chuseok, so I'm off Thursday.", "seconds_audio": 3.5, "seconds_wall": 45.442, "error": null}
 {"id": "ko-2a-001", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "엄브렐라 챙겼어? 밖에 비 엄청 와.", "seconds_audio": 3.422, "seconds_wall": 46.334, "error": null}
+{"id": "ko-3-024", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "세금 신고 마감이 다음 주라서 I need all your receipts.", "seconds_audio": 4.389, "seconds_wall": 50.211, "error": null}
+{"id": "ko-1a-032", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We should hire another 개발자 for the back end.", "seconds_audio": 2.952, "seconds_wall": 50.247, "error": null}
+{"id": "ko-2b-036", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "제가 오늘 이메일로 정리해서 다 보낼게요.", "seconds_audio": 3.265, "seconds_wall": 51.58, "error": null}
+{"id": "ko-3-034", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My laptop just died. 충전기 좀 빌려줄 수 있어?", "seconds_audio": 4.153, "seconds_wall": 51.361, "error": null}
+{"id": "ko-1a-007", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Mayor, there must be somewhere in this office.", "seconds_audio": 3.03, "seconds_wall": 40.514, "error": null}
+{"id": "ko-3-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My mom is visiting this week. 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.702, "seconds_wall": 38.793, "error": null}
+{"id": "ko-3-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "내일 출장 가야 돼서 I want to make the stand-up.", "seconds_audio": 3.579, "seconds_wall": 52.982, "error": null}
+{"id": "ko-3-038", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Thanks for covering for me. 다음에 밥 살게.", "seconds_audio": 2.952, "seconds_wall": 50.042, "error": null}
+{"id": "ko-2a-026", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "혹시 2 서류의 위트니스 서명도 따로 필요한가요?", "seconds_audio": 4.232, "seconds_wall": 50.018, "error": null}
+{"id": "ko-3-046", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'll be working remotely tomorrow. 급한 1 있으면 카톡 주세요.", "seconds_audio": 4.467, "seconds_wall": 51.079, "error": null}
+{"id": "ko-1a-023", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I left my qigab at the restaurant last night.", "seconds_audio": 2.873, "seconds_wall": 43.941, "error": null}
+{"id": "ko-1a-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We should all celebrate after the trushi.", "seconds_audio": 2.873, "seconds_wall": 45.475, "error": null}
+{"id": "ko-1b-020", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our Seoul office is right by Gwanghwamun.", "seconds_audio": 2.795, "seconds_wall": 35.706, "error": null}
+{"id": "ko-1b-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our Seoul office is right by Gwanghwamun.", "seconds_audio": 2.795, "seconds_wall": 39.618, "error": null}
+{"id": "ko-3-033", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Don't worry about it. 내가 부장님한테 말해볼게.", "seconds_audio": 3.422, "seconds_wall": 41.156, "error": null}
+{"id": "ko-1a-043", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Finance keeps asking about the travel bill.", "seconds_audio": 2.795, "seconds_wall": 44.374, "error": null}
+{"id": "ko-2b-004", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "팀장님이 내일까지 기획안에 피드백 주실 거예요.", "seconds_audio": 3.814, "seconds_wall": 39.758, "error": null}
+{"id": "ko-2a-018", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "오늘 저녁에 집에 가서 런드리 좀 돌려야 돼.", "seconds_audio": 3.344, "seconds_wall": 39.363, "error": null}
+{"id": "ko-2a-010", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "네이버 후드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.736, "seconds_wall": 40.657, "error": null}
+{"id": "ko-1a-007", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Mayor, there must be somewhere in this office.", "seconds_audio": 3.03, "seconds_wall": 39.46, "error": null}
+{"id": "ko-3-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our biggest clients just churnaled.", "seconds_audio": 5.277, "seconds_wall": 45.915, "error": null}
+{"id": "ko-1b-027", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We did a quick day trip to Gyeongju last weekend.", "seconds_audio": 2.952, "seconds_wall": 45.023, "error": null}
+{"id": "ko-1b-005", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We ordered Qimek to celebrate the launch.", "seconds_audio": 2.717, "seconds_wall": 44.305, "error": null}
+{"id": "ko-3-029", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Can you review my PR? 오늘 안에 배포해야 돼서.", "seconds_audio": 3.736, "seconds_wall": 40.928, "error": null}
+{"id": "ko-2b-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "신제품 런칭 날짜 아직 확정 안 됐어요?", "seconds_audio": 3.265, "seconds_wall": 45.48, "error": null}
+{"id": "ko-2b-007", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "코드 리뷰 끝나면 바로 스테이징에 배포할게요.", "seconds_audio": 3.187, "seconds_wall": 45.142, "error": null}
+{"id": "ko-1a-028", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Did you remember to pay the Wurse this month?", "seconds_audio": 2.534, "seconds_wall": 45.143, "error": null}
+{"id": "ko-2b-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "그 디자인 이슈 아직 해결 안 됐어요.", "seconds_audio": 3.109, "seconds_wall": 45.928, "error": null}
+{"id": "ko-2b-038", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "그 계약은 법무팀 검토 때문에 아직 펜딩 상태예요.", "seconds_audio": 4.31, "seconds_wall": 40.827, "error": null}
+{"id": "ko-2b-031", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "다음 주 워크숍 장소는 아직 안 정해졌어요?", "seconds_audio": 3.265, "seconds_wall": 40.634, "error": null}
+{"id": "ko-1b-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "", "seconds_audio": 3.344, "seconds_wall": 50.289, "error": null}
+{"id": "ko-2a-046", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "아침에 커피 쏟아서 셔츠가 완전 무인드 됐어.", "seconds_audio": 3.814, "seconds_wall": 50.4, "error": null}
+{"id": "ko-2a-017", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "텍스 신고 마감이 정확히 언제까지인지 아세요?", "seconds_audio": 3.579, "seconds_wall": 49.543, "error": null}
+{"id": "ko-2b-002", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "2 숫자들 오늘까지 한 번만 체크해 주세요.", "seconds_audio": 3.657, "seconds_wall": 50.942, "error": null}
+{"id": "ko-1b-028", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Shopping in Myeongdong is a nightmare on weekends.", "seconds_audio": 3.657, "seconds_wall": 50.614, "error": null}
+{"id": "ko-3-019", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "할머니 생신이라서 I'm taking Friday off.", "seconds_audio": 3.344, "seconds_wall": 45.074, "error": null}
+{"id": "ko-3-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Can you check the tracking number?", "seconds_audio": 3.814, "seconds_wall": 43.818, "error": null}
+{"id": "ko-1b-024", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We walked along 청계천 after the client lunch.", "seconds_audio": 3.265, "seconds_wall": 33.754, "error": null}
+{"id": "ko-2a-008", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "리시트 꼭 챙겨와요. 경비 처리해야 하니까.", "seconds_audio": 3.657, "seconds_wall": 33.788, "error": null}
+{"id": "ko-2b-047", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "투자자 피치가 갑자기 다음 주로 잡혔어요", "seconds_audio": 3.265, "seconds_wall": 39.57, "error": null}
+{"id": "ko-3-029", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Can you review my PR? 오늘 안에 배포해야 돼서.", "seconds_audio": 3.736, "seconds_wall": 33.992, "error": null}
+{"id": "ko-2b-015", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "그 일정 리스케줄 해야 할 것 같아요.", "seconds_audio": 3.187, "seconds_wall": 40.701, "error": null}
+{"id": "ko-2a-009", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "샐러리 협상은 다음주 월요일에 하기로 했어요.", "seconds_audio": 3.344, "seconds_wall": 44.049, "error": null}
+{"id": "ko-1a-025", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I heard the new Ji-Gwon starts on Monday.", "seconds_audio": 2.377, "seconds_wall": 38.388, "error": null}
+{"id": "ko-2a-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "로이어한테 계약서 먼저 보내주세요. 검토 받게요.", "seconds_audio": 3.736, "seconds_wall": 40.771, "error": null}
+{"id": "ko-1b-012", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'm craving hot dog from the street stalls.", "seconds_audio": 3.03, "seconds_wall": 40.923, "error": null}
+{"id": "ko-2a-027", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "그 거래처는 아직 DAPT가 꽤 많이 남아있어요.", "seconds_audio": 3.657, "seconds_wall": 40.416, "error": null}
+{"id": "ko-3-012", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "So I'm working from home today.", "seconds_audio": 5.277, "seconds_wall": 40.957, "error": null}
+{"id": "ko-2a-017", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "텍스 신고 마감이 정확히 언제까지인지 아세요?", "seconds_audio": 3.579, "seconds_wall": 43.77, "error": null}
+{"id": "ko-2a-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "그 회사랑 협상하는 거 너무 익소스팅해.", "seconds_audio": 3.5, "seconds_wall": 43.85, "error": null}
+{"id": "ko-2a-014", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "레베뉴 목표를 다시 잡아야 할 것 같아요.", "seconds_audio": 3.109, "seconds_wall": 44.726, "error": null}
+{"id": "ko-1a-029", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "They want a lower 가격 before they sign anything.", "seconds_audio": 3.265, "seconds_wall": 46.274, "error": null}
+{"id": "ko-3-016", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "날씨가 너무 추워서. Let's just order delivery tonight.", "seconds_audio": 4.232, "seconds_wall": 46.114, "error": null}
+{"id": "ko-1a-035", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let's talk about it over 점심.", "seconds_audio": 2.456, "seconds_wall": 47.051, "error": null}
+{"id": "ko-1a-016", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.109, "seconds_wall": 45.327, "error": null}
+{"id": "ko-2b-035", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "이번 달 리포트는 누가 쓰기로 했어요?", "seconds_audio": 2.612, "seconds_wall": 39.274, "error": null}
+{"id": "ko-3-009", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "지하철이 갑자기 멈춰서, I'll be about 10 minutes late.", "seconds_audio": 4.153, "seconds_wall": 44.384, "error": null}
+{"id": "ko-1a-039", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I already told the vendor about the Wunzeh.", "seconds_audio": 2.717, "seconds_wall": 45.348, "error": null}
+{"id": "ko-1a-016", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.109, "seconds_wall": 46.262, "error": null}
+{"id": "ko-1b-025", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The flight out of Incheon got delayed 3 hours.", "seconds_audio": 3.579, "seconds_wall": 36.215, "error": null}
+{"id": "ko-3-006", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'm rocked out of my account.", "seconds_audio": 4.153, "seconds_wall": 44.005, "error": null}
+{"id": "ko-3-047", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The meeting ran long. 점심은 그냥 편의점에서 때웠어.", "seconds_audio": 4.075, "seconds_wall": 29.207, "error": null}
+{"id": "ko-3-040", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We're launching on Monday. 그러니까 오늘은 일찍 퇴근하세요.", "seconds_audio": 4.624, "seconds_wall": 30.139, "error": null}
+{"id": "ko-3-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "2 오류는 내가 고칠게. You focus on the release notes.", "seconds_audio": 4.153, "seconds_wall": 39.575, "error": null}
+{"id": "ko-2a-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "어제 회의 끝나고 컬렉이랑 둘이서 술 한잔했어.", "seconds_audio": 4.075, "seconds_wall": 34.463, "error": null}
+{"id": "ko-2a-030", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "솔직히 그 사람 비헤비어가 좀 이상하지 않아?", "seconds_audio": 3.997, "seconds_wall": 40.802, "error": null}
+{"id": "ko-3-021", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The supplier wants to raise prices.", "seconds_audio": 4.624, "seconds_wall": 40.589, "error": null}
+{"id": "ko-3-030", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "오늘 저녁은 내가 쏠게.", "seconds_audio": 3.422, "seconds_wall": 38.694, "error": null}
+{"id": "ko-1b-045", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Making 김장 with my aunts takes the whole weekend.", "seconds_audio": 3.344, "seconds_wall": 34.726, "error": null}
+{"id": "ko-2a-046", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "아침에 커피 쏟아서 셔츠가 완전 무인드 됐어.", "seconds_audio": 3.814, "seconds_wall": 34.766, "error": null}
+{"id": "ko-2a-015", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "셰어홀더스가 이번 분기 결과에 불만이 많대요", "seconds_audio": 3.997, "seconds_wall": 40.808, "error": null}
+{"id": "ko-2b-006", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "갑자기 비와서 오늘 저녁 약속 캔슬됐어", "seconds_audio": 3.657, "seconds_wall": 41.071, "error": null}
+{"id": "ko-2b-003", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "어제 보낸 디자인 시안 컨펌 받았어요?", "seconds_audio": 2.795, "seconds_wall": 40.53, "error": null}
+{"id": "ko-1b-024", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We walked along 청계천 after the client lunch.", "seconds_audio": 3.265, "seconds_wall": 41.727, "error": null}
+{"id": "ko-2b-026", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "회의 아젠다는 제가 미리 메일로 보내드릴게요.", "seconds_audio": 3.5, "seconds_wall": 40.5, "error": null}
+{"id": "ko-2a-038", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "오늘 오후 회의는 진짜 너무 보링했어.", "seconds_audio": 3.579, "seconds_wall": 40.528, "error": null}
+{"id": "ko-1a-014", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Every at Tim. I check my email before coffee.", "seconds_audio": 3.657, "seconds_wall": 40.843, "error": null}
+{"id": "ko-2a-022", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "2 보고서 마지막 컨클루션 부분 좀 다시 써줄래요?", "seconds_audio": 4.232, "seconds_wall": 34.477, "error": null}
+{"id": "ko-1a-021", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let me grab my wusan before we head out.", "seconds_audio": 2.612, "seconds_wall": 40.882, "error": null}
+{"id": "ko-2a-044", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "2 버그 고치는데 하루 종일 걸렸어. 완전 나이트메어.", "seconds_audio": 4.624, "seconds_wall": 41.105, "error": null}
+{"id": "ko-1b-006", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "After that long flight, I just want Kintetsuga.", "seconds_audio": 4.232, "seconds_wall": 34.662, "error": null}
+{"id": "ko-2b-016", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "그 이메일 나한테 포워드 좀 해줄래?", "seconds_audio": 3.03, "seconds_wall": 46.602, "error": null}
+{"id": "ko-1a-013", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "This Chumar, I'm finally catching up on sleep.", "seconds_audio": 3.265, "seconds_wall": 44.539, "error": null}
+{"id": "ko-1a-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I left my qigab at the restaurant last night.", "seconds_audio": 2.873, "seconds_wall": 45.473, "error": null}
+{"id": "ko-1a-013", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "This Chumar, I'm finally catching up on sleep.", "seconds_audio": 3.265, "seconds_wall": 45.168, "error": null}
+{"id": "id-1a-012", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Pokoknya, the report has to be done by Friday.", "seconds_audio": 3.5, "seconds_wall": 18.621, "error": null}
+{"id": "id-2a-046", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Gaji bulan ini telat, dompet aku udah empty.", "seconds_audio": 3.657, "seconds_wall": 19.147, "error": null}
+{"id": "id-1b-030", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our Surabaya branch closes its books a day earlier.", "seconds_audio": 3.657, "seconds_wall": 19.482, "error": null}
+{"id": "id-1a-037", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Sorry, the shipment is going to be thalambet.", "seconds_audio": 3.03, "seconds_wall": 19.588, "error": null}
+{"id": "id-1a-014", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My Atasun wants the numbers by tonight.", "seconds_audio": 2.717, "seconds_wall": 18.572, "error": null}
+{"id": "id-1b-047", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kak, could you forward me the signed contract?", "seconds_audio": 2.717, "seconds_wall": 18.995, "error": null}
+{"id": "id-1b-042", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Pak Budi from Procurement still hasn't signed the PO.", "seconds_audio": 3.657, "seconds_wall": 19.08, "error": null}
+{"id": "id-3-014", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Atasan aku lagi cuti, so the approval will take a while.", "seconds_audio": 4.31, "seconds_wall": 19.211, "error": null}
+{"id": "id-2a-049", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kantor baru kita deket rumah, jadi tiap hari aku walk.", "seconds_audio": 3.814, "seconds_wall": 19.385, "error": null}
+{"id": "id-1a-031", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'm still waiting for the laporan from the regional team.", "seconds_audio": 2.952, "seconds_wall": 22.923, "error": null}
+{"id": "id-2a-025", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Jangan lupa matiin lights ruang rapat sebelum pulang.", "seconds_audio": 3.187, "seconds_wall": 23.066, "error": null}
+{"id": "id-1b-021", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our new office is right next to the station in Kebayoran Baru.", "seconds_audio": 3.736, "seconds_wall": 23.426, "error": null}
+{"id": "id-3-030", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Send me the file when you can. Aku belum butuh sekarang.", "seconds_audio": 3.657, "seconds_wall": 23.991, "error": null}
+{"id": "id-1b-049", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I didn't want to say no to my manager. I felt sunk on.", "seconds_audio": 3.736, "seconds_wall": 24.382, "error": null}
+{"id": "id-2b-008", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Bajetnya cuma cukup buat 2 bulan lagi.", "seconds_audio": 3.109, "seconds_wall": 24.421, "error": null}
+{"id": "id-3-050", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I already paid for the hotel. Tinggal cari tiket pesawatnya.", "seconds_audio": 4.075, "seconds_wall": 23.778, "error": null}
+{"id": "id-1b-030", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our Surabaya branch closes its books a day earlier.", "seconds_audio": 3.657, "seconds_wall": 24.183, "error": null}
+{"id": "id-1a-038", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'll send you the revised quote, Nancy.", "seconds_audio": 2.22, "seconds_wall": 24.693, "error": null}
+{"id": "id-1a-042", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The vendor's new office is really jow.", "seconds_audio": 3.187, "seconds_wall": 24.461, "error": null}
+{"id": "id-1b-031", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I take the MRT from Lebakbulus every morning.", "seconds_audio": 3.344, "seconds_wall": 24.477, "error": null}
+{"id": "id-2a-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Klien udah nunggu dari kemarin. Mereka mulai impatient.", "seconds_audio": 4.153, "seconds_wall": 25.081, "error": null}
+{"id": "id-1a-047", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Can we talk about this next week? I'm a bit poosing.", "seconds_audio": 3.344, "seconds_wall": 24.573, "error": null}
+{"id": "id-2a-028", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku udah tanya ke neighbor sebelah kantor soal parkir.", "seconds_audio": 3.5, "seconds_wall": 24.98, "error": null}
+{"id": "id-3-017", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kejaan aku numpuk banget, so I can't join dinner tonight.", "seconds_audio": 4.389, "seconds_wall": 24.9, "error": null}
+{"id": "id-1b-021", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our new office is right next to the station in Kebayoran Baru.", "seconds_audio": 3.736, "seconds_wall": 25.594, "error": null}
+{"id": "id-1a-032", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Their gudang is full, so shipping will be late.", "seconds_audio": 3.344, "seconds_wall": 40.413, "error": null}
+{"id": "id-3-038", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "This report is due tomorrow, tapi datanya belum lengkap.", "seconds_audio": 4.075, "seconds_wall": 40.531, "error": null}
+{"id": "id-2a-018", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong taruh kontraknya di drawer paling bawah ya.", "seconds_audio": 2.952, "seconds_wall": 41.357, "error": null}
+{"id": "id-2b-012", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong forward email itu ke aku ya, aku belum terima.", "seconds_audio": 3.657, "seconds_wall": 40.163, "error": null}
+{"id": "id-2b-034", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "G di brief dulu sama manajer sebelum ketemu klien.", "seconds_audio": 3.5, "seconds_wall": 42.333, "error": null}
+{"id": "id-3-046", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'll handle the presentation. Kamu urus bagian logistiknya aja.", "seconds_audio": 4.153, "seconds_wall": 45.303, "error": null}
+{"id": "id-2b-040", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Karyawan barunya lagi di onboard sama tim HR.", "seconds_audio": 3.344, "seconds_wall": 45.219, "error": null}
+{"id": "id-2a-034", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "G ketemu klien itu di train pas berangkat kerja.", "seconds_audio": 3.265, "seconds_wall": 46.518, "error": null}
+{"id": "id-3-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Suaranya putus-putus. Can you hear me okay?", "seconds_audio": 3.187, "seconds_wall": 47.179, "error": null}
+{"id": "id-1a-035", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We'll finalize the contract with them, LUSA.", "seconds_audio": 2.534, "seconds_wall": 46.922, "error": null}
+{"id": "id-2a-024", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Bos minta laporan ini dibuat lebih short dan jelas.", "seconds_audio": 3.814, "seconds_wall": 46.992, "error": null}
+{"id": "id-1a-040", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We can't cut the price any further. It's already Murah.", "seconds_audio": 3.892, "seconds_wall": 31.069, "error": null}
+{"id": "id-1a-033", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The new design looks wrappy and very professional.", "seconds_audio": 3.422, "seconds_wall": 47.275, "error": null}
+{"id": "id-2a-018", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong taruh kontraknya di drawer paling bawah ya.", "seconds_audio": 2.952, "seconds_wall": 30.806, "error": null}
+{"id": "id-3-022", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Makan siangnya disediain kantor. So, don't bring your own.", "seconds_audio": 4.153, "seconds_wall": 30.751, "error": null}
+{"id": "id-2a-030", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Pak Hadi lagi sik, jadi rapatnya diundur.", "seconds_audio": 3.422, "seconds_wall": 30.855, "error": null}
+{"id": "id-1a-002", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kamarin, the server went down for almost 2 hours.", "seconds_audio": 3.892, "seconds_wall": 47.846, "error": null}
+{"id": "id-2b-022", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Gue ngehandle klien yang dari Surabaya aja.", "seconds_audio": 2.952, "seconds_wall": 45.521, "error": null}
+{"id": "id-1a-022", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I left my kunji at the office again today.", "seconds_audio": 3.109, "seconds_wall": 30.69, "error": null}
+{"id": "id-1a-011", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Samulga, the client signs the proposal this week.", "seconds_audio": 3.109, "seconds_wall": 29.985, "error": null}
+{"id": "id-1a-005", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Subhantara, let me check the contract terms first.", "seconds_audio": 3.187, "seconds_wall": 30.902, "error": null}
+{"id": "id-1a-023", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Please double check the Joomla on the second invoice.", "seconds_audio": 3.03, "seconds_wall": 31.357, "error": null}
+{"id": "id-1b-014", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We celebrated closing the deal with Satay Padang.", "seconds_audio": 3.265, "seconds_wall": 30.168, "error": null}
+{"id": "id-1b-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We ordered Rawan for the late meeting with the Surabaya team.", "seconds_audio": 3.5, "seconds_wall": 34.464, "error": null}
+{"id": "id-3-032", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I talked to the vendor. Mereka minta uang muka dulu.", "seconds_audio": 3.657, "seconds_wall": 51.847, "error": null}
+{"id": "id-3-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We need more people on this. Tugasnya kebanyakan buat berdua.", "seconds_audio": 4.232, "seconds_wall": 46.044, "error": null}
+{"id": "id-1b-006", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We had Soto Batawi at the client lunch yesterday.", "seconds_audio": 3.03, "seconds_wall": 45.75, "error": null}
+{"id": "id-2b-029", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Laporannya udah aku submit tadi pagi lewat sistem.", "seconds_audio": 3.265, "seconds_wall": 45.843, "error": null}
+{"id": "id-1a-015", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our pelanggan keep asking for a mobile app.", "seconds_audio": 3.03, "seconds_wall": 46.354, "error": null}
+{"id": "id-1a-039", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Don't worry, the deployment went Lancar.", "seconds_audio": 3.03, "seconds_wall": 45.492, "error": null}
+{"id": "id-3-025", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kopinya habis di pantry, so I'm going downstairs to buy some.", "seconds_audio": 4.075, "seconds_wall": 47.212, "error": null}
+{"id": "id-3-018", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Ruang rapatnya kecil banget, so let's book the bigger one.", "seconds_audio": 4.153, "seconds_wall": 45.942, "error": null}
+{"id": "id-3-024", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Supirnya udah nunggu di bawah, so let's head out now.", "seconds_audio": 3.579, "seconds_wall": 49.46, "error": null}
+{"id": "id-3-010", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Gudangnya penuh banget, so deliveries will be delayed.", "seconds_audio": 4.232, "seconds_wall": 49.177, "error": null}
+{"id": "id-2b-030", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Klien minta revisi lagi. Tolong di-adjust harganya.", "seconds_audio": 3.657, "seconds_wall": 28.85, "error": null}
+{"id": "id-2b-016", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kasih TL, DR-nya aja. Aku nggak sempat baca semuanya.", "seconds_audio": 4.624, "seconds_wall": 51.085, "error": null}
+{"id": "id-2a-043", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kantor kita pindah ke lantai 5, sebelah elevator.", "seconds_audio": 3.422, "seconds_wall": 51.395, "error": null}
+{"id": "id-1a-029", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Let's grab some Makan Xiang after the review.", "seconds_audio": 2.717, "seconds_wall": 50.543, "error": null}
+{"id": "id-2b-017", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Filenya udah aku upload ke Drive Kantor.", "seconds_audio": 2.612, "seconds_wall": 50.28, "error": null}
+{"id": "id-2b-015", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "KPI Tim, kita bulan ini belum tercapai.", "seconds_audio": 3.657, "seconds_wall": 51.909, "error": null}
+{"id": "id-2b-035", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Presentasinya sudah di prepare dari minggu lalu.", "seconds_audio": 2.795, "seconds_wall": 35.675, "error": null}
+{"id": "id-3-006", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong periksa angkanya lagi, because the totals don't match.", "seconds_audio": 4.075, "seconds_wall": 52.005, "error": null}
+{"id": "id-2b-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kontrak ini harus disain direktur dulu sebelum dikirim balik.", "seconds_audio": 3.892, "seconds_wall": 29.715, "error": null}
+{"id": "id-2a-046", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Gaji bulan ini telat, dompet aku udah empty.", "seconds_audio": 3.657, "seconds_wall": 32.056, "error": null}
+{"id": "id-1b-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Nothing beats a cold as sendal after a long site visit.", "seconds_audio": 3.736, "seconds_wall": 36.897, "error": null}
+{"id": "id-3-011", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Laporan keuangannya belum selesai. But I'll send a draft tonight.", "seconds_audio": 4.31, "seconds_wall": 36.158, "error": null}
+{"id": "id-1a-013", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Harusnya, the payment came in yesterday afternoon.", "seconds_audio": 3.187, "seconds_wall": 31.662, "error": null}
+{"id": "id-1b-028", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kemung has the best coffee shops for client meetings.", "seconds_audio": 3.422, "seconds_wall": 30.477, "error": null}
+{"id": "id-2b-049", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Target sales kita bulan ini kayaknya nggak ke-cover.", "seconds_audio": 3.736, "seconds_wall": 32.28, "error": null}
+{"id": "id-1a-044", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our server bills this month are way too mahal.", "seconds_audio": 3.265, "seconds_wall": 32.7, "error": null}
+{"id": "id-2a-013", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Harganya udah cheap kok dibanding vendor lain.", "seconds_audio": 3.187, "seconds_wall": 44.714, "error": null}
+{"id": "id-1b-017", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I always get KetoPrac from the cart outside our building.", "seconds_audio": 3.109, "seconds_wall": 44.585, "error": null}
+{"id": "id-1b-028", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kemung has the best coffee shops for client meetings.", "seconds_audio": 3.422, "seconds_wall": 46.443, "error": null}
+{"id": "id-1a-037", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Sorry, the shipment is going to be thalambet.", "seconds_audio": 3.03, "seconds_wall": 46.352, "error": null}
+{"id": "id-2b-038", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Bos minta reportnya dikirim sebelum jam 5.", "seconds_audio": 3.187, "seconds_wall": 46.445, "error": null}
+{"id": "id-2b-005", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Datanya udah keupdate belum di dashboard?", "seconds_audio": 2.795, "seconds_wall": 47.005, "error": null}
+{"id": "id-1a-046", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The client wants everything finished sekepatnya.", "seconds_audio": 3.344, "seconds_wall": 46.715, "error": null}
+{"id": "id-2a-013", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Harganya udah cheap kok dibanding vendor lain.", "seconds_audio": 3.187, "seconds_wall": 47.496, "error": null}
+{"id": "id-1a-024", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "That presentation was really bogus. The client loved it.", "seconds_audio": 4.31, "seconds_wall": 49.813, "error": null}
+{"id": "id-2b-044", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Planning-nya harus mateng sebelum kita mulai proyek.", "seconds_audio": 3.344, "seconds_wall": 50.309, "error": null}
+{"id": "id-1b-001", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'm craving nasi udduk for breakfast before the client meeting.", "seconds_audio": 3.5, "seconds_wall": 34.712, "error": null}
+{"id": "id-2a-023", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku taruh struknya di bakamu tadi pagi.", "seconds_audio": 2.795, "seconds_wall": 50.815, "error": null}
+{"id": "id-2a-007", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Angry banget dia pas klien batalin kontraknya.", "seconds_audio": 3.579, "seconds_wall": 31.724, "error": null}
+{"id": "id-1b-027", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We're hosting this year's Offsite in Bandung.", "seconds_audio": 2.612, "seconds_wall": 52.05, "error": null}
+{"id": "id-2a-024", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Bos minta laporan ini dibuat lebih short dan jelas.", "seconds_audio": 3.814, "seconds_wall": 34.609, "error": null}
+{"id": "id-3-019", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Anak, aku lagi demam, so I'll work from home today.", "seconds_audio": 3.892, "seconds_wall": 35.501, "error": null}
+{"id": "id-1a-031", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'm still waiting for the laporan from the regional team.", "seconds_audio": 2.952, "seconds_wall": 29.464, "error": null}
+{"id": "id-3-044", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Pembangunanku terhubung, jadi aku pulang naik kereta.", "seconds_audio": 3.814, "seconds_wall": 51.233, "error": null}
+{"id": "id-2a-035", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong kirim revisinya sebelum hari Kamis morning.", "seconds_audio": 2.952, "seconds_wall": 51.139, "error": null}
+{"id": "id-1b-044", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our boss gave everyone their bonus before LeBaron this year.", "seconds_audio": 3.814, "seconds_wall": 31.252, "error": null}
+{"id": "id-2a-017", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kiruang Arsip di bawah siapa ya?''", "seconds_audio": 2.142, "seconds_wall": 34.204, "error": null}
+{"id": "id-2b-050", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Ruang rapatnya udah dibooking buat jam 2.", "seconds_audio": 2.873, "seconds_wall": 30.446, "error": null}
+{"id": "id-3-020", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Can you hear me okay?", "seconds_audio": 3.187, "seconds_wall": 53.766, "error": null}
+{"id": "id-3-018", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Ruang rapatnya kecil banget, so let's book the bigger one.", "seconds_audio": 4.153, "seconds_wall": 34.781, "error": null}
+{"id": "id-1a-002", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kamarin, the server went down for almost 2 hours.", "seconds_audio": 3.892, "seconds_wall": 36.281, "error": null}
+{"id": "id-1b-038", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My mom can't make it this Sunday. She has a re-san.", "seconds_audio": 3.422, "seconds_wall": 41.24, "error": null}
+{"id": "id-2b-023", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kontrak ini harus disain direktur dulu sebelum dikirim balik.", "seconds_audio": 3.892, "seconds_wall": 42.456, "error": null}
+{"id": "id-2a-038", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong taruh berkasnya di atas table.", "seconds_audio": 2.717, "seconds_wall": 45.544, "error": null}
+{"id": "id-1b-011", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I brought Coilapis for everyone in the design team.", "seconds_audio": 2.952, "seconds_wall": 45.416, "error": null}
+{"id": "id-2a-004", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kayaknya chair di ruang rapat kurang deh.", "seconds_audio": 3.109, "seconds_wall": 44.958, "error": null}
+{"id": "id-2a-012", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Rain dress banget dari pagi. Aku kerja dari rumah aja.", "seconds_audio": 4.31, "seconds_wall": 47.361, "error": null}
+{"id": "id-2b-008", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Bajetnya cuma cukup buat 2 bulan lagi.", "seconds_audio": 3.109, "seconds_wall": 46.102, "error": null}
+{"id": "id-1a-016", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The rapat got moved to 3 o'clock.", "seconds_audio": 2.534, "seconds_wall": 46.938, "error": null}
+{"id": "id-2b-019", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong di sisi Inburina di email ke klien.", "seconds_audio": 3.109, "seconds_wall": 47.639, "error": null}
+{"id": "id-3-037", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "If the budget gets approved, kita bisa nambah 2 orang lagi.", "seconds_audio": 3.814, "seconds_wall": 47.68, "error": null}
+{"id": "id-3-027", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The client called this morning. Katanya barangnya belum sampai.", "seconds_audio": 3.814, "seconds_wall": 28.309, "error": null}
+{"id": "id-3-023", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Penjualan bulan ini naik, so the bonus should be bigger.", "seconds_audio": 3.736, "seconds_wall": 34.916, "error": null}
+{"id": "id-1b-010", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Bakso is basically the unofficial lunch of our office.", "seconds_audio": 3.736, "seconds_wall": 35.33, "error": null}
+{"id": "id-3-039", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The client loved the design. Kuma warnanya minta diganti.", "seconds_audio": 4.31, "seconds_wall": 50.161, "error": null}
+{"id": "id-3-035", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I can't find the receipt. Kayaknya ketinggalan di mobil...", "seconds_audio": 3.892, "seconds_wall": 50.223, "error": null}
+{"id": "id-2a-021", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Proyek ini bikin aku bored banget dari minggu lalu.", "seconds_audio": 3.5, "seconds_wall": 50.446, "error": null}
+{"id": "id-3-044", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Pembangunanku terhubung, jadi aku pulang naik kereta.", "seconds_audio": 3.814, "seconds_wall": 51.208, "error": null}
+{"id": "id-2b-037", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Sistemnya lagi maintenance, jadi nggak bisa login dulu.", "seconds_audio": 3.579, "seconds_wall": 51.021, "error": null}
+{"id": "id-1b-005", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Rendang from that place near the office is amazing.", "seconds_audio": 3.422, "seconds_wall": 35.112, "error": null}
+{"id": "id-1a-028", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We still need the Tandetangan from their finance director.", "seconds_audio": 3.422, "seconds_wall": 30.177, "error": null}
+{"id": "id-2a-022", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong cek lagi, angkanya kayaknya wrong di halaman 3.", "seconds_audio": 4.232, "seconds_wall": 34.45, "error": null}
+{"id": "id-2b-014", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Feedbacknya dari klien lumayan positif kok.", "seconds_audio": 2.952, "seconds_wall": 35.513, "error": null}
+{"id": "id-2a-006", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Window di ruang server, jangan dibuka ya.", "seconds_audio": 2.795, "seconds_wall": 36.184, "error": null}
+{"id": "id-2b-031", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku lagi BWFH hari ini, jadi rapatnya online aja.", "seconds_audio": 4.232, "seconds_wall": 36.36, "error": null}
+{"id": "id-1b-031", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I take the MRT from Lebach-Boulos every morning.", "seconds_audio": 3.344, "seconds_wall": 36.632, "error": null}
+{"id": "id-2a-026", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kita harus kerja together sama tim gudang minggu ini.", "seconds_audio": 3.579, "seconds_wall": 39.298, "error": null}
+{"id": "id-3-040", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'll be late to the office. Ban motor, aku bocor.", "seconds_audio": 4.075, "seconds_wall": 41.55, "error": null}
+{"id": "id-1a-018", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I think the new intern is really raging, honestly.", "seconds_audio": 3.736, "seconds_wall": 46.206, "error": null}
+{"id": "id-1b-022", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Block M is the easiest place to meet the client.", "seconds_audio": 3.344, "seconds_wall": 46.86, "error": null}
+{"id": "id-1a-027", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "He always says see up, but never actually delivers.", "seconds_audio": 3.579, "seconds_wall": 45.601, "error": null}
+{"id": "id-1b-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "There's a selimetin at the new office before we move in.", "seconds_audio": 3.344, "seconds_wall": 46.768, "error": null}
+{"id": "id-2a-032", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku udah bilang ke klien kalau harganya nggak bisa lower lagi.", "seconds_audio": 4.153, "seconds_wall": 49.595, "error": null}
+{"id": "id-1a-004", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong send me the updated deck before lunch.", "seconds_audio": 2.717, "seconds_wall": 49.549, "error": null}
+{"id": "id-2b-004", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Rapat sama vendor besok di-cancel. Mereka ada urusan mendadak.", "seconds_audio": 4.389, "seconds_wall": 50.688, "error": null}
+{"id": "id-1a-036", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Let's wrap up the meeting. I'm already lapper.", "seconds_audio": 3.109, "seconds_wall": 51.056, "error": null}
+{"id": "id-2a-004", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kayaknya chair di ruang rapat kurang deh.", "seconds_audio": 3.109, "seconds_wall": 30.924, "error": null}
+{"id": "id-2b-033", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Datanya di-backup tiap malam ke server cadangan.", "seconds_audio": 3.03, "seconds_wall": 52.721, "error": null}
+{"id": "id-2b-027", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Timeline proyeknya mundur 2 minggu gara-gara vendor.", "seconds_audio": 3.579, "seconds_wall": 31.286, "error": null}
+{"id": "id-1b-047", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kak, could you forward me the signed contract?", "seconds_audio": 2.717, "seconds_wall": 52.649, "error": null}
+{"id": "id-1b-045", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The whole office does halal bihalal after the holidays.", "seconds_audio": 3.579, "seconds_wall": 35.385, "error": null}
+{"id": "id-2b-002", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Meetingnya diundur jadi jam 3 sore.", "seconds_audio": 3.03, "seconds_wall": 33.531, "error": null}
+{"id": "id-1a-026", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The new laptop is way too barat to carry every day.", "seconds_audio": 3.736, "seconds_wall": 52.178, "error": null}
+{"id": "id-2b-015", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "KPI team, kita bulan ini belum tercapai.", "seconds_audio": 3.657, "seconds_wall": 40.628, "error": null}
+{"id": "id-2b-025", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong bikin summary-nya buat rapat direksi besok.", "seconds_audio": 2.795, "seconds_wall": 33.636, "error": null}
+{"id": "id-1a-004", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong send me the updated deck before lunch.", "seconds_audio": 2.717, "seconds_wall": 39.098, "error": null}
+{"id": "id-2b-007", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Invoice-nya sudah dikirim ke bagian finance kemarin.", "seconds_audio": 3.03, "seconds_wall": 54.754, "error": null}
+{"id": "id-1a-034", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Make sure the ANCA in column C match the receipts.", "seconds_audio": 3.892, "seconds_wall": 54.823, "error": null}
+{"id": "id-1a-017", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Bagi-bagi, I already got 3 emails from the client.", "seconds_audio": 3.5, "seconds_wall": 38.926, "error": null}
+{"id": "id-2b-038", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Bos minta reportnya dikirim sebelum jam 5.", "seconds_audio": 3.187, "seconds_wall": 36.404, "error": null}
+{"id": "id-1a-038", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'll send you the revised quote, Nancy.", "seconds_audio": 2.22, "seconds_wall": 36.562, "error": null}
+{"id": "id-1b-024", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'm flying to Yogyakarta for the vendor visit next week.", "seconds_audio": 3.344, "seconds_wall": 40.559, "error": null}
+{"id": "id-3-003", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Rapatnya diundur ke sore. So, I'll grab lunch first.", "seconds_audio": 3.892, "seconds_wall": 44.752, "error": null}
+{"id": "id-1a-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Can you ask the vendor for the harga before we decide?", "seconds_audio": 3.422, "seconds_wall": 44.903, "error": null}
+{"id": "id-2a-033", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Dokumen aslinya disimpan di cupboard ruang HRD.", "seconds_audio": 4.075, "seconds_wall": 46.459, "error": null}
+{"id": "id-3-046", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'll handle the presentation. Kamu urus bagian logistiknya aja.", "seconds_audio": 4.153, "seconds_wall": 50.173, "error": null}
+{"id": "id-2b-013", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Rapat sama klien di reschedule ke hari Senin.", "seconds_audio": 3.187, "seconds_wall": 51.566, "error": null}
+{"id": "id-1a-016", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The rapat got moved to 3 o'clock.", "seconds_audio": 2.534, "seconds_wall": 51.355, "error": null}
+{"id": "id-1a-040", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We can't cut the price any further. It's already Murah.", "seconds_audio": 3.892, "seconds_wall": 50.928, "error": null}
+{"id": "id-3-029", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We can sign the contract today. Asal diskonnya nggak berubah.", "seconds_audio": 3.736, "seconds_wall": 50.784, "error": null}
+{"id": "id-1a-049", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I checked the warehouse stock and everything is aman.", "seconds_audio": 3.187, "seconds_wall": 51.449, "error": null}
+{"id": "id-2a-015", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kita latih 15 menit ke rapat klien tadi.", "seconds_audio": 2.952, "seconds_wall": 51.541, "error": null}
+{"id": "id-1a-001", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Besok, we need to send the final invoice to the client.", "seconds_audio": 3.265, "seconds_wall": 41.412, "error": null}
+{"id": "id-1a-009", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "AWAS, the staging database, is shared with QA.", "seconds_audio": 3.657, "seconds_wall": 38.764, "error": null}
+{"id": "id-1b-043", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Can you ask Busadi to approve the leave request?", "seconds_audio": 3.03, "seconds_wall": 50.426, "error": null}
+{"id": "id-2a-002", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tomorrow, kita presentasi ke klien jam 9 pagi.", "seconds_audio": 3.657, "seconds_wall": 50.575, "error": null}
+{"id": "id-2b-021", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "aplikasinya nge-crash terus kalau dibuka di HP lama.", "seconds_audio": 3.657, "seconds_wall": 51.379, "error": null}
+{"id": "id-2a-005", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku hungry banget, belum makan dari pagi.", "seconds_audio": 3.422, "seconds_wall": 34.629, "error": null}
+{"id": "id-2b-036", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Bisa kita breakdown biayanya per bulan?", "seconds_audio": 2.534, "seconds_wall": 52.176, "error": null}
+{"id": "id-2b-047", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kita perlu brainstorming dulu sebelum bikin konsep kampanye.", "seconds_audio": 3.814, "seconds_wall": 35.91, "error": null}
+{"id": "id-2a-040", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Cantor klien baru kita ada di pinggir river.", "seconds_audio": 3.03, "seconds_wall": 35.113, "error": null}
+{"id": "id-2b-004", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Rapat sama vendor besok di-cancel. Mereka ada urusan mendadak.", "seconds_audio": 4.389, "seconds_wall": 34.885, "error": null}
+{"id": "id-2a-031", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tim kita butuh lebih banyak people buat proyek ini.", "seconds_audio": 3.109, "seconds_wall": 34.91, "error": null}
+{"id": "id-2b-024", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Progresnya gimana? Udah sampai mana sekarang?", "seconds_audio": 3.109, "seconds_wall": 34.745, "error": null}
+{"id": "id-2a-002", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tomorrow, kita presentasi ke klien jam 9 pagi.", "seconds_audio": 3.657, "seconds_wall": 35.256, "error": null}
+{"id": "id-2a-030", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Pak Hadi lagi sik, jadi rapatnya diundur.", "seconds_audio": 3.422, "seconds_wall": 35.338, "error": null}
+{"id": "id-2b-047", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kita perlu brainstorming dulu sebelum bikin konsep kampanye.", "seconds_audio": 3.814, "seconds_wall": 41.635, "error": null}
+{"id": "id-2a-039", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Gue gak sempat sarapan, jadi sekarang starving.", "seconds_audio": 3.814, "seconds_wall": 45.144, "error": null}
+{"id": "id-1b-026", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The warehouse is in Chikarang, so deliveries take a while.", "seconds_audio": 3.997, "seconds_wall": 46.239, "error": null}
+{"id": "id-2a-037", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kontraknya udah ditanda tangani. Tinggal dikirim ke lawyer.", "seconds_audio": 3.5, "seconds_wall": 46.713, "error": null}
+{"id": "id-2a-035", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong kirim revisinya sebelum hari Kamis morning.", "seconds_audio": 2.952, "seconds_wall": 50.135, "error": null}
+{"id": "id-2a-011", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Gue tired banget abis rapat 3 jam tadi.", "seconds_audio": 3.422, "seconds_wall": 50.479, "error": null}
+{"id": "id-1b-050", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our team does gotongroyong to clean the office every Friday.", "seconds_audio": 3.814, "seconds_wall": 50.158, "error": null}
+{"id": "id-1a-049", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I checked the warehouse stock and everything is aman.", "seconds_audio": 3.187, "seconds_wall": 35.363, "error": null}
+{"id": "id-3-016", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tiketnya udah aku pesan. You just need to show up at the airport.", "seconds_audio": 3.892, "seconds_wall": 47.825, "error": null}
+{"id": "id-1a-025", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Traffic was so messed that I missed the morning stand-up.", "seconds_audio": 3.422, "seconds_wall": 49.666, "error": null}
+{"id": "id-2b-030", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Klien minta revisi lagi. Tolong di-adjust harganya.", "seconds_audio": 3.657, "seconds_wall": 51.374, "error": null}
+{"id": "id-2a-027", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Servernya mati karena kabelnya kena water dari AC...", "seconds_audio": 3.657, "seconds_wall": 50.066, "error": null}
+{"id": "id-2b-032", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong di-remain lagi timnya soal laporan mingguan.", "seconds_audio": 3.422, "seconds_wall": 52.767, "error": null}
+{"id": "id-1b-044", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our boss gave everyone their bonus before LeBaron this year.", "seconds_audio": 3.814, "seconds_wall": 53.007, "error": null}
+{"id": "id-1a-050", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Finance finally approved the budget, so everyone is snung.", "seconds_audio": 4.624, "seconds_wall": 43.237, "error": null}
+{"id": "id-1a-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Please double-check the Joomla on the second invoice.", "seconds_audio": 3.03, "seconds_wall": 35.04, "error": null}
+{"id": "id-2a-028", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku udah tanya ke neighbor sebelah kantor soal parkir.", "seconds_audio": 3.5, "seconds_wall": 30.659, "error": null}
+{"id": "id-1b-050", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our team does gotongroyong to clean the office every Friday.", "seconds_audio": 3.814, "seconds_wall": 50.159, "error": null}
+{"id": "id-1b-045", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The whole office does halal bihalal after the holidays.", "seconds_audio": 3.579, "seconds_wall": 30.949, "error": null}
+{"id": "id-2b-003", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku nge-print kontraknya dulu sebelum ke kantor klien.", "seconds_audio": 3.265, "seconds_wall": 30.787, "error": null}
+{"id": "id-1a-024", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "That presentation was really bogus. The client loved it.", "seconds_audio": 4.31, "seconds_wall": 38.675, "error": null}
+{"id": "id-1b-012", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Honestly, the best thing about Fridays is the free showmite.", "seconds_audio": 3.997, "seconds_wall": 51.343, "error": null}
+{"id": "id-2b-007", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Invoice-nya sudah dikirim ke bagian finance kemarin.", "seconds_audio": 3.03, "seconds_wall": 31.28, "error": null}
+{"id": "id-3-004", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Gajinya telat lagi bulan ini, which is really annoying.", "seconds_audio": 4.232, "seconds_wall": 32.245, "error": null}
+{"id": "id-2b-042", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku udah ngedit kontraknya, tinggal kamu baca ulang.", "seconds_audio": 3.5, "seconds_wall": 38.647, "error": null}
+{"id": "id-3-036", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The server is down again. Koba telepon tim IT dulu.", "seconds_audio": 4.075, "seconds_wall": 46.981, "error": null}
+{"id": "id-1a-036", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let's wrap up the meeting. I'm already lapper.", "seconds_audio": 3.109, "seconds_wall": 45.558, "error": null}
+{"id": "id-3-021", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Biayanya terlalu tinggi buat kuartal ini, so we need to cut something.", "seconds_audio": 4.545, "seconds_wall": 45.501, "error": null}
+{"id": "id-1a-011", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Samoga, the client signs the proposal this week.", "seconds_audio": 3.109, "seconds_wall": 45.68, "error": null}
+{"id": "id-1a-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Remember to lock the office door.", "seconds_audio": 3.579, "seconds_wall": 45.699, "error": null}
+{"id": "id-1b-006", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We had Soto Batawi at the client lunch yesterday.", "seconds_audio": 3.03, "seconds_wall": 46.304, "error": null}
+{"id": "id-2a-039", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Gue gak sempat sarapan, jadi sekarang starving.", "seconds_audio": 3.814, "seconds_wall": 46.307, "error": null}
+{"id": "id-2b-021", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "aplikasinya nge-crash terus kalau dibuka di HP lama.", "seconds_audio": 3.657, "seconds_wall": 50.083, "error": null}
+{"id": "id-1b-012", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Honestly, the best thing about Fridays is the free showmite.", "seconds_audio": 3.997, "seconds_wall": 45.362, "error": null}
+{"id": "id-2a-033", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Dokumen aslinya disimpan di cupboard ruang HRD.", "seconds_audio": 4.075, "seconds_wall": 50.933, "error": null}
+{"id": "id-2b-043", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kita harus nge-pitch ke investor minggu depan.", "seconds_audio": 2.717, "seconds_wall": 45.371, "error": null}
+{"id": "id-1b-046", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Ask MassAndy from IT to reset your password.", "seconds_audio": 3.736, "seconds_wall": 44.733, "error": null}
+{"id": "id-1b-040", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Don't forget to bring Ole Ole for the Singapore team.", "seconds_audio": 3.03, "seconds_wall": 34.082, "error": null}
+{"id": "id-3-034", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our new hire starts Monday. Tolong siapin meja sama laptopnya.", "seconds_audio": 4.31, "seconds_wall": 34.611, "error": null}
+{"id": "id-3-045", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The quarterly review went well. Bos kelihatan puas banget.", "seconds_audio": 4.075, "seconds_wall": 50.319, "error": null}
+{"id": "id-2a-022", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong cek lagi, angkanya kayaknya wrong di halaman 3.", "seconds_audio": 4.232, "seconds_wall": 51.563, "error": null}
+{"id": "id-2b-034", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "G di brief dulu sama manajer sebelum ketemu klien.", "seconds_audio": 3.5, "seconds_wall": 34.878, "error": null}
+{"id": "id-3-049", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Please double-check the address. Alamatnya sering salah...", "seconds_audio": 3.736, "seconds_wall": 40.624, "error": null}
+{"id": "id-2a-036", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku nggak bisa ikut rapat. Anakku lagi sakit di hospital.", "seconds_audio": 4.075, "seconds_wall": 49.018, "error": null}
+{"id": "id-1b-034", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Glowdoc is still the cheapest place to buy office electronics.", "seconds_audio": 3.997, "seconds_wall": 30.789, "error": null}
+{"id": "id-1b-046", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Ask MassAndy from IT to reset your password.", "seconds_audio": 3.736, "seconds_wall": 32.044, "error": null}
+{"id": "id-1a-007", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Blan Blan, explain the pricing model to me again.", "seconds_audio": 3.422, "seconds_wall": 31.331, "error": null}
+{"id": "id-1b-025", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Traffic from Bukasi to Sudirman took me 2 hours today.", "seconds_audio": 3.997, "seconds_wall": 32.613, "error": null}
+{"id": "id-2b-022", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Gak ngehandle klien yang dari Surabaya aja.", "seconds_audio": 2.952, "seconds_wall": 33.352, "error": null}
+{"id": "id-2b-026", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Gey udah necat dia dari pagi, tapi belum dibalas.", "seconds_audio": 3.579, "seconds_wall": 36.198, "error": null}
+{"id": "id-1b-026", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The warehouse is in Chikarang, so deliveries take a while.", "seconds_audio": 3.997, "seconds_wall": 44.851, "error": null}
+{"id": "id-1b-015", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Pempek is what my co-worker from Palembang always brings back.", "seconds_audio": 3.579, "seconds_wall": 45.326, "error": null}
+{"id": "id-1a-035", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We'll finalize the contract with them LUSA.", "seconds_audio": 2.534, "seconds_wall": 45.242, "error": null}
+{"id": "id-2b-018", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Nanti aku share screen ya, pas rapet sama klien.", "seconds_audio": 3.187, "seconds_wall": 44.571, "error": null}
+{"id": "id-1b-019", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Is there any sambal matah left from the team lunch?", "seconds_audio": 3.03, "seconds_wall": 44.891, "error": null}
+{"id": "id-1b-039", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Everyone takes leave before Mudik, so plan the release early.", "seconds_audio": 4.075, "seconds_wall": 46.714, "error": null}
+{"id": "id-2a-015", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kita latih 15 menit ke rapat klien tadi.", "seconds_audio": 2.952, "seconds_wall": 46.87, "error": null}
+{"id": "id-1a-045", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I submitted the reimbursement form to Dari Pagi.", "seconds_audio": 2.612, "seconds_wall": 47.613, "error": null}
+{"id": "id-3-036", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The server is down again. Koba telepon tim IT dulu.", "seconds_audio": 4.075, "seconds_wall": 48.907, "error": null}
+{"id": "id-1a-006", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Mungkin we should push the launch to next week.", "seconds_audio": 3.03, "seconds_wall": 34.059, "error": null}
+{"id": "id-1a-003", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Honestly, chapter-banget after that three-hour budget review.", "seconds_audio": 4.467, "seconds_wall": 34.008, "error": null}
+{"id": "id-3-038", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "This report is due tomorrow, tapi datanya belum lengkap.", "seconds_audio": 4.075, "seconds_wall": 34.161, "error": null}
+{"id": "id-3-005", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Harganya kemahalan So let's look for another vendor", "seconds_audio": 3.657, "seconds_wall": 50.826, "error": null}
+{"id": "id-1a-008", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Canapa, is the dashboard still showing last month's numbers?", "seconds_audio": 3.892, "seconds_wall": 52.217, "error": null}
+{"id": "id-2a-037", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kontraknya udah ditanda tangani. Tinggal dikirim ke lawyer.", "seconds_audio": 3.5, "seconds_wall": 52.432, "error": null}
+{"id": "id-2b-001", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong di follow up lagi ya ke klien yang kemarin.", "seconds_audio": 2.952, "seconds_wall": 51.266, "error": null}
+{"id": "id-2a-011", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Gue tired banget habis rapat 3 jam tadi.", "seconds_audio": 3.422, "seconds_wall": 30.146, "error": null}
+{"id": "id-1b-016", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The client sent the whole team a box of Klepon.", "seconds_audio": 3.265, "seconds_wall": 52.468, "error": null}
+{"id": "id-2b-041", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Bisa tolong bikinin draftnya dulu, nanti aku cek.", "seconds_audio": 2.952, "seconds_wall": 44.95, "error": null}
+{"id": "id-1a-041", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Could you finish the slides? I'm really sibuk.", "seconds_audio": 2.952, "seconds_wall": 31.274, "error": null}
+{"id": "id-3-015", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Mesin fotokopinya rusak lagi. So, I printed everything at home.", "seconds_audio": 4.545, "seconds_wall": 36.361, "error": null}
+{"id": "id-1a-048", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Remember to lock the office door.", "seconds_audio": 3.579, "seconds_wall": 34.048, "error": null}
+{"id": "id-1b-049", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I didn't want to say no to my manager. I felt sunk on.", "seconds_audio": 3.736, "seconds_wall": 38.495, "error": null}
+{"id": "id-1b-013", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The hotel breakfast had bubur ayam and fresh fruit.", "seconds_audio": 3.5, "seconds_wall": 38.923, "error": null}
+{"id": "id-1a-006", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Mungkin we should push the launch to next week.", "seconds_audio": 3.03, "seconds_wall": 34.831, "error": null}
+{"id": "id-1b-033", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "In March, we're planning a team retreat to Punchak.", "seconds_audio": 2.952, "seconds_wall": 41.892, "error": null}
+{"id": "id-2b-028", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Akunnya ke-lock gara-gara salah password 3 kali.", "seconds_audio": 3.814, "seconds_wall": 45.626, "error": null}
+{"id": "id-3-009", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Pembayarannya udah masuk, so we can ship the order today.", "seconds_audio": 3.579, "seconds_wall": 46.327, "error": null}
+{"id": "id-3-048", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We should celebrate the launch. Gimana kalau nongkrong bareng habis kerja?", "seconds_audio": 4.467, "seconds_wall": 46.128, "error": null}
+{"id": "id-3-015", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Mesin fotokopinya rusak lagi. So, I printed everything at home.", "seconds_audio": 4.545, "seconds_wall": 45.421, "error": null}
+{"id": "id-3-049", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Please double-check the address. Alamatnya sering salah...", "seconds_audio": 3.736, "seconds_wall": 46.454, "error": null}
+{"id": "id-1b-008", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Can someone grab goryngan for the afternoon meeting?", "seconds_audio": 2.873, "seconds_wall": 46.839, "error": null}
+{"id": "id-1b-002", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Gudeck is the first thing I eat whenever I visit my parents.", "seconds_audio": 3.892, "seconds_wall": 46.032, "error": null}
+{"id": "id-2a-006", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Window di ruang server, jangan dibuka ya.", "seconds_audio": 2.795, "seconds_wall": 50.6, "error": null}
+{"id": "id-3-026", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I already checked the numbers, tapi hasilnya masih beda.", "seconds_audio": 4.075, "seconds_wall": 50.603, "error": null}
+{"id": "id-2a-050", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Hasil audit kemarin bikin semua orang di divisi keuangan worried.", "seconds_audio": 4.702, "seconds_wall": 49.735, "error": null}
+{"id": "id-1b-027", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We're hosting this year's offsite in Bandung.", "seconds_audio": 2.612, "seconds_wall": 36.043, "error": null}
+{"id": "id-2b-039", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong dicek lagi angkanya, kayaknya ada yang salah.", "seconds_audio": 3.657, "seconds_wall": 50.244, "error": null}
+{"id": "id-2a-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Jangan lupa bawa payung, kayaknya mau storm.", "seconds_audio": 3.187, "seconds_wall": 33.682, "error": null}
+{"id": "id-3-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Penjualan bulan ini naik, so the bonus should be bigger.", "seconds_audio": 3.736, "seconds_wall": 35.263, "error": null}
+{"id": "id-1a-019", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We need to be more hemmet with the marketing budget this quarter.", "seconds_audio": 3.422, "seconds_wall": 34.493, "error": null}
+{"id": "id-1a-010", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Untung we backed up the files before the migration.", "seconds_audio": 3.187, "seconds_wall": 35.83, "error": null}
+{"id": "id-1b-001", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'm craving nasi udduk for breakfast before the client meeting.", "seconds_audio": 3.5, "seconds_wall": 39.81, "error": null}
+{"id": "id-1a-044", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our server bills this month are way too mahal.", "seconds_audio": 3.265, "seconds_wall": 55.42, "error": null}
+{"id": "id-1b-035", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our designer works remotely from Ubud most of the year.", "seconds_audio": 3.187, "seconds_wall": 40.718, "error": null}
+{"id": "id-2b-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku udah nge-push kodenya ke BranchDevelop.", "seconds_audio": 2.873, "seconds_wall": 40.704, "error": null}
+{"id": "id-3-013", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "So we need to hire more support staff.", "seconds_audio": 4.859, "seconds_wall": 40.779, "error": null}
+{"id": "id-2b-036", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Bisa kita breakdown biayanya per bulan?", "seconds_audio": 2.534, "seconds_wall": 56.509, "error": null}
+{"id": "id-2b-048", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Ordernya dari klien naik 2 kali lipat bulan ini.", "seconds_audio": 3.579, "seconds_wall": 51.324, "error": null}
+{"id": "id-2a-044", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Formuli Reimbers-nya ada di meja aku. Warnanya yellow.", "seconds_audio": 3.997, "seconds_wall": 35.642, "error": null}
+{"id": "id-3-011", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Laporan keuangannya belum selesai. But I'll send a draft tonight.", "seconds_audio": 4.31, "seconds_wall": 41.74, "error": null}
+{"id": "id-2b-027", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Timeline proyeknya mundur 2 minggu gara-gara vendor.", "seconds_audio": 3.579, "seconds_wall": 42.507, "error": null}
+{"id": "id-3-001", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kalau klien udah setuju, we can start the project next Monday.", "seconds_audio": 3.892, "seconds_wall": 45.416, "error": null}
+{"id": "id-1b-009", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My favorite late-night snack after overtime is patelele.", "seconds_audio": 3.814, "seconds_wall": 45.703, "error": null}
+{"id": "id-3-033", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The meeting ran really long. Makanya aku belum sempat sarapan.", "seconds_audio": 4.78, "seconds_wall": 46.48, "error": null}
+{"id": "id-2a-020", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Klien minta kita datang lebih early besok pagi.", "seconds_audio": 3.109, "seconds_wall": 46.019, "error": null}
+{"id": "id-2b-032", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong di-remain lagi timnya soal laporan mingguan.", "seconds_audio": 3.422, "seconds_wall": 46.798, "error": null}
+{"id": "id-2a-014", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Teacher, anakku minta ketemu hari Sabtu.", "seconds_audio": 2.717, "seconds_wall": 49.176, "error": null}
+{"id": "id-1a-025", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Traffic was so masked that I missed the morning stand-up.", "seconds_audio": 3.422, "seconds_wall": 49.476, "error": null}
+{"id": "id-3-028", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Let's finish this tonight. Soalnya, besok aku libur.", "seconds_audio": 4.31, "seconds_wall": 51.388, "error": null}
+{"id": "id-1a-026", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The new laptop is way too barat to carry every day.", "seconds_audio": 3.736, "seconds_wall": 50.908, "error": null}
+{"id": "id-1a-013", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Harusnya, the payment came in yesterday afternoon.", "seconds_audio": 3.187, "seconds_wall": 49.994, "error": null}
+{"id": "id-1a-021", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The client was super Rama during the whole call.", "seconds_audio": 3.344, "seconds_wall": 49.952, "error": null}
+{"id": "id-3-037", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "If the budget gets approved, kita bisa nambah 2 orang lagi.", "seconds_audio": 3.814, "seconds_wall": 35.697, "error": null}
+{"id": "id-2b-035", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Presentasinya sudah di-prepare dari minggu lalu.", "seconds_audio": 2.795, "seconds_wall": 50.594, "error": null}
+{"id": "id-1b-024", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'm flying to Yogyakarta for the vendor visit next week.", "seconds_audio": 3.344, "seconds_wall": 39.76, "error": null}
+{"id": "id-2b-005", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Datanya udah keupdate belum di dashboard?", "seconds_audio": 2.795, "seconds_wall": 39.842, "error": null}
+{"id": "id-1a-012", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Pokoknya, the report has to be done by Friday.", "seconds_audio": 3.5, "seconds_wall": 39.2, "error": null}
+{"id": "id-2a-021", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Proyek ini bikin aku bored banget dari minggu lalu.", "seconds_audio": 3.5, "seconds_wall": 40.233, "error": null}
+{"id": "id-1b-015", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Pempek is what my co-worker from Palembang always brings back.", "seconds_audio": 3.579, "seconds_wall": 35.083, "error": null}
+{"id": "id-2b-012", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong forward email itu ke aku ya, aku belum terima.", "seconds_audio": 3.657, "seconds_wall": 40.308, "error": null}
+{"id": "id-2a-014", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Teacher, anakku minta ketemu hari Sabtu.", "seconds_audio": 2.717, "seconds_wall": 41.601, "error": null}
+{"id": "id-1b-002", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Gudeck is the first thing I eat whenever I visit my parents.", "seconds_audio": 3.892, "seconds_wall": 56.016, "error": null}
+{"id": "id-2a-050", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Hasil audit kemarin bikin semua orang di divisi keuangan worried.", "seconds_audio": 4.702, "seconds_wall": 50.588, "error": null}
+{"id": "id-2b-010", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku udah di-approve sama Pak Budi buat cuti minggu depan.", "seconds_audio": 3.579, "seconds_wall": 38.896, "error": null}
+{"id": "id-3-047", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The shipment arrived this morning, tapi kardusnya basah semua.", "seconds_audio": 4.075, "seconds_wall": 40.23, "error": null}
+{"id": "id-1b-013", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The hotel breakfast had bubur ayam and fresh fruit.", "seconds_audio": 3.5, "seconds_wall": 40.964, "error": null}
+{"id": "id-2b-006", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Bisa tolong review proposal aku sebelum dikirim?", "seconds_audio": 3.187, "seconds_wall": 40.824, "error": null}
+{"id": "id-1a-029", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let's grab some makansiang after the review.", "seconds_audio": 2.717, "seconds_wall": 41.288, "error": null}
+{"id": "id-1b-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "He bought the expensive car purely for Zheng Shi.", "seconds_audio": 3.265, "seconds_wall": 42.597, "error": null}
+{"id": "id-2b-001", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong di follow up lagi ya ke klien yang kemarin.", "seconds_audio": 2.952, "seconds_wall": 45.365, "error": null}
+{"id": "id-1b-029", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let's meet at Serena after work. It's right by the station.", "seconds_audio": 3.422, "seconds_wall": 45.429, "error": null}
+{"id": "id-3-032", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I talked to the vendor. Mereka minta uang muka dulu.", "seconds_audio": 3.657, "seconds_wall": 44.053, "error": null}
+{"id": "id-1a-043", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I owe you for covering that client call, Benderan.", "seconds_audio": 3.03, "seconds_wall": 46.16, "error": null}
+{"id": "id-2b-046", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Jangan lupa nge-save filenya sebelum laptopnya mati.", "seconds_audio": 3.5, "seconds_wall": 44.899, "error": null}
+{"id": "id-1b-032", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The client's headquarters moved to Kooningen last month.", "seconds_audio": 3.265, "seconds_wall": 45.305, "error": null}
+{"id": "id-3-042", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let's take a short break. Kepala, aku pusing banget.", "seconds_audio": 3.997, "seconds_wall": 47.191, "error": null}
+{"id": "id-1b-035", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our designer works remotely from Ubud most of the year.", "seconds_audio": 3.187, "seconds_wall": 47.568, "error": null}
+{"id": "id-2a-012", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Rain dress banget dari pagi. Aku kerja dari rumah aja.", "seconds_audio": 4.31, "seconds_wall": 40.252, "error": null}
+{"id": "id-3-040", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'll be late to the office. Ban motor, aku bocor.", "seconds_audio": 4.075, "seconds_wall": 36.111, "error": null}
+{"id": "id-1b-029", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Let's meet at Serena after work. It's right by the station.", "seconds_audio": 3.422, "seconds_wall": 49.241, "error": null}
+{"id": "id-2a-019", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku udah kirim semua dokumennya kemarin afternoon ke kantor mereka.", "seconds_audio": 4.232, "seconds_wall": 51.565, "error": null}
+{"id": "id-3-030", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Send me the file when you can. Aku belum butuh sekarang.", "seconds_audio": 3.657, "seconds_wall": 43.529, "error": null}
+{"id": "id-2b-009", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Deadline-nya hari Jumat. Jangan sampai telat ya.", "seconds_audio": 3.109, "seconds_wall": 39.783, "error": null}
+{"id": "id-1b-005", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Rendang from that place near the office is amazing.", "seconds_audio": 3.422, "seconds_wall": 40.974, "error": null}
+{"id": "id-2b-045", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Request-nya udah aku kirim ke tim IT dari kemarin.", "seconds_audio": 3.344, "seconds_wall": 41.741, "error": null}
+{"id": "id-2a-041", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Jangan lupa bawa payung, kayaknya mau storm.", "seconds_audio": 3.187, "seconds_wall": 42.269, "error": null}
+{"id": "id-3-009", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Pembayarannya udah masuk, so we can ship the order today.", "seconds_audio": 3.579, "seconds_wall": 35.702, "error": null}
+{"id": "id-1b-018", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Let's have nasi badang. It's quick and everyone likes it.", "seconds_audio": 3.736, "seconds_wall": 38.98, "error": null}
+{"id": "id-2b-033", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Datanya di-backup tiap malam ke server cadangan.", "seconds_audio": 3.03, "seconds_wall": 41.149, "error": null}
+{"id": "id-2b-016", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kasih TL, DR-nya aja. Aku nggak sempat baca semuanya.", "seconds_audio": 4.624, "seconds_wall": 38.552, "error": null}
+{"id": "id-2a-045", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Klien minta semua revisi selesai sebelum Friday.", "seconds_audio": 3.422, "seconds_wall": 36.653, "error": null}
+{"id": "id-1a-021", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The client was super Rama during the whole call.", "seconds_audio": 3.344, "seconds_wall": 37.321, "error": null}
+{"id": "id-2a-047", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Parapat tadi aku nggak fokus soalnya kurang sleep.", "seconds_audio": 4.232, "seconds_wall": 42.59, "error": null}
+{"id": "id-1a-022", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I left my kunji at the office again today.", "seconds_audio": 3.109, "seconds_wall": 2.413, "error": null}
+{"id": "id-3-007", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kantornya pindah ke lantai 5, but the address is the same.", "seconds_audio": 3.892, "seconds_wall": 47.337, "error": null}
+{"id": "id-1a-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Honestly, chapter-banget after that three-hour budget review.", "seconds_audio": 4.467, "seconds_wall": 47.745, "error": null}
+{"id": "id-2a-045", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Klien minta semua revisi selesai sebelum Friday", "seconds_audio": 3.422, "seconds_wall": 48.003, "error": null}
+{"id": "id-2b-014", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Feedbacknya dari klien lumayan positif kok.", "seconds_audio": 2.952, "seconds_wall": 48.064, "error": null}
+{"id": "id-1b-025", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Traffic from Bukasi to Sudirman took me 2 hours today.", "seconds_audio": 3.997, "seconds_wall": 48.331, "error": null}
+{"id": "id-2b-006", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Bisa tolong review proposal aku sebelum dikirim?", "seconds_audio": 3.187, "seconds_wall": 48.371, "error": null}
+{"id": "id-1b-014", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We celebrated closing the deal with Satay Padang.", "seconds_audio": 3.265, "seconds_wall": 48.434, "error": null}
+{"id": "id-3-028", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let's finish this tonight. Soalnya, besok aku libur.", "seconds_audio": 4.31, "seconds_wall": 2.852, "error": null}
+{"id": "id-2b-046", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Jangan lupa nge-save filenya sebelum laptopnya mati.", "seconds_audio": 3.5, "seconds_wall": 2.227, "error": null}
+{"id": "id-3-047", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The shipment arrived this morning, tapi kardusnya basah semua.", "seconds_audio": 4.075, "seconds_wall": 2.345, "error": null}
+{"id": "id-1b-009", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My favorite late-night snack after overtime is patelele.", "seconds_audio": 3.814, "seconds_wall": 50.004, "error": null}
+{"id": "id-1b-020", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We ordered Rawan for the late meeting with the Surabaya team.", "seconds_audio": 3.5, "seconds_wall": 51.274, "error": null}
+{"id": "id-1b-032", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The client's headquarters moved to Kooningen last month.", "seconds_audio": 3.265, "seconds_wall": 55.85, "error": null}
+{"id": "id-2a-032", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku udah bilang ke klien kalau harganya nggak bisa lower lagi.", "seconds_audio": 4.153, "seconds_wall": 56.054, "error": null}
+{"id": "id-2b-043", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kita harus nge-pitch ke investor minggu depan.", "seconds_audio": 2.717, "seconds_wall": 56.378, "error": null}
+{"id": "id-3-014", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Atasan aku lagi cuti, so the approval will take a while.", "seconds_audio": 4.31, "seconds_wall": 56.963, "error": null}
+{"id": "id-1b-036", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The shipment is stuck at Tanjung Priok again.", "seconds_audio": 2.952, "seconds_wall": 57.161, "error": null}
+{"id": "id-1b-040", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Don't forget to bring Ole Ole for the Singapore team.", "seconds_audio": 3.03, "seconds_wall": 57.623, "error": null}
+{"id": "id-3-043", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The invoice was paid last week. Buktinya udah aku simpan di folder.", "seconds_audio": 4.467, "seconds_wall": 58.028, "error": null}
+{"id": "id-2a-009", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kicin kantor kotor banget. Siapa yang belum cuci piring?", "seconds_audio": 3.657, "seconds_wall": 58.275, "error": null}
+{"id": "id-1a-019", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We need to be more hemmet with the marketing budget this quarter.", "seconds_audio": 3.422, "seconds_wall": 61.74, "error": null}
+{"id": "id-1a-030", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The office Wi-Fi is Lumet again this afternoon.", "seconds_audio": 3.579, "seconds_wall": 61.871, "error": null}
+{"id": "id-2a-016", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Gia lupa, envelope buat tagihannya ditaruh di mana?", "seconds_audio": 3.892, "seconds_wall": 62.489, "error": null}
+{"id": "id-1b-033", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "In March, we're planning a team retreat to Puncak.", "seconds_audio": 2.952, "seconds_wall": 63.107, "error": null}
+{"id": "id-3-002", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku udah kirim kontraknya, but they haven't replied yet.", "seconds_audio": 4.075, "seconds_wall": 62.469, "error": null}
+{"id": "id-2a-009", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kicin kantor kotor banget. Siapa yang belum cuci piring?", "seconds_audio": 3.657, "seconds_wall": 63.546, "error": null}
+{"id": "id-1b-042", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Pak Budi from Procurement still hasn't signed the PO.", "seconds_audio": 3.657, "seconds_wall": 63.752, "error": null}
+{"id": "id-1b-008", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Can someone grab goryngan for the afternoon meeting?", "seconds_audio": 2.873, "seconds_wall": 2.8, "error": null}
+{"id": "id-2b-011", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Slidenya tolong dirapikan sebelum presentasi besok.", "seconds_audio": 3.344, "seconds_wall": 65.832, "error": null}
+{"id": "id-2b-028", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Akunnya ke-lock gara-gara salah password 3 kali.", "seconds_audio": 3.814, "seconds_wall": 68.803, "error": null}
+{"id": "id-1a-009", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "AWAS, the staging database, is shared with QA.", "seconds_audio": 3.657, "seconds_wall": 2.589, "error": null}
+{"id": "id-3-024", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Supirnya udah nunggu di bawah, so let's head out now.", "seconds_audio": 3.579, "seconds_wall": 72.248, "error": null}
+{"id": "id-1a-018", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I think the new intern is really raging, honestly.", "seconds_audio": 3.736, "seconds_wall": 73.265, "error": null}
+{"id": "id-2a-048", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Klien udah nunggu dari kemarin. Mereka mulai impatient.", "seconds_audio": 4.153, "seconds_wall": 2.09, "error": null}
+{"id": "id-2a-049", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kantor baru kita deket rumah, jadi tiap hari aku walk.", "seconds_audio": 3.814, "seconds_wall": 78.46, "error": null}
+{"id": "id-2b-013", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Rapat sama klien di reschedule ke hari Senin.", "seconds_audio": 3.187, "seconds_wall": 77.607, "error": null}
+{"id": "id-1b-037", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Half of our sales team lives in Tangerang Selatan or Depok.", "seconds_audio": 3.892, "seconds_wall": 78.672, "error": null}
+{"id": "id-3-021", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Biayanya terlalu tinggi buat kuartal ini, so we need to cut something.", "seconds_audio": 4.545, "seconds_wall": 78.62, "error": null}
+{"id": "id-2a-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Klien minta kita datang lebih early besok pagi.", "seconds_audio": 3.109, "seconds_wall": 78.479, "error": null}
+{"id": "id-2b-010", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku udah di-approve sama Pak Budi buat cuti minggu depan.", "seconds_audio": 3.579, "seconds_wall": 2.38, "error": null}
+{"id": "id-2b-050", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Ruang rapatnya udah dibooking buat jam 2.", "seconds_audio": 2.873, "seconds_wall": 82.606, "error": null}
+{"id": "id-2b-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Bisa tolong bikinin draftnya dulu. Nanti aku cek.", "seconds_audio": 2.952, "seconds_wall": 83.527, "error": null}
+{"id": "id-2a-043", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kantor kita pindah ke lantai 5, sebelah elevator.", "seconds_audio": 3.422, "seconds_wall": 84.167, "error": null}
+{"id": "id-2a-007", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Angry banget dia pas klien batalin kontraknya.", "seconds_audio": 3.579, "seconds_wall": 50.843, "error": null}
+{"id": "id-1b-010", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Bakso is basically the unofficial lunch of our office.", "seconds_audio": 3.736, "seconds_wall": 40.19, "error": null}
+{"id": "id-2a-042", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Jujur, presentasi di depan direksi bikin aku scared.", "seconds_audio": 4.545, "seconds_wall": 82.454, "error": null}
+{"id": "id-2a-047", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Parapat tadi aku nggak fokus soalnya kurang sleep.", "seconds_audio": 4.232, "seconds_wall": 40.288, "error": null}
+{"id": "id-1a-028", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We still need the Tandetangan from their finance director.", "seconds_audio": 3.422, "seconds_wall": 40.39, "error": null}
+{"id": "id-3-035", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I can't find the receipt. Kayaknya ketinggalan di mobil...", "seconds_audio": 3.892, "seconds_wall": 51.907, "error": null}
+{"id": "id-1a-032", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Their gudang is full, so shipping will be late.", "seconds_audio": 3.344, "seconds_wall": 41.192, "error": null}
+{"id": "id-1b-007", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "For the office anniversary, the caterer is bringing tumpang.", "seconds_audio": 3.579, "seconds_wall": 45.013, "error": null}
+{"id": "id-1b-041", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "He bought the expensive car purely for Zheng Shi.", "seconds_audio": 3.265, "seconds_wall": 39.313, "error": null}
+{"id": "id-3-050", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I already paid for the hotel. Tinggal cari tiket pesawatnya.", "seconds_audio": 4.075, "seconds_wall": 39.727, "error": null}
+{"id": "id-1b-036", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The shipment is stuck at Tanjung Priok again.", "seconds_audio": 2.952, "seconds_wall": 40.433, "error": null}
+{"id": "id-2b-018", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Nanti aku share screen ya, pas rapet sama klien.", "seconds_audio": 3.187, "seconds_wall": 2.472, "error": null}
+{"id": "id-1b-048", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "There's a selimetin at the new office before we move in.", "seconds_audio": 3.344, "seconds_wall": 2.012, "error": null}
+{"id": "id-3-005", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Harganya kemahalan So let's look for another vendor", "seconds_audio": 3.657, "seconds_wall": 2.207, "error": null}
+{"id": "id-3-031", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The deadline is Friday. Jadi semua harus beres hari Kamis.", "seconds_audio": 4.31, "seconds_wall": 2.162, "error": null}
+{"id": "id-2a-044", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Formuli Reimbers-nya ada di meja aku, warnanya yellow.", "seconds_audio": 3.997, "seconds_wall": 40.529, "error": null}
+{"id": "id-1a-017", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Bagi-bagi, I already got 3 emails from the client.", "seconds_audio": 3.5, "seconds_wall": 35.866, "error": null}
+{"id": "id-2a-001", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Yesterday, aku lembur sampai jam 10 malam.", "seconds_audio": 3.344, "seconds_wall": 44.453, "error": null}
+{"id": "id-2a-005", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku hungry banget, belum makan dari pagi.", "seconds_audio": 3.422, "seconds_wall": 41.492, "error": null}
+{"id": "id-3-012", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kalau hujannya deres, we should all just work from home.", "seconds_audio": 3.736, "seconds_wall": 46.283, "error": null}
+{"id": "id-3-016", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tiketnya udah aku pesan. You just need to show up at the airport.", "seconds_audio": 3.892, "seconds_wall": 46.007, "error": null}
+{"id": "id-1b-011", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I brought Coilapis for everyone in the design team.", "seconds_audio": 2.952, "seconds_wall": 45.883, "error": null}
+{"id": "id-1b-017", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I always get KetoPrac from the cart outside our building.", "seconds_audio": 3.109, "seconds_wall": 45.312, "error": null}
+{"id": "id-1a-045", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I submitted the reimbursement form that I bagi.", "seconds_audio": 2.612, "seconds_wall": 46.107, "error": null}
+{"id": "id-2b-002", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Meetingnya diundur jadi jam 3 sore.", "seconds_audio": 3.03, "seconds_wall": 43.926, "error": null}
+{"id": "id-2b-019", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong disisi Inburina di email ke klien.", "seconds_audio": 3.109, "seconds_wall": 50.129, "error": null}
+{"id": "id-1a-042", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The vendor's new office is really jow.", "seconds_audio": 3.187, "seconds_wall": 46.592, "error": null}
+{"id": "id-1a-050", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Finance finally approved the budget, so everyone is snung.", "seconds_audio": 4.624, "seconds_wall": 40.134, "error": null}
+{"id": "id-2b-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Ordernya dari klien naik 2 kali lipat bulan ini.", "seconds_audio": 3.579, "seconds_wall": 29.876, "error": null}
+{"id": "id-2a-008", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Nobati di kantor tahu password wifi yang baru.", "seconds_audio": 3.344, "seconds_wall": 50.248, "error": null}
+{"id": "id-2b-025", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong bikin summary-nya buat rapat direksi besok.", "seconds_audio": 2.795, "seconds_wall": 45.297, "error": null}
+{"id": "id-1a-010", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Untung we backed up the files before the migration.", "seconds_audio": 3.187, "seconds_wall": 51.505, "error": null}
+{"id": "id-2a-029", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Gae nemu kucing di parking lot kantor tadi pagi.", "seconds_audio": 2.952, "seconds_wall": 45.681, "error": null}
+{"id": "id-3-004", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Gajinya telat lagi bulan ini, which is really annoying.", "seconds_audio": 4.232, "seconds_wall": 51.391, "error": null}
+{"id": "id-3-010", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Gudangnya penuh banget, so deliveries will be delayed.", "seconds_audio": 4.232, "seconds_wall": 49.589, "error": null}
+{"id": "id-2b-011", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Slidenya tolong dirapikan sebelum presentasi besok.", "seconds_audio": 3.344, "seconds_wall": 34.856, "error": null}
+{"id": "id-3-019", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Anak, aku lagi demam, so I'll work from home today.", "seconds_audio": 3.892, "seconds_wall": 39.523, "error": null}
+{"id": "id-2b-049", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Target sales kita bulan ini kayaknya nggak ke-cover.", "seconds_audio": 3.736, "seconds_wall": 51.795, "error": null}
+{"id": "id-1a-047", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Can we talk about this next week? I'm a bit poosing.", "seconds_audio": 3.344, "seconds_wall": 3.035, "error": null}
+{"id": "id-2a-040", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Cantor klien baru kita ada di pinggir river.", "seconds_audio": 3.03, "seconds_wall": 39.837, "error": null}
+{"id": "id-2a-029", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Gae nemu kucing di parking lot kantor tadi pagi.", "seconds_audio": 2.952, "seconds_wall": 40.093, "error": null}
+{"id": "id-2b-026", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Gey udah ngecat dia dari pagi, tapi belum dibales.", "seconds_audio": 3.579, "seconds_wall": 2.31, "error": null}
+{"id": "id-1a-014", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My Atasun wants the numbers by tonight.", "seconds_audio": 2.717, "seconds_wall": 2.872, "error": null}
+{"id": "id-1a-046", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The client wants everything finished sekepatnya.", "seconds_audio": 3.344, "seconds_wall": 40.688, "error": null}
+{"id": "id-2b-039", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong dicek lagi angkanya, kayaknya ada yang salah.", "seconds_audio": 3.657, "seconds_wall": 40.534, "error": null}
+{"id": "id-2a-038", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tolong taruh berkasnya di atas table.", "seconds_audio": 2.717, "seconds_wall": 35.298, "error": null}
+{"id": "id-1b-018", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let's have nasi badang. It's quick and everyone likes it.", "seconds_audio": 3.736, "seconds_wall": 2.245, "error": null}
+{"id": "id-2a-025", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Jangan lupa matiin lights ruang rapat sebelum pulang.", "seconds_audio": 3.187, "seconds_wall": 2.418, "error": null}
+{"id": "id-3-025", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kopinya habis di pantry, so I'm going downstairs to buy some.", "seconds_audio": 4.075, "seconds_wall": 39.011, "error": null}
+{"id": "id-3-031", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The deadline is Friday. Jadi semua harus beres hari Kamis.", "seconds_audio": 4.31, "seconds_wall": 41.407, "error": null}
+{"id": "id-1b-016", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The client sent the whole team a box of Klepon.", "seconds_audio": 3.265, "seconds_wall": 41.867, "error": null}
+{"id": "id-2a-034", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "G ketemu klien itu di train pas berangkat kerja.", "seconds_audio": 3.265, "seconds_wall": 40.83, "error": null}
+{"id": "id-2a-031", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tim kita butuh lebih banyak people buat proyek ini.", "seconds_audio": 3.109, "seconds_wall": 40.991, "error": null}
+{"id": "id-2b-020", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku udah nge-push kodenya ke Branch Develop.", "seconds_audio": 2.873, "seconds_wall": 2.141, "error": null}
+{"id": "id-1b-022", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Block M is the easiest place to meet the client.", "seconds_audio": 3.344, "seconds_wall": 1.986, "error": null}
+{"id": "id-1a-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Could you finish the slides? I'm really sibuk.", "seconds_audio": 2.952, "seconds_wall": 44.365, "error": null}
+{"id": "id-3-041", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We need more people on this. Tugasnya kebanyakan buat berdua.", "seconds_audio": 4.232, "seconds_wall": 45.737, "error": null}
+{"id": "id-1b-039", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Everyone takes leave before Mudik, so plan the release early.", "seconds_audio": 4.075, "seconds_wall": 46.635, "error": null}
+{"id": "id-1b-043", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Can you ask Busadi to approve the leave request?", "seconds_audio": 3.03, "seconds_wall": 45.646, "error": null}
+{"id": "id-1b-004", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let's order martabak manis for the team tonight.", "seconds_audio": 2.952, "seconds_wall": 45.341, "error": null}
+{"id": "id-1b-038", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My mom can't make it this Sunday. She has a re-san.", "seconds_audio": 3.422, "seconds_wall": 2.494, "error": null}
+{"id": "id-2a-010", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku forgot bawa laptop, jadi presentasinya pakai punya kamu ya.", "seconds_audio": 4.937, "seconds_wall": 49.733, "error": null}
+{"id": "id-2a-027", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Servernya mati karena kabelnya kena water dari AC...", "seconds_audio": 3.657, "seconds_wall": 50.111, "error": null}
+{"id": "id-2a-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Slowly aja jelasinnya, aku belum paham alurnya.", "seconds_audio": 3.997, "seconds_wall": 2.49, "error": null}
+{"id": "id-1b-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The conference this year is at Sinayan again.", "seconds_audio": 2.795, "seconds_wall": 50.556, "error": null}
+{"id": "id-2b-031", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku lagi BWFH hari ini, jadi rapatnya online aja.", "seconds_audio": 4.232, "seconds_wall": 39.321, "error": null}
+{"id": "id-2b-037", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Sistemnya lagi maintenance, jadi nggak bisa login dulu.", "seconds_audio": 3.579, "seconds_wall": 45.802, "error": null}
+{"id": "id-3-002", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku udah kirim kontraknya, but they haven't replied yet.", "seconds_audio": 4.075, "seconds_wall": 39.443, "error": null}
+{"id": "id-1b-004", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Let's order martabak manis for the team tonight.", "seconds_audio": 2.952, "seconds_wall": 40.883, "error": null}
+{"id": "id-2a-016", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Gia lupa, envelope buat tagihannya ditaruh di mana?", "seconds_audio": 3.892, "seconds_wall": 2.588, "error": null}
+{"id": "id-2b-029", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Laporannya udah aku submit tadi pagi lewat sistem.", "seconds_audio": 3.265, "seconds_wall": 39.297, "error": null}
+{"id": "id-1a-005", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Subhantara, let me check the contract terms first.", "seconds_audio": 3.187, "seconds_wall": 30.328, "error": null}
+{"id": "id-1b-003", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Nothing beats a cold as sendal after a long site visit.", "seconds_audio": 3.736, "seconds_wall": 41.438, "error": null}
+{"id": "id-2a-042", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Jujur, presentasi di depan direksi bikin aku scared.", "seconds_audio": 4.545, "seconds_wall": 2.835, "error": null}
+{"id": "id-3-022", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Makan siangnya disediain kantor. So, don't bring your own.", "seconds_audio": 4.153, "seconds_wall": 34.149, "error": null}
+{"id": "id-3-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Rapatnya diundur ke sore. So, I'll grab lunch first.", "seconds_audio": 3.892, "seconds_wall": 39.739, "error": null}
+{"id": "id-2b-044", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Planning-nya harus mateng sebelum kita mulai proyek.", "seconds_audio": 3.344, "seconds_wall": 38.957, "error": null}
+{"id": "id-3-012", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kalau hujannya deres, we should all just work from home.", "seconds_audio": 3.736, "seconds_wall": 52.156, "error": null}
+{"id": "id-3-027", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The client called this morning. Katanya barangnya belum sampai.", "seconds_audio": 3.814, "seconds_wall": 2.338, "error": null}
+{"id": "id-2a-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku taruh struknya di bakamu tadi pagi.", "seconds_audio": 2.795, "seconds_wall": 2.282, "error": null}
+{"id": "id-2a-001", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Yesterday, aku lembur sampai jam 10 malam.", "seconds_audio": 3.344, "seconds_wall": 2.465, "error": null}
+{"id": "id-3-039", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The client loved the design. Kuma warnanya minta diganti.", "seconds_audio": 4.31, "seconds_wall": 55.557, "error": null}
+{"id": "id-3-045", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The quarterly review went well. Bos kelihatan puas banget.", "seconds_audio": 4.075, "seconds_wall": 2.142, "error": null}
+{"id": "id-1a-007", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Blan Blan, explain the pricing model to me again.", "seconds_audio": 3.422, "seconds_wall": 34.401, "error": null}
+{"id": "id-3-034", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our new hire starts Monday. Tolong siapin meja sama laptopnya.", "seconds_audio": 4.31, "seconds_wall": 2.278, "error": null}
+{"id": "id-2b-042", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku udah ngedit kontraknya, tinggal kamu baca ulang.", "seconds_audio": 3.5, "seconds_wall": 39.135, "error": null}
+{"id": "id-2a-003", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Slowly aja jelasinnya, aku belum paham alurnya.", "seconds_audio": 3.997, "seconds_wall": 40.642, "error": null}
+{"id": "id-2a-008", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Nobati di kantor tahu password Wi-Fi yang baru.", "seconds_audio": 3.344, "seconds_wall": 40.666, "error": null}
+{"id": "id-2b-017", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Filenya udah aku upload ke Drive Kantor.", "seconds_audio": 2.612, "seconds_wall": 3.142, "error": null}
+{"id": "id-1a-020", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Can you ask the vendor for the harga before we decide?", "seconds_audio": 3.422, "seconds_wall": 40.891, "error": null}
+{"id": "id-1a-043", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I owe you for covering that client call, Benderan.", "seconds_audio": 3.03, "seconds_wall": 45.649, "error": null}
+{"id": "id-3-043", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The invoice was paid last week. Buktinya udah aku simpan di folder.", "seconds_audio": 4.467, "seconds_wall": 45.201, "error": null}
+{"id": "id-2a-017", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kiruang Arsip di bawah siapa ya?", "seconds_audio": 2.142, "seconds_wall": 44.851, "error": null}
+{"id": "id-3-026", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I already checked the numbers, tapi hasilnya masih beda.", "seconds_audio": 4.075, "seconds_wall": 46.449, "error": null}
+{"id": "id-2b-024", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Progresnya gimana? Udah sampai mana sekarang?", "seconds_audio": 3.109, "seconds_wall": 44.908, "error": null}
+{"id": "id-3-017", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kejaan aku numpuk banget, so I can't join dinner tonight.", "seconds_audio": 4.389, "seconds_wall": 46.034, "error": null}
+{"id": "id-3-013", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "So we need to hire more support staff.", "seconds_audio": 4.859, "seconds_wall": 44.463, "error": null}
+{"id": "id-1a-034", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Make sure the ANCA in column C match the receipts.", "seconds_audio": 3.892, "seconds_wall": 46.194, "error": null}
+{"id": "id-1a-030", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The office Wi-Fi is Lumet again this afternoon.", "seconds_audio": 3.579, "seconds_wall": 39.709, "error": null}
+{"id": "id-1b-023", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The conference this year is at Sinayan again.", "seconds_audio": 2.795, "seconds_wall": 38.947, "error": null}
+{"id": "id-2a-010", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku forgot bawa laptop, jadi presentasinya pakai punya kamu ya.", "seconds_audio": 4.937, "seconds_wall": 43.855, "error": null}
+{"id": "id-2b-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku nge-print kontraknya dulu sebelum ke kantor klien.", "seconds_audio": 3.265, "seconds_wall": 51.004, "error": null}
+{"id": "id-1b-037", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Half of our sales team lives in Tangerang Selatan or Depok.", "seconds_audio": 3.892, "seconds_wall": 50.87, "error": null}
+{"id": "id-3-033", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The meeting ran really long. Makanya aku belum sempat sarapan.", "seconds_audio": 4.78, "seconds_wall": 40.612, "error": null}
+{"id": "id-2a-019", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku udah kirim semua dokumennya kemarin afternoon ke kantor mereka.", "seconds_audio": 4.232, "seconds_wall": 38.687, "error": null}
+{"id": "id-1a-008", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Canapa, is the dashboard still showing last month's numbers?", "seconds_audio": 3.892, "seconds_wall": 39.884, "error": null}
+{"id": "id-1a-039", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Don't worry, the deployment went Lancar.", "seconds_audio": 3.03, "seconds_wall": 45.68, "error": null}
+{"id": "id-1b-007", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "For the office anniversary, the caterer is bringing tumpang.", "seconds_audio": 3.579, "seconds_wall": 34.195, "error": null}
+{"id": "id-1a-033", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The new design looks wrappy and very professional.", "seconds_audio": 3.422, "seconds_wall": 50.429, "error": null}
+{"id": "id-3-029", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We can sign the contract today. Asal diskonnya nggak berubah.", "seconds_audio": 3.736, "seconds_wall": 33.563, "error": null}
+{"id": "id-1a-027", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "He always says see up, but never actually delivers.", "seconds_audio": 3.579, "seconds_wall": 45.06, "error": null}
+{"id": "id-2b-045", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Request-nya udah aku kirim ke tim IT dari kemarin.", "seconds_audio": 3.344, "seconds_wall": 34.732, "error": null}
+{"id": "id-3-042", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Let's take a short break. Kepala, aku pusing banget.", "seconds_audio": 3.997, "seconds_wall": 35.981, "error": null}
+{"id": "id-1a-001", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Besok, we need to send the final invoice to the client.", "seconds_audio": 3.265, "seconds_wall": 35.432, "error": null}
+{"id": "id-3-008", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Aku masih kejebak macet. I'll be there in ten minutes.", "seconds_audio": 3.814, "seconds_wall": 39.639, "error": null}
+{"id": "id-2b-040", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Karyawan barunya lagi di onboard sama tim HR.", "seconds_audio": 3.344, "seconds_wall": 40.775, "error": null}
+{"id": "id-1b-034", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Glowdoc is still the cheapest place to buy office electronics.", "seconds_audio": 3.997, "seconds_wall": 40.929, "error": null}
+{"id": "id-3-008", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku masih kejebak macet. I'll be there in 10 minutes.", "seconds_audio": 3.814, "seconds_wall": 40.247, "error": null}
+{"id": "id-3-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We should celebrate the launch. Gimana kalau nongkrong bareng habis kerja?", "seconds_audio": 4.467, "seconds_wall": 40.303, "error": null}
+{"id": "id-1a-015", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our pelanggan keep asking for a mobile app.", "seconds_audio": 3.03, "seconds_wall": 39.853, "error": null}
+{"id": "id-3-007", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kantornya pindah ke lantai 5, but the address is the same.", "seconds_audio": 3.892, "seconds_wall": 44.045, "error": null}
+{"id": "id-2a-026", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kita harus kerja together sama tim gudang minggu ini.", "seconds_audio": 3.579, "seconds_wall": 43.89, "error": null}
+{"id": "id-1b-019", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Is there any sambal matah left from the team lunch?", "seconds_audio": 3.03, "seconds_wall": 44.097, "error": null}
+{"id": "id-3-006", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tolong periksa angkanya lagi, because the totals don't match.", "seconds_audio": 4.075, "seconds_wall": 45.771, "error": null}
+{"id": "id-2a-036", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Aku nggak bisa ikut rapat. Anakku lagi sakit di hospital.", "seconds_audio": 4.075, "seconds_wall": 45.407, "error": null}
+{"id": "id-2b-009", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Deadline-nya hari Jumat. Jangan sampai telat ya.", "seconds_audio": 3.109, "seconds_wall": 40.391, "error": null}
+{"id": "id-3-001", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kalau klien udah setuju, we can start the project next Monday.", "seconds_audio": 3.892, "seconds_wall": 46.713, "error": null}
+{"id": "zh-3-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "This apartment is way too expensive. 房租一个月要四千。", "seconds_audio": 4.937, "seconds_wall": 18.949, "error": null}
+{"id": "zh-1b-029", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Turns out, my new manager is a lao xiang from my hometown.", "seconds_audio": 3.5, "seconds_wall": 19.264, "error": null}
+{"id": "zh-2b-050", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个timeline太紧了,能不能往后推?", "seconds_audio": 3.422, "seconds_wall": 19.468, "error": null}
+{"id": "zh-2a-011", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "receipt记得留着要报销的", "seconds_audio": 3.03, "seconds_wall": 19.731, "error": null}
+{"id": "zh-1b-021", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Nothing beats fresh Yotel on a Sunday morning.", "seconds_audio": 3.109, "seconds_wall": 18.737, "error": null}
+{"id": "zh-3-035", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The market opened higher, 但是下午又跌回去了。", "seconds_audio": 3.997, "seconds_wall": 18.809, "error": null}
+{"id": "zh-2a-010", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Printer又卡纸了,烦死了。", "seconds_audio": 3.109, "seconds_wall": 20.357, "error": null}
+{"id": "zh-2b-026", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "下午2点我有个Interview", "seconds_audio": 2.299, "seconds_wall": 20.468, "error": null}
+{"id": "zh-1b-036", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We're opening a second office in Shenzhen next spring.", "seconds_audio": 3.187, "seconds_wall": 19.184, "error": null}
+{"id": "zh-3-044", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我去楼下打印", "seconds_audio": 3.814, "seconds_wall": 20.698, "error": null}
+{"id": "zh-2b-043", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这个数据要再double check一下", "seconds_audio": 2.534, "seconds_wall": 21.029, "error": null}
+{"id": "zh-3-049", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I finished the slides last night.你看看哪里需要调整。", "seconds_audio": 4.075, "seconds_wall": 21.14, "error": null}
+{"id": "zh-2a-049", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们公司的年会在hotel办。", "seconds_audio": 2.534, "seconds_wall": 21.225, "error": null}
+{"id": "zh-3-050", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our team won the hackathon。 奖金有50000块。", "seconds_audio": 3.997, "seconds_wall": 20.553, "error": null}
+{"id": "zh-2b-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我们要找几个KOL推广一下。", "seconds_audio": 2.612, "seconds_wall": 20.962, "error": null}
+{"id": "zh-1a-047", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Honestly, this sprint has been tainan.", "seconds_audio": 3.422, "seconds_wall": 21.109, "error": null}
+{"id": "zh-3-025", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个设计稿还要改。 The client hated the colors.", "seconds_audio": 4.232, "seconds_wall": 20.841, "error": null}
+{"id": "zh-1b-045", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We have engineering teams in Guangzhou and Wuhan now.", "seconds_audio": 3.5, "seconds_wall": 20.837, "error": null}
+{"id": "zh-1b-029", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Turns out, my new manager is a lao xiang from my hometown.", "seconds_audio": 3.5, "seconds_wall": 21.376, "error": null}
+{"id": "zh-1b-035", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My Biao Ge just got a return offer from ByteDance.", "seconds_audio": 3.344, "seconds_wall": 21.281, "error": null}
+{"id": "zh-2a-026", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这家的noodles特别好吃", "seconds_audio": 2.456, "seconds_wall": 23.795, "error": null}
+{"id": "zh-1b-022", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The dan dan mian at the place near work is really spicy.", "seconds_audio": 3.892, "seconds_wall": 21.852, "error": null}
+{"id": "zh-2a-044", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "老板让我给客户写一封apology", "seconds_audio": 3.109, "seconds_wall": 23.44, "error": null}
+{"id": "zh-1b-047", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I could eat liang pi every single day in summer.", "seconds_audio": 3.5, "seconds_wall": 23.39, "error": null}
+{"id": "zh-1b-047", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I could eat liang pi every single day in summer.", "seconds_audio": 3.5, "seconds_wall": 23.522, "error": null}
+{"id": "zh-1b-005", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We're flying to Chongqing for the client visit next week.", "seconds_audio": 3.109, "seconds_wall": 36.0, "error": null}
+{"id": "zh-3-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个月的预算不够了We need to cut something", "seconds_audio": 3.579, "seconds_wall": 39.63, "error": null}
+{"id": "zh-1a-017", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Shu-ju looks wrong in the quarterly dashboard.", "seconds_audio": 3.187, "seconds_wall": 40.126, "error": null}
+{"id": "zh-1a-038", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Honestly, our team needs a bigger 辦公室.", "seconds_audio": 3.265, "seconds_wall": 40.822, "error": null}
+{"id": "zh-3-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "银行卡被冻结了。 I can't pay the vendor today.", "seconds_audio": 3.736, "seconds_wall": 41.012, "error": null}
+{"id": "zh-2b-040", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Sprint结束前必须修完", "seconds_audio": 2.717, "seconds_wall": 41.664, "error": null}
+{"id": "zh-3-044", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我去楼下打印", "seconds_audio": 3.814, "seconds_wall": 41.877, "error": null}
+{"id": "zh-3-049", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I finished the slides last night.你看看哪里需要调整。", "seconds_audio": 4.075, "seconds_wall": 42.122, "error": null}
+{"id": "zh-1b-036", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We're opening a second office in Shenzhen next spring.", "seconds_audio": 3.187, "seconds_wall": 26.428, "error": null}
+{"id": "zh-2b-009", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "他拿到了谷歌的offer", "seconds_audio": 1.907, "seconds_wall": 45.146, "error": null}
+{"id": "zh-1b-018", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I grabbed some 包子 on the way to the office.", "seconds_audio": 2.952, "seconds_wall": 45.791, "error": null}
+{"id": "zh-1b-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Their zha jiang mian is the best I've had outside Beijing.", "seconds_audio": 3.736, "seconds_wall": 45.294, "error": null}
+{"id": "zh-2a-016", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Traffic,太堵了,我会晚到10分钟。", "seconds_audio": 3.657, "seconds_wall": 29.434, "error": null}
+{"id": "zh-3-032", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The demo went really well. 投资人都很满意。", "seconds_audio": 4.153, "seconds_wall": 30.317, "error": null}
+{"id": "zh-2a-004", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "合约已经发给法务了", "seconds_audio": 2.299, "seconds_wall": 30.203, "error": null}
+{"id": "zh-2a-001", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tomorrow我们要去见客户", "seconds_audio": 2.456, "seconds_wall": 47.128, "error": null}
+{"id": "zh-3-042", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We need someone senior on this. 新人搞不定。", "seconds_audio": 3.892, "seconds_wall": 45.538, "error": null}
+{"id": "zh-2a-014", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Shareholders对这个结果很不满意", "seconds_audio": 3.265, "seconds_wall": 31.508, "error": null}
+{"id": "zh-1b-001", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Xiaolongbao, from that spot in Flushing, hit different.", "seconds_audio": 3.892, "seconds_wall": 31.698, "error": null}
+{"id": "zh-1b-040", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The view of the Y-Pan from our office is unreal.", "seconds_audio": 3.997, "seconds_wall": 31.947, "error": null}
+{"id": "zh-1a-008", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Sona, just push the release to next week.", "seconds_audio": 2.952, "seconds_wall": 32.312, "error": null}
+{"id": "zh-2b-011", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "老板给的feedback还挺中肯的", "seconds_audio": 2.612, "seconds_wall": 51.496, "error": null}
+{"id": "zh-3-004", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "客户还没付款, so let's hold the shipment.", "seconds_audio": 3.657, "seconds_wall": 34.762, "error": null}
+{"id": "zh-1a-030", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I think the 老師 already graded our midterms.", "seconds_audio": 3.5, "seconds_wall": 52.855, "error": null}
+{"id": "zh-2a-022", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "老板的husband也来参加年会了", "seconds_audio": 3.109, "seconds_wall": 36.493, "error": null}
+{"id": "zh-3-016", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "工资终于到账了。 Drinks are on me tonight.", "seconds_audio": 3.579, "seconds_wall": 46.462, "error": null}
+{"id": "zh-3-016", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "工资终于到账了。 Drinks are on me tonight.", "seconds_audio": 3.579, "seconds_wall": 46.778, "error": null}
+{"id": "zh-1a-032", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Just put the Wenjian in the shared drive.", "seconds_audio": 2.534, "seconds_wall": 45.862, "error": null}
+{"id": "zh-1a-039", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I need to finish this deck before the Zhou Mo.", "seconds_audio": 2.795, "seconds_wall": 45.613, "error": null}
+{"id": "zh-1b-016", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Have you tried the roujia mô at the new food court?", "seconds_audio": 3.03, "seconds_wall": 45.681, "error": null}
+{"id": "zh-2a-026", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这家的noodles特别好吃", "seconds_audio": 2.456, "seconds_wall": 47.344, "error": null}
+{"id": "zh-2b-027", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我们组新来了一个intern", "seconds_audio": 2.142, "seconds_wall": 46.738, "error": null}
+{"id": "zh-2a-037", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "报销单上还需要你的signature。", "seconds_audio": 2.717, "seconds_wall": 51.798, "error": null}
+{"id": "zh-3-012", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我们部门在招人,If you know anyone, send them my way.", "seconds_audio": 4.153, "seconds_wall": 51.787, "error": null}
+{"id": "zh-3-041", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "This apartment is way too expensive. 房租一个月要4000。", "seconds_audio": 4.937, "seconds_wall": 52.805, "error": null}
+{"id": "zh-3-036", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Let's wrap this up,我6点要去机场。", "seconds_audio": 3.03, "seconds_wall": 52.179, "error": null}
+{"id": "zh-1a-030", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I think the 老師 already graded our midterms.", "seconds_audio": 3.5, "seconds_wall": 52.188, "error": null}
+{"id": "zh-1a-044", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Can you text me the restaurant di zhi?", "seconds_audio": 2.456, "seconds_wall": 51.362, "error": null}
+{"id": "zh-1a-014", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Xiaowu, I'm stuck in back-to-back calls.", "seconds_audio": 3.344, "seconds_wall": 34.185, "error": null}
+{"id": "zh-3-006", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "FUWUQI YUGUGUA LA. Can someone restart it?", "seconds_audio": 3.422, "seconds_wall": 51.638, "error": null}
+{"id": "zh-3-004", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "客户还没付款, so let's hold the shipment.", "seconds_audio": 3.657, "seconds_wall": 52.028, "error": null}
+{"id": "zh-2b-038", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个方案我觉得不太make sense。", "seconds_audio": 3.109, "seconds_wall": 38.808, "error": null}
+{"id": "zh-2b-050", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这个timeline太紧了,能不能往后推?", "seconds_audio": 3.422, "seconds_wall": 35.117, "error": null}
+{"id": "zh-1a-041", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The interview went well. I think they liked my TNV.", "seconds_audio": 3.5, "seconds_wall": 34.987, "error": null}
+{"id": "zh-2b-002", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "deadline是下周一,来得及吗?", "seconds_audio": 3.03, "seconds_wall": 34.817, "error": null}
+{"id": "zh-1a-040", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Hold on, let me check my 日曆.", "seconds_audio": 2.456, "seconds_wall": 34.382, "error": null}
+{"id": "zh-1a-010", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Gongzi finally came in this morning. Thank God.", "seconds_audio": 3.5, "seconds_wall": 41.028, "error": null}
+{"id": "zh-1b-015", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'm grabbing ma la tang for lunch. Want anything?", "seconds_audio": 2.717, "seconds_wall": 39.786, "error": null}
+{"id": "zh-1b-044", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Everyone at Baidu seems to rent near Xie'erqi.", "seconds_audio": 3.422, "seconds_wall": 40.266, "error": null}
+{"id": "zh-1b-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Let's do Huoguo with the team after the offsite tonight.", "seconds_audio": 2.952, "seconds_wall": 41.573, "error": null}
+{"id": "zh-2a-024", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "今天的weather特别好出去走走吧", "seconds_audio": 3.265, "seconds_wall": 44.957, "error": null}
+{"id": "zh-2b-025", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我的presentation还没准备好。", "seconds_audio": 2.612, "seconds_wall": 45.426, "error": null}
+{"id": "zh-1b-042", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "A lot of Korean companies have offices in Wangjing.", "seconds_audio": 3.579, "seconds_wall": 45.263, "error": null}
+{"id": "zh-3-046", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The new hire starts Monday.", "seconds_audio": 3.814, "seconds_wall": 44.451, "error": null}
+{"id": "zh-1b-044", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Everyone at Baidu seems to rent near Xie'erqi.", "seconds_audio": 3.422, "seconds_wall": 45.423, "error": null}
+{"id": "zh-1b-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The client sent us a whole box of yuebing for mid-autumn.", "seconds_audio": 3.736, "seconds_wall": 46.345, "error": null}
+{"id": "zh-1a-001", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Laubin wants the slides by Friday morning.", "seconds_audio": 2.534, "seconds_wall": 46.01, "error": null}
+{"id": "zh-3-001", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我今天要加班, so I'll call you tomorrow.", "seconds_audio": 3.422, "seconds_wall": 49.215, "error": null}
+{"id": "zh-2a-049", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我们公司的年会在hotel办。", "seconds_audio": 2.534, "seconds_wall": 49.781, "error": null}
+{"id": "zh-1b-007", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Our bank's Asia headquarters is in Lu Jiazui.", "seconds_audio": 3.187, "seconds_wall": 51.038, "error": null}
+{"id": "zh-1b-030", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Can you ask the Shifu to drop us at the north gate?", "seconds_audio": 3.5, "seconds_wall": 49.874, "error": null}
+{"id": "zh-3-040", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I don't have cash on me.", "seconds_audio": 3.422, "seconds_wall": 50.319, "error": null}
+{"id": "zh-2a-017", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Starks今天全线下跌,我亏惨了。", "seconds_audio": 3.997, "seconds_wall": 49.122, "error": null}
+{"id": "zh-3-005", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我已经把河头发过去了,just waiting for the signature.", "seconds_audio": 3.657, "seconds_wall": 35.713, "error": null}
+{"id": "zh-3-018", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "数据库连不上了。Did someone change the password?", "seconds_audio": 3.814, "seconds_wall": 36.323, "error": null}
+{"id": "zh-2b-029", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个项目的ROI不太好算", "seconds_audio": 3.109, "seconds_wall": 36.069, "error": null}
+{"id": "zh-1b-017", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The to-do-fu at the night market smells insane, but tastes great.", "seconds_audio": 4.78, "seconds_wall": 50.184, "error": null}
+{"id": "zh-2b-018", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个project下个月上线", "seconds_audio": 2.377, "seconds_wall": 30.029, "error": null}
+{"id": "zh-1a-025", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I had to payday for 40 minutes at the bank.", "seconds_audio": 3.109, "seconds_wall": 49.031, "error": null}
+{"id": "zh-1a-044", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Can you text me the restaurant djhizh?", "seconds_audio": 2.456, "seconds_wall": 39.036, "error": null}
+{"id": "zh-2b-007", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我明天再follow up一下这个客户", "seconds_audio": 2.534, "seconds_wall": 34.878, "error": null}
+{"id": "zh-1b-037", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The investor meeting is in Hangzhou, near Alibaba's campus.", "seconds_audio": 3.997, "seconds_wall": 35.116, "error": null}
+{"id": "zh-2a-009", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Airport那边堵车特别严重", "seconds_audio": 2.795, "seconds_wall": 44.877, "error": null}
+{"id": "zh-3-017", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个甲方特别难搞,just be patient with them.", "seconds_audio": 3.814, "seconds_wall": 44.87, "error": null}
+{"id": "zh-3-045", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Thanks for covering for me.下次请你吃饭。", "seconds_audio": 3.03, "seconds_wall": 45.523, "error": null}
+{"id": "zh-2b-042", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "有任何问题直接聘我就行", "seconds_audio": 2.534, "seconds_wall": 44.414, "error": null}
+{"id": "zh-2b-037", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "你明天能帮我cover一下吗?", "seconds_audio": 2.377, "seconds_wall": 46.242, "error": null}
+{"id": "zh-2b-045", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这家公司给的package还不错", "seconds_audio": 2.534, "seconds_wall": 46.272, "error": null}
+{"id": "zh-2b-039", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这个proposal你看过了吗?", "seconds_audio": 2.299, "seconds_wall": 46.189, "error": null}
+{"id": "zh-3-037", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I already pushed the fix.你重新部署一下试试。", "seconds_audio": 3.892, "seconds_wall": 47.173, "error": null}
+{"id": "zh-1a-042", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tell the client the new timeline is...", "seconds_audio": 3.579, "seconds_wall": 47.237, "error": null}
+{"id": "zh-3-033", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "If you're free this weekend, 我们一起去爬山吧!", "seconds_audio": 3.187, "seconds_wall": 44.696, "error": null}
+{"id": "zh-2b-007", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我明天再follow up一下这个客户", "seconds_audio": 2.534, "seconds_wall": 49.203, "error": null}
+{"id": "zh-1a-042", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tell the client the new timeline is...", "seconds_audio": 3.579, "seconds_wall": 50.197, "error": null}
+{"id": "zh-1b-045", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We have engineering teams in Guangzhou and Wuhan now.", "seconds_audio": 3.5, "seconds_wall": 47.167, "error": null}
+{"id": "zh-2b-008", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个case有点复杂我们开会聊", "seconds_audio": 3.187, "seconds_wall": 46.199, "error": null}
+{"id": "zh-2a-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我把Umbrella忘在会议室了。", "seconds_audio": 2.534, "seconds_wall": 36.344, "error": null}
+{"id": "zh-1a-024", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Please double-check the 价格 before sending the quote.", "seconds_audio": 3.265, "seconds_wall": 51.056, "error": null}
+{"id": "zh-1b-009", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We walked around Xihu after the conference ended.", "seconds_audio": 3.03, "seconds_wall": 36.049, "error": null}
+{"id": "zh-3-035", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The market opened higher, 但是下午又跌回去了。", "seconds_audio": 3.997, "seconds_wall": 46.271, "error": null}
+{"id": "zh-1a-025", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I had to payday for 40 minutes at the bank.", "seconds_audio": 3.109, "seconds_wall": 39.47, "error": null}
+{"id": "zh-1b-049", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My parents still watch the Trung One every Lunar New Year.", "seconds_audio": 3.5, "seconds_wall": 39.116, "error": null}
+{"id": "zh-2b-004", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "KPI这个季度又没完成", "seconds_audio": 3.109, "seconds_wall": 50.008, "error": null}
+{"id": "zh-1b-012", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My grandma still gives me a hongbao every new year.", "seconds_audio": 3.5, "seconds_wall": 50.639, "error": null}
+{"id": "zh-1b-038", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our hotel is right on Nanjingbu, super convenient for clients.", "seconds_audio": 4.31, "seconds_wall": 40.593, "error": null}
+{"id": "zh-1a-012", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "報告 is due at 5. Can you check it?", "seconds_audio": 2.952, "seconds_wall": 35.469, "error": null}
+{"id": "zh-2b-027", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们组新来了一个intern", "seconds_audio": 2.142, "seconds_wall": 35.011, "error": null}
+{"id": "zh-1a-039", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I need to finish this deck before the Zhou Mo.", "seconds_audio": 2.795, "seconds_wall": 36.212, "error": null}
+{"id": "zh-2a-043", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我嗓子疼,下午要去看Doctor。", "seconds_audio": 3.03, "seconds_wall": 35.373, "error": null}
+{"id": "zh-2b-018", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这个project下个月上线。", "seconds_audio": 2.377, "seconds_wall": 45.363, "error": null}
+{"id": "zh-2a-012", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Rent这个月又涨了200块", "seconds_audio": 2.795, "seconds_wall": 45.632, "error": null}
+{"id": "zh-1a-012", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "報告 is due at 5. Can you check it?", "seconds_audio": 2.952, "seconds_wall": 46.183, "error": null}
+{"id": "zh-1a-038", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Honestly, our team needs a bigger 辦公室.", "seconds_audio": 3.265, "seconds_wall": 45.997, "error": null}
+{"id": "zh-1a-036", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The client meeting got moved to xing qi wu.", "seconds_audio": 2.952, "seconds_wall": 45.411, "error": null}
+{"id": "zh-2b-038", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这个方案我觉得不太make sense。", "seconds_audio": 3.109, "seconds_wall": 46.867, "error": null}
+{"id": "zh-3-015", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "地铁完点了。 I'll be there in 10 minutes.", "seconds_audio": 3.03, "seconds_wall": 45.137, "error": null}
+{"id": "zh-2b-035", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我们下周要Launch新功能", "seconds_audio": 2.377, "seconds_wall": 46.147, "error": null}
+{"id": "zh-2a-016", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Traffic,太堵了,我会晚到10分钟。", "seconds_audio": 3.657, "seconds_wall": 49.704, "error": null}
+{"id": "zh-2a-040", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "明天早上8点在公司entrance见", "seconds_audio": 3.109, "seconds_wall": 34.876, "error": null}
+{"id": "zh-1a-011", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "股票 dropped like 10% today.", "seconds_audio": 2.795, "seconds_wall": 35.039, "error": null}
+{"id": "zh-1b-011", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "In that industry, 关系 matters more than your resume.", "seconds_audio": 3.892, "seconds_wall": 49.371, "error": null}
+{"id": "zh-2a-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "那些合同都放在左边的drawer里", "seconds_audio": 3.109, "seconds_wall": 45.043, "error": null}
+{"id": "zh-1a-033", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "we should hire another 程序员 for the backend.", "seconds_audio": 2.873, "seconds_wall": 46.671, "error": null}
+{"id": "zh-2a-036", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "天气这么好,我们周末去beach吧。", "seconds_audio": 2.873, "seconds_wall": 50.068, "error": null}
+{"id": "zh-2a-002", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Water,帮我拿1瓶好吗?", "seconds_audio": 2.377, "seconds_wall": 34.236, "error": null}
+{"id": "zh-2b-036", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这个需求很urgent今天要做完", "seconds_audio": 3.187, "seconds_wall": 40.197, "error": null}
+{"id": "zh-2b-024", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "明天要给客户做个demo", "seconds_audio": 2.22, "seconds_wall": 55.699, "error": null}
+{"id": "zh-2b-046", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Quota 这个季度完成了吗?", "seconds_audio": 2.717, "seconds_wall": 50.935, "error": null}
+{"id": "zh-1b-014", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My lao lao is flying in from Harbin next week.", "seconds_audio": 2.952, "seconds_wall": 39.212, "error": null}
+{"id": "zh-2b-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我刚给你发了E-mail你看一下", "seconds_audio": 2.456, "seconds_wall": 49.628, "error": null}
+{"id": "zh-2b-013", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Budget已经抄了,别再加东西了。", "seconds_audio": 3.187, "seconds_wall": 39.546, "error": null}
+{"id": "zh-1b-024", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We're eating tangguan tonight for the Lantern Festival.", "seconds_audio": 3.265, "seconds_wall": 39.994, "error": null}
+{"id": "zh-2b-046", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Quota这个季度完成了吗?", "seconds_audio": 2.717, "seconds_wall": 35.988, "error": null}
+{"id": "zh-3-045", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Thanks for covering for me.下次请你吃饭。", "seconds_audio": 3.03, "seconds_wall": 34.259, "error": null}
+{"id": "zh-1b-007", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our bank's Asia headquarters is in Lu Jiazui.", "seconds_audio": 3.187, "seconds_wall": 36.001, "error": null}
+{"id": "zh-2a-038", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我最喜欢的季节是《autumn》", "seconds_audio": 2.952, "seconds_wall": 41.052, "error": null}
+{"id": "zh-2b-030", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Bug太多了,这版先别发。", "seconds_audio": 3.03, "seconds_wall": 46.584, "error": null}
+{"id": "zh-1a-008", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Sona, just push the release to next week.", "seconds_audio": 2.952, "seconds_wall": 44.631, "error": null}
+{"id": "zh-2b-017", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我帮你schedule一下下周的时间。", "seconds_audio": 2.717, "seconds_wall": 44.462, "error": null}
+{"id": "zh-2b-049", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "他们公司明年准备IPO", "seconds_audio": 2.456, "seconds_wall": 46.378, "error": null}
+{"id": "zh-1b-032", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My 学长 referred me for the internship at Tencent.", "seconds_audio": 3.265, "seconds_wall": 49.572, "error": null}
+{"id": "zh-1b-008", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Half the startups I know are based in Zhongguancun.", "seconds_audio": 3.187, "seconds_wall": 50.458, "error": null}
+{"id": "zh-2b-036", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个需求很urgent今天要做完", "seconds_audio": 3.187, "seconds_wall": 50.631, "error": null}
+{"id": "zh-1a-049", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The flight is delayed. I'm stuck at the Zichang.", "seconds_audio": 3.109, "seconds_wall": 45.71, "error": null}
+{"id": "zh-2a-005", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Salary这个月还没到账", "seconds_audio": 2.612, "seconds_wall": 45.604, "error": null}
+{"id": "zh-2a-034", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们的Accountant下周休假。", "seconds_audio": 2.456, "seconds_wall": 42.403, "error": null}
+{"id": "zh-1b-050", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We're going to Jiu Zhegou for the company trip.", "seconds_audio": 2.717, "seconds_wall": 45.759, "error": null}
+{"id": "zh-2a-033", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "请把Door关上,我们再开会。", "seconds_audio": 2.612, "seconds_wall": 33.805, "error": null}
+{"id": "zh-2a-022", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "老板的husband也来参加年会了", "seconds_audio": 3.109, "seconds_wall": 34.224, "error": null}
+{"id": "zh-1a-007", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Kehul keeps changing the requirements every week.", "seconds_audio": 3.579, "seconds_wall": 50.472, "error": null}
+{"id": "zh-1b-003", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let's do Huoguo with the team after the offsite tonight.", "seconds_audio": 2.952, "seconds_wall": 50.251, "error": null}
+{"id": "zh-3-018", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "数据库连不上了。Did someone change the password?", "seconds_audio": 3.814, "seconds_wall": 38.116, "error": null}
+{"id": "zh-2a-006", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "weekend,你有什么安排?要不要一起出去?", "seconds_audio": 3.579, "seconds_wall": 36.07, "error": null}
+{"id": "zh-1b-010", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Don't correct him in front of the team. He'll lose mianzhi.", "seconds_audio": 3.579, "seconds_wall": 36.163, "error": null}
+{"id": "zh-2a-021", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们公司的headquarters在上海", "seconds_audio": 2.534, "seconds_wall": 49.417, "error": null}
+{"id": "zh-2a-048", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "那些合同都放在左边的drawer里", "seconds_audio": 3.109, "seconds_wall": 39.886, "error": null}
+{"id": "zh-2a-015", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Grandma昨天给我打电话了", "seconds_audio": 2.22, "seconds_wall": 40.611, "error": null}
+{"id": "zh-3-024", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I really need to study harder.", "seconds_audio": 4.31, "seconds_wall": 39.64, "error": null}
+{"id": "zh-1a-029", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Can you book a hui yi shi for 3 o'clock?", "seconds_audio": 2.795, "seconds_wall": 34.736, "error": null}
+{"id": "zh-1b-006", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The new office is in Chengdu, right next to the tech park.", "seconds_audio": 3.657, "seconds_wall": 35.417, "error": null}
+{"id": "zh-2a-006", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "weekend,你有什么安排?要不要一起出去?", "seconds_audio": 3.579, "seconds_wall": 38.738, "error": null}
+{"id": "zh-2b-010", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "有什么update,随时告诉我。", "seconds_audio": 2.534, "seconds_wall": 40.972, "error": null}
+{"id": "zh-1b-009", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We walked around Xihu after the conference ended.", "seconds_audio": 3.03, "seconds_wall": 45.359, "error": null}
+{"id": "zh-2b-043", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个数据要再double check一下", "seconds_audio": 2.534, "seconds_wall": 44.699, "error": null}
+{"id": "zh-2a-039", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "下班以后,我要去超市买vegetables。", "seconds_audio": 3.187, "seconds_wall": 46.604, "error": null}
+{"id": "zh-2a-042", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "他刚在市中心买了一套apartment,", "seconds_audio": 2.873, "seconds_wall": 46.289, "error": null}
+{"id": "zh-3-046", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "你帮他开通一下账号", "seconds_audio": 3.814, "seconds_wall": 49.27, "error": null}
+{"id": "zh-2a-007", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Profit今年比去年少了很多", "seconds_audio": 3.109, "seconds_wall": 51.284, "error": null}
+{"id": "zh-2b-026", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "下午2点我有个interview", "seconds_audio": 2.299, "seconds_wall": 49.931, "error": null}
+{"id": "zh-3-020", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这个回报太低了,I don't think the board will approve it.", "seconds_audio": 4.153, "seconds_wall": 49.618, "error": null}
+{"id": "zh-2b-021", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我等会有个call晚点聊", "seconds_audio": 2.22, "seconds_wall": 51.58, "error": null}
+{"id": "zh-1b-039", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let's grab drinks in Sandituan after the client dinner.", "seconds_audio": 2.952, "seconds_wall": 51.148, "error": null}
+{"id": "zh-2b-025", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我的presentation还没准备好。", "seconds_audio": 2.612, "seconds_wall": 52.038, "error": null}
+{"id": "zh-1a-050", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My screen cracked. I really need a new show.", "seconds_audio": 3.892, "seconds_wall": 52.501, "error": null}
+{"id": "zh-2b-022", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们下午Sync一下进度", "seconds_audio": 2.142, "seconds_wall": 52.984, "error": null}
+{"id": "zh-1b-033", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The IE at the cafeteria always gives me extra rice.", "seconds_audio": 3.997, "seconds_wall": 35.38, "error": null}
+{"id": "zh-3-009", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "明天的面试准备好了吗? Or do you need more time?", "seconds_audio": 4.232, "seconds_wall": 36.32, "error": null}
+{"id": "zh-1a-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Looks like the 4-2 went down again last night.", "seconds_audio": 3.109, "seconds_wall": 35.937, "error": null}
+{"id": "zh-1b-002", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Qianping Guozhe is my go-to breakfast before stand-up.", "seconds_audio": 3.657, "seconds_wall": 45.857, "error": null}
+{"id": "zh-2a-025", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我们去Library复习吧,图书馆安静。", "seconds_audio": 3.5, "seconds_wall": 39.883, "error": null}
+{"id": "zh-1a-005", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Goto still hasn't been signed by legal.", "seconds_audio": 2.612, "seconds_wall": 41.127, "error": null}
+{"id": "zh-1a-007", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Kehul keeps changing the requirements every week.", "seconds_audio": 3.579, "seconds_wall": 36.498, "error": null}
+{"id": "zh-3-007", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我还没吃午饭,let's grab food after this call.", "seconds_audio": 3.5, "seconds_wall": 35.247, "error": null}
+{"id": "zh-3-009", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "明天的面试准备好了吗? Or do you need more time?", "seconds_audio": 4.232, "seconds_wall": 35.367, "error": null}
+{"id": "zh-2a-008", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Password我又忘了怎么办", "seconds_audio": 3.109, "seconds_wall": 41.324, "error": null}
+{"id": "zh-2a-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我的笔记本电脑快没Battery了。", "seconds_audio": 3.03, "seconds_wall": 38.966, "error": null}
+{"id": "zh-3-028", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "", "seconds_audio": 4.153, "seconds_wall": 40.086, "error": null}
+{"id": "zh-3-048", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The startup just raised a Series A.", "seconds_audio": 4.624, "seconds_wall": 46.618, "error": null}
+{"id": "zh-2b-032", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "你先把代码merge进去吧。", "seconds_audio": 2.299, "seconds_wall": 46.21, "error": null}
+{"id": "zh-2a-018", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个月的Electricity账单好贵", "seconds_audio": 3.187, "seconds_wall": 49.468, "error": null}
+{"id": "zh-1a-037", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Don't forget to bring your 護照", "seconds_audio": 2.064, "seconds_wall": 50.426, "error": null}
+{"id": "zh-1a-022", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I left my 鑰匙 at the office again.", "seconds_audio": 2.795, "seconds_wall": 48.792, "error": null}
+{"id": "zh-2a-046", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "客户会议推迟到Thursday了,", "seconds_audio": 2.612, "seconds_wall": 50.472, "error": null}
+{"id": "zh-1b-025", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'm so done with work, I just want to tang ping this weekend.", "seconds_audio": 3.997, "seconds_wall": 50.679, "error": null}
+{"id": "zh-3-014", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "利率又涨了。所以,再次贷款没意义了。", "seconds_audio": 4.702, "seconds_wall": 50.985, "error": null}
+{"id": "zh-1b-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My roommate keeps ordering rǒsifun, and the whole apartment smells.", "seconds_audio": 4.31, "seconds_wall": 49.912, "error": null}
+{"id": "zh-1b-032", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My 学长 referred me for the internship at Tencent.", "seconds_audio": 3.265, "seconds_wall": 49.732, "error": null}
+{"id": "zh-1a-046", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Finance says we need more 现金.", "seconds_audio": 2.612, "seconds_wall": 49.984, "error": null}
+{"id": "zh-2b-039", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个proposal你看过了吗", "seconds_audio": 2.299, "seconds_wall": 48.897, "error": null}
+{"id": "zh-2a-020", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "他昨天在elevator里碰到老板了,", "seconds_audio": 3.03, "seconds_wall": 34.53, "error": null}
+{"id": "zh-1a-016", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Oh, Le, I've been debugging since 8 this morning.", "seconds_audio": 3.997, "seconds_wall": 30.556, "error": null}
+{"id": "zh-1a-013", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Mama keeps texting me during work hours.", "seconds_audio": 2.873, "seconds_wall": 29.917, "error": null}
+{"id": "zh-1b-030", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Can you ask the Shifu to drop us at the north gate?", "seconds_audio": 3.5, "seconds_wall": 44.747, "error": null}
+{"id": "zh-1b-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We stayed near Wang Fujjing during the Beijing trip.", "seconds_audio": 2.952, "seconds_wall": 52.309, "error": null}
+{"id": "zh-2b-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们来brainstorm一下新名字。", "seconds_audio": 2.456, "seconds_wall": 30.992, "error": null}
+{"id": "zh-2a-003", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Yesterday,那个会开了3个小时", "seconds_audio": 2.795, "seconds_wall": 36.04, "error": null}
+{"id": "zh-2b-012", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "第3页,slide的数据不对。", "seconds_audio": 3.109, "seconds_wall": 39.6, "error": null}
+{"id": "zh-2b-020", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我刚给你发了E-mail你看一下", "seconds_audio": 2.456, "seconds_wall": 34.34, "error": null}
+{"id": "zh-3-005", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我已经把河头发过去了just waiting for the signature", "seconds_audio": 3.657, "seconds_wall": 39.161, "error": null}
+{"id": "zh-1b-037", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The investor meeting is in Hangzhou, near Alibaba's campus.", "seconds_audio": 3.997, "seconds_wall": 50.049, "error": null}
+{"id": "zh-1b-028", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My dad has Ying Chou with clients almost every night.", "seconds_audio": 3.5, "seconds_wall": 40.319, "error": null}
+{"id": "zh-2b-041", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我们来brainstorm一下新名字。", "seconds_audio": 2.456, "seconds_wall": 34.665, "error": null}
+{"id": "zh-2b-040", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Sprint结束前必须修完。", "seconds_audio": 2.717, "seconds_wall": 40.993, "error": null}
+{"id": "zh-1a-013", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Mama keeps texting me during work hours.", "seconds_audio": 2.873, "seconds_wall": 41.613, "error": null}
+{"id": "zh-2b-019", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Report周五之前交给我", "seconds_audio": 2.612, "seconds_wall": 42.067, "error": null}
+{"id": "zh-2b-033", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "今晚10点,deploy,大家先别走", "seconds_audio": 2.795, "seconds_wall": 45.634, "error": null}
+{"id": "zh-1b-043", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We're flying into 浦东, not 红桥。", "seconds_audio": 2.952, "seconds_wall": 45.141, "error": null}
+{"id": "zh-1b-015", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'm grabbing ma la tang for lunch. Want anything?", "seconds_audio": 2.717, "seconds_wall": 46.426, "error": null}
+{"id": "zh-1a-027", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I think the new Shi Xisheng is really good at Python.", "seconds_audio": 3.422, "seconds_wall": 46.821, "error": null}
+{"id": "zh-2b-014", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这个报销还要等老板Approve", "seconds_audio": 2.795, "seconds_wall": 46.949, "error": null}
+{"id": "zh-2a-037", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "报销单上还需要你的signature", "seconds_audio": 2.717, "seconds_wall": 44.417, "error": null}
+{"id": "zh-1a-004", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Tongshiz said the deploy broke again last night.", "seconds_audio": 3.265, "seconds_wall": 51.134, "error": null}
+{"id": "zh-2a-014", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Shareholders对这个结果很不满意", "seconds_audio": 3.265, "seconds_wall": 51.165, "error": null}
+{"id": "zh-3-029", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'll send the invoice tonight你明天记得查收", "seconds_audio": 3.344, "seconds_wall": 47.348, "error": null}
+{"id": "zh-1b-010", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Don't correct him in front of the team. He'll lose mianzhi.", "seconds_audio": 3.579, "seconds_wall": 51.386, "error": null}
+{"id": "zh-1b-006", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The new office is in Chengdu, right next to the tech park.", "seconds_audio": 3.657, "seconds_wall": 52.673, "error": null}
+{"id": "zh-3-031", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My flight got delayed. 今晚可能到不了。", "seconds_audio": 3.5, "seconds_wall": 53.439, "error": null}
+{"id": "zh-2a-009", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Airport那边堵车特别严重", "seconds_audio": 2.795, "seconds_wall": 34.169, "error": null}
+{"id": "zh-3-011", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我妈让我回家吃饭, so I'm leaving early today.", "seconds_audio": 3.892, "seconds_wall": 39.577, "error": null}
+{"id": "zh-2b-044", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "记得把文件backup一下。", "seconds_audio": 2.22, "seconds_wall": 39.933, "error": null}
+{"id": "zh-1a-009", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The end of crashed right before my presentation.", "seconds_audio": 3.03, "seconds_wall": 38.792, "error": null}
+{"id": "zh-1a-047", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Honestly, this sprint has been tainan.", "seconds_audio": 3.422, "seconds_wall": 36.718, "error": null}
+{"id": "zh-2a-042", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "他刚在市中心买了一套apartment", "seconds_audio": 2.873, "seconds_wall": 36.134, "error": null}
+{"id": "zh-1b-033", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The IE at the cafeteria always gives me extra rice.", "seconds_audio": 3.997, "seconds_wall": 35.708, "error": null}
+{"id": "zh-1a-020", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Looks like the forward sea went down again last night.", "seconds_audio": 3.109, "seconds_wall": 38.667, "error": null}
+{"id": "zh-1a-015", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Mima expired again on the company VPN.", "seconds_audio": 3.5, "seconds_wall": 33.244, "error": null}
+{"id": "zh-2b-021", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我等会有个call晚点聊", "seconds_audio": 2.22, "seconds_wall": 33.7, "error": null}
+{"id": "zh-2a-035", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "他每天早上骑bicycle上班。", "seconds_audio": 2.795, "seconds_wall": 40.943, "error": null}
+{"id": "zh-2b-032", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "你先把代码merge进去吧。", "seconds_audio": 2.299, "seconds_wall": 44.122, "error": null}
+{"id": "zh-1a-026", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Did you eat zhao feng before the stand-up?", "seconds_audio": 2.534, "seconds_wall": 44.811, "error": null}
+{"id": "zh-2b-044", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "记得把文件backup一下。", "seconds_audio": 2.22, "seconds_wall": 45.054, "error": null}
+{"id": "zh-1a-006", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "其实, the budget is way over this quarter.", "seconds_audio": 3.422, "seconds_wall": 45.988, "error": null}
+{"id": "zh-2a-045", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我们的新办公室有一个balcony", "seconds_audio": 2.534, "seconds_wall": 46.364, "error": null}
+{"id": "zh-3-050", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our team won the hackathon.奖金有50000块。", "seconds_audio": 3.997, "seconds_wall": 46.931, "error": null}
+{"id": "zh-3-021", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "会议改到3点了。请不吝点赞订阅转发打赏支持明镜与点点栏目", "seconds_audio": 3.422, "seconds_wall": 48.685, "error": null}
+{"id": "zh-2a-035", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "他每天早上骑bicycle上班。", "seconds_audio": 2.795, "seconds_wall": 50.12, "error": null}
+{"id": "zh-1b-039", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Let's grab drinks in Sandituan after the client dinner.", "seconds_audio": 2.952, "seconds_wall": 50.479, "error": null}
+{"id": "zh-1a-002", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "明天, we have the client call at 10.", "seconds_audio": 2.952, "seconds_wall": 40.276, "error": null}
+{"id": "zh-3-039", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The quarterly numbers look bad,营收比去年少了两成。", "seconds_audio": 4.624, "seconds_wall": 51.845, "error": null}
+{"id": "zh-3-027", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "If the client says yes, 我们下周就能开工了。", "seconds_audio": 3.579, "seconds_wall": 50.83, "error": null}
+{"id": "zh-3-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这个回报太低了,I don't think the board will approve it.", "seconds_audio": 4.153, "seconds_wall": 40.181, "error": null}
+{"id": "zh-3-042", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We need someone senior on this.", "seconds_audio": 3.892, "seconds_wall": 52.529, "error": null}
+{"id": "zh-3-026", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我刚刚出门了,现在特别想睡觉。", "seconds_audio": 4.232, "seconds_wall": 52.456, "error": null}
+{"id": "zh-2b-045", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这家公司给的package还不错", "seconds_audio": 2.534, "seconds_wall": 35.654, "error": null}
+{"id": "zh-3-036", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Let's wrap this up,我6点要去机场。", "seconds_audio": 3.03, "seconds_wall": 29.945, "error": null}
+{"id": "zh-2b-049", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "他们公司明年准备IPO", "seconds_audio": 2.456, "seconds_wall": 35.663, "error": null}
+{"id": "zh-1a-041", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The interview went well. I think they liked my TNV.", "seconds_audio": 3.5, "seconds_wall": 36.531, "error": null}
+{"id": "zh-1b-018", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I grabbed some 包子 on the way to the office.", "seconds_audio": 2.952, "seconds_wall": 51.176, "error": null}
+{"id": "zh-2a-045", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们的新办公室有一个balcony", "seconds_audio": 2.534, "seconds_wall": 33.715, "error": null}
+{"id": "zh-2b-047", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们公司下周五有个Offsite。", "seconds_audio": 2.612, "seconds_wall": 38.746, "error": null}
+{"id": "zh-2b-001", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们开个meeting,讨论一下。", "seconds_audio": 2.142, "seconds_wall": 39.524, "error": null}
+{"id": "zh-1b-013", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The job market is so annoying right now. Everyone has 3 internships.", "seconds_audio": 5.016, "seconds_wall": 45.466, "error": null}
+{"id": "zh-2a-029", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "会议室的chairs不够了,再搬几吧。", "seconds_audio": 3.03, "seconds_wall": 40.627, "error": null}
+{"id": "zh-1a-043", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'm working from home today. I feel... ...", "seconds_audio": 3.579, "seconds_wall": 40.743, "error": null}
+{"id": "zh-1a-031", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Somebody from the yin hang called about my wire transfer.", "seconds_audio": 3.344, "seconds_wall": 44.31, "error": null}
+{"id": "zh-3-006", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "服务器又挂了,可有人重新开始吗?", "seconds_audio": 3.422, "seconds_wall": 45.566, "error": null}
+{"id": "zh-2a-025", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们去Library复习吧图书馆安静", "seconds_audio": 3.5, "seconds_wall": 44.963, "error": null}
+{"id": "zh-3-032", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The demo went really well. 投资人都很满意。", "seconds_audio": 4.153, "seconds_wall": 46.096, "error": null}
+{"id": "zh-2a-020", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "他昨天在elevator里碰到老板了,", "seconds_audio": 3.03, "seconds_wall": 49.226, "error": null}
+{"id": "zh-1b-043", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We're flying into 浦东, not 红桥。", "seconds_audio": 2.952, "seconds_wall": 50.45, "error": null}
+{"id": "zh-1b-019", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We always make jiaozi together on New Year's Eve.", "seconds_audio": 3.187, "seconds_wall": 49.049, "error": null}
+{"id": "zh-1a-005", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Goto still hasn't been signed by legal.", "seconds_audio": 2.612, "seconds_wall": 50.462, "error": null}
+{"id": "zh-3-012", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们部门在招人If you know anyone, send them my way.", "seconds_audio": 4.153, "seconds_wall": 49.368, "error": null}
+{"id": "zh-1a-016", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Oh, Le, I've been debugging since 8 this morning.", "seconds_audio": 3.997, "seconds_wall": 51.05, "error": null}
+{"id": "zh-2a-031", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这家restaurant周末要排队吗?", "seconds_audio": 2.717, "seconds_wall": 49.864, "error": null}
+{"id": "zh-2b-034", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Dashboard,每天早上自动更新。", "seconds_audio": 3.109, "seconds_wall": 53.48, "error": null}
+{"id": "zh-1a-027", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I think the new Shi Xiexiong is really good at Python.", "seconds_audio": 3.422, "seconds_wall": 52.407, "error": null}
+{"id": "zh-3-037", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I already pushed the fix.你重新部署一下试试。", "seconds_audio": 3.892, "seconds_wall": 41.531, "error": null}
+{"id": "zh-2a-029", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "会议室的chairs不够了再搬几吧", "seconds_audio": 3.03, "seconds_wall": 39.414, "error": null}
+{"id": "zh-2b-005", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "PPT我今晚做完发给你", "seconds_audio": 2.612, "seconds_wall": 35.613, "error": null}
+{"id": "zh-3-024", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I really need to study harder.", "seconds_audio": 4.31, "seconds_wall": 40.082, "error": null}
+{"id": "zh-1a-034", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Guess what? My fangzhu went up again.", "seconds_audio": 3.814, "seconds_wall": 33.847, "error": null}
+{"id": "zh-2a-027", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "他上周在Hospital住了3天", "seconds_audio": 2.873, "seconds_wall": 40.303, "error": null}
+{"id": "zh-2a-030", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这个内部队晚上挺安全的", "seconds_audio": 2.795, "seconds_wall": 37.215, "error": null}
+{"id": "zh-3-029", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'll send the invoice tonight. 你明天记得查收。", "seconds_audio": 3.344, "seconds_wall": 36.843, "error": null}
+{"id": "zh-2a-039", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "下班以后,我要去超市买vegetables。", "seconds_audio": 3.187, "seconds_wall": 33.361, "error": null}
+{"id": "zh-3-028", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "", "seconds_audio": 4.153, "seconds_wall": 35.255, "error": null}
+{"id": "zh-1a-018", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I want to go 洗澡 now. Call you later.", "seconds_audio": 2.534, "seconds_wall": 40.177, "error": null}
+{"id": "zh-1b-040", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The view of the Y-Pan from our office is unreal.", "seconds_audio": 3.997, "seconds_wall": 40.351, "error": null}
+{"id": "zh-1b-012", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My grandma still gives me a hongbao every new year.", "seconds_audio": 3.5, "seconds_wall": 40.138, "error": null}
+{"id": "zh-1b-026", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My parents spent a fortune on the nianye fan this year.", "seconds_audio": 3.422, "seconds_wall": 40.594, "error": null}
+{"id": "zh-2b-013", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Budget已经抄了,别再加东西了。", "seconds_audio": 3.187, "seconds_wall": 45.409, "error": null}
+{"id": "zh-2b-030", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Bug太多了,这版先别发。", "seconds_audio": 3.03, "seconds_wall": 45.697, "error": null}
+{"id": "zh-1a-022", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I left my yawshi at the office again.", "seconds_audio": 2.795, "seconds_wall": 46.112, "error": null}
+{"id": "zh-1a-048", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Send the slides to everyone in the Bumen.", "seconds_audio": 2.612, "seconds_wall": 45.66, "error": null}
+{"id": "zh-3-013", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这份报告写得太长了。 Can you cut it to one page?", "seconds_audio": 4.232, "seconds_wall": 45.92, "error": null}
+{"id": "zh-1a-010", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Gongzi finally came in this morning. Thank God.", "seconds_audio": 3.5, "seconds_wall": 50.181, "error": null}
+{"id": "zh-1a-032", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Just put the Wenjian in the shared drive.", "seconds_audio": 2.534, "seconds_wall": 39.017, "error": null}
+{"id": "zh-1b-005", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We're flying to Chongqing for the client visit next week.", "seconds_audio": 3.109, "seconds_wall": 49.408, "error": null}
+{"id": "zh-3-023", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "银行卡被冻结了。 I can't pay the vendor today.", "seconds_audio": 3.736, "seconds_wall": 50.7, "error": null}
+{"id": "zh-3-003", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这个月的预算不够了, we need to cut something.", "seconds_audio": 3.579, "seconds_wall": 49.392, "error": null}
+{"id": "zh-1b-016", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Have you tried the roujia mô at the new food court?", "seconds_audio": 3.03, "seconds_wall": 49.77, "error": null}
+{"id": "zh-2a-024", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "今天的weather特别好,出去走走吧!", "seconds_audio": 3.265, "seconds_wall": 49.51, "error": null}
+{"id": "zh-1b-023", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My roommate keeps ordering rǒsifun, and the whole apartment smells.", "seconds_audio": 4.31, "seconds_wall": 35.045, "error": null}
+{"id": "zh-2a-002", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Water帮我拿1瓶好吗?", "seconds_audio": 2.377, "seconds_wall": 39.114, "error": null}
+{"id": "zh-3-013", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这份报告写得太长了。 Can you cut it to one page?", "seconds_audio": 4.232, "seconds_wall": 34.099, "error": null}
+{"id": "zh-1a-045", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I lost the receipt for the 出租车", "seconds_audio": 2.456, "seconds_wall": 34.464, "error": null}
+{"id": "zh-1a-014", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Xiaowu, I'm stuck in back-to-back calls.", "seconds_audio": 3.344, "seconds_wall": 38.849, "error": null}
+{"id": "zh-1b-024", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We're eating tangguan tonight for the Lantern Festival.", "seconds_audio": 3.265, "seconds_wall": 44.821, "error": null}
+{"id": "zh-2b-033", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "今晚10点Deploy大家先别走", "seconds_audio": 2.795, "seconds_wall": 40.032, "error": null}
+{"id": "zh-3-007", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我还没吃午饭,let's grab food after this call.", "seconds_audio": 3.5, "seconds_wall": 34.291, "error": null}
+{"id": "zh-1a-017", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Shu-ju looks wrong in the quarterly dashboard.", "seconds_audio": 3.187, "seconds_wall": 33.875, "error": null}
+{"id": "zh-1b-027", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Train tickets are impossible to get during Shunyuin.", "seconds_audio": 3.265, "seconds_wall": 39.929, "error": null}
+{"id": "zh-3-033", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "If you're free this weekend, 我们一起去爬山吧!", "seconds_audio": 3.187, "seconds_wall": 41.203, "error": null}
+{"id": "zh-2a-034", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我们的Accountant下周休假。", "seconds_audio": 2.456, "seconds_wall": 43.87, "error": null}
+{"id": "zh-1b-014", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My lao lao is flying in from Harbin next week.", "seconds_audio": 2.952, "seconds_wall": 44.44, "error": null}
+{"id": "zh-2a-046", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "客户会议推迟到Thursday了,", "seconds_audio": 2.612, "seconds_wall": 44.235, "error": null}
+{"id": "zh-2a-004", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "合约已经发给法务了", "seconds_audio": 2.299, "seconds_wall": 47.557, "error": null}
+{"id": "zh-2b-035", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们下周要launch新功能。", "seconds_audio": 2.377, "seconds_wall": 45.32, "error": null}
+{"id": "zh-2b-034", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Dashboard,每天早上自动更新。", "seconds_audio": 3.109, "seconds_wall": 45.943, "error": null}
+{"id": "zh-3-011", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我妈让我回家吃饭, so I'm leaving early today.", "seconds_audio": 3.892, "seconds_wall": 38.914, "error": null}
+{"id": "zh-1a-050", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My screen cracked. I really need a new show.", "seconds_audio": 3.892, "seconds_wall": 44.343, "error": null}
+{"id": "zh-1a-045", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I lost the receipt for the 出租车", "seconds_audio": 2.456, "seconds_wall": 49.764, "error": null}
+{"id": "zh-2b-004", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "KPI这个季度又没完成", "seconds_audio": 3.109, "seconds_wall": 39.784, "error": null}
+{"id": "zh-3-030", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们失去线,领导肯定会生气。", "seconds_audio": 3.736, "seconds_wall": 50.526, "error": null}
+{"id": "zh-1b-027", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Train tickets are impossible to get during Shunyuin.", "seconds_audio": 3.265, "seconds_wall": 51.378, "error": null}
+{"id": "zh-2b-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "代码写完了帮我review一下", "seconds_audio": 2.377, "seconds_wall": 34.965, "error": null}
+{"id": "zh-1a-015", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Mima expired again on the company VPN.", "seconds_audio": 3.5, "seconds_wall": 34.899, "error": null}
+{"id": "zh-1a-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "send the slides to everyone in the Bumen.", "seconds_audio": 2.612, "seconds_wall": 49.741, "error": null}
+{"id": "zh-1b-011", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "In that industry, 关系 matters more than your resume.", "seconds_audio": 3.892, "seconds_wall": 51.929, "error": null}
+{"id": "zh-2b-031", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我晚上要debug一下这个接口,", "seconds_audio": 2.534, "seconds_wall": 51.858, "error": null}
+{"id": "zh-3-027", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "If the client says yes, 我们下周就能开工了。", "seconds_audio": 3.579, "seconds_wall": 33.689, "error": null}
+{"id": "zh-1b-008", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Half the startups I know are based in Zhongguancun.", "seconds_audio": 3.187, "seconds_wall": 39.136, "error": null}
+{"id": "zh-3-008", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'm not even opening my portfolio.", "seconds_audio": 4.31, "seconds_wall": 35.209, "error": null}
+{"id": "zh-3-001", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我今天要加班, so I'll call you tomorrow.", "seconds_audio": 3.422, "seconds_wall": 45.465, "error": null}
+{"id": "zh-1a-001", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Laubin wants the slides by Friday morning.", "seconds_audio": 2.534, "seconds_wall": 34.67, "error": null}
+{"id": "zh-1a-021", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "We need to talk to the Jingli about the rays.", "seconds_audio": 2.952, "seconds_wall": 45.336, "error": null}
+{"id": "zh-3-021", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "会议改到3点了。请不吝点赞订阅转发打赏支持明镜与点点栏目", "seconds_audio": 3.422, "seconds_wall": 41.728, "error": null}
+{"id": "zh-2a-033", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "请把Door关上,我们再开会。", "seconds_audio": 2.612, "seconds_wall": 45.214, "error": null}
+{"id": "zh-1b-035", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My Biao Ge just got a return offer from ByteDance.", "seconds_audio": 3.344, "seconds_wall": 43.786, "error": null}
+{"id": "zh-2b-028", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "OKR定得太高了,根本玩不成。", "seconds_audio": 3.736, "seconds_wall": 44.361, "error": null}
+{"id": "zh-2b-023", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "代码写完了,帮我review一下", "seconds_audio": 2.377, "seconds_wall": 44.042, "error": null}
+{"id": "zh-1b-026", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My parents spent a fortune on the nianye fan this year.", "seconds_audio": 3.422, "seconds_wall": 46.297, "error": null}
+{"id": "zh-2b-031", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我晚上要debug一下这个接口,", "seconds_audio": 2.534, "seconds_wall": 47.139, "error": null}
+{"id": "zh-2a-001", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tomorrow,我们要去见客户。", "seconds_audio": 2.456, "seconds_wall": 46.657, "error": null}
+{"id": "zh-1a-019", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Can you send the Fapiao to finance today?", "seconds_audio": 2.534, "seconds_wall": 45.006, "error": null}
+{"id": "zh-2b-048", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我们要找几个KOL推广一下。", "seconds_audio": 2.612, "seconds_wall": 45.121, "error": null}
+{"id": "zh-3-019", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我室友在家, so we can't do the call at my place.", "seconds_audio": 3.892, "seconds_wall": 45.037, "error": null}
+{"id": "zh-3-019", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我室友在家, so we can't do the call at my place.", "seconds_audio": 3.892, "seconds_wall": 33.727, "error": null}
+{"id": "zh-1a-004", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Tongshiz said the deploy broke again last night.", "seconds_audio": 3.265, "seconds_wall": 35.24, "error": null}
+{"id": "zh-3-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The startup just raised a series A. 固執好像有10个亿。", "seconds_audio": 4.624, "seconds_wall": 34.466, "error": null}
+{"id": "zh-1a-028", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "For this trip, my yu suan is pretty tight.", "seconds_audio": 3.187, "seconds_wall": 29.535, "error": null}
+{"id": "zh-1a-035", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'm so hungry. Let's go. Tchiffan.", "seconds_audio": 3.579, "seconds_wall": 50.577, "error": null}
+{"id": "zh-3-022", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我昨天睡得太晚, so I'm kind of out of it today.", "seconds_audio": 4.31, "seconds_wall": 50.331, "error": null}
+{"id": "zh-1b-031", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Our Law Zone wants a demo before the board meeting.", "seconds_audio": 2.795, "seconds_wall": 43.978, "error": null}
+{"id": "zh-2a-047", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "晚上一起去吃Dumplings吧。", "seconds_audio": 2.299, "seconds_wall": 51.491, "error": null}
+{"id": "zh-2b-015", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Invoice我已经发给财务了", "seconds_audio": 2.612, "seconds_wall": 31.855, "error": null}
+{"id": "zh-3-047", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'll be late to stand up我孩子今天发烧了", "seconds_audio": 3.579, "seconds_wall": 39.538, "error": null}
+{"id": "zh-3-031", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My flight got delayed.今晚可能到不了.", "seconds_audio": 3.5, "seconds_wall": 51.205, "error": null}
+{"id": "zh-1a-023", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Looks like our Li Ren dropped a lot this quarter.", "seconds_audio": 3.265, "seconds_wall": 39.181, "error": null}
+{"id": "zh-1b-022", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "The dan dan mian at the place near work is really spicy.", "seconds_audio": 3.892, "seconds_wall": 44.265, "error": null}
+{"id": "zh-2a-031", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "这家restaurant周末要排队吗?", "seconds_audio": 2.717, "seconds_wall": 38.81, "error": null}
+{"id": "zh-2b-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "太长了,给我一个TLDR吧。", "seconds_audio": 2.717, "seconds_wall": 41.835, "error": null}
+{"id": "zh-1b-002", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Qianping Guozhe is my go-to breakfast before stand-up.", "seconds_audio": 3.657, "seconds_wall": 41.623, "error": null}
+{"id": "zh-2a-012", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Rent这个月又涨了200块", "seconds_audio": 2.795, "seconds_wall": 40.088, "error": null}
+{"id": "zh-1b-049", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "My parents still watch the Trung One every Lunar New Year.", "seconds_audio": 3.5, "seconds_wall": 41.766, "error": null}
+{"id": "zh-2a-018", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "这个月的Electricity账单好贵", "seconds_audio": 3.187, "seconds_wall": 42.927, "error": null}
+{"id": "zh-2a-027", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "他上周在Hospital住了3天", "seconds_audio": 2.873, "seconds_wall": 43.69, "error": null}
+{"id": "zh-2a-047", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "晚上一起去吃Dumplings吧。", "seconds_audio": 2.299, "seconds_wall": 45.743, "error": null}
+{"id": "zh-2a-043", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我嗓子疼,下午要去看Doctor。", "seconds_audio": 3.03, "seconds_wall": 45.422, "error": null}
+{"id": "zh-2a-028", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "我把wallet丢在出租车上了", "seconds_audio": 2.612, "seconds_wall": 44.907, "error": null}
+{"id": "zh-1a-043", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "I'm working from home today. I feel... ...", "seconds_audio": 3.579, "seconds_wall": 45.316, "error": null}
+{"id": "zh-1a-021", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We need to talk to the Jingli about the rays.", "seconds_audio": 2.952, "seconds_wall": 43.884, "error": null}
+{"id": "zh-2b-010", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "有什么update,随时告诉我。", "seconds_audio": 2.534, "seconds_wall": 45.962, "error": null}
+{"id": "zh-3-038", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "My mom keeps calling me. 她又问我什么时候结婚。", "seconds_audio": 4.389, "seconds_wall": 49.092, "error": null}
+{"id": "zh-2a-041", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "我的笔记本电脑快没Battery了", "seconds_audio": 3.03, "seconds_wall": 50.47, "error": null}
+{"id": "zh-1b-020", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "The client sent us a whole box of yuebing for mid-autumn.", "seconds_audio": 3.736, "seconds_wall": 38.701, "error": null}
+{"id": "zh-1a-033", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "we should hire another 程序员 for the backend.", "seconds_audio": 2.873, "seconds_wall": 38.778, "error": null}
+{"id": "zh-1a-003", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Quite, send me the invoice before lunch, please.", "seconds_audio": 3.187, "seconds_wall": 39.286, "error": null}
+{"id": "zh-1a-023", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Looks like our Li Ren dropped a lot this quarter.", "seconds_audio": 3.265, "seconds_wall": 51.888, "error": null}
+{"id": "zh-2a-003", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Yesterday,那个会开了3个小时。", "seconds_audio": 2.795, "seconds_wall": 34.851, "error": null}
+{"id": "zh-1b-050", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "We're going to Jiu Zhegou for the company trip.", "seconds_audio": 2.717, "seconds_wall": 39.825, "error": null}
+{"id": "zh-2b-011", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "老板给的feedback还挺中肯的。", "seconds_audio": 2.612, "seconds_wall": 39.798, "error": null}

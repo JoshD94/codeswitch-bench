@@ -1496,8 +1496,6 @@
 {"id": "zh-2b-025", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "我 的 presentation 还 没 准 备 好 。", "seconds_audio": 2.612, "seconds_wall": 0.657, "error": null}
 {"id": "zh-2a-001", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Tomorrow, 我 们 要 去 见 客 户 。", "seconds_audio": 2.456, "seconds_wall": 0.659, "error": null}
 {"id": "zh-2a-016", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Traffic 太 堵 了 , 我 会 晚 到 10 分 钟 。", "seconds_audio": 3.657, "seconds_wall": 0.917, "error": null}
-{"id": "zh-2a-023", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "", "seconds_audio": 2.534, "seconds_wall": 32.955, "error": "RetryableError: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'US endpoint Recognize requests' and limit 'US endpoint Recognize requests per minute' of service 'speech.googleapis.com' for consumer 'project_number:465214993128'.\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"}
-{"id": "zh-3-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "", "seconds_audio": 3.892, "seconds_wall": 33.955, "error": "RetryableError: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'US endpoint Recognize requests' and limit 'US endpoint Recognize requests per minute' of service 'speech.googleapis.com' for consumer 'project_number:465214993128'.\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"}
 {"id": "ja-2b-022", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "クライアント から 急ぎ の 連絡 が 来 て ます 。", "seconds_audio": 3.03, "seconds_wall": 0.745, "error": null}
 {"id": "ja-1b-021", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The proposal still needs a donkey from three departments.", "seconds_audio": 3.579, "seconds_wall": 0.753, "error": null}
 {"id": "ja-3-033", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Before you sign anything 、 条件 を しっかり 読ん で ね 。", "seconds_audio": 3.814, "seconds_wall": 0.788, "error": null}
@@ -1617,3 +1615,886 @@
 {"id": "ja-1a-010", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My iPhone is somewhere in the office, I think.", "seconds_audio": 3.344, "seconds_wall": 0.644, "error": null}
 {"id": "ja-2a-006", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "コントラクト の ドラフト ホーム に 送っ た 。", "seconds_audio": 3.265, "seconds_wall": 0.635, "error": null}
 {"id": "ja-3-035", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My laptop is acting up 。 修理 に 出さ ない と ダメ か も 。", "seconds_audio": 4.31, "seconds_wall": 0.744, "error": null}
+{"id": "ja-1a-003", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The Yosan for Q3 got cut again.", "seconds_audio": 2.952, "seconds_wall": 0.678, "error": null}
+{"id": "ja-3-020", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "子供 が 熱 を 出し た の で 、 I'm going to log off early today.", "seconds_audio": 4.232, "seconds_wall": 0.71, "error": null}
+{"id": "ja-1b-016", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The nomikai after work is mandatory, apparently.", "seconds_audio": 3.892, "seconds_wall": 0.722, "error": null}
+{"id": "ja-2b-032", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "今回 の スプリント タスク 詰め込み すぎ 。", "seconds_audio": 3.422, "seconds_wall": 0.628, "error": null}
+{"id": "ja-3-022", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "引っ越し が 終わっ たら 、 We should have everyone over for dinner.", "seconds_audio": 3.892, "seconds_wall": 0.766, "error": null}
+{"id": "ja-2a-049", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "その 数字 どう 見 て も サスピシャス だ よ ね 。", "seconds_audio": 3.579, "seconds_wall": 0.709, "error": null}
+{"id": "ja-1a-028", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Text me your bun hole so we can coordinate.", "seconds_audio": 2.612, "seconds_wall": 0.674, "error": null}
+{"id": "ja-3-024", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "昼ご飯 まだ なら", "seconds_audio": 3.997, "seconds_wall": 0.68, "error": null}
+{"id": "ja-2b-048", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "それ は 今回 の スコープ 外 です 。", "seconds_audio": 2.456, "seconds_wall": 0.618, "error": null}
+{"id": "ja-2a-012", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "レベニュー が 先月 より 2 割 も 落ち てる 。", "seconds_audio": 3.109, "seconds_wall": 0.73, "error": null}
+{"id": "ja-2b-009", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "その バグ 今日 中 に フィックス し ます 。", "seconds_audio": 2.795, "seconds_wall": 0.639, "error": null}
+{"id": "ja-2a-040", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "その 件 は 来週 確認 し ます 。", "seconds_audio": 3.344, "seconds_wall": 0.802, "error": null}
+{"id": "ja-1a-010", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My iPhone is somewhere in the office, I think.", "seconds_audio": 3.344, "seconds_wall": 0.665, "error": null}
+{"id": "ja-1a-016", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The charging key for my laptop is still at home.", "seconds_audio": 3.344, "seconds_wall": 0.681, "error": null}
+{"id": "ja-3-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Don't worry about the invoice. 支払い は もう 済ん で ます 。", "seconds_audio": 3.736, "seconds_wall": 0.817, "error": null}
+{"id": "ja-3-007", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "お 客 さん が もう 着い てる の で 、 Can you come down to the lobby?", "seconds_audio": 3.579, "seconds_wall": 0.7, "error": null}
+{"id": "ja-3-043", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "This bag is so annoying 。 原因 が 全然 わから ない 。", "seconds_audio": 4.545, "seconds_wall": 0.706, "error": null}
+{"id": "ja-3-033", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Before you sign anything. 条件 を しっかり 読ん で ね 。", "seconds_audio": 3.814, "seconds_wall": 0.689, "error": null}
+{"id": "ja-2a-004", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "トゥモロー の 会議 何時 から だっ て ?", "seconds_audio": 3.187, "seconds_wall": 0.765, "error": null}
+{"id": "ja-1a-021", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm going on a shuchor to Singapore next week.", "seconds_audio": 2.952, "seconds_wall": 0.678, "error": null}
+{"id": "ja-2a-041", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "今日 の 会議 は 遅れ て くるっ て 。", "seconds_audio": 3.265, "seconds_wall": 0.762, "error": null}
+{"id": "ja-1b-011", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Don't forget to bring omiyage for the Tokyo office.", "seconds_audio": 2.952, "seconds_wall": 0.673, "error": null}
+{"id": "ja-1b-049", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm craving skimming after this long meeting.", "seconds_audio": 3.344, "seconds_wall": 0.652, "error": null}
+{"id": "ja-1a-012", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Your medicine ran out, so I ordered more.", "seconds_audio": 3.187, "seconds_wall": 0.689, "error": null}
+{"id": "ja-3-010", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "雨 が 降り そう だ から 、 let's just eat at the office today.", "seconds_audio": 3.814, "seconds_wall": 0.709, "error": null}
+{"id": "ja-1a-046", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Can you resend that email with the 偏 负?", "seconds_audio": 3.03, "seconds_wall": 0.671, "error": null}
+{"id": "ja-2a-015", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "ネイバー の 工事 が うるさく て 集中 でき ない 。", "seconds_audio": 3.265, "seconds_wall": 0.691, "error": null}
+{"id": "ja-3-016", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "駅前 の 居酒屋 を 予約 し た から 。 See you at 7:00.", "seconds_audio": 3.657, "seconds_wall": 0.795, "error": null}
+{"id": "ja-1b-023", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Our budget has to sign off on the budget.", "seconds_audio": 2.612, "seconds_wall": 0.708, "error": null}
+{"id": "ja-3-039", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I descend as a contract tonight. 印鑑 を 押し て 返送 し て ください 。", "seconds_audio": 4.78, "seconds_wall": 0.728, "error": null}
+{"id": "ja-1a-029", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Don't forget the shukudai from the training session.", "seconds_audio": 2.612, "seconds_wall": 0.747, "error": null}
+{"id": "ja-2b-045", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "部長 を CC に 入れ て おい て ください 。", "seconds_audio": 2.612, "seconds_wall": 0.798, "error": null}
+{"id": "ja-2b-025", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "アプリ の リリース は 来月 に 延期 です 。", "seconds_audio": 2.952, "seconds_wall": 0.713, "error": null}
+{"id": "ja-3-019", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "出張 の 日程 が 変わっ た の で 、 I need to rebook my flight.", "seconds_audio": 4.075, "seconds_wall": 0.827, "error": null}
+{"id": "ja-3-030", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The numbers look off. 計算 を もう 1 回 やり直し て もらえる ?", "seconds_audio": 4.389, "seconds_wall": 0.743, "error": null}
+{"id": "ja-1a-044", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Before we hire anyone, we need a real 計画 。", "seconds_audio": 3.997, "seconds_wall": 0.696, "error": null}
+{"id": "ja-3-005", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "電車 が 遅れ て て 、 I will be about 10 minutes late.", "seconds_audio": 3.892, "seconds_wall": 1.009, "error": null}
+{"id": "ja-3-046", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Please be on time tomorrow 。 取引 先 の 偉い 人 が 来る から 。", "seconds_audio": 4.232, "seconds_wall": 0.798, "error": null}
+{"id": "ja-2b-007", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "今期 の KPI 、 ちょっと 厳しく ない ?", "seconds_audio": 3.187, "seconds_wall": 0.643, "error": null}
+{"id": "ja-2b-001", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "明日 の ミー ティ ン グっ て 何時 から ?", "seconds_audio": 2.534, "seconds_wall": 0.666, "error": null}
+{"id": "ja-1a-022", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Please keep the 領収 書 for the taxi ride.", "seconds_audio": 2.795, "seconds_wall": 0.675, "error": null}
+{"id": "ja-2a-009", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Seriously 、 また 仕様 変わっ た の ?", "seconds_audio": 3.109, "seconds_wall": 0.657, "error": null}
+{"id": "ja-1a-023", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "She did so much Zangyo this month. It's insane.", "seconds_audio": 3.579, "seconds_wall": 0.653, "error": null}
+{"id": "ja-1b-033", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm staying in number for the Osaka trip.", "seconds_audio": 2.873, "seconds_wall": 1.051, "error": null}
+{"id": "ja-2b-029", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "投資 家 へ の ピッチ 、 来週 に 決まり まし た 。", "seconds_audio": 3.265, "seconds_wall": 0.735, "error": null}
+{"id": "ja-2a-025", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "この 花粉 全然 治ら ない ん だ よ ね 。", "seconds_audio": 3.265, "seconds_wall": 0.682, "error": null}
+{"id": "ja-1b-032", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Their new office is right by 表参道.", "seconds_audio": 3.03, "seconds_wall": 0.647, "error": null}
+{"id": "ja-3-042", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "If the client calls 、 折り返し 電話 するっ て 伝え て 。", "seconds_audio": 4.153, "seconds_wall": 0.687, "error": null}
+{"id": "ja-1a-030", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The client loved the hub you gave yesterday.", "seconds_audio": 3.187, "seconds_wall": 0.587, "error": null}
+{"id": "ja-3-040", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The office is freezing today. ウィンドウ 開け て も いい ?", "seconds_audio": 4.232, "seconds_wall": 0.783, "error": null}
+{"id": "ja-2b-043", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "ASAP で 返事 もらえる と 助かり ます 。", "seconds_audio": 2.952, "seconds_wall": 0.721, "error": null}
+{"id": "ja-2b-038", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "スペック が まだ 固まっ て ない ん です 。", "seconds_audio": 2.534, "seconds_wall": 0.717, "error": null}
+{"id": "ja-1a-013", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My cell phone died right before the client call.", "seconds_audio": 3.187, "seconds_wall": 0.691, "error": null}
+{"id": "ja-1b-013", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Just 頑張っ て 。 You're going to crush the pitch.", "seconds_audio": 3.997, "seconds_wall": 0.673, "error": null}
+{"id": "ja-2a-048", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "昨日 の 飲み会 楽しかっ た けど 、 今日 は ハング オーバー 。", "seconds_audio": 3.997, "seconds_wall": 0.674, "error": null}
+{"id": "ja-2a-028", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "新しい 同僚 、 すごく 優秀 な ん です 。", "seconds_audio": 3.344, "seconds_wall": 0.689, "error": null}
+{"id": "ja-3-034", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The new hire seems great. すごく 真面目 だ し 。", "seconds_audio": 3.997, "seconds_wall": 0.691, "error": null}
+{"id": "ja-1b-032", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Their new office is right by 表 参 道.", "seconds_audio": 3.03, "seconds_wall": 0.804, "error": null}
+{"id": "ja-2a-020", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "明日 エアポート まで 迎え に 行く ね 。", "seconds_audio": 2.534, "seconds_wall": 0.795, "error": null}
+{"id": "ja-1b-039", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Honestly, the timpani in that meeting was exhausting.", "seconds_audio": 3.736, "seconds_wall": 0.917, "error": null}
+{"id": "ja-1b-015", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We need to address the letter to Shana, the sama.", "seconds_audio": 2.952, "seconds_wall": 0.725, "error": null}
+{"id": "ja-2b-021", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "新しい プロジェクト 、 誰 が リード する の ?", "seconds_audio": 3.03, "seconds_wall": 0.748, "error": null}
+{"id": "ja-1b-006", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Shinjuku station is a maze during rush hour.", "seconds_audio": 3.422, "seconds_wall": 0.746, "error": null}
+{"id": "ja-2b-013", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "夕べ だ から 今日 の 撮影 は キャンセル に なっ た 。", "seconds_audio": 3.265, "seconds_wall": 0.758, "error": null}
+{"id": "ja-1a-008", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The 議事 録 from Monday's meeting never got shared.", "seconds_audio": 4.075, "seconds_wall": 0.68, "error": null}
+{"id": "ja-2b-050", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "休み明け に キャッチ アップ し ましょう 。", "seconds_audio": 2.377, "seconds_wall": 0.725, "error": null}
+{"id": "ja-2b-042", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "その 数字 に コミット でき ます か ?", "seconds_audio": 2.377, "seconds_wall": 0.746, "error": null}
+{"id": "ja-2b-017", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "クライアント に は 私 から フォロー アップ し て おき ます 。", "seconds_audio": 3.187, "seconds_wall": 0.763, "error": null}
+{"id": "ja-1a-017", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The man sits with the new candidate starts at 3:00.", "seconds_audio": 2.795, "seconds_wall": 0.741, "error": null}
+{"id": "ja-1a-046", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Can you resend that email with the Tianfu?", "seconds_audio": 3.03, "seconds_wall": 0.681, "error": null}
+{"id": "ja-2b-034", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "その 件 、 チケット を 切っ て おき ます ね 。", "seconds_audio": 2.612, "seconds_wall": 0.686, "error": null}
+{"id": "ja-1a-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I need to stop by the ginkgo.", "seconds_audio": 2.142, "seconds_wall": 0.623, "error": null}
+{"id": "ja-2a-042", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "この ホテル 、 思っ た より エクスペンシブ 。", "seconds_audio": 3.344, "seconds_wall": 0.726, "error": null}
+{"id": "ja-1a-022", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Please keep the receipt for the taxi ride.", "seconds_audio": 2.795, "seconds_wall": 0.673, "error": null}
+{"id": "ja-1a-005", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "That K yak show still needs a signature from legal.", "seconds_audio": 3.344, "seconds_wall": 0.641, "error": null}
+{"id": "ja-2a-005", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "サラリー の 交渉 、 来週 ある ん だ よ ね 。", "seconds_audio": 3.03, "seconds_wall": 0.728, "error": null}
+{"id": "ja-1a-033", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We should talk about your 距離 を at the review.", "seconds_audio": 2.612, "seconds_wall": 0.581, "error": null}
+{"id": "ja-2a-012", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "レベニュー が 先月 より 2 割 も 落ち てる 。", "seconds_audio": 3.109, "seconds_wall": 0.678, "error": null}
+{"id": "ja-2b-030", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "毎朝 10 時 に シンク し ましょう 。", "seconds_audio": 2.377, "seconds_wall": 0.675, "error": null}
+{"id": "ja-2b-029", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "投資 家 へ の ピッチ 、 来週 に 決まり まし た 。", "seconds_audio": 3.265, "seconds_wall": 0.836, "error": null}
+{"id": "ja-2b-028", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "プロポータル の ドラフト を 見 て もらえ ます か ?", "seconds_audio": 3.109, "seconds_wall": 0.751, "error": null}
+{"id": "ja-2b-023", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "キックオフ は 来週 の 月曜 に し ましょう 。", "seconds_audio": 2.952, "seconds_wall": 0.677, "error": null}
+{"id": "ja-1a-014", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The Uriaga numbers for November look solid.", "seconds_audio": 2.952, "seconds_wall": 0.63, "error": null}
+{"id": "ja-2a-040", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "その 件 は 来週 確認 し ます 。", "seconds_audio": 3.344, "seconds_wall": 0.673, "error": null}
+{"id": "ja-1a-015", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Grab your casa. It's pouring outside.", "seconds_audio": 2.873, "seconds_wall": 0.723, "error": null}
+{"id": "ja-1b-026", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The kickoff dinner is at an izakaya near the office.", "seconds_audio": 3.422, "seconds_wall": 0.714, "error": null}
+{"id": "ja-2b-026", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "コード の レビュー 、 今日 中 に お 願い でき ます か ?", "seconds_audio": 3.422, "seconds_wall": 0.7, "error": null}
+{"id": "ja-1b-047", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Their sin yong kue is on the second Friday of January.", "seconds_audio": 3.344, "seconds_wall": 0.726, "error": null}
+{"id": "ja-1b-016", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The nomikai after work is mandatory, apparently.", "seconds_audio": 3.892, "seconds_wall": 0.649, "error": null}
+{"id": "ja-2a-036", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "その クライアント 本当 に アノイン 。", "seconds_audio": 3.187, "seconds_wall": 0.625, "error": null}
+{"id": "ja-3-002", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "蜜蝋 衣装 は もう 送っ た の で 、 let me know if they have questions.", "seconds_audio": 4.624, "seconds_wall": 0.771, "error": null}
+{"id": "ja-1b-003", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Let's grab takoyaki near the station after work.", "seconds_audio": 2.952, "seconds_wall": 0.631, "error": null}
+{"id": "ja-1b-025", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'll ask my kacho if we can extend the deadline.", "seconds_audio": 3.03, "seconds_wall": 0.715, "error": null}
+{"id": "ja-2b-010", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "その 件 は 一旦 ペン ダント に し て おき ましょう 。", "seconds_audio": 3.187, "seconds_wall": 0.771, "error": null}
+{"id": "ja-1a-024", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm taking a your care day next Friday.", "seconds_audio": 2.717, "seconds_wall": 0.675, "error": null}
+{"id": "ja-3-013", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "今週 は ずっと 在宅 勤務 な の で", "seconds_audio": 4.78, "seconds_wall": 0.68, "error": null}
+{"id": "ja-1a-001", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The studio for tomorrow's client call isn't ready yet.", "seconds_audio": 3.344, "seconds_wall": 0.652, "error": null}
+{"id": "ja-2a-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "この ラーメン めっちゃ デリシャス 。", "seconds_audio": 2.795, "seconds_wall": 0.679, "error": null}
+{"id": "ja-3-003", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "部長 が 今日 休み だ から 、 we'll push the review to Monday.", "seconds_audio": 3.814, "seconds_wall": 0.819, "error": null}
+{"id": "ja-1b-030", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The client loves yakiniku, so book somewhere good.", "seconds_audio": 3.997, "seconds_wall": 0.638, "error": null}
+{"id": "ja-1a-040", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Please loop in the whole bushel.", "seconds_audio": 2.612, "seconds_wall": 0.603, "error": null}
+{"id": "ja-3-013", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "今週 は ずっと 在宅 勤務 な の で 、 call me on my cell if it's urgent.", "seconds_audio": 4.78, "seconds_wall": 0.741, "error": null}
+{"id": "ja-1a-017", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The man sits with the new candidate starts at 3:00.", "seconds_audio": 2.795, "seconds_wall": 0.714, "error": null}
+{"id": "ja-2a-010", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "yesterday の 打ち合わせ 録画 ある 。", "seconds_audio": 2.952, "seconds_wall": 0.667, "error": null}
+{"id": "ja-1a-011", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The tanky looks bad for the offsite tomorrow.", "seconds_audio": 3.422, "seconds_wall": 0.707, "error": null}
+{"id": "ja-3-020", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "子供 が 熱 を 出し た の で 、 I'm going to log off early today.", "seconds_audio": 4.232, "seconds_wall": 0.822, "error": null}
+{"id": "ja-1a-002", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My boss wants the report on his desk by noon.", "seconds_audio": 3.265, "seconds_wall": 0.71, "error": null}
+{"id": "ja-2a-044", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "この バグ 多分 簡単 に 直せる 。", "seconds_audio": 3.892, "seconds_wall": 0.66, "error": null}
+{"id": "ja-2a-044", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "この バグ 多分 簡単 に 直せる 。", "seconds_audio": 3.892, "seconds_wall": 0.644, "error": null}
+{"id": "ja-3-006", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "予算 が 足り ない なら 、 we should talk to finance first.", "seconds_audio": 3.892, "seconds_wall": 0.678, "error": null}
+{"id": "ja-1a-044", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Before we hire anyone, we need a real cake.", "seconds_audio": 3.997, "seconds_wall": 0.676, "error": null}
+{"id": "ja-1a-023", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "She did so much zangyo this month. It's insane.", "seconds_audio": 3.579, "seconds_wall": 0.737, "error": null}
+{"id": "ja-1a-042", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Make sure the demo works on the new Huawei.", "seconds_audio": 3.03, "seconds_wall": 0.641, "error": null}
+{"id": "ja-1b-035", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Should we stay in Pinakawa or Marunouchi for the conference?", "seconds_audio": 3.892, "seconds_wall": 0.731, "error": null}
+{"id": "ja-3-001", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "明日 の 会議 は 中止 に なっ た から 、 we can finally clear the backlog.", "seconds_audio": 4.702, "seconds_wall": 0.781, "error": null}
+{"id": "ja-2a-022", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "部長 の ハンド ライティング 読め ない ん だ けど 。", "seconds_audio": 3.422, "seconds_wall": 0.697, "error": null}
+{"id": "ja-3-047", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm off next week 。 久し ぶり に 実家 に 帰る ん だ 。", "seconds_audio": 4.075, "seconds_wall": 0.728, "error": null}
+{"id": "ja-2a-021", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "今月 の レント まだ 払っ て ない 。", "seconds_audio": 2.795, "seconds_wall": 0.669, "error": null}
+{"id": "ja-2b-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "本番 で また バグ が 出 た みたい 。", "seconds_audio": 2.717, "seconds_wall": 0.663, "error": null}
+{"id": "ja-2a-046", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "この アプリ 、 ログ イン する たび に 落ちる の 。 weird", "seconds_audio": 4.153, "seconds_wall": 0.698, "error": null}
+{"id": "ja-1b-018", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Let's do the team how I meet next Saturday.", "seconds_audio": 2.534, "seconds_wall": 0.716, "error": null}
+{"id": "ja-1a-050", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Who's in charge of the Kaike?", "seconds_audio": 2.142, "seconds_wall": 0.637, "error": null}
+{"id": "ja-3-044", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Let's celebrate after the launch 。 焼肉 で も 行こう よ 。", "seconds_audio": 3.892, "seconds_wall": 0.747, "error": null}
+{"id": "ja-2a-002", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "ウォレット を どこ に 置い た か 覚え て ない 。", "seconds_audio": 2.952, "seconds_wall": 0.657, "error": null}
+{"id": "ja-1a-027", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I need to update my juice show with HR today.", "seconds_audio": 2.952, "seconds_wall": 0.624, "error": null}
+{"id": "ja-1a-007", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My 12 covered for me during the stand up.", "seconds_audio": 2.795, "seconds_wall": 0.666, "error": null}
+{"id": "ja-2b-024", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "新人 の オン ボーディング 、 誰 が 担当 する ?", "seconds_audio": 3.344, "seconds_wall": 0.88, "error": null}
+{"id": "ja-1b-042", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "You have to 空気 を 読む in those client meetings.", "seconds_audio": 3.736, "seconds_wall": 0.61, "error": null}
+{"id": "ja-2b-018", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "明日 の 朝 もう 1 回 リマインド し て ください 。", "seconds_audio": 3.03, "seconds_wall": 0.752, "error": null}
+{"id": "ja-1b-050", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My manager says, \"Kaizen is part of everyone's job.\"", "seconds_audio": 4.232, "seconds_wall": 0.748, "error": null}
+{"id": "ja-1b-035", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Should we stay in Pinakawa or Marunouchi for the conference?", "seconds_audio": 3.892, "seconds_wall": 0.682, "error": null}
+{"id": "ja-2a-029", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "クライアント の コンプレイン と まだ 対応 し て ない の ?", "seconds_audio": 3.579, "seconds_wall": 0.719, "error": null}
+{"id": "ja-3-036", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The flight got delayed. 到着 は 夜 10 時 くらい に なり ます 。", "seconds_audio": 4.702, "seconds_wall": 0.746, "error": null}
+{"id": "ja-2b-022", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "クライアント から 急ぎ の 連絡 が 来 て ます 。", "seconds_audio": 3.03, "seconds_wall": 0.658, "error": null}
+{"id": "ja-1b-045", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I picked up an icky bend for the train ride to Nagoya.", "seconds_audio": 3.03, "seconds_wall": 0.733, "error": null}
+{"id": "ja-1a-003", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The YOS on for Q3 got cut again.", "seconds_audio": 2.952, "seconds_wall": 0.694, "error": null}
+{"id": "ja-1b-021", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The proposal still needs a donkey from three departments.", "seconds_audio": 3.579, "seconds_wall": 0.627, "error": null}
+{"id": "ja-2a-008", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "ヘッド エイク は ひどく て 、 今日 は 在宅 に し ます 。", "seconds_audio": 3.579, "seconds_wall": 0.718, "error": null}
+{"id": "ja-1b-015", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We need to address the letter to シャナタ 様.", "seconds_audio": 2.952, "seconds_wall": 0.68, "error": null}
+{"id": "ja-2a-019", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "この ドロア に 予備 の 鍵 が 入っ て ます 。", "seconds_audio": 2.795, "seconds_wall": 0.702, "error": null}
+{"id": "ja-2b-033", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "それ は バックログ に 入れ て おい て 。", "seconds_audio": 2.299, "seconds_wall": 0.678, "error": null}
+{"id": "ja-2b-046", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "明日 の プレゼンテーション 緊張 する 。", "seconds_audio": 3.187, "seconds_wall": 0.627, "error": null}
+{"id": "ja-1a-006", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The secure show went out to the client this morning.", "seconds_audio": 3.422, "seconds_wall": 0.625, "error": null}
+{"id": "ja-1b-033", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm staying in number for the Osaka trip.", "seconds_audio": 2.873, "seconds_wall": 0.63, "error": null}
+{"id": "ja-1b-004", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I eat納豆 every morning. Don't judge me.", "seconds_audio": 3.422, "seconds_wall": 0.696, "error": null}
+{"id": "ja-3-028", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "If you finish early 、 会議 室 の 片付け を 手伝っ て ください 。", "seconds_audio": 4.31, "seconds_wall": 0.751, "error": null}
+{"id": "ja-3-041", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm stuck on the highway 。 渋滞 で 全然 動か ない 。", "seconds_audio": 4.075, "seconds_wall": 0.809, "error": null}
+{"id": "ja-1a-004", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Our trade in Osaka just moved the call to Friday.", "seconds_audio": 3.657, "seconds_wall": 0.685, "error": null}
+{"id": "ja-1a-004", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Our chori hin sake in Osaka just moved the call to Friday.", "seconds_audio": 3.657, "seconds_wall": 0.709, "error": null}
+{"id": "ja-2b-005", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "ごめん 、 明日 の 打ち合わせ リ スケジュール し て も いい ?", "seconds_audio": 3.736, "seconds_wall": 0.794, "error": null}
+{"id": "ja-1b-044", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The office closes for Obon in mid-August.", "seconds_audio": 3.657, "seconds_wall": 0.643, "error": null}
+{"id": "ja-2a-034", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "週末 は マウンテン に 行っ て た 。", "seconds_audio": 2.377, "seconds_wall": 0.677, "error": null}
+{"id": "ja-2b-041", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "まず チーム 内 で アライン し て おき たい です 。", "seconds_audio": 3.109, "seconds_wall": 0.666, "error": null}
+{"id": "ja-3-021", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "この 提案 は 悪く ない けど 、 the pricing feels a bit high.", "seconds_audio": 4.624, "seconds_wall": 0.825, "error": null}
+{"id": "ja-3-009", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "資料 を 印刷 し て おい た の で 、 grab a copy before the meeting.", "seconds_audio": 4.153, "seconds_wall": 0.656, "error": null}
+{"id": "ja-3-023", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "納期 に 間に合わ ない か も しれ ない の で 、 let's want the client now.", "seconds_audio": 4.31, "seconds_wall": 0.806, "error": null}
+{"id": "ja-1a-041", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My flight leaves early, so I'm going straight to the Google.", "seconds_audio": 3.579, "seconds_wall": 0.771, "error": null}
+{"id": "ja-2a-047", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "週末 ずっと 雨 で 外 に 出 られ なかっ た 。 ボウリング", "seconds_audio": 4.467, "seconds_wall": 0.717, "error": null}
+{"id": "ja-2a-037", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "この ラーメン めっちゃ デリシャス 。", "seconds_audio": 2.795, "seconds_wall": 0.632, "error": null}
+{"id": "ja-1a-029", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Don't forget the shukudai from the training session.", "seconds_audio": 2.612, "seconds_wall": 0.65, "error": null}
+{"id": "ja-1a-018", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I left my car key at the office again.", "seconds_audio": 2.795, "seconds_wall": 0.667, "error": null}
+{"id": "ja-1b-014", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Did you email Tanaka-san about the contract?", "seconds_audio": 2.873, "seconds_wall": 0.622, "error": null}
+{"id": "ja-2a-038", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "今週 は ずっと 会議 で 正直 タイ ヤード 。", "seconds_audio": 3.892, "seconds_wall": 0.712, "error": null}
+{"id": "ja-3-036", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The flight got delayed 。 到着 は 夜 10 時 くらい に なり ます 。", "seconds_audio": 4.702, "seconds_wall": 0.699, "error": null}
+{"id": "ja-3-050", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The proposal looks good 。 細かい ところ は 後 で 直し ます 。", "seconds_audio": 4.31, "seconds_wall": 0.74, "error": null}
+{"id": "ja-3-038", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We hit the war to get this quarter. 皆 さん の おかげ です 。", "seconds_audio": 3.997, "seconds_wall": 0.734, "error": null}
+{"id": "ja-3-032", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I can't make it tonight. 明日 の 朝 なら 大丈夫 です 。", "seconds_audio": 3.997, "seconds_wall": 0.74, "error": null}
+{"id": "ja-1b-045", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I picked up an ekiben for the train ride to Nagoya.", "seconds_audio": 3.03, "seconds_wall": 0.747, "error": null}
+{"id": "ja-1a-020", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We have a shimeki on Friday for the pitch deck.", "seconds_audio": 3.03, "seconds_wall": 0.702, "error": null}
+{"id": "ja-2a-032", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "明日 は 歯 医者 に 行く から 午後 休み ます 。", "seconds_audio": 3.187, "seconds_wall": 0.723, "error": null}
+{"id": "ja-3-048", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The meeting ran long 。 結局 何 も 決まら なかっ た 。", "seconds_audio": 4.545, "seconds_wall": 0.74, "error": null}
+{"id": "ja-3-021", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "この 提案 は 悪く ない けど 、 the pricing feels a bit high.", "seconds_audio": 4.624, "seconds_wall": 0.779, "error": null}
+{"id": "ja-1a-018", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I left my car key at the office again.", "seconds_audio": 2.795, "seconds_wall": 0.662, "error": null}
+{"id": "ja-2b-043", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "ASAP で 返事 もらえる と 助かり ます 。", "seconds_audio": 2.952, "seconds_wall": 0.704, "error": null}
+{"id": "ja-3-029", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Let's take a break 。 みんな 疲れ てる から 。", "seconds_audio": 2.952, "seconds_wall": 0.679, "error": null}
+{"id": "ja-1a-048", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I still have to clean up my tea.", "seconds_audio": 2.377, "seconds_wall": 0.605, "error": null}
+{"id": "ja-1b-030", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The client loves Yakiniku, so book somewhere good.", "seconds_audio": 3.997, "seconds_wall": 0.694, "error": null}
+{"id": "ja-3-015", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "面接 の 結果 が 出 たら 、 I'll let you know right away.", "seconds_audio": 3.422, "seconds_wall": 0.754, "error": null}
+{"id": "ja-1a-042", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Make sure the demo works on the new Huawei.", "seconds_audio": 3.03, "seconds_wall": 0.651, "error": null}
+{"id": "ja-1b-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The team trip is to Osaka this year.", "seconds_audio": 2.534, "seconds_wall": 0.594, "error": null}
+{"id": "ja-1b-005", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The client dinner is in Shibuya at 7:00.", "seconds_audio": 2.952, "seconds_wall": 0.694, "error": null}
+{"id": "ja-3-049", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I need more coffee 。 昨日 ほとんど 寝 て ない ん だ よ ね 。", "seconds_audio": 4.389, "seconds_wall": 0.785, "error": null}
+{"id": "ja-2a-001", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "アンブレラ 持っ て くる の を 忘れ ちゃっ た 。", "seconds_audio": 2.456, "seconds_wall": 0.731, "error": null}
+{"id": "ja-1a-049", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Let's grab lunch near the new gym.", "seconds_audio": 2.22, "seconds_wall": 0.662, "error": null}
+{"id": "ja-1b-050", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My manager says, \"Kaizen is part of everyone's job.\"", "seconds_audio": 4.232, "seconds_wall": 0.704, "error": null}
+{"id": "ja-2a-034", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "週末 は マウンテン に 行っ て た 。", "seconds_audio": 2.377, "seconds_wall": 0.731, "error": null}
+{"id": "ja-1b-020", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I always end my emails with よろしく お 願い し ます 。", "seconds_audio": 3.997, "seconds_wall": 0.672, "error": null}
+{"id": "ja-1a-047", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Traffic is terrible today because of the UUI.", "seconds_audio": 3.187, "seconds_wall": 0.705, "error": null}
+{"id": "ja-1b-034", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We're flying into Boato for the Fukuoka client.", "seconds_audio": 3.109, "seconds_wall": 0.731, "error": null}
+{"id": "ja-3-022", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "引っ越し が 終わっ たら 、 we should have everyone over for dinner.", "seconds_audio": 3.892, "seconds_wall": 0.718, "error": null}
+{"id": "ja-3-038", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We hit the war to get this quarter. 皆 さん の おかげ です 。", "seconds_audio": 3.997, "seconds_wall": 0.756, "error": null}
+{"id": "ja-2b-036", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "金曜 の 夜 に デプロイ する の は やめよう 。", "seconds_audio": 2.873, "seconds_wall": 0.755, "error": null}
+{"id": "ja-3-025", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "先方 から の 返信 が まだ 来 ない の で 、 should I call them directly ?", "seconds_audio": 5.172, "seconds_wall": 0.786, "error": null}
+{"id": "ja-1b-029", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Let's just get it new on before the flight.", "seconds_audio": 2.299, "seconds_wall": 0.671, "error": null}
+{"id": "ja-2b-039", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "どっち が プライオリティ 高い ?", "seconds_audio": 1.985, "seconds_wall": 0.584, "error": null}
+{"id": "ja-3-004", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "この 不 具合 は 再現 でき ない の で 、 can you send me the logs ?", "seconds_audio": 4.232, "seconds_wall": 0.726, "error": null}
+{"id": "ja-1a-025", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We should book the kaigishitsu for the client demo.", "seconds_audio": 2.717, "seconds_wall": 0.673, "error": null}
+{"id": "ja-2a-039", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "この プロジェクト 、 思っ た より ディフィカルト 。", "seconds_audio": 3.265, "seconds_wall": 0.808, "error": null}
+{"id": "ja-1a-036", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The whole team is waiting on your 返事.", "seconds_audio": 2.873, "seconds_wall": 0.845, "error": null}
+{"id": "ja-1a-024", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm taking a your care day next Friday.", "seconds_audio": 2.717, "seconds_wall": 0.747, "error": null}
+{"id": "ja-3-030", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The numbers look off 。 計算 を もう 1 回 やり直し て もらえる ?", "seconds_audio": 4.389, "seconds_wall": 0.735, "error": null}
+{"id": "ja-1b-040", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "He finally told me his bun-yung over drinks.", "seconds_audio": 3.5, "seconds_wall": 0.672, "error": null}
+{"id": "ja-1a-045", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I think the bug is in the 7.", "seconds_audio": 2.456, "seconds_wall": 0.624, "error": null}
+{"id": "ja-2a-050", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "部長 の 説明 全然 コンベンシング じゃ なかっ た 。", "seconds_audio": 3.814, "seconds_wall": 0.945, "error": null}
+{"id": "ja-1a-048", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I still have to clean up my tea.", "seconds_audio": 2.377, "seconds_wall": 0.707, "error": null}
+{"id": "ja-1b-048", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My whole pie is handling the slides this time.", "seconds_audio": 3.03, "seconds_wall": 0.645, "error": null}
+{"id": "ja-3-016", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "駅前 の 居酒屋 を 予約 し た から", "seconds_audio": 3.657, "seconds_wall": 0.745, "error": null}
+{"id": "ja-1b-046", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The gyoza place near the office is always packed.", "seconds_audio": 3.344, "seconds_wall": 0.728, "error": null}
+{"id": "ja-2b-032", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "今回 の スプリント 、 タスク 詰め込み すぎ 。", "seconds_audio": 3.422, "seconds_wall": 0.72, "error": null}
+{"id": "ja-2a-035", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "3 日 連続 で 残業 し て もう exhausted 。", "seconds_audio": 3.736, "seconds_wall": 0.643, "error": null}
+{"id": "ja-2a-045", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "まあ 、 色々 あっ た けど 、 anyway 。", "seconds_audio": 2.795, "seconds_wall": 0.684, "error": null}
+{"id": "ja-3-027", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "ザ クライアント loved the demo 。 だ から 来週 から 本格 的 に 始め ます 。", "seconds_audio": 5.277, "seconds_wall": 0.792, "error": null}
+{"id": "ja-1b-044", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The office closes for Obon in mid-August.", "seconds_audio": 3.657, "seconds_wall": 0.728, "error": null}
+{"id": "ja-2a-013", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "シグネチャー が まだ もらえ て ない ん です 。", "seconds_audio": 2.873, "seconds_wall": 0.753, "error": null}
+{"id": "ja-2a-030", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "今日 ランドリー し なきゃ 。", "seconds_audio": 2.064, "seconds_wall": 0.638, "error": null}
+{"id": "ja-1a-037", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I need to stop by the game call.", "seconds_audio": 2.142, "seconds_wall": 0.6, "error": null}
+{"id": "ja-2a-011", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "weather 次第 で 来週 の 花見 は 延期 か も 。", "seconds_audio": 3.579, "seconds_wall": 0.663, "error": null}
+{"id": "ja-3-024", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "昼ご飯 まだ なら", "seconds_audio": 3.997, "seconds_wall": 0.629, "error": null}
+{"id": "ja-1a-028", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Text me your bun hole so we can coordinate.", "seconds_audio": 2.612, "seconds_wall": 0.749, "error": null}
+{"id": "ja-3-005", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "電車 が 遅れ て て 、 I will be about 10 minutes late.", "seconds_audio": 3.892, "seconds_wall": 0.733, "error": null}
+{"id": "ja-2b-026", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "コード の レビュー 、 今日 中 に お 願い でき ます か ?", "seconds_audio": 3.422, "seconds_wall": 0.645, "error": null}
+{"id": "ja-3-002", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "蜜蝋 蝋 は もう 送っ た の で 、 let me know if they have questions.", "seconds_audio": 4.624, "seconds_wall": 0.763, "error": null}
+{"id": "ja-3-027", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "ザ クライアント loved the demo 。 だ から 来週 から 本格 的 に 始め ます 。", "seconds_audio": 5.277, "seconds_wall": 0.742, "error": null}
+{"id": "ja-1b-010", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "You need to do some Ghana machine before the board meeting.", "seconds_audio": 3.344, "seconds_wall": 0.715, "error": null}
+{"id": "ja-2a-030", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "今日 ランドリー し なきゃ 。", "seconds_audio": 2.064, "seconds_wall": 0.664, "error": null}
+{"id": "ja-2a-003", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Honestly 、 あの 会議 は 意味 なかっ た よ ね 。", "seconds_audio": 3.579, "seconds_wall": 0.702, "error": null}
+{"id": "ja-1a-040", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Please loop in the whole 部署.", "seconds_audio": 2.612, "seconds_wall": 0.634, "error": null}
+{"id": "ja-2b-008", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "この 案件 山田 さん に アサイン し まし た 。", "seconds_audio": 3.03, "seconds_wall": 0.676, "error": null}
+{"id": "ja-1a-031", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'll meet you at the 20 after work.", "seconds_audio": 2.534, "seconds_wall": 0.703, "error": null}
+{"id": "ja-3-018", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "経理 に 確認 し たら 、 the reimbursement should go through on Friday.", "seconds_audio": 4.859, "seconds_wall": 0.882, "error": null}
+{"id": "ja-2b-003", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "フィードバック ありがとう ござい ます 。 すぐ 直し ます 。", "seconds_audio": 3.344, "seconds_wall": 0.68, "error": null}
+{"id": "ja-2b-018", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "明日 の 朝 もう 1 回 リマインド し て ください 。", "seconds_audio": 3.03, "seconds_wall": 0.677, "error": null}
+{"id": "ja-1b-036", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm commuting from Yokohama to Akihabara everyday now.", "seconds_audio": 3.892, "seconds_wall": 0.742, "error": null}
+{"id": "ja-1b-025", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'll ask my kacho if we can extend the deadline.", "seconds_audio": 3.03, "seconds_wall": 0.725, "error": null}
+{"id": "ja-2b-006", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "アジェンダ を 事前 に 送っ て おき ます ね 。", "seconds_audio": 2.534, "seconds_wall": 0.662, "error": null}
+{"id": "ja-1b-009", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm taking the bullet train to Kyoto for the client visit.", "seconds_audio": 3.109, "seconds_wall": 0.671, "error": null}
+{"id": "ja-2a-027", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "先週 の プロフィット 、 思っ た より 良かっ た よ 。", "seconds_audio": 3.187, "seconds_wall": 0.713, "error": null}
+{"id": "ja-3-048", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The meeting ran long. 結局 何 も 決まら なかっ た 。", "seconds_audio": 4.545, "seconds_wall": 0.709, "error": null}
+{"id": "ja-1a-006", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The sketch show went out to the client this morning.", "seconds_audio": 3.422, "seconds_wall": 0.704, "error": null}
+{"id": "ja-1a-043", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Sorry, I totally forgot our yakusoku.", "seconds_audio": 3.109, "seconds_wall": 0.657, "error": null}
+{"id": "ja-1a-033", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We should talk about your kyorio at the review.", "seconds_audio": 2.612, "seconds_wall": 0.662, "error": null}
+{"id": "ja-1a-026", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Our new shine starts on Monday, so be nice.", "seconds_audio": 3.344, "seconds_wall": 0.778, "error": null}
+{"id": "ja-2a-018", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "昨日 ホスピタル に 行っ て き た から 、 今日 は ゆっくり する 。", "seconds_audio": 3.657, "seconds_wall": 0.761, "error": null}
+{"id": "ja-2b-033", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "それ は バックログ に 入れ て おい て 。", "seconds_audio": 2.299, "seconds_wall": 0.608, "error": null}
+{"id": "ja-2a-017", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "プロモーション お めでとう 。 ついに 課長 だ ね 。", "seconds_audio": 3.344, "seconds_wall": 0.692, "error": null}
+{"id": "ja-1b-039", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Honestly, the team pin in that meeting was exhausting.", "seconds_audio": 3.736, "seconds_wall": 0.658, "error": null}
+{"id": "ja-3-041", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm stuck on the highway 。 渋滞 で 全然 動か ない 。", "seconds_audio": 4.075, "seconds_wall": 0.736, "error": null}
+{"id": "ja-2b-008", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "この 案件 、 山田 さん に アサイン し まし た 。", "seconds_audio": 3.03, "seconds_wall": 0.818, "error": null}
+{"id": "ja-1b-001", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I just grabbed an onigiri for lunch at my desk.", "seconds_audio": 2.952, "seconds_wall": 0.677, "error": null}
+{"id": "ja-1a-031", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'll meet you at the eki after work.", "seconds_audio": 2.534, "seconds_wall": 0.647, "error": null}
+{"id": "ja-2a-023", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "その ファイル 、 ウェアハウス の 人 に 送っ とい て 。", "seconds_audio": 3.03, "seconds_wall": 0.692, "error": null}
+{"id": "ja-2b-004", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "来週 の スケジュール もう 共有 し まし た 。", "seconds_audio": 2.952, "seconds_wall": 0.658, "error": null}
+{"id": "ja-2b-036", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "金曜 の 夜 に デプロイ する の は やめよう 。", "seconds_audio": 2.873, "seconds_wall": 0.626, "error": null}
+{"id": "ja-1a-009", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Did the Mitsumori from the vendor come in yet?", "seconds_audio": 2.612, "seconds_wall": 0.663, "error": null}
+{"id": "ja-3-042", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "If the client calls 、 折り返し 電話 するっ て 伝え て 。", "seconds_audio": 4.153, "seconds_wall": 0.705, "error": null}
+{"id": "ja-1b-013", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Just 頑張っ て 。 You're going to crush the pitch.", "seconds_audio": 3.997, "seconds_wall": 0.77, "error": null}
+{"id": "ja-1b-020", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I always end my emails with よろしく お 願い し ます.", "seconds_audio": 3.997, "seconds_wall": 0.697, "error": null}
+{"id": "ja-1b-019", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Everyone says, \"Otsukaresama.\" when they leave the office.", "seconds_audio": 3.422, "seconds_wall": 0.829, "error": null}
+{"id": "ja-1a-009", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Did the Mitsumori from the vendor come in yet?", "seconds_audio": 2.612, "seconds_wall": 0.705, "error": null}
+{"id": "ja-2a-003", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "正直 、 あの 会議 は 意味 なかっ た よ ね 。", "seconds_audio": 3.579, "seconds_wall": 0.68, "error": null}
+{"id": "ja-3-043", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "this bag is so annoying 。 原因 が 全然 わから ない 。", "seconds_audio": 4.545, "seconds_wall": 0.673, "error": null}
+{"id": "ja-3-007", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "お 客 さん が もう つい てる の で 、 Can you come down to the lobby?", "seconds_audio": 3.579, "seconds_wall": 0.824, "error": null}
+{"id": "ja-2a-031", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "この シップメント 、 いつ 届く 予定 です か ?", "seconds_audio": 3.109, "seconds_wall": 0.811, "error": null}
+{"id": "ja-2a-032", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "明日 は 歯 医者 に 行く から 午後 休み ます 。", "seconds_audio": 3.187, "seconds_wall": 0.708, "error": null}
+{"id": "ja-2a-017", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "プロモーション お めでとう 。 ついに 課長 だ ね 。", "seconds_audio": 3.344, "seconds_wall": 0.765, "error": null}
+{"id": "ja-1b-023", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Arbijo has to sign off on the budget.", "seconds_audio": 2.612, "seconds_wall": 0.683, "error": null}
+{"id": "ja-1a-001", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The studio for tomorrow's client call isn't ready yet.", "seconds_audio": 3.344, "seconds_wall": 0.733, "error": null}
+{"id": "ja-2b-027", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "送る 前 に 1 回 チェック し て もらえる ?", "seconds_audio": 2.795, "seconds_wall": 0.793, "error": null}
+{"id": "ja-1a-005", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "That K X O still needs a signature from legal.", "seconds_audio": 3.344, "seconds_wall": 0.86, "error": null}
+{"id": "ja-1b-038", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Sapporo in winter is beautiful, but freezing.", "seconds_audio": 3.997, "seconds_wall": 0.611, "error": null}
+{"id": "ja-2a-007", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "コア カー が 今日 休み だ から 代わり に 出る よ 。", "seconds_audio": 3.109, "seconds_wall": 0.726, "error": null}
+{"id": "ja-1b-047", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Their New Year's Hui is on the second Friday of January.", "seconds_audio": 3.344, "seconds_wall": 0.737, "error": null}
+{"id": "ja-1b-014", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Did you email Tanaka-san about the contract?", "seconds_audio": 2.873, "seconds_wall": 0.64, "error": null}
+{"id": "ja-1b-022", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "In Japan, Borensho is basically rule number one.", "seconds_audio": 4.545, "seconds_wall": 0.646, "error": null}
+{"id": "ja-3-045", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The deadline is tight 。 週末 も 働く こと に なり そう 。", "seconds_audio": 4.389, "seconds_wall": 0.713, "error": null}
+{"id": "ja-2b-001", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "明日 の ミー ティ ン グっ て 何時 から ?", "seconds_audio": 2.534, "seconds_wall": 0.663, "error": null}
+{"id": "ja-2b-014", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "進捗 、 チャット で アップデート し て くれる 。", "seconds_audio": 3.265, "seconds_wall": 0.723, "error": null}
+{"id": "ja-1a-035", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Let's just order bang bang for the team.", "seconds_audio": 2.456, "seconds_wall": 0.676, "error": null}
+{"id": "ja-3-015", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "面接 の 結果 が 出 たら 、 I'll let you know right away.", "seconds_audio": 3.422, "seconds_wall": 0.914, "error": null}
+{"id": "ja-1a-038", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Can someone double-check the shoes?", "seconds_audio": 2.456, "seconds_wall": 0.642, "error": null}
+{"id": "ja-3-034", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The new hire seems great. すごく 真面目 だ し 。", "seconds_audio": 3.997, "seconds_wall": 0.699, "error": null}
+{"id": "ja-1b-009", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm taking the bullet train to Kyoto for the client visit.", "seconds_audio": 3.109, "seconds_wall": 0.677, "error": null}
+{"id": "ja-3-008", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "契約 の 更新 は 来月 だ から", "seconds_audio": 4.624, "seconds_wall": 0.659, "error": null}
+{"id": "ja-3-037", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Don't worry about the invoice. 支払い は もう 済ん で ます 。", "seconds_audio": 3.736, "seconds_wall": 0.692, "error": null}
+{"id": "ja-3-032", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I can't make it tonight. 明日 の 朝 なら 大丈夫 です 。", "seconds_audio": 3.997, "seconds_wall": 0.707, "error": null}
+{"id": "ja-2b-017", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "クライアント に は 私 から フォロー アップ し て おき ます 。", "seconds_audio": 3.187, "seconds_wall": 0.845, "error": null}
+{"id": "ja-2b-011", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "金額 を もう 1度 コンファーム し て もらえ ます か ?", "seconds_audio": 3.03, "seconds_wall": 0.674, "error": null}
+{"id": "ja-3-046", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Please be on time tomorrow 。 取引 先 の 偉い 人 が 来る から 。", "seconds_audio": 4.232, "seconds_wall": 0.761, "error": null}
+{"id": "ja-2b-006", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "アジェンダ を 事前 に 送っ て おき ます ね 。", "seconds_audio": 2.534, "seconds_wall": 0.658, "error": null}
+{"id": "ja-1a-032", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "He's been at the bowling all morning with his kid.", "seconds_audio": 3.109, "seconds_wall": 0.738, "error": null}
+{"id": "ja-1a-043", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Sorry, I totally forgot our", "seconds_audio": 3.109, "seconds_wall": 0.62, "error": null}
+{"id": "ja-2b-044", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "FYI 、 明日 オフィス 閉まっ て ます 。", "seconds_audio": 3.265, "seconds_wall": 0.651, "error": null}
+{"id": "ja-2a-048", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "昨日 の 飲み会 楽しかっ た けど 、 今日 は ハング オーバー 。", "seconds_audio": 3.997, "seconds_wall": 0.759, "error": null}
+{"id": "ja-3-031", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We are landing rate 。 先 に 始め て て ください 。", "seconds_audio": 3.422, "seconds_wall": 0.681, "error": null}
+{"id": "ja-1a-016", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The charging key for my laptop is still at home.", "seconds_audio": 3.344, "seconds_wall": 0.698, "error": null}
+{"id": "ja-2b-015", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "次 の スライド で 数字 を 見せ ます 。", "seconds_audio": 2.534, "seconds_wall": 0.676, "error": null}
+{"id": "ja-2a-024", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "うち の グランド マザー が 来週 遊び に 来る の 。", "seconds_audio": 3.187, "seconds_wall": 1.066, "error": null}
+{"id": "ja-1b-001", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I just grabbed an onigiri for lunch at my desk.", "seconds_audio": 2.952, "seconds_wall": 0.735, "error": null}
+{"id": "ja-2a-001", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "アンブレラ 持っ て くる の を 忘れ ちゃっ た 。", "seconds_audio": 2.456, "seconds_wall": 0.662, "error": null}
+{"id": "ja-2b-012", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "インボイス 今月 末 まで に 送っ て ください 。", "seconds_audio": 3.265, "seconds_wall": 0.655, "error": null}
+{"id": "ja-3-017", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "ログ イン 画面 が 表示 さ れ ない ん だ けど 、 is it just me ?", "seconds_audio": 3.736, "seconds_wall": 0.756, "error": null}
+{"id": "ja-1a-025", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We should book the Kaigishitsu for the client demo.", "seconds_audio": 2.717, "seconds_wall": 0.626, "error": null}
+{"id": "ja-3-008", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "契約 の 更新 は 来月 だ から", "seconds_audio": 4.624, "seconds_wall": 0.647, "error": null}
+{"id": "ja-1a-015", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Grab your casa. It's pouring outside.", "seconds_audio": 2.873, "seconds_wall": 0.586, "error": null}
+{"id": "ja-1a-027", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I need to update my juice show with HR today.", "seconds_audio": 2.952, "seconds_wall": 0.671, "error": null}
+{"id": "ja-2b-020", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "今週 の タスク が 多 すぎ て 終わら ない 。", "seconds_audio": 3.03, "seconds_wall": 0.661, "error": null}
+{"id": "ja-2a-015", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "ネイバー の 工事 が うるさく て 集中 でき ない 。", "seconds_audio": 3.265, "seconds_wall": 0.694, "error": null}
+{"id": "ja-2a-020", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "明日 エアポート まで 迎え に 行く ね 。", "seconds_audio": 2.534, "seconds_wall": 0.666, "error": null}
+{"id": "ja-1b-024", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The shacho is joining the call at 4:00.", "seconds_audio": 2.795, "seconds_wall": 0.727, "error": null}
+{"id": "ja-3-009", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "資料 を 印刷 し て おい た の で 、 grab a copy before the meeting.", "seconds_audio": 4.153, "seconds_wall": 0.745, "error": null}
+{"id": "ja-2a-002", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "ウォレット を どこ に 置い た か 覚え て ない 。", "seconds_audio": 2.952, "seconds_wall": 0.681, "error": null}
+{"id": "ja-3-001", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "明日 の 会議 は 中止 に なっ た から 、 we can finally clear the backlog.", "seconds_audio": 4.702, "seconds_wall": 0.738, "error": null}
+{"id": "ja-1b-026", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The kickoff dinner is at an izakaya near the office.", "seconds_audio": 3.422, "seconds_wall": 0.637, "error": null}
+{"id": "ja-1a-050", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Who's in charge of the Kaike?", "seconds_audio": 2.142, "seconds_wall": 0.731, "error": null}
+{"id": "ja-2b-016", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "バジェット が もう 残っ て ない ん です よ 。", "seconds_audio": 2.873, "seconds_wall": 0.657, "error": null}
+{"id": "ja-2a-008", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "ヘッド エイク は ひどく て 今日 は 在宅 に し ます 。", "seconds_audio": 3.579, "seconds_wall": 0.67, "error": null}
+{"id": "ja-2a-013", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "シグネチャー が まだ もらえ て ない ん です 。", "seconds_audio": 2.873, "seconds_wall": 0.677, "error": null}
+{"id": "ja-2b-034", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "その 件 、 チケット を 切っ て おき ます ね 。", "seconds_audio": 2.612, "seconds_wall": 0.8, "error": null}
+{"id": "ja-1b-005", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The client dinner is in Shibuya at 7:00.", "seconds_audio": 2.952, "seconds_wall": 0.648, "error": null}
+{"id": "ja-1b-018", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Let's do the team how I meet next Saturday.", "seconds_audio": 2.534, "seconds_wall": 1.131, "error": null}
+{"id": "ja-2b-012", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "インボイス 、 今月 末 まで に 送っ て ください 。", "seconds_audio": 3.265, "seconds_wall": 0.671, "error": null}
+{"id": "ja-3-049", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I need more コーヒー 。 昨日 ほとんど 寝 て ない ん だ よ ね 。", "seconds_audio": 4.389, "seconds_wall": 0.69, "error": null}
+{"id": "ja-1b-027", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I had miso soup and rice before the early call.", "seconds_audio": 3.03, "seconds_wall": 0.644, "error": null}
+{"id": "ja-2a-045", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "まあ 色々 あっ た けど 、 anyway 。", "seconds_audio": 2.795, "seconds_wall": 0.614, "error": null}
+{"id": "ja-2b-037", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "本番 で また バグ が 出 た みたい 。", "seconds_audio": 2.717, "seconds_wall": 0.678, "error": null}
+{"id": "ja-1b-041", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Learning proper Kegel is the hardest part of my new job.", "seconds_audio": 3.997, "seconds_wall": 0.697, "error": null}
+{"id": "ja-3-019", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "出張 の 日程 が 変わっ た の で 、 I need to rebook my flight.", "seconds_audio": 4.075, "seconds_wall": 0.769, "error": null}
+{"id": "ja-2a-007", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "コ ワーカー が 今日 休み だ から 代わり に 出る よ 。", "seconds_audio": 3.109, "seconds_wall": 0.708, "error": null}
+{"id": "ja-2b-049", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "次 の マイルストーン は 3 月 末 です 。", "seconds_audio": 2.952, "seconds_wall": 0.636, "error": null}
+{"id": "ja-2b-024", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "新人 の オン ボーディング 、 誰 が 担当 する ?", "seconds_audio": 3.344, "seconds_wall": 0.704, "error": null}
+{"id": "ja-2a-033", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "あの 会議 、 本当 に オーク ワード だっ た ね 。", "seconds_audio": 3.187, "seconds_wall": 0.657, "error": null}
+{"id": "ja-2a-014", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "ブレックファースト 食べる 時間 なかっ た 。", "seconds_audio": 3.03, "seconds_wall": 0.694, "error": null}
+{"id": "ja-1b-017", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Our Bounenkai is booked for the 20th.", "seconds_audio": 2.612, "seconds_wall": 0.667, "error": null}
+{"id": "ja-2a-049", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "その 数字 、 どう 見 て も サスピシャス だ よ ね 。", "seconds_audio": 3.579, "seconds_wall": 0.768, "error": null}
+{"id": "ja-2b-002", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "デッドライン 金曜日 に 伸び たって 。", "seconds_audio": 3.109, "seconds_wall": 0.877, "error": null}
+{"id": "ja-2b-031", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Stand up 。 今日 は 5 分 で 終わら せよう 。", "seconds_audio": 2.952, "seconds_wall": 0.824, "error": null}
+{"id": "ja-1a-034", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I can't find my ying yang anywhere today.", "seconds_audio": 2.873, "seconds_wall": 0.803, "error": null}
+{"id": "ja-1b-002", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Okonomiyaki is the move after the offside.", "seconds_audio": 3.03, "seconds_wall": 0.671, "error": null}
+{"id": "ja-2a-019", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "この ドロワー に 予備 の 鍵 が 入っ て ます 。", "seconds_audio": 2.795, "seconds_wall": 0.693, "error": null}
+{"id": "ja-2b-007", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "今期 の KPI 、 ちょっと 厳しく ない ?", "seconds_audio": 3.187, "seconds_wall": 0.678, "error": null}
+{"id": "ja-2b-004", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "来週 の スケジュール もう 共有 し まし た 。", "seconds_audio": 2.952, "seconds_wall": 0.64, "error": null}
+{"id": "ja-2a-046", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "この アプリ 、 ログ イン する たび に 落ちる の 。", "seconds_audio": 4.153, "seconds_wall": 0.659, "error": null}
+{"id": "ja-2b-044", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "FYI 、 明日 オフィス 閉まっ て ます 。", "seconds_audio": 3.265, "seconds_wall": 0.7, "error": null}
+{"id": "ja-3-044", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Let's celebrate after the launch 。 焼肉 で も 行こう よ 。", "seconds_audio": 3.892, "seconds_wall": 0.671, "error": null}
+{"id": "ja-1b-003", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Let's grab takoyaki near the station after work.", "seconds_audio": 2.952, "seconds_wall": 0.811, "error": null}
+{"id": "ja-2b-027", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "送る 前 に 1 回 チェック し て もらえる ?", "seconds_audio": 2.795, "seconds_wall": 0.716, "error": null}
+{"id": "ja-2b-035", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "テスト 通っ たら マージ し ちゃっ て いい よ 。", "seconds_audio": 2.456, "seconds_wall": 0.711, "error": null}
+{"id": "ja-3-025", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "先方 から の 返信 が まだ 来 ない の で 、 should I call them directly?", "seconds_audio": 5.172, "seconds_wall": 0.729, "error": null}
+{"id": "ja-3-011", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "新しい 担当 者 が 決まっ たら 、 I'll introduce you over email.", "seconds_audio": 3.997, "seconds_wall": 0.735, "error": null}
+{"id": "ja-2b-047", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "今 は リソース が 足り ない ん です よ 。", "seconds_audio": 2.612, "seconds_wall": 0.743, "error": null}
+{"id": "ja-1b-048", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My whole pie is handling the slides this time.", "seconds_audio": 3.03, "seconds_wall": 0.8, "error": null}
+{"id": "ja-3-014", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "社長 の 承認 が 必要 な の で 、 this might take a few days.", "seconds_audio": 4.075, "seconds_wall": 0.681, "error": null}
+{"id": "ja-1b-036", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm commuting from Yokohama to Akihabara everyday now.", "seconds_audio": 3.892, "seconds_wall": 0.726, "error": null}
+{"id": "ja-2a-024", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "うち の グランド マザー が 来週 遊び に 来る の 。", "seconds_audio": 3.187, "seconds_wall": 0.676, "error": null}
+{"id": "ja-1b-031", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The team dinner is somewhere in Roppongi tonight.", "seconds_audio": 3.109, "seconds_wall": 0.676, "error": null}
+{"id": "ja-3-040", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The office is freezing today. ウィンドウ 開け て も いい ?", "seconds_audio": 4.232, "seconds_wall": 0.713, "error": null}
+{"id": "ja-1a-020", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We have a shimekirion Friday for the pitch deck.", "seconds_audio": 3.03, "seconds_wall": 0.616, "error": null}
+{"id": "ja-2a-042", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "この ホテル 、 思っ た より エクスペンシブ 。", "seconds_audio": 3.344, "seconds_wall": 0.68, "error": null}
+{"id": "ja-1a-013", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My cat died right before the client call.", "seconds_audio": 3.187, "seconds_wall": 0.637, "error": null}
+{"id": "ja-1b-007", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Our Osaka team wants to meet near Mueta.", "seconds_audio": 3.03, "seconds_wall": 0.629, "error": null}
+{"id": "ja-2a-026", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "その メディシン 食後 に 飲ん で ね 。", "seconds_audio": 2.612, "seconds_wall": 0.655, "error": null}
+{"id": "ja-1a-011", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The 10 key looks bad for the offside tomorrow.", "seconds_audio": 3.422, "seconds_wall": 0.681, "error": null}
+{"id": "ja-3-045", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The deadline is tight 。 週末 も 働く こと に なり そう 。", "seconds_audio": 4.389, "seconds_wall": 0.706, "error": null}
+{"id": "ja-2b-045", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "部長 を CC に 入れ て おい て ください 。", "seconds_audio": 2.612, "seconds_wall": 0.653, "error": null}
+{"id": "ja-1a-012", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Your medicine ran out, so I ordered more.", "seconds_audio": 3.187, "seconds_wall": 0.63, "error": null}
+{"id": "ja-2b-013", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "夕べ だ から 今日 の 撮影 は キャンセル に なっ た 。", "seconds_audio": 3.265, "seconds_wall": 0.688, "error": null}
+{"id": "ja-2a-050", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "部長 の 説明 全然 コンベンシング じゃ なかっ た 。", "seconds_audio": 3.814, "seconds_wall": 0.642, "error": null}
+{"id": "ja-1b-012", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My senpai showed me how the expense system works.", "seconds_audio": 3.5, "seconds_wall": 0.665, "error": null}
+{"id": "ja-1b-037", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The team trip is to Osaka this year.", "seconds_audio": 2.534, "seconds_wall": 0.638, "error": null}
+{"id": "ja-1a-038", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Can someone double-check the shoes?", "seconds_audio": 2.456, "seconds_wall": 0.636, "error": null}
+{"id": "ja-1b-006", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Shinjuku Station is a maze during rush hour.", "seconds_audio": 3.422, "seconds_wall": 0.775, "error": null}
+{"id": "ja-3-011", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "新しい 担当 者 が 決まっ たら 、 I'll introduce you over email.", "seconds_audio": 3.997, "seconds_wall": 0.731, "error": null}
+{"id": "ja-2b-021", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "新しい プロジェクト 、 誰 が リード する の ?", "seconds_audio": 3.03, "seconds_wall": 0.757, "error": null}
+{"id": "ja-1b-007", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Our Osaka team wants to meet near Mueta.", "seconds_audio": 3.03, "seconds_wall": 0.635, "error": null}
+{"id": "ja-1a-032", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "He's been at the bowling all morning with his kid.", "seconds_audio": 3.109, "seconds_wall": 0.675, "error": null}
+{"id": "ja-2a-043", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "あの 新人 すごく ポライト だ ね 。", "seconds_audio": 2.952, "seconds_wall": 0.65, "error": null}
+{"id": "ja-3-023", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "納期 に 間に合わ ない か も しれ ない の で 、 let's want the client now.", "seconds_audio": 4.31, "seconds_wall": 0.836, "error": null}
+{"id": "ja-2b-035", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "テスト 通っ たら マージ し ちゃっ て いい よ 。", "seconds_audio": 2.456, "seconds_wall": 0.706, "error": null}
+{"id": "ja-1b-002", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Okonomiyaki is the move after the offside.", "seconds_audio": 3.03, "seconds_wall": 0.683, "error": null}
+{"id": "ja-3-017", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "ログ イン 画面 が 表示 さ れ ない ん だ けど 、 is it just me?", "seconds_audio": 3.736, "seconds_wall": 0.703, "error": null}
+{"id": "es-1b-041", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My suegra is visiting, so I'm logging off early.", "seconds_audio": 3.265, "seconds_wall": 0.675, "error": null}
+{"id": "es-1b-023", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The product launch is at the Zocalo this year.", "seconds_audio": 2.534, "seconds_wall": 0.713, "error": null}
+{"id": "es-3-038", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'll be late to stand up. Estoy atorado en el tráfico.", "seconds_audio": 3.736, "seconds_wall": 0.727, "error": null}
+{"id": "es-2a-037", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Hoy salgo temprano, tengo cita con el doctor y estoy tired.", "seconds_audio": 4.78, "seconds_wall": 0.782, "error": null}
+{"id": "es-1b-008", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The Madrid team took us out for salmorejo after the pitch.", "seconds_audio": 3.422, "seconds_wall": 0.805, "error": null}
+{"id": "es-2a-050", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "No me gusta cómo quedó el logo, está ugly.", "seconds_audio": 3.422, "seconds_wall": 0.657, "error": null}
+{"id": "es-2b-010", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Necesito un update del proyecto para el lunes.", "seconds_audio": 3.03, "seconds_wall": 0.681, "error": null}
+{"id": "es-1a-019", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Can you grab the Yavis before you leave the office?", "seconds_audio": 2.612, "seconds_wall": 0.766, "error": null}
+{"id": "es-3-019", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Mi jefe quiere los reportes listos before he flies to Chicago.", "seconds_audio": 4.232, "seconds_wall": 0.744, "error": null}
+{"id": "es-2a-002", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.657, "seconds_wall": 0.662, "error": null}
+{"id": "es-1b-046", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We're cutting the Rosca de Reyes in the break room at 4:00.", "seconds_audio": 3.109, "seconds_wall": 0.747, "error": null}
+{"id": "es-1a-023", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Please check the presupuesto before we send it to finance.", "seconds_audio": 3.187, "seconds_wall": 0.614, "error": null}
+{"id": "es-1a-022", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Sorry, I'm late. The reunión ran over by 40 minutes.", "seconds_audio": 4.075, "seconds_wall": 0.729, "error": null}
+{"id": "es-3-023", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Tengo que recoger a mi hija a las 4.", "seconds_audio": 4.075, "seconds_wall": 0.682, "error": null}
+{"id": "es-1a-041", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'll finish the report after lunch. Tengo hambre.", "seconds_audio": 3.109, "seconds_wall": 0.772, "error": null}
+{"id": "es-1b-019", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm meeting the client for coffee in Coyoacán.", "seconds_audio": 2.534, "seconds_wall": 0.811, "error": null}
+{"id": "es-2b-042", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "La agencia se encarga del branding de la nueva marca.", "seconds_audio": 3.422, "seconds_wall": 0.709, "error": null}
+{"id": "es-3-047", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The vendor finally delivered, pero la mitad venía dañada.", "seconds_audio": 4.232, "seconds_wall": 0.668, "error": null}
+{"id": "es-3-049", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The app crashed during the pitch. Qué vergüenza con el cliente nuevo.", "seconds_audio": 4.467, "seconds_wall": 0.738, "error": null}
+{"id": "es-1a-028", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Somebody broke the new pantalla in the conference room.", "seconds_audio": 3.109, "seconds_wall": 0.669, "error": null}
+{"id": "es-1a-035", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.873, "seconds_wall": 0.631, "error": null}
+{"id": "es-1a-047", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Don't forget to bring the charger to the oficina.", "seconds_audio": 2.612, "seconds_wall": 0.668, "error": null}
+{"id": "es-3-008", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Mi hijo está enfermo hoy, so I'm working from home.", "seconds_audio": 4.075, "seconds_wall": 0.691, "error": null}
+{"id": "es-3-032", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The invoice is overdue. Hay que llamarles otra vez.", "seconds_audio": 3.579, "seconds_wall": 0.874, "error": null}
+{"id": "es-3-006", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "No me gusta el nuevo diseño.", "seconds_audio": 3.892, "seconds_wall": 0.787, "error": null}
+{"id": "es-2b-009", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Hagamos una call rápida a las 3.", "seconds_audio": 2.22, "seconds_wall": 0.755, "error": null}
+{"id": "es-3-010", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Si nos aprueban el presupuesto, we can hire two more developers.", "seconds_audio": 4.389, "seconds_wall": 0.698, "error": null}
+{"id": "es-3-015", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Necesito que alguien revise el código.", "seconds_audio": 4.232, "seconds_wall": 0.641, "error": null}
+{"id": "es-2a-043", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Hay que limpiar la sala, quedó muy dirty.", "seconds_audio": 3.109, "seconds_wall": 0.683, "error": null}
+{"id": "es-1a-020", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We need a new contrato before the client signs anything.", "seconds_audio": 3.657, "seconds_wall": 0.618, "error": null}
+{"id": "es-1a-050", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We'll go over the numbers together. tranquilo", "seconds_audio": 2.952, "seconds_wall": 0.581, "error": null}
+{"id": "es-2a-013", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Yesterday hablé con el contador sobre los impuestos.", "seconds_audio": 3.344, "seconds_wall": 1.355, "error": null}
+{"id": "es-3-033", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm working from home today porque mi carro no prende.", "seconds_audio": 3.344, "seconds_wall": 0.699, "error": null}
+{"id": "es-1a-011", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Órale, let's ship it then and see what happens.", "seconds_audio": 2.952, "seconds_wall": 0.69, "error": null}
+{"id": "es-2b-044", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Hay que hacer reschedule de la junta con finanzas.", "seconds_audio": 3.109, "seconds_wall": 0.814, "error": null}
+{"id": "es-2a-048", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ya cerramos el trato con el cliente.", "seconds_audio": 3.736, "seconds_wall": 0.649, "error": null}
+{"id": "es-1b-038", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Doña Carmen from accounting approved the invoice.", "seconds_audio": 3.265, "seconds_wall": 0.751, "error": null}
+{"id": "es-2a-028", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "No encuentro las keys de la oficina por ningún lado.", "seconds_audio": 3.265, "seconds_wall": 0.656, "error": null}
+{"id": "es-3-016", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "La oficina nueva está bien bonita.", "seconds_audio": 4.78, "seconds_wall": 0.687, "error": null}
+{"id": "es-2a-038", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "La presentación del lunes salió really well.", "seconds_audio": 3.344, "seconds_wall": 0.795, "error": null}
+{"id": "es-3-041", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The printer is broken again. Que alguien llame al técnico.", "seconds_audio": 3.814, "seconds_wall": 0.684, "error": null}
+{"id": "es-2b-007", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Déjame chequear el calendario y te confirmo.", "seconds_audio": 2.717, "seconds_wall": 0.719, "error": null}
+{"id": "es-1b-027", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Our Madrid office is right by Atocha station.", "seconds_audio": 2.952, "seconds_wall": 0.666, "error": null}
+{"id": "es-2a-018", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El cliente está muy angry por el retraso.", "seconds_audio": 3.422, "seconds_wall": 0.662, "error": null}
+{"id": "es-3-050", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My mom is visiting this weekend, así que voy a estar desconectada el sábado.", "seconds_audio": 5.094, "seconds_wall": 1.188, "error": null}
+{"id": "es-1a-049", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Honestly, this quarter was a total disaster.", "seconds_audio": 3.422, "seconds_wall": 0.623, "error": null}
+{"id": "es-3-044", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The client wants changes, pero ya no tenemos tiempo ni dinero.", "seconds_audio": 4.702, "seconds_wall": 0.837, "error": null}
+{"id": "es-1b-004", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Lunch today is pozole at the place across the street.", "seconds_audio": 3.5, "seconds_wall": 0.683, "error": null}
+{"id": "es-3-007", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Hay que revisar los números otra vez.", "seconds_audio": 4.075, "seconds_wall": 0.641, "error": null}
+{"id": "es-3-010", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Si nos aprueban el presupuesto, we can hire two more developers.", "seconds_audio": 4.389, "seconds_wall": 0.722, "error": null}
+{"id": "es-1a-022", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Sorry, I'm late. The reunion ran over by 40 minutes.", "seconds_audio": 4.075, "seconds_wall": 0.738, "error": null}
+{"id": "es-2b-049", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Le di like a la publicación del cliente.", "seconds_audio": 2.612, "seconds_wall": 0.638, "error": null}
+{"id": "es-1a-042", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We got the contract, so let's celebrate el viernes.", "seconds_audio": 3.736, "seconds_wall": 0.752, "error": null}
+{"id": "es-2a-032", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "La sala de juntas está freezing, sube la calefacción.", "seconds_audio": 3.997, "seconds_wall": 0.708, "error": null}
+{"id": "es-2a-032", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "La sala de juntas está freezing, sube la calefacción.", "seconds_audio": 3.997, "seconds_wall": 0.658, "error": null}
+{"id": "es-3-022", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Los clientes de Monterrey están contentos. So, let's keep the same team.", "seconds_audio": 4.624, "seconds_wall": 0.861, "error": null}
+{"id": "es-3-035", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We missed the deadline, pero el licenciado fue muy comprensivo.", "seconds_audio": 4.389, "seconds_wall": 0.754, "error": null}
+{"id": "es-1b-012", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We ordered a hiaco for the whole team today.", "seconds_audio": 2.873, "seconds_wall": 0.795, "error": null}
+{"id": "es-1a-035", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.873, "seconds_wall": 0.657, "error": null}
+{"id": "es-1a-021", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'll put the factura in the shared folder today.", "seconds_audio": 2.534, "seconds_wall": 0.742, "error": null}
+{"id": "es-2a-013", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Yesterday hablé con el contador sobre los impuestos.", "seconds_audio": 3.344, "seconds_wall": 0.681, "error": null}
+{"id": "es-1b-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I was coding until the madrugada to fix that bug.", "seconds_audio": 3.187, "seconds_wall": 0.739, "error": null}
+{"id": "es-2a-006", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Tomorrow te mando la propuesta final sin falta.", "seconds_audio": 3.187, "seconds_wall": 0.633, "error": null}
+{"id": "es-2b-039", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Estoy full de pendientes esta semana, no puedo.", "seconds_audio": 3.5, "seconds_wall": 0.685, "error": null}
+{"id": "es-2a-006", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Tomorrow te mando la propuesta final sin falta.", "seconds_audio": 3.187, "seconds_wall": 0.643, "error": null}
+{"id": "es-1b-038", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Doña Carmen from accounting approved the invoice.", "seconds_audio": 3.265, "seconds_wall": 0.612, "error": null}
+{"id": "es-2b-003", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Mándame tu feedback antes de la junta.", "seconds_audio": 2.377, "seconds_wall": 0.703, "error": null}
+{"id": "es-2b-025", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Hay que hacer networking en la conferencia.", "seconds_audio": 2.612, "seconds_wall": 0.61, "error": null}
+{"id": "es-1b-009", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Let's get sopes near the office after the sprint review.", "seconds_audio": 3.109, "seconds_wall": 0.735, "error": null}
+{"id": "es-2b-030", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El freelancer entrega los diseños mañana.", "seconds_audio": 2.873, "seconds_wall": 0.702, "error": null}
+{"id": "es-2a-019", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "¿Alguien me presta una pen para firmar?", "seconds_audio": 2.299, "seconds_wall": 0.642, "error": null}
+{"id": "es-1a-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I can't make the call. I'm stuck in tráfico.", "seconds_audio": 3.109, "seconds_wall": 0.688, "error": null}
+{"id": "es-2b-045", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El timo de ventas está muy motivado este mes.", "seconds_audio": 3.187, "seconds_wall": 0.658, "error": null}
+{"id": "es-2a-043", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Hay que limpiar la sala, quedó muy dirty.", "seconds_audio": 3.109, "seconds_wall": 0.73, "error": null}
+{"id": "es-2b-041", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El checklist de lanzamiento ya está en la carpeta.", "seconds_audio": 3.03, "seconds_wall": 0.653, "error": null}
+{"id": "es-1a-032", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Let's roll it out despacio, so nothing breaks in production.", "seconds_audio": 4.075, "seconds_wall": 0.723, "error": null}
+{"id": "es-3-003", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El servidor se cayó anoche, so the demo is postponed.", "seconds_audio": 4.467, "seconds_wall": 0.742, "error": null}
+{"id": "es-2b-017", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Necesitamos agendar el kickoff con el cliente.", "seconds_audio": 3.03, "seconds_wall": 0.631, "error": null}
+{"id": "es-1b-022", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Traffic on Periférico made me late for the demo.", "seconds_audio": 3.344, "seconds_wall": 0.896, "error": null}
+{"id": "es-1b-039", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Don Roberto still signs every contract by hand.", "seconds_audio": 3.657, "seconds_wall": 0.685, "error": null}
+{"id": "es-3-005", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Cuando llegue el contrato firmado, let me know right away.", "seconds_audio": 3.5, "seconds_wall": 0.753, "error": null}
+{"id": "es-1a-029", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I told the client we'd have a draft by Monday.", "seconds_audio": 2.717, "seconds_wall": 0.761, "error": null}
+{"id": "es-1b-001", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Let's grab chilaquiles before the client meeting.", "seconds_audio": 2.534, "seconds_wall": 0.732, "error": null}
+{"id": "es-1b-016", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The office kitchen always has café de olla on Mondays.", "seconds_audio": 3.657, "seconds_wall": 0.714, "error": null}
+{"id": "es-1a-048", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The vendor promised the shipment by the end of the mess.", "seconds_audio": 3.187, "seconds_wall": 0.762, "error": null}
+{"id": "es-2a-031", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Tenemos que llegar early para preparar la sala.", "seconds_audio": 3.03, "seconds_wall": 0.68, "error": null}
+{"id": "es-1a-009", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ya sé, the numbers don't look great this month.", "seconds_audio": 3.187, "seconds_wall": 0.711, "error": null}
+{"id": "es-2a-010", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Finalmente llegó el pago del cliente de Monterrey.", "seconds_audio": 3.109, "seconds_wall": 0.637, "error": null}
+{"id": "es-1a-046", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm working from home tomorrow because my kid is enfermo.", "seconds_audio": 3.814, "seconds_wall": 0.753, "error": null}
+{"id": "es-2a-044", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Revisa el contrato otra vez, algo se ve weird.", "seconds_audio": 3.736, "seconds_wall": 0.727, "error": null}
+{"id": "es-3-033", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm working from home today. Porque mi carro no prende.", "seconds_audio": 3.344, "seconds_wall": 0.638, "error": null}
+{"id": "es-2a-011", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Luckily, el servidor no se cayó durante la demo.", "seconds_audio": 3.344, "seconds_wall": 0.651, "error": null}
+{"id": "es-2b-041", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El checklist de lanzamiento ya está en la carpeta.", "seconds_audio": 3.03, "seconds_wall": 0.633, "error": null}
+{"id": "es-1b-007", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Can we order cochinita pibil for the offsite?", "seconds_audio": 2.717, "seconds_wall": 0.707, "error": null}
+{"id": "es-3-039", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The design is almost done, nomás faltan los colores.", "seconds_audio": 3.579, "seconds_wall": 0.719, "error": null}
+{"id": "es-1a-017", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Tell the team the jefe wants it by Friday.", "seconds_audio": 2.534, "seconds_wall": 0.619, "error": null}
+{"id": "es-2a-047", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El proveedor dice que el pedido llega next week.", "seconds_audio": 3.187, "seconds_wall": 0.685, "error": null}
+{"id": "es-2a-022", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El reporte está casi ready, no más falta revisarlo.", "seconds_audio": 3.657, "seconds_wall": 0.793, "error": null}
+{"id": "es-1b-014", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We should cater chiles en nogada for the client dinner.", "seconds_audio": 3.187, "seconds_wall": 0.652, "error": null}
+{"id": "es-3-040", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Send me the file when you can. Lo necesito antes del almuerzo.", "seconds_audio": 4.075, "seconds_wall": 0.755, "error": null}
+{"id": "es-3-029", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'll review the contract tonight y mañana te mando mis comentarios.", "seconds_audio": 4.075, "seconds_wall": 0.755, "error": null}
+{"id": "es-1b-007", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Can we order cochinita pibil for the offsite?", "seconds_audio": 2.717, "seconds_wall": 0.709, "error": null}
+{"id": "es-2a-003", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Basically, el proyecto está atrasado 2 semanas.", "seconds_audio": 3.892, "seconds_wall": 0.661, "error": null}
+{"id": "es-1a-024", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm honestly so cansada after that client call.", "seconds_audio": 3.997, "seconds_wall": 0.778, "error": null}
+{"id": "es-2b-005", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "¿Le puedes hacer el follow up al cliente?", "seconds_audio": 2.456, "seconds_wall": 0.635, "error": null}
+{"id": "es-1a-039", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The new intern is honestly very trabajador.", "seconds_audio": 3.344, "seconds_wall": 0.603, "error": null}
+{"id": "es-3-016", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "La oficina nueva está bien bonita. You guys have to come see it.", "seconds_audio": 4.78, "seconds_wall": 0.78, "error": null}
+{"id": "es-2b-006", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "No tenemos budget para otra contratación este año.", "seconds_audio": 3.344, "seconds_wall": 0.641, "error": null}
+{"id": "es-2b-015", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El onboarding de los nuevos empieza el lunes.", "seconds_audio": 2.952, "seconds_wall": 0.708, "error": null}
+{"id": "es-3-048", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We need more people on this. Todos ya están agotados.", "seconds_audio": 4.153, "seconds_wall": 0.741, "error": null}
+{"id": "es-3-044", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The client wants changes, pero ya no tenemos tiempo ni dinero.", "seconds_audio": 4.702, "seconds_wall": 0.665, "error": null}
+{"id": "es-1a-018", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I left the cuaderno with all my notes at the office.", "seconds_audio": 3.265, "seconds_wall": 0.707, "error": null}
+{"id": "es-1a-010", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Neta, that was the longest meeting ever.", "seconds_audio": 3.265, "seconds_wall": 0.648, "error": null}
+{"id": "es-3-015", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Necesito que alguien revise el código.", "seconds_audio": 4.232, "seconds_wall": 0.652, "error": null}
+{"id": "es-2a-050", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "No me gusta cómo quedó el logo, está ugly.", "seconds_audio": 3.422, "seconds_wall": 0.664, "error": null}
+{"id": "es-1b-019", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm meeting the client for coffee in Coyoacán.", "seconds_audio": 2.534, "seconds_wall": 0.722, "error": null}
+{"id": "es-1a-037", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I can't make the call. I'm stuck in traffico.", "seconds_audio": 3.109, "seconds_wall": 0.752, "error": null}
+{"id": "es-2b-030", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El freelancer entrega los diseños mañana.", "seconds_audio": 2.873, "seconds_wall": 0.637, "error": null}
+{"id": "es-2b-014", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Hay que hacer un brainstorming para la campaña.", "seconds_audio": 2.717, "seconds_wall": 0.729, "error": null}
+{"id": "es-2a-048", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ya cerramos el trato con el cliente.", "seconds_audio": 3.736, "seconds_wall": 0.688, "error": null}
+{"id": "es-3-020", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ya se acabó el café en la cocina.", "seconds_audio": 3.892, "seconds_wall": 0.632, "error": null}
+{"id": "es-3-028", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We can launch on Monday si el equipo termina las pruebas.", "seconds_audio": 3.657, "seconds_wall": 0.712, "error": null}
+{"id": "es-3-043", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I talk to the landlord. Dice que el alquiler sube en enero.", "seconds_audio": 4.232, "seconds_wall": 0.689, "error": null}
+{"id": "es-2b-012", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El KPI principal este trimestre es la retención.", "seconds_audio": 3.736, "seconds_wall": 0.667, "error": null}
+{"id": "es-1a-005", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Oigan, the deadline move to Thursday.", "seconds_audio": 2.717, "seconds_wall": 0.723, "error": null}
+{"id": "es-2a-033", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ese cliente es muy dificulto de convencer.", "seconds_audio": 3.187, "seconds_wall": 0.683, "error": null}
+{"id": "es-2b-043", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El cliente ya pagó el invoice de octubre.", "seconds_audio": 2.717, "seconds_wall": 0.649, "error": null}
+{"id": "es-3-030", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The client loved the demo. Nos quieren contratar para otro proyecto.", "seconds_audio": 4.545, "seconds_wall": 0.693, "error": null}
+{"id": "es-1b-015", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'll grab a torta ahogada before my flight.", "seconds_audio": 2.534, "seconds_wall": 0.68, "error": null}
+{"id": "es-2a-010", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Finalmente llegó el pago del cliente de Monterrey.", "seconds_audio": 3.109, "seconds_wall": 0.691, "error": null}
+{"id": "es-1b-001", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Let's grab chilaquiles before the client meeting.", "seconds_audio": 2.534, "seconds_wall": 0.717, "error": null}
+{"id": "es-2a-004", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Seriously, ¿otra junta a las 6 de la tarde?", "seconds_audio": 3.344, "seconds_wall": 0.629, "error": null}
+{"id": "es-1b-022", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Traffic on Periférico made me late for the demo.", "seconds_audio": 3.344, "seconds_wall": 0.689, "error": null}
+{"id": "es-1b-013", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Our Argentine partners grilled choripán for everyone.", "seconds_audio": 3.344, "seconds_wall": 0.676, "error": null}
+{"id": "es-1a-050", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We'll go over the numbers together. tranquilo", "seconds_audio": 2.952, "seconds_wall": 0.628, "error": null}
+{"id": "es-1b-044", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The ingeniero from the vendor is coming on Tuesday.", "seconds_audio": 3.265, "seconds_wall": 0.684, "error": null}
+{"id": "es-1b-047", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My Colombian co-worker calls everyone parce.", "seconds_audio": 3.187, "seconds_wall": 0.654, "error": null}
+{"id": "es-3-038", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'll be late to stand up. Estoy atorado en el tráfico.", "seconds_audio": 3.736, "seconds_wall": 0.693, "error": null}
+{"id": "es-2b-027", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Tuvimos que hacer rollbacks de la última versión.", "seconds_audio": 2.873, "seconds_wall": 0.665, "error": null}
+{"id": "es-2a-012", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Hopefully nos aprueban el presupuesto el lunes.", "seconds_audio": 3.187, "seconds_wall": 0.707, "error": null}
+{"id": "es-2a-024", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ese proveedor siempre es bien slow para contestar.", "seconds_audio": 3.814, "seconds_wall": 0.611, "error": null}
+{"id": "es-2b-029", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "La startup ya levantó su primera ronda de inversión.", "seconds_audio": 3.5, "seconds_wall": 0.764, "error": null}
+{"id": "es-3-048", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We need more people on this. Todos ya están agotados.", "seconds_audio": 4.153, "seconds_wall": 0.704, "error": null}
+{"id": "es-2a-030", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ahorita te mando la red del cliente por WhatsApp.", "seconds_audio": 2.952, "seconds_wall": 0.643, "error": null}
+{"id": "es-3-001", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Si el cliente no paga a tiempo", "seconds_audio": 3.814, "seconds_wall": 0.683, "error": null}
+{"id": "es-1a-049", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Honestly, this quarter was a total disaster.", "seconds_audio": 3.422, "seconds_wall": 0.795, "error": null}
+{"id": "es-2a-026", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 3.579, "seconds_wall": 0.654, "error": null}
+{"id": "es-1a-040", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Send me the final version when it's ready, porfa.", "seconds_audio": 2.717, "seconds_wall": 0.727, "error": null}
+{"id": "es-3-031", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Let's grab lunch after this. Tengo muchísima hambre.", "seconds_audio": 3.579, "seconds_wall": 0.703, "error": null}
+{"id": "es-2b-017", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Necesitamos agendar el kickoff con el cliente.", "seconds_audio": 3.03, "seconds_wall": 0.707, "error": null}
+{"id": "es-2a-049", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Esa propuesta nos va a salir muy expensive.", "seconds_audio": 3.265, "seconds_wall": 0.661, "error": null}
+{"id": "es-1a-025", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We have a lot of chamba this week. So, no long lunches.", "seconds_audio": 3.814, "seconds_wall": 0.685, "error": null}
+{"id": "es-1a-032", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Let's roll it out despacio, so nothing breaks in production.", "seconds_audio": 4.075, "seconds_wall": 0.71, "error": null}
+{"id": "es-1b-010", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Somebody brought gunchas for the morning meeting.", "seconds_audio": 2.612, "seconds_wall": 0.644, "error": null}
+{"id": "es-3-014", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Nos falta gente en el equipo.", "seconds_audio": 4.153, "seconds_wall": 0.66, "error": null}
+{"id": "es-2a-015", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Whatever, mándale el archivo como está.", "seconds_audio": 2.534, "seconds_wall": 0.725, "error": null}
+{"id": "es-1b-026", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Let's do the team dinner on Paseo de la Reforma.", "seconds_audio": 3.03, "seconds_wall": 0.706, "error": null}
+{"id": "es-1a-036", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We finally close the deal. So, felicidades.", "seconds_audio": 3.657, "seconds_wall": 0.65, "error": null}
+{"id": "es-1a-014", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Menos mal the server came back up before the demo.", "seconds_audio": 3.5, "seconds_wall": 0.702, "error": null}
+{"id": "es-2b-002", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El deadline es el viernes y no hay prórroga.", "seconds_audio": 3.579, "seconds_wall": 0.664, "error": null}
+{"id": "es-2b-032", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Hay que hacer un benchmark de la competencia.", "seconds_audio": 2.717, "seconds_wall": 0.717, "error": null}
+{"id": "es-1a-007", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ojalá, the budget gets approved this week.", "seconds_audio": 3.03, "seconds_wall": 0.664, "error": null}
+{"id": "es-1b-008", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The Madrid team took us out for salmorejo after the pitch.", "seconds_audio": 3.422, "seconds_wall": 0.678, "error": null}
+{"id": "es-2b-038", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Hay que hacer el upgrade del plan antes de fin de mes.", "seconds_audio": 3.344, "seconds_wall": 0.743, "error": null}
+{"id": "es-1b-012", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We ordered ajiaco for the whole team today.", "seconds_audio": 2.873, "seconds_wall": 0.598, "error": null}
+{"id": "es-2b-029", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "La startup ya levantó su primera ronda de inversión.", "seconds_audio": 3.5, "seconds_wall": 0.604, "error": null}
+{"id": "es-3-039", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The design is almost done. No más faltan los colores.", "seconds_audio": 3.579, "seconds_wall": 0.669, "error": null}
+{"id": "es-2a-039", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Terminamos el proyecto antes de lo planeado.", "seconds_audio": 4.075, "seconds_wall": 0.737, "error": null}
+{"id": "es-2b-033", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El layout de la página no convence al cliente.", "seconds_audio": 3.187, "seconds_wall": 0.72, "error": null}
+{"id": "es-1b-011", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm craving bandeja paisa after this long week.", "seconds_audio": 3.422, "seconds_wall": 0.645, "error": null}
+{"id": "es-3-043", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I talked to the landlord. Dice que el alquiler sube en enero.", "seconds_audio": 4.232, "seconds_wall": 0.688, "error": null}
+{"id": "es-1a-033", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Don't worry, I'll send you the file ahorita.", "seconds_audio": 2.795, "seconds_wall": 0.669, "error": null}
+{"id": "es-1a-033", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Don't worry, I'll send you the file ahorita.", "seconds_audio": 2.795, "seconds_wall": 0.738, "error": null}
+{"id": "es-2b-022", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Tenemos que mejorar el engagement en redes sociales.", "seconds_audio": 3.5, "seconds_wall": 0.696, "error": null}
+{"id": "es-3-026", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I already sent the proposal. Pero la directora todavía no contesta.", "seconds_audio": 4.78, "seconds_wall": 0.695, "error": null}
+{"id": "es-2a-023", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Mi hija está sick, así que trabajo desde casa.", "seconds_audio": 3.814, "seconds_wall": 0.732, "error": null}
+{"id": "es-2b-045", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El timo de ventas está muy motivado este mes.", "seconds_audio": 3.187, "seconds_wall": 0.842, "error": null}
+{"id": "es-3-040", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Send me the file when you can. Lo necesito antes del almuerzo.", "seconds_audio": 4.075, "seconds_wall": 0.808, "error": null}
+{"id": "es-2b-021", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Mi manager no me aprobó las vacaciones.", "seconds_audio": 2.795, "seconds_wall": 0.654, "error": null}
+{"id": "es-1a-012", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Pues I think we should push the launch to next week.", "seconds_audio": 3.5, "seconds_wall": 0.727, "error": null}
+{"id": "es-2b-036", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El equipo de marketing lanza la campaña el lunes.", "seconds_audio": 3.422, "seconds_wall": 0.689, "error": null}
+{"id": "es-1a-045", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The client changed the scope, so we redo the budget otra vez.", "seconds_audio": 4.389, "seconds_wall": 0.744, "error": null}
+{"id": "es-2b-023", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El target de ventas está muy agresivo este año.", "seconds_audio": 3.344, "seconds_wall": 0.665, "error": null}
+{"id": "es-2b-018", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Vamos muy atrasados con el backlog este mes.", "seconds_audio": 3.265, "seconds_wall": 0.673, "error": null}
+{"id": "es-3-019", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Mi jefe quiere los reportes listos before he flies to Chicago.", "seconds_audio": 4.232, "seconds_wall": 0.764, "error": null}
+{"id": "es-2a-019", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "¿Alguien me presta una pen para firmar?", "seconds_audio": 2.299, "seconds_wall": 0.596, "error": null}
+{"id": "es-2a-027", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El jefe está bien happy con los resultados.", "seconds_audio": 3.109, "seconds_wall": 0.606, "error": null}
+{"id": "es-1b-036", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My compadre is helping me set up the new office.", "seconds_audio": 2.952, "seconds_wall": 0.741, "error": null}
+{"id": "es-1a-042", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We got the contract, so let's celebrate el viernes.", "seconds_audio": 3.736, "seconds_wall": 0.682, "error": null}
+{"id": "es-2a-009", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Maybe deberíamos cambiar de proveedor este año.", "seconds_audio": 3.109, "seconds_wall": 0.637, "error": null}
+{"id": "es-1a-005", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Oigan, the deadline moved to Thursday.", "seconds_audio": 2.717, "seconds_wall": 0.682, "error": null}
+{"id": "es-1b-046", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We're cutting the rosca de reyes in the break room at 4:00.", "seconds_audio": 3.109, "seconds_wall": 0.714, "error": null}
+{"id": "es-1b-018", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Our new office is in Polanco, right next to the park.", "seconds_audio": 3.344, "seconds_wall": 0.703, "error": null}
+{"id": "es-2a-041", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "La nueva oficina tiene una vista beautiful.", "seconds_audio": 3.344, "seconds_wall": 0.624, "error": null}
+{"id": "es-2a-031", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Tenemos que llegar early para preparar la sala.", "seconds_audio": 3.03, "seconds_wall": 0.77, "error": null}
+{"id": "es-2b-014", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Hay que hacer un brainstorming para la campaña.", "seconds_audio": 2.717, "seconds_wall": 0.737, "error": null}
+{"id": "es-2a-021", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Tengo que ir al bank antes de que cierre.", "seconds_audio": 2.456, "seconds_wall": 0.75, "error": null}
+{"id": "es-2a-047", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El proveedor dice que el pedido llega next week.", "seconds_audio": 3.187, "seconds_wall": 0.649, "error": null}
+{"id": "es-2b-049", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Le di like a la publicación del cliente.", "seconds_audio": 2.612, "seconds_wall": 0.685, "error": null}
+{"id": "es-3-020", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ya se acabó el café en la cocina. Can someone order more?", "seconds_audio": 3.892, "seconds_wall": 0.693, "error": null}
+{"id": "es-1b-011", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm craving bandeja paisa after this long week.", "seconds_audio": 3.422, "seconds_wall": 0.783, "error": null}
+{"id": "es-2b-048", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Necesito un break, llevo 3 horas en llamadas.", "seconds_audio": 3.657, "seconds_wall": 0.748, "error": null}
+{"id": "es-2b-036", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El equipo de marketing lanza la campaña el lunes.", "seconds_audio": 3.422, "seconds_wall": 0.665, "error": null}
+{"id": "es-2a-042", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Pidamos de comer, todos están starving.", "seconds_audio": 3.657, "seconds_wall": 0.701, "error": null}
+{"id": "es-3-007", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Hay que revisar los números otra vez.", "seconds_audio": 4.075, "seconds_wall": 0.653, "error": null}
+{"id": "es-1a-006", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Por cierto, the invoice is still unpaid.", "seconds_audio": 3.344, "seconds_wall": 0.684, "error": null}
+{"id": "es-2b-031", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "¿Me pasas el password del servidor de pruebas?", "seconds_audio": 2.795, "seconds_wall": 0.676, "error": null}
+{"id": "es-1b-032", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm flying from Ciudad de México to Bogotá on Monday.", "seconds_audio": 3.814, "seconds_wall": 0.733, "error": null}
+{"id": "es-1b-031", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The client has warehouses in Guadalajara and Querétaro.", "seconds_audio": 3.422, "seconds_wall": 0.695, "error": null}
+{"id": "es-2a-029", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "La impresora está broken otra vez, llama a soporte.", "seconds_audio": 3.579, "seconds_wall": 0.639, "error": null}
+{"id": "es-1a-011", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Órale, let's ship it then and see what happens.", "seconds_audio": 2.952, "seconds_wall": 0.656, "error": null}
+{"id": "es-3-006", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "No me gusta el nuevo diseño.", "seconds_audio": 3.892, "seconds_wall": 0.781, "error": null}
+{"id": "es-1b-030", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The client's factory is in Ciudad Juárez.", "seconds_audio": 2.952, "seconds_wall": 0.81, "error": null}
+{"id": "es-2a-045", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Llegué tarde a la junta porque había mucho traffic.", "seconds_audio": 3.265, "seconds_wall": 0.619, "error": null}
+{"id": "es-1a-043", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My laptop died in the middle of the presentation. Qué vergüenza.", "seconds_audio": 4.232, "seconds_wall": 0.742, "error": null}
+{"id": "es-3-009", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Le mandé el correo al proveedor.", "seconds_audio": 4.075, "seconds_wall": 0.749, "error": null}
+{"id": "es-1a-002", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "pasado mañana I'll send you the updated invoice.", "seconds_audio": 3.5, "seconds_wall": 0.667, "error": null}
+{"id": "es-2a-034", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Mañana es el birthday de Lucía, compremos pastel.", "seconds_audio": 3.265, "seconds_wall": 0.773, "error": null}
+{"id": "es-1b-015", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'll grab a torta ahogada before my flight.", "seconds_audio": 2.534, "seconds_wall": 0.774, "error": null}
+{"id": "es-2a-035", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ya mandé la factura, todo está fine.", "seconds_audio": 2.377, "seconds_wall": 0.628, "error": null}
+{"id": "es-1b-042", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The whole team went to the office posada last night.", "seconds_audio": 3.109, "seconds_wall": 0.639, "error": null}
+{"id": "es-3-041", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The printer is broken again. Que alguien llame al técnico.", "seconds_audio": 3.814, "seconds_wall": 0.621, "error": null}
+{"id": "es-2b-025", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Hay que hacer networking en la conferencia.", "seconds_audio": 2.612, "seconds_wall": 0.626, "error": null}
+{"id": "es-2a-023", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Mi hija está sick, así que trabajo desde casa.", "seconds_audio": 3.814, "seconds_wall": 0.725, "error": null}
+{"id": "es-1a-040", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Send me the final version when it's ready, porfa.", "seconds_audio": 2.717, "seconds_wall": 0.682, "error": null}
+{"id": "es-1b-014", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We should cater chiles en nogada for the client dinner.", "seconds_audio": 3.187, "seconds_wall": 0.701, "error": null}
+{"id": "es-2a-021", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Tengo que ir al bank antes de que cierre.", "seconds_audio": 2.456, "seconds_wall": 0.694, "error": null}
+{"id": "es-1a-038", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Everyone stayed late fixing that bug.", "seconds_audio": 3.814, "seconds_wall": 0.663, "error": null}
+{"id": "es-1b-006", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The Argentine team always brings medialunas to stand up.", "seconds_audio": 3.814, "seconds_wall": 0.72, "error": null}
+{"id": "es-3-021", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Si llueve mañana, let's move the offsite indoors.", "seconds_audio": 3.344, "seconds_wall": 0.764, "error": null}
+{"id": "es-1b-002", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The Colombian client sent us a box of arepas.", "seconds_audio": 3.109, "seconds_wall": 0.722, "error": null}
+{"id": "es-1a-024", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm honestly so cansada after that client call.", "seconds_audio": 3.997, "seconds_wall": 0.653, "error": null}
+{"id": "es-3-045", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Don't forget the team dinner. Ya reservé la mesa para 12.", "seconds_audio": 3.5, "seconds_wall": 0.765, "error": null}
+{"id": "es-3-003", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El servidor se cayó anoche. So the demo is postponed.", "seconds_audio": 4.467, "seconds_wall": 0.682, "error": null}
+{"id": "es-2a-003", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Basically, el proyecto está atrasado 2 semanas.", "seconds_audio": 3.892, "seconds_wall": 0.653, "error": null}
+{"id": "es-2a-015", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Whatever, mándale el archivo como está.", "seconds_audio": 2.534, "seconds_wall": 0.664, "error": null}
+{"id": "es-2b-022", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Tenemos que mejorar el engagement en redes sociales.", "seconds_audio": 3.5, "seconds_wall": 0.659, "error": null}
+{"id": "es-1b-029", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Take the metro to Insurgentes and I'll meet you there.", "seconds_audio": 3.187, "seconds_wall": 0.68, "error": null}
+{"id": "es-2b-042", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "La agencia se encarga del branding de la nueva marca.", "seconds_audio": 3.422, "seconds_wall": 0.703, "error": null}
+{"id": "es-2a-020", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "La junta de hoy fue superboring y larga.", "seconds_audio": 3.892, "seconds_wall": 0.603, "error": null}
+{"id": "es-1a-041", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'll finish the report after lunch. Tengo hambre.", "seconds_audio": 3.109, "seconds_wall": 0.68, "error": null}
+{"id": "es-1a-017", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Tell the team the jefe wants it by Friday.", "seconds_audio": 2.534, "seconds_wall": 0.641, "error": null}
+{"id": "es-1a-043", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My laptop died in the middle of the presentation. Qué vergüenza.", "seconds_audio": 4.232, "seconds_wall": 0.731, "error": null}
+{"id": "es-1a-018", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I left the cuaderno with all my notes at the office.", "seconds_audio": 3.265, "seconds_wall": 0.697, "error": null}
+{"id": "es-1a-019", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Can you grab the llaves before you leave the office?", "seconds_audio": 2.612, "seconds_wall": 0.689, "error": null}
+{"id": "es-2b-021", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Mi manager no me aprobó las vacaciones.", "seconds_audio": 2.795, "seconds_wall": 0.637, "error": null}
+{"id": "es-3-013", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ya pagaron la última factura. So, we're finally even.", "seconds_audio": 3.814, "seconds_wall": 0.776, "error": null}
+{"id": "es-1b-050", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm going to the tianguis to grab lunch.", "seconds_audio": 2.456, "seconds_wall": 0.671, "error": null}
+{"id": "es-3-002", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ya terminé la presentación, but I still need your feedback.", "seconds_audio": 4.232, "seconds_wall": 0.644, "error": null}
+{"id": "es-1a-031", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Right in the middle of the demo, mi computadora froze.", "seconds_audio": 3.5, "seconds_wall": 0.789, "error": null}
+{"id": "es-1b-043", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ask the licenciado to review the contract first.", "seconds_audio": 3.344, "seconds_wall": 0.651, "error": null}
+{"id": "es-2a-049", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Esa propuesta nos va a salir muy expensive.", "seconds_audio": 3.265, "seconds_wall": 0.576, "error": null}
+{"id": "es-2a-034", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Mañana es el birthday de Lucía, compremos pastel.", "seconds_audio": 3.265, "seconds_wall": 0.812, "error": null}
+{"id": "es-2b-046", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Mándame el brief del proyecto para empezar.", "seconds_audio": 2.456, "seconds_wall": 0.648, "error": null}
+{"id": "es-1b-025", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Half the team lives in La Condesa now.", "seconds_audio": 2.377, "seconds_wall": 0.724, "error": null}
+{"id": "es-1a-026", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The new designer is really buena onda. You'll like her.", "seconds_audio": 3.736, "seconds_wall": 0.689, "error": null}
+{"id": "es-1b-034", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We had such a long sobremesa that I missed my next call.", "seconds_audio": 4.075, "seconds_wall": 0.648, "error": null}
+{"id": "es-1b-018", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Our new office is in Polanco, right next to the park.", "seconds_audio": 3.344, "seconds_wall": 0.793, "error": null}
+{"id": "es-2b-001", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Tenemos meeting con el cliente a las 10.", "seconds_audio": 2.717, "seconds_wall": 0.651, "error": null}
+{"id": "es-1a-009", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ya sé. The numbers don't look great this month.", "seconds_audio": 3.187, "seconds_wall": 0.661, "error": null}
+{"id": "es-2b-044", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Hay que hacer reschedule de la junta con finanzas.", "seconds_audio": 3.109, "seconds_wall": 0.735, "error": null}
+{"id": "es-2b-039", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Estoy full dependientes esta semana, no puedo.", "seconds_audio": 3.5, "seconds_wall": 0.603, "error": null}
+{"id": "es-1b-039", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Don Roberto still signs every contract by hand.", "seconds_audio": 3.657, "seconds_wall": 0.754, "error": null}
+{"id": "es-1b-030", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The client's factory is in Ciudad Juárez.", "seconds_audio": 2.952, "seconds_wall": 0.572, "error": null}
+{"id": "es-2a-036", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El cliente no contesta y ya estoy muy worried.", "seconds_audio": 3.814, "seconds_wall": 0.7, "error": null}
+{"id": "es-2a-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Hoy salgo temprano, tengo cita con el doctor y estoy tired.", "seconds_audio": 4.78, "seconds_wall": 0.685, "error": null}
+{"id": "es-1a-001", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Did you see the email from the client?", "seconds_audio": 2.873, "seconds_wall": 0.63, "error": null}
+{"id": "es-1b-037", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I was coding until the madrugada to fix that bug.", "seconds_audio": 3.187, "seconds_wall": 0.704, "error": null}
+{"id": "es-2b-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Necesito que me forwardees el correo del cliente.", "seconds_audio": 3.187, "seconds_wall": 0.702, "error": null}
+{"id": "es-1b-009", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Let's get sopes near the office after the sprint review.", "seconds_audio": 3.109, "seconds_wall": 0.742, "error": null}
+{"id": "es-1a-047", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Don't forget to bring the charger to the oficina.", "seconds_audio": 2.612, "seconds_wall": 0.708, "error": null}
+{"id": "es-3-034", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The new hire starts Monday. Ya le preparé la computadora.", "seconds_audio": 3.736, "seconds_wall": 0.709, "error": null}
+{"id": "es-1a-034", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Let me know when the whole deck is lista.", "seconds_audio": 2.534, "seconds_wall": 0.594, "error": null}
+{"id": "es-2a-001", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Honestamente, no creo que el cliente pague a tiempo.", "seconds_audio": 3.422, "seconds_wall": 0.652, "error": null}
+{"id": "es-2b-016", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Estoy en home office toda la semana.", "seconds_audio": 2.612, "seconds_wall": 0.631, "error": null}
+{"id": "es-2a-017", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Probable llegó tarde a la junta de hoy.", "seconds_audio": 2.456, "seconds_wall": 0.576, "error": null}
+{"id": "es-1b-020", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The vendor flew in from Monterrey this morning.", "seconds_audio": 2.612, "seconds_wall": 0.838, "error": null}
+{"id": "es-2b-004", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ya te mandé el email con la propuesta.", "seconds_audio": 2.299, "seconds_wall": 0.639, "error": null}
+{"id": "es-1b-023", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The product launch is at the Zocalo this year.", "seconds_audio": 2.534, "seconds_wall": 0.637, "error": null}
+{"id": "es-1a-007", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ojalá the budget gets approved this week.", "seconds_audio": 3.03, "seconds_wall": 0.642, "error": null}
+{"id": "es-2a-035", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ya mandé la factura, todo está fine.", "seconds_audio": 2.377, "seconds_wall": 0.588, "error": null}
+{"id": "es-1a-048", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The vendor promised the shipment by the end of the mess.", "seconds_audio": 3.187, "seconds_wall": 0.629, "error": null}
+{"id": "es-1b-045", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm the padrino at my cousin's wedding next month.", "seconds_audio": 2.612, "seconds_wall": 0.633, "error": null}
+{"id": "es-1a-027", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Can you leave the paquete at the front desk?", "seconds_audio": 2.299, "seconds_wall": 0.644, "error": null}
+{"id": "es-3-004", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Mañana tengo junta con los inversionistas.", "seconds_audio": 4.624, "seconds_wall": 0.607, "error": null}
+{"id": "es-3-036", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My flight got cancelled, así que me quedo en Bogotá otra noche.", "seconds_audio": 4.31, "seconds_wall": 0.696, "error": null}
+{"id": "es-3-025", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "No encuentro la contraseña del correo. Can you reset it?", "seconds_audio": 3.892, "seconds_wall": 0.655, "error": null}
+{"id": "es-3-045", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Don't forget the team dinner. Ya reservé la mesa para 12.", "seconds_audio": 3.5, "seconds_wall": 0.718, "error": null}
+{"id": "es-3-050", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My mom is visiting this weekend, así que voy a estar desconectada el sábado.", "seconds_audio": 5.094, "seconds_wall": 0.74, "error": null}
+{"id": "es-1a-021", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'll put the factura in the shared folder today.", "seconds_audio": 2.534, "seconds_wall": 0.67, "error": null}
+{"id": "es-3-032", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The invoice is overdue. Hay que llamarles otra vez.", "seconds_audio": 3.579, "seconds_wall": 0.627, "error": null}
+{"id": "es-2a-012", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Hopefully nos aprueban el presupuesto el lunes.", "seconds_audio": 3.187, "seconds_wall": 0.631, "error": null}
+{"id": "es-3-012", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "La reunión se movió al jueves. Did anyone tell the client?", "seconds_audio": 4.153, "seconds_wall": 0.719, "error": null}
+{"id": "es-1b-020", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The vendor flew in from Monterey this morning.", "seconds_audio": 2.612, "seconds_wall": 0.639, "error": null}
+{"id": "es-3-030", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The client loved the demo. Nos quieren contratar para otro proyecto.", "seconds_audio": 4.545, "seconds_wall": 0.787, "error": null}
+{"id": "es-1a-025", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We have a lot of chamba this week, so no long lunches.", "seconds_audio": 3.814, "seconds_wall": 0.763, "error": null}
+{"id": "es-3-011", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El vuelo sale a las 6. So, I'll join the call from the airport.", "seconds_audio": 3.892, "seconds_wall": 0.931, "error": null}
+{"id": "es-1a-036", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We finally closed the deal. So, felicidades.", "seconds_audio": 3.657, "seconds_wall": 0.648, "error": null}
+{"id": "es-2a-025", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Hay que ponerle el price correcto a la cotización.", "seconds_audio": 3.03, "seconds_wall": 0.617, "error": null}
+{"id": "es-1b-029", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Take the metro to Insurgentes and I'll meet you there.", "seconds_audio": 3.187, "seconds_wall": 0.732, "error": null}
+{"id": "es-2a-024", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ese proveedor siempre es bien slow para contestar.", "seconds_audio": 3.814, "seconds_wall": 0.627, "error": null}
+{"id": "es-1a-046", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm working from home tomorrow because my kid is infermo.", "seconds_audio": 3.814, "seconds_wall": 0.707, "error": null}
+{"id": "es-2a-018", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El cliente está muy angry por el retraso.", "seconds_audio": 3.422, "seconds_wall": 0.61, "error": null}
+{"id": "es-1b-013", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Our Argentine partners grilled choripán for everyone.", "seconds_audio": 3.344, "seconds_wall": 0.613, "error": null}
+{"id": "es-2b-028", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El picho con los inversionistas salió muy bien.", "seconds_audio": 3.265, "seconds_wall": 0.619, "error": null}
+{"id": "es-2b-048", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Necesito un break, llevo 3 horas en llamadas.", "seconds_audio": 3.657, "seconds_wall": 0.667, "error": null}
+{"id": "es-1b-028", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We met the investors at a cafe in Chapultepec.", "seconds_audio": 3.265, "seconds_wall": 0.647, "error": null}
+{"id": "es-3-037", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The numbers look good, pero todavía falta la aprobación de finanzas.", "seconds_audio": 4.545, "seconds_wall": 0.69, "error": null}
+{"id": "es-2a-038", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "La presentación del lunes salió really well.", "seconds_audio": 3.344, "seconds_wall": 0.589, "error": null}
+{"id": "es-3-029", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'll review the contract tonight y mañana te mando mis comentarios.", "seconds_audio": 4.075, "seconds_wall": 0.717, "error": null}
+{"id": "es-1b-036", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My compadre is helping me set up the new office.", "seconds_audio": 2.952, "seconds_wall": 0.62, "error": null}
+{"id": "es-1b-028", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We met the investors at a cafe in Chapultepec.", "seconds_audio": 3.265, "seconds_wall": 0.667, "error": null}
+{"id": "es-3-034", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The new hire starts Monday. Ya le preparé la computadora.", "seconds_audio": 3.736, "seconds_wall": 0.662, "error": null}
+{"id": "es-1a-030", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We're still waiting on the firma from legal.", "seconds_audio": 2.534, "seconds_wall": 0.585, "error": null}
+{"id": "es-3-013", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ya pagaron la última factura.", "seconds_audio": 3.814, "seconds_wall": 0.658, "error": null}
+{"id": "es-2b-035", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Mañana tenemos el review trimestral con dirección.", "seconds_audio": 3.03, "seconds_wall": 0.701, "error": null}
+{"id": "es-3-035", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We missed the deadline, pero el licenciado fue muy comprensivo.", "seconds_audio": 4.389, "seconds_wall": 0.639, "error": null}
+{"id": "es-1a-020", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We need a new contrato before the client signs anything.", "seconds_audio": 3.657, "seconds_wall": 0.683, "error": null}
+{"id": "es-2b-018", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Vamos muy atrasados con el backlog este mes.", "seconds_audio": 3.265, "seconds_wall": 0.657, "error": null}
+{"id": "es-1a-039", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The new intern is honestly very trabajador.", "seconds_audio": 3.344, "seconds_wall": 0.705, "error": null}
+{"id": "es-2a-041", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "La nueva oficina tiene una vista beautiful.", "seconds_audio": 3.344, "seconds_wall": 0.719, "error": null}
+{"id": "es-2b-035", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Mañana tenemos el review trimestral con dirección.", "seconds_audio": 3.03, "seconds_wall": 0.681, "error": null}
+{"id": "es-2a-004", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Seriously, ¿otra junta a las 6 de la tarde?", "seconds_audio": 3.344, "seconds_wall": 0.706, "error": null}
+{"id": "es-3-049", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The app crashed during the pitch. Qué vergüenza con el cliente nuevo.", "seconds_audio": 4.467, "seconds_wall": 0.741, "error": null}
+{"id": "es-3-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The numbers look good, pero todavía falta la aprobación de finanzas.", "seconds_audio": 4.545, "seconds_wall": 0.636, "error": null}
+{"id": "es-1b-026", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Let's do the team dinner on Paseo de la Reforma.", "seconds_audio": 3.03, "seconds_wall": 0.67, "error": null}
+{"id": "es-2b-033", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El layout de la página no convence al cliente.", "seconds_audio": 3.187, "seconds_wall": 0.659, "error": null}
+{"id": "es-2b-013", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Mándame el deck antes de la presentación.", "seconds_audio": 2.534, "seconds_wall": 0.718, "error": null}
+{"id": "es-2a-002", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.657, "seconds_wall": 0.578, "error": null}
+{"id": "es-2b-004", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ya te mandé el email con la propuesta.", "seconds_audio": 2.299, "seconds_wall": 0.682, "error": null}
+{"id": "es-2a-045", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Llegué tarde a la junta porque había mucho traffic.", "seconds_audio": 3.265, "seconds_wall": 0.746, "error": null}
+{"id": "es-3-024", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El contador dice que debemos impuestos.", "seconds_audio": 5.016, "seconds_wall": 0.651, "error": null}
+{"id": "es-2b-050", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Mi laptop se volvió a congelar en plena junta.", "seconds_audio": 3.344, "seconds_wall": 0.654, "error": null}
+{"id": "es-1b-006", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The Argentine team always brings medialunas to stand up.", "seconds_audio": 3.814, "seconds_wall": 0.658, "error": null}
+{"id": "es-2b-003", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Mándame tu feedback antes de la junta.", "seconds_audio": 2.377, "seconds_wall": 0.609, "error": null}
+{"id": "es-2a-040", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "No puedo con este cliente, está crazy.", "seconds_audio": 3.265, "seconds_wall": 0.664, "error": null}
+{"id": "es-2b-010", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Necesito un update del proyecto para el lunes.", "seconds_audio": 3.03, "seconds_wall": 0.716, "error": null}
+{"id": "es-3-011", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El vuelo sale a las 6. So, I'll join the call from the airport.", "seconds_audio": 3.892, "seconds_wall": 0.914, "error": null}
+{"id": "es-1b-003", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "My mom made mole poblano for the team potluck.", "seconds_audio": 2.873, "seconds_wall": 0.66, "error": null}
+{"id": "es-1b-050", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm going to the tianguis to grab lunch.", "seconds_audio": 2.456, "seconds_wall": 0.641, "error": null}
+{"id": "es-3-009", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Le mandé el correo al proveedor.", "seconds_audio": 4.075, "seconds_wall": 0.71, "error": null}
+{"id": "es-1b-041", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My suegra is visiting, so I'm logging off early.", "seconds_audio": 3.265, "seconds_wall": 0.926, "error": null}
+{"id": "es-2b-046", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Mándame el brief del proyecto para empezar.", "seconds_audio": 2.456, "seconds_wall": 0.633, "error": null}
+{"id": "es-2a-040", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "No puedo con este cliente, está crazy.", "seconds_audio": 3.265, "seconds_wall": 0.674, "error": null}
+{"id": "es-2a-039", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Terminamos el proyecto antes de lo planeado.", "seconds_audio": 4.075, "seconds_wall": 0.648, "error": null}
+{"id": "es-2a-046", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Tráete una chamarra, la oficina está cold.", "seconds_audio": 2.952, "seconds_wall": 0.651, "error": null}
+{"id": "es-3-017", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El proveedor nos subió los precios. So, we need to renegotiate.", "seconds_audio": 4.624, "seconds_wall": 0.71, "error": null}
+{"id": "es-2b-050", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Mi laptop se volvió a congelar en plena junta.", "seconds_audio": 3.344, "seconds_wall": 0.724, "error": null}
+{"id": "es-1b-035", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm taking Friday off for my niece's quinceañera.", "seconds_audio": 2.952, "seconds_wall": 0.758, "error": null}
+{"id": "es-1b-048", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Monday is a puente, so plan the release around it.", "seconds_audio": 3.579, "seconds_wall": 0.641, "error": null}
+{"id": "es-2b-013", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Mándame el deck antes de la presentación.", "seconds_audio": 2.534, "seconds_wall": 0.617, "error": null}
+{"id": "es-1a-014", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Menos mal, the server came back up before the demo.", "seconds_audio": 3.5, "seconds_wall": 0.688, "error": null}
+{"id": "es-1a-001", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Did you see the email from the client?", "seconds_audio": 2.873, "seconds_wall": 0.617, "error": null}
+{"id": "es-3-002", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ya terminé la presentación.", "seconds_audio": 4.232, "seconds_wall": 0.636, "error": null}
+{"id": "es-2b-016", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Estoy en home office toda la semana.", "seconds_audio": 2.612, "seconds_wall": 0.692, "error": null}
+{"id": "es-2a-022", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El reporte está casi ready, no más falta revisarlo.", "seconds_audio": 3.657, "seconds_wall": 0.68, "error": null}
+{"id": "es-2a-033", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ese cliente es muy dificulto de convencer.", "seconds_audio": 3.187, "seconds_wall": 0.68, "error": null}
+{"id": "es-1b-010", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Somebody brought g conchas for the morning meeting.", "seconds_audio": 2.612, "seconds_wall": 0.717, "error": null}
+{"id": "es-3-047", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The vendor finally delivered, pero la mitad venía dañada.", "seconds_audio": 4.232, "seconds_wall": 0.653, "error": null}
+{"id": "es-2a-036", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El cliente no contesta y ya estoy muy worried.", "seconds_audio": 3.814, "seconds_wall": 0.624, "error": null}
+{"id": "es-2b-037", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Necesito que me forwardees el correo del cliente.", "seconds_audio": 3.187, "seconds_wall": 0.619, "error": null}
+{"id": "es-1b-049", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "HR says the aguinaldo goes out next week.", "seconds_audio": 2.873, "seconds_wall": 0.7, "error": null}
+{"id": "es-2a-044", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Revisa el contrato otra vez, algo se ve weird.", "seconds_audio": 3.736, "seconds_wall": 0.737, "error": null}
+{"id": "es-2a-026", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 3.579, "seconds_wall": 0.692, "error": null}
+{"id": "es-1a-045", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The client changed the scope, so we redo the budget otra vez.", "seconds_audio": 4.389, "seconds_wall": 0.793, "error": null}
+{"id": "es-1b-049", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "HR says the aguinaldo goes out next week.", "seconds_audio": 2.873, "seconds_wall": 0.659, "error": null}
+{"id": "es-2a-027", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El jefe está bien happy con los resultados.", "seconds_audio": 3.109, "seconds_wall": 0.596, "error": null}
+{"id": "es-3-026", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I already sent the proposal, pero la directora todavía no contesta.", "seconds_audio": 4.78, "seconds_wall": 0.739, "error": null}
+{"id": "es-1b-043", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ask the licenciado to review the contract first.", "seconds_audio": 3.344, "seconds_wall": 0.626, "error": null}
+{"id": "es-1b-032", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm flying from Ciudad de México to Bogotá on Monday.", "seconds_audio": 3.814, "seconds_wall": 0.653, "error": null}
+{"id": "es-3-014", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Nos falta gente en el equipo.", "seconds_audio": 4.153, "seconds_wall": 0.573, "error": null}
+{"id": "es-3-025", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "No encuentro la contraseña del correo. Can you reset it?", "seconds_audio": 3.892, "seconds_wall": 0.629, "error": null}
+{"id": "es-2a-020", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "La junta de hoy fue superboring y larga.", "seconds_audio": 3.892, "seconds_wall": 0.664, "error": null}
+{"id": "es-2a-014", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Listen, necesito que revises esto antes de comer.", "seconds_audio": 3.657, "seconds_wall": 0.652, "error": null}
+{"id": "es-3-023", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Tengo que recoger a mi hija a las 4.", "seconds_audio": 4.075, "seconds_wall": 0.661, "error": null}
+{"id": "es-2b-009", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Hagamos una call rápida a las 3.", "seconds_audio": 2.22, "seconds_wall": 0.622, "error": null}
+{"id": "es-3-012", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "La reunión se movió al jueves. Did anyone tell the client?", "seconds_audio": 4.153, "seconds_wall": 0.651, "error": null}
+{"id": "es-2a-011", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Luckily, el servidor no se cayó durante la demo.", "seconds_audio": 3.344, "seconds_wall": 0.884, "error": null}
+{"id": "es-1a-031", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.5, "seconds_wall": 0.677, "error": null}
+{"id": "es-2b-001", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Tenemos meeting con el cliente a las 10.", "seconds_audio": 2.717, "seconds_wall": 0.625, "error": null}
+{"id": "es-2b-023", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El target de ventas está muy agresivo este año.", "seconds_audio": 3.344, "seconds_wall": 0.582, "error": null}
+{"id": "es-2a-001", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Honestly, no creo que el cliente pague a tiempo.", "seconds_audio": 3.422, "seconds_wall": 0.664, "error": null}
+{"id": "es-2b-040", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Tenemos que trabajar el storytelling de la marca.", "seconds_audio": 3.109, "seconds_wall": 0.627, "error": null}
+{"id": "es-3-018", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ando supercansado esta semana, so I might skip the happy hour.", "seconds_audio": 4.937, "seconds_wall": 0.885, "error": null}
+{"id": "es-2b-027", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Tuvimos que hacer rollbacks de la última versión.", "seconds_audio": 2.873, "seconds_wall": 0.677, "error": null}
+{"id": "es-2b-005", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "¿Le puedes hacer el follow up al cliente?", "seconds_audio": 2.456, "seconds_wall": 0.638, "error": null}
+{"id": "es-2b-020", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El performance del equipo mejoró mucho este trimestre.", "seconds_audio": 3.579, "seconds_wall": 0.902, "error": null}
+{"id": "es-1a-012", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Pues I think we should push the launch to next week.", "seconds_audio": 3.5, "seconds_wall": 0.697, "error": null}
+{"id": "es-1b-017", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I brought agua de Jamaica for the afternoon workshop.", "seconds_audio": 2.952, "seconds_wall": 0.76, "error": null}
+{"id": "es-3-036", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My flight got cancelled, así que me quedo en Bogotá otra noche.", "seconds_audio": 4.31, "seconds_wall": 0.737, "error": null}
+{"id": "es-2a-007", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Wait, ¿quién aprobó este gasto tan grande?", "seconds_audio": 3.109, "seconds_wall": 0.708, "error": null}
+{"id": "es-2b-007", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Déjame chequear el calendario y te confirmo.", "seconds_audio": 2.717, "seconds_wall": 0.694, "error": null}
+{"id": "es-1a-044", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Can you call me back in un ratito?", "seconds_audio": 2.612, "seconds_wall": 0.644, "error": null}
+{"id": "es-1b-048", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Monday is a puente, so plan the release around it.", "seconds_audio": 3.579, "seconds_wall": 0.742, "error": null}
+{"id": "es-2b-032", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Hay que hacer un benchmark de la competencia.", "seconds_audio": 2.717, "seconds_wall": 0.672, "error": null}
+{"id": "es-2b-043", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El cliente ya pagó el invoice de octubre.", "seconds_audio": 2.717, "seconds_wall": 0.685, "error": null}
+{"id": "es-3-027", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "meeting ran long, así que llegó tarde a la comida.", "seconds_audio": 4.075, "seconds_wall": 0.692, "error": null}
+{"id": "es-1b-034", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We had such a long sobremesa that I missed my next call.", "seconds_audio": 4.075, "seconds_wall": 0.753, "error": null}
+{"id": "es-3-004", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Mañana tengo junta con los inversionistas.", "seconds_audio": 4.624, "seconds_wall": 0.645, "error": null}
+{"id": "es-3-031", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Let's grab lunch after this. Tengo muchísima hambre.", "seconds_audio": 3.579, "seconds_wall": 0.702, "error": null}
+{"id": "es-1b-031", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The client has warehouses in Guadalajara and Querétaro.", "seconds_audio": 3.422, "seconds_wall": 0.686, "error": null}
+{"id": "es-1b-005", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm bringing tlayudas to the Friday team lunch.", "seconds_audio": 2.612, "seconds_wall": 0.741, "error": null}
+{"id": "es-1a-028", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Somebody broke the new pantalla in the conference room.", "seconds_audio": 3.109, "seconds_wall": 0.678, "error": null}
+{"id": "es-2b-002", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El deadline es el viernes y no hay prórroga.", "seconds_audio": 3.579, "seconds_wall": 0.674, "error": null}
+{"id": "es-1b-045", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm the padrino at my cousin's wedding next month.", "seconds_audio": 2.612, "seconds_wall": 0.718, "error": null}
+{"id": "es-1a-030", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We're still waiting on the firma from legal.", "seconds_audio": 2.534, "seconds_wall": 0.693, "error": null}
+{"id": "es-1a-006", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Por cierto, the invoice is still unpaid.", "seconds_audio": 3.344, "seconds_wall": 0.695, "error": null}
+{"id": "es-1b-035", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm taking Friday off for my niece's quinceañera.", "seconds_audio": 2.952, "seconds_wall": 0.666, "error": null}
+{"id": "es-3-028", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We can launch on Monday si el equipo termina las pruebas.", "seconds_audio": 3.657, "seconds_wall": 0.698, "error": null}
+{"id": "es-2a-007", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Wait, ¿quién aprobó este gasto tan grande?", "seconds_audio": 3.109, "seconds_wall": 0.731, "error": null}
+{"id": "es-2b-040", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Tenemos que trabajar el storytelling de la marca.", "seconds_audio": 3.109, "seconds_wall": 0.663, "error": null}
+{"id": "es-1b-016", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The office kitchen always has café de olla on Mondays.", "seconds_audio": 3.657, "seconds_wall": 0.752, "error": null}
+{"id": "es-1a-002", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "pasado mañana. I'll send you the updated invoice.", "seconds_audio": 3.5, "seconds_wall": 0.658, "error": null}
+{"id": "es-2b-031", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "¿Me pasas el password del servidor de pruebas?", "seconds_audio": 2.795, "seconds_wall": 0.635, "error": null}
+{"id": "es-1b-017", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I brought agua de Jamaica for the afternoon workshop.", "seconds_audio": 2.952, "seconds_wall": 0.627, "error": null}
+{"id": "es-2a-025", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Hay que ponerle el price correcto a la cotización.", "seconds_audio": 3.03, "seconds_wall": 0.805, "error": null}
+{"id": "es-2a-009", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Maybe deberíamos cambiar de proveedor este año.", "seconds_audio": 3.109, "seconds_wall": 0.67, "error": null}
+{"id": "es-1a-029", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I told the client we'd have a draft by Monday.", "seconds_audio": 2.717, "seconds_wall": 0.991, "error": null}
+{"id": "es-1b-002", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The Colombian client sent us a box of arepas.", "seconds_audio": 3.109, "seconds_wall": 0.654, "error": null}
+{"id": "es-3-008", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Mi hijo está enfermo hoy. So, I'm working from home.", "seconds_audio": 4.075, "seconds_wall": 0.69, "error": null}
+{"id": "es-1a-034", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Let me know when the whole deck is lista.", "seconds_audio": 2.534, "seconds_wall": 0.808, "error": null}
+{"id": "es-1a-044", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Can you call me back in un ratito?", "seconds_audio": 2.612, "seconds_wall": 0.657, "error": null}
+{"id": "es-3-018", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ando supercansado esta semana, so I might skip the happy hour.", "seconds_audio": 4.937, "seconds_wall": 0.663, "error": null}
+{"id": "es-1b-044", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The ingeniero from the vendor is coming on Tuesday.", "seconds_audio": 3.265, "seconds_wall": 0.76, "error": null}
+{"id": "es-1a-038", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Everyone stayed late fixing that bug. Qué pena.", "seconds_audio": 3.814, "seconds_wall": 0.698, "error": null}
+{"id": "es-2b-015", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El onboarding de los nuevos empieza el lunes.", "seconds_audio": 2.952, "seconds_wall": 0.665, "error": null}
+{"id": "es-2a-005", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Obviamente, el cliente quiere todo para ayer.", "seconds_audio": 3.344, "seconds_wall": 0.681, "error": null}
+{"id": "es-1b-047", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My Colombian co-worker calls everyone parce.", "seconds_audio": 3.187, "seconds_wall": 1.062, "error": null}
+{"id": "es-2b-006", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "No tenemos budget para otra contratación este año.", "seconds_audio": 3.344, "seconds_wall": 0.71, "error": null}
+{"id": "es-2a-005", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Obviously, el cliente quiere todo para ayer.", "seconds_audio": 3.344, "seconds_wall": 0.667, "error": null}
+{"id": "es-3-017", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El proveedor nos subió los precios.", "seconds_audio": 4.624, "seconds_wall": 0.7, "error": null}
+{"id": "es-1b-027", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Our Madrid office is right by Atocha station.", "seconds_audio": 2.952, "seconds_wall": 0.755, "error": null}
+{"id": "es-1a-023", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Please check the presupuesto before we send it to finance.", "seconds_audio": 3.187, "seconds_wall": 0.735, "error": null}
+{"id": "es-3-001", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Si el cliente no paga a tiempo", "seconds_audio": 3.814, "seconds_wall": 0.779, "error": null}
+{"id": "es-1a-026", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The new designer is really buena onda, you'll like her.", "seconds_audio": 3.736, "seconds_wall": 0.703, "error": null}
+{"id": "es-3-027", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The meeting ran long, así que llegó tarde a la comida.", "seconds_audio": 4.075, "seconds_wall": 0.755, "error": null}
+{"id": "es-2a-030", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ahorita te mando la 3 del cliente por WhatsApp.", "seconds_audio": 2.952, "seconds_wall": 0.736, "error": null}
+{"id": "es-3-005", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Cuando llegue el contrato firmado, let me know right away.", "seconds_audio": 3.5, "seconds_wall": 0.686, "error": null}
+{"id": "es-2b-012", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El KPI principal este trimestre es la retención.", "seconds_audio": 3.736, "seconds_wall": 0.632, "error": null}
+{"id": "es-1a-027", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Can you leave the paquete at the front desk?", "seconds_audio": 2.299, "seconds_wall": 0.729, "error": null}
+{"id": "es-2a-008", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Actually, ya terminé el reporte desde ayer.", "seconds_audio": 2.952, "seconds_wall": 0.73, "error": null}
+{"id": "es-2b-038", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Hay que hacer el upgrade del plan antes de fin de mes.", "seconds_audio": 3.344, "seconds_wall": 0.69, "error": null}
+{"id": "es-1b-040", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We're closed Monday for Día de Muertos.", "seconds_audio": 2.717, "seconds_wall": 0.665, "error": null}
+{"id": "es-3-021", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Si llueve mañana, let's move the offsite indoors.", "seconds_audio": 3.344, "seconds_wall": 0.678, "error": null}
+{"id": "es-2a-014", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Listen, necesito que revises esto antes de comer.", "seconds_audio": 3.657, "seconds_wall": 0.73, "error": null}
+{"id": "es-1b-005", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm bringing tlayudas to the Friday team lunch.", "seconds_audio": 2.612, "seconds_wall": 0.719, "error": null}
+{"id": "es-1b-040", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We're closed Monday for Día de Muertos.", "seconds_audio": 2.717, "seconds_wall": 0.647, "error": null}
+{"id": "es-2a-028", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "No encuentro las keys de la oficina por ningún lado.", "seconds_audio": 3.265, "seconds_wall": 0.657, "error": null}
+{"id": "es-1b-003", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "My mom made mole poblano for the team potluck.", "seconds_audio": 2.873, "seconds_wall": 0.759, "error": null}
+{"id": "es-2a-017", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Probable llegó tarde a la junta de hoy.", "seconds_audio": 2.456, "seconds_wall": 0.644, "error": null}
+{"id": "es-3-024", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El contador dice que debemos impuestos. So, don't spend anything yet.", "seconds_audio": 5.016, "seconds_wall": 0.792, "error": null}
+{"id": "es-2b-020", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El performance del equipo mejoró mucho este trimestre.", "seconds_audio": 3.579, "seconds_wall": 0.715, "error": null}
+{"id": "es-2a-046", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Tráete una chamarra, la oficina está cold.", "seconds_audio": 2.952, "seconds_wall": 0.736, "error": null}
+{"id": "es-2a-029", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "La impresora está broken otra vez, llama a soporte.", "seconds_audio": 3.579, "seconds_wall": 0.716, "error": null}
+{"id": "es-3-022", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Los clientes de Monterrey están contentos.", "seconds_audio": 4.624, "seconds_wall": 0.656, "error": null}
+{"id": "es-2a-008", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Actually, ya terminé el reporte desde ayer.", "seconds_audio": 2.952, "seconds_wall": 0.605, "error": null}
+{"id": "es-1b-042", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "The whole team went to the office posada last night.", "seconds_audio": 3.109, "seconds_wall": 0.654, "error": null}
+{"id": "es-1a-010", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Netta, that was the longest meeting ever.", "seconds_audio": 3.265, "seconds_wall": 0.703, "error": null}
+{"id": "es-1b-025", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Half the team lives in La Condesa now.", "seconds_audio": 2.377, "seconds_wall": 0.675, "error": null}
+{"id": "es-2b-028", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El picho con los inversionistas salió muy bien.", "seconds_audio": 3.265, "seconds_wall": 0.623, "error": null}
+{"id": "es-1b-004", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Lunch today is pozole at the place across the street.", "seconds_audio": 3.5, "seconds_wall": 0.603, "error": null}
+{"id": "es-2a-042", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Pidamos de comer, todos están starving.", "seconds_audio": 3.657, "seconds_wall": 0.82, "error": null}
+{"id": "zh-2a-023", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "我 把 umbrella 忘 在 会 议 室 了 。", "seconds_audio": 2.534, "seconds_wall": 1.0, "error": null}
+{"id": "zh-3-037", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I already push the fix. 你 重 新 布 署 一 下 试 试 。", "seconds_audio": 3.892, "seconds_wall": 0.944, "error": null}
+{"id": "ja-1b-024", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "The Shacho is joining the call at 4:00.", "seconds_audio": 2.795, "seconds_wall": 0.746, "error": null}
+{"id": "es-1a-004", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El jueves, we present the road map to the board.", "seconds_audio": 3.109, "seconds_wall": 0.678, "error": null}
+{"id": "es-1a-015", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ayer, the server crashed twice during the demo.", "seconds_audio": 3.265, "seconds_wall": 0.729, "error": null}
+{"id": "es-2b-024", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ventas ya tiene listo su dashboard.", "seconds_audio": 2.534, "seconds_wall": 0.732, "error": null}
+{"id": "es-1a-008", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Los recibos from the trip are in my backpack.", "seconds_audio": 2.795, "seconds_wall": 0.775, "error": null}
+{"id": "es-2b-047", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Nos vemos abajo, ya hice el check-in.", "seconds_audio": 2.612, "seconds_wall": 0.587, "error": null}
+{"id": "es-2b-008", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Por WhatsApp te paso el link.", "seconds_audio": 1.907, "seconds_wall": 0.58, "error": null}
+{"id": "es-2a-016", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Se cayó el internet en la oficina again.", "seconds_audio": 3.344, "seconds_wall": 0.603, "error": null}
+{"id": "es-2b-047", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Nos vemos abajo, ya hice el check-in.", "seconds_audio": 2.612, "seconds_wall": 0.717, "error": null}
+{"id": "es-2b-008", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Por WhatsApp te paso el link.", "seconds_audio": 1.907, "seconds_wall": 0.604, "error": null}
+{"id": "es-3-046", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "I'm leaving early today. Me duele muchísimo la muela.", "seconds_audio": 3.814, "seconds_wall": 0.74, "error": null}
+{"id": "es-1a-013", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El almacén is running low on shipping boxes.", "seconds_audio": 2.952, "seconds_wall": 0.646, "error": null}
+{"id": "es-1a-016", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "El contador needs all the receipts by Friday.", "seconds_audio": 3.109, "seconds_wall": 0.67, "error": null}
+{"id": "es-1b-024", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Our team offsite is in Tepoztlán this spring.", "seconds_audio": 3.03, "seconds_wall": 0.72, "error": null}
+{"id": "es-1a-003", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "La junta got moved to 3:00.", "seconds_audio": 2.22, "seconds_wall": 0.687, "error": null}
+{"id": "es-2b-034", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Para los clientes nuevos vamos a hacer un webinar.", "seconds_audio": 3.422, "seconds_wall": 0.713, "error": null}
+{"id": "es-2b-026", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "A todos los asistentes ya les mandé el reminder.", "seconds_audio": 3.265, "seconds_wall": 0.764, "error": null}
+{"id": "es-1a-016", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El contador needs all the receipts by Friday.", "seconds_audio": 3.109, "seconds_wall": 0.628, "error": null}
+{"id": "es-2b-019", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Antes de las 6 tiene que salir el deploy.", "seconds_audio": 2.612, "seconds_wall": 0.741, "error": null}
+{"id": "es-2b-034", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Para los clientes nuevos vamos a hacer un webinar.", "seconds_audio": 3.422, "seconds_wall": 0.676, "error": null}
+{"id": "es-3-042", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We hit our sales target. Hay que festejar con el equipo.", "seconds_audio": 3.736, "seconds_wall": 0.733, "error": null}
+{"id": "es-2a-016", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Se cayó el internet en la oficina, again.", "seconds_audio": 3.344, "seconds_wall": 0.637, "error": null}
+{"id": "es-1b-033", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Our Colombian devs are mostly in Pereira and Manizales.", "seconds_audio": 3.657, "seconds_wall": 0.703, "error": null}
+{"id": "es-3-042", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We hit our sales target. Hay que festejar con el equipo.", "seconds_audio": 3.736, "seconds_wall": 0.763, "error": null}
+{"id": "es-3-046", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "I'm leaving early today. Me duele muchísimo la muela.", "seconds_audio": 3.814, "seconds_wall": 0.705, "error": null}
+{"id": "es-1b-021", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "We're opening a second office in Bucaramanga next year.", "seconds_audio": 3.109, "seconds_wall": 0.692, "error": null}
+{"id": "es-1a-013", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El almacén is running low on shipping boxes.", "seconds_audio": 2.952, "seconds_wall": 0.616, "error": null}
+{"id": "es-1a-004", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "El jueves, we present the road map to the board.", "seconds_audio": 3.109, "seconds_wall": 0.626, "error": null}
+{"id": "es-2b-011", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "¿Ya están listas las slides?", "seconds_audio": 1.985, "seconds_wall": 0.553, "error": null}
+{"id": "es-1a-003", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "La junta got moved to 3:00.", "seconds_audio": 2.22, "seconds_wall": 0.681, "error": null}
+{"id": "es-1b-021", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "We're opening a second office in Bucaramanga next year.", "seconds_audio": 3.109, "seconds_wall": 0.719, "error": null}
+{"id": "es-2b-011", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "¿Ya están listas las slides?", "seconds_audio": 1.985, "seconds_wall": 0.562, "error": null}
+{"id": "es-1a-015", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Ayer, the server crashed twice during the demo.", "seconds_audio": 3.265, "seconds_wall": 0.734, "error": null}
+{"id": "es-1b-033", "model": "google-chirp-3", "source": "tts", "hint": "lang", "text": "Our Colombian devs are mostly in Pereira and Manizales.", "seconds_audio": 3.657, "seconds_wall": 0.731, "error": null}
+{"id": "es-1b-024", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Our team offsite is in Tepoztlán this spring.", "seconds_audio": 3.03, "seconds_wall": 0.668, "error": null}
+{"id": "es-2b-026", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "A todos los asistentes ya les mandé el reminder.", "seconds_audio": 3.265, "seconds_wall": 0.721, "error": null}
+{"id": "es-1a-008", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Los recibos from the trip are in my backpack.", "seconds_audio": 2.795, "seconds_wall": 0.743, "error": null}
+{"id": "es-2b-024", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ventas ya tiene listo su dashboard.", "seconds_audio": 2.534, "seconds_wall": 0.631, "error": null}
+{"id": "es-2b-019", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Antes de las 6 tiene que salir el deploy.", "seconds_audio": 2.612, "seconds_wall": 0.643, "error": null}
