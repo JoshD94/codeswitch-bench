@@ -16,18 +16,19 @@ import { ClipPlayer, PlayButton, stopClip } from '@/app/audio'
 
 type Hint = 'none' | 'lang'
 type Score = 'strict' | 'adjudicated'
-type Src = 'tts' | 'tts-openai'
-type IndexRow = [string, string, string[], string, string, string?, string?, number?, number?]
+type Src = 'tts' | 'tts-openai' | 'human'
+type IndexRow = [string, string, string[], string, string, string?, string?, number?, number?, string?, string?]
 type Index = { models: { id: string; name: string }[]; tasks: IndexRow[] }
 type Runs = ([string, string | null] | null)[]
-type Detail = { keys: { text: string; gloss: string | null; accept: string[] }[]; none: Runs; lang: Runs; oa_none?: Runs; oa_lang?: Runs }
+type Detail = { keys: { text: string; gloss: string | null; accept: string[] }[]; none: Runs; lang: Runs; oa_none?: Runs; oa_lang?: Runs; hu_none?: Runs; hu_lang?: Runs }
 type Chunk = Record<string, Detail>
 
 type Task = { id: string; lang: string; cat: string; text: string; keys: string[]; codes: Record<Src, Record<Hint, string>>; oaAudio: boolean; humanAudio: boolean; hay: string }
 
-const SRC_LABEL: Record<Src, string> = { tts: 'ElevenLabs', 'tts-openai': 'OpenAI' }
-const SRC_OPTIONS = (['tts', 'tts-openai'] as Src[]).map((v) => ({ value: v, label: SRC_LABEL[v] }))
-const runsOf = (d: Detail | undefined, src: Src, hint: Hint) => (d ? (src === 'tts' ? d[hint] : d[hint === 'none' ? 'oa_none' : 'oa_lang']) : undefined)
+const SRC_LABEL: Record<Src, string> = { tts: 'ElevenLabs', 'tts-openai': 'OpenAI', human: 'Human' }
+const SRC_OPTIONS = (['tts', 'tts-openai', 'human'] as Src[]).map((v) => ({ value: v, label: SRC_LABEL[v] }))
+const RUN_KEYS: Record<Src, Record<Hint, keyof Detail>> = { tts: { none: 'none', lang: 'lang' }, 'tts-openai': { none: 'oa_none', lang: 'oa_lang' }, human: { none: 'hu_none', lang: 'hu_lang' } }
+const runsOf = (d: Detail | undefined, src: Src, hint: Hint) => (d ? (d[RUN_KEYS[src][hint]] as Runs | undefined) : undefined)
 
 const chunkCache = new Map<string, Promise<Chunk>>()
 
@@ -56,7 +57,7 @@ function useChunk(lang: string | undefined) {
   return state && state.lang === lang ? state : null
 }
 
-const audioUrl = (t: Task, src: Src | 'human') => `/audio/${src}/${t.lang}/${t.id}.mp3`
+const audioUrl = (t: Task, src: Src) => `/audio/${src}/${t.lang}/${t.id}.mp3`
 const clipSources = (t: Task) => [
   { key: 'tts', label: 'ElevenLabs voice', url: audioUrl(t, 'tts') },
   { key: 'tts-openai', label: 'OpenAI voice', url: t.oaAudio ? audioUrl(t, 'tts-openai') : null },
@@ -282,7 +283,8 @@ export function Explorer() {
   const lang = one('lang', LANG_IDS)
   const cat = one('cat', CAT_IDS)
   const hint: Hint = params.get('hint') === 'on' ? 'lang' : 'none'
-  const src: Src = params.get('voice') === 'openai' ? 'tts-openai' : 'tts'
+  const voiceParam = params.get('voice')
+  const src: Src = voiceParam === 'openai' ? 'tts-openai' : voiceParam === 'human' ? 'human' : 'tts'
   const score: Score = params.get('score') === 'adjudicated' ? 'adjudicated' : 'strict'
   const modelId = params.get('model') ?? 'all'
   const result = RESULT_OPTIONS.some((o) => o.value === params.get('result')) ? (params.get('result') as string) : 'any'
@@ -304,11 +306,11 @@ export function Explorer() {
       ),
     [setParams],
   )
-  const setSrc = React.useCallback((v: Src) => put({ voice: v === 'tts-openai' ? 'openai' : null }), [put])
+  const setSrc = React.useCallback((v: Src) => put({ voice: v === 'tts-openai' ? 'openai' : v === 'human' ? 'human' : null }), [put])
 
   const tasks = React.useMemo<Task[]>(
     () =>
-      index?.tasks.map(([id, text, keys, none, hinted, oaNone, oaHinted, oaAudio, humanAudio]) => {
+      index?.tasks.map(([id, text, keys, none, hinted, oaNone, oaHinted, oaAudio, humanAudio, huNone, huHinted]) => {
         const [l, c] = id.split('-')
         return {
           id,
@@ -316,7 +318,7 @@ export function Explorer() {
           cat: c,
           text,
           keys,
-          codes: { tts: { none, lang: hinted }, 'tts-openai': { none: oaNone ?? '', lang: oaHinted ?? '' } },
+          codes: { tts: { none, lang: hinted }, 'tts-openai': { none: oaNone ?? '', lang: oaHinted ?? '' }, human: { none: huNone ?? '', lang: huHinted ?? '' } },
           oaAudio: !!oaAudio,
           humanAudio: !!humanAudio,
           hay: `${id} ${text} ${keys.join(' ')}`.toLowerCase(),
@@ -332,6 +334,7 @@ export function Explorer() {
       if (lang !== 'all' && t.lang !== lang) return false
       if (cat !== 'all' && t.cat !== cat) return false
       if (needle && !t.hay.includes(needle)) return false
+      if (src === 'human' && !t.humanAudio) return false
       const code = t.codes[src][hint]
       if (result === 'allfail' || result === 'allpass') {
         const { pass, n } = tally(code, score)
@@ -350,7 +353,7 @@ export function Explorer() {
 
   const rowH = phone ? 64 : 60
   const [start, end] = useWindowRange(listRef, list.length, rowH)
-  const current = tasks.find((t) => t.id === selected) ?? (phone ? undefined : list[0])
+  const current = tasks.find((t) => t.id === selected && (src !== 'human' || t.humanAudio)) ?? (phone ? undefined : list[0])
 
   const onSelect = React.useCallback(
     (id: string) => {
@@ -400,7 +403,7 @@ export function Explorer() {
           ]}
         />
       </div>
-      <p className="text-small text-ink-muted">Every task has an ElevenLabs and an OpenAI voice clip. The count is models passing on the chosen voice, scoring and hint.</p>
+      <p className="text-small text-ink-muted">Every task has an ElevenLabs and an OpenAI voice clip; 101 tasks also have a human recording, listed under Human. The count is models passing on the chosen voice, scoring and hint.</p>
       {failed ? (
         <EmptyState icon={AlertTriangle} title="Explorer data did not load" />
       ) : (
