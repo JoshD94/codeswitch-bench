@@ -46,12 +46,12 @@
    "mean_latency_s": 1.814
   },
   "gladia-solaria-1": {
-   "rows_ok": 1398,
+   "rows_ok": 1974,
    "rows_error": 0,
-   "seconds_audio": 4772.9,
-   "mean_mer": 0.1464,
+   "seconds_audio": 6674.5,
+   "mean_mer": 0.185,
    "cost_estimate_usd": null,
-   "mean_latency_s": 41.617
+   "mean_latency_s": 41.895
   },
   "google-chirp-3": {
    "rows_ok": 2500,
@@ -86,12 +86,12 @@
    "mean_latency_s": 0.283
   },
   "groq-whisper-large-v3-turbo": {
-   "rows_ok": 422,
+   "rows_ok": 612,
    "rows_error": 0,
-   "seconds_audio": 1474.2,
-   "mean_mer": 0.1496,
+   "seconds_audio": 2103.3,
+   "mean_mer": 0.1361,
    "cost_estimate_usd": null,
-   "mean_latency_s": 6.55
+   "mean_latency_s": 6.59
   },
   "mai-transcribe-2": {
    "rows_ok": 2500,
@@ -453,31 +453,31 @@
    "category": "all",
    "source": "tts",
    "hint": "lang",
-   "n": 696,
-   "pass_strict": 0.6049,
+   "n": 987,
+   "pass_strict": 0.5451,
    "pass_strict_ci95": [
-    0.5675,
-    0.6408
+    0.5147,
+    0.5735
    ],
-   "pass_lenient": 0.7227,
+   "pass_lenient": 0.7062,
    "pass_lenient_ci95": [
-    0.6911,
-    0.7543
+    0.6798,
+    0.7345
    ],
-   "pass_adjudicated": 0.7241,
+   "pass_adjudicated": 0.7072,
    "pass_adjudicated_ci95": [
-    0.6925,
-    0.7557
+    0.6809,
+    0.7356
    ],
    "fail_labels": {
-    "dropped": 25,
+    "dropped": 30,
     "other": 3,
     "partial": 2,
-    "phonetic": 144,
-    "translated": 5,
-    "wrong_word": 13
+    "phonetic": 225,
+    "translated": 8,
+    "wrong_word": 21
    },
-   "mean_mer": 0.1497
+   "mean_mer": 0.1849
   },
   {
    "model": "gladia-solaria-1",
@@ -485,31 +485,31 @@
    "category": "all",
    "source": "tts",
    "hint": "none",
-   "n": 702,
-   "pass_strict": 0.6125,
+   "n": 987,
+   "pass_strict": 0.5502,
    "pass_strict_ci95": [
-    0.5755,
-    0.6496
+    0.5218,
+    0.5816
    ],
-   "pass_lenient": 0.7293,
+   "pass_lenient": 0.7112,
    "pass_lenient_ci95": [
-    0.698,
-    0.7635
+    0.6829,
+    0.7396
    ],
-   "pass_adjudicated": 0.7308,
+   "pass_adjudicated": 0.7123,
    "pass_adjudicated_ci95": [
-    0.6994,
-    0.765
+    0.6839,
+    0.7406
    ],
    "fail_labels": {
-    "dropped": 21,
+    "dropped": 27,
     "other": 3,
     "partial": 3,
-    "phonetic": 151,
-    "translated": 3,
-    "wrong_word": 8
+    "phonetic": 227,
+    "translated": 8,
+    "wrong_word": 16
    },
-   "mean_mer": 0.1431
+   "mean_mer": 0.185
   },
   {
    "model": "google-chirp-3",
@@ -798,31 +798,31 @@
    "category": "all",
    "source": "tts",
    "hint": "none",
-   "n": 419,
-   "pass_strict": 0.5131,
+   "n": 609,
+   "pass_strict": 0.5993,
    "pass_strict_ci95": [
-    0.4678,
-    0.5609
+    0.5632,
+    0.6388
    ],
-   "pass_lenient": 0.7064,
+   "pass_lenient": 0.734,
    "pass_lenient_ci95": [
-    0.6635,
-    0.7494
+    0.7011,
+    0.7685
    ],
-   "pass_adjudicated": 0.7088,
+   "pass_adjudicated": 0.7356,
    "pass_adjudicated_ci95": [
-    0.6659,
-    0.7518
+    0.7028,
+    0.7701
    ],
    "fail_labels": {
-    "dropped": 14,
+    "dropped": 17,
     "other": 3,
-    "partial": 1,
-    "phonetic": 98,
-    "translated": 2,
-    "wrong_word": 4
+    "partial": 3,
+    "phonetic": 129,
+    "translated": 4,
+    "wrong_word": 5
    },
-   "mean_mer": 0.1495
+   "mean_mer": 0.136
   },
   {
    "model": "mai-transcribe-2",
@@ -2677,6 +2677,66 @@
   },
   {
    "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "all",
+   "source": "tts",
+   "hint": "lang",
+   "n": 237,
+   "pass_strict": 0.3165,
+   "pass_strict_ci95": [
+    0.2616,
+    0.3755
+   ],
+   "pass_lenient": 0.6414,
+   "pass_lenient_ci95": [
+    0.5781,
+    0.7004
+   ],
+   "pass_adjudicated": 0.6414,
+   "pass_adjudicated_ci95": [
+    0.5781,
+    0.7004
+   ],
+   "fail_labels": {
+    "dropped": 3,
+    "phonetic": 72,
+    "translated": 3,
+    "wrong_word": 7
+   },
+   "mean_mer": 0.3075
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "all",
+   "source": "tts",
+   "hint": "none",
+   "n": 237,
+   "pass_strict": 0.3249,
+   "pass_strict_ci95": [
+    0.2658,
+    0.384
+   ],
+   "pass_lenient": 0.6498,
+   "pass_lenient_ci95": [
+    0.5865,
+    0.7089
+   ],
+   "pass_adjudicated": 0.6498,
+   "pass_adjudicated_ci95": [
+    0.5865,
+    0.7089
+   ],
+   "fail_labels": {
+    "dropped": 5,
+    "phonetic": 67,
+    "translated": 4,
+    "wrong_word": 7
+   },
+   "mean_mer": 0.3163
+  },
+  {
+   "model": "gladia-solaria-1",
    "lang": "ko",
    "category": "all",
    "source": "tts",
@@ -2745,30 +2805,30 @@
    "category": "all",
    "source": "tts",
    "hint": "lang",
-   "n": 196,
-   "pass_strict": 0.7755,
+   "n": 250,
+   "pass_strict": 0.776,
    "pass_strict_ci95": [
-    0.7143,
-    0.8316
+    0.724,
+    0.828
    ],
-   "pass_lenient": 0.7755,
+   "pass_lenient": 0.776,
    "pass_lenient_ci95": [
-    0.7143,
-    0.8316
+    0.724,
+    0.828
    ],
-   "pass_adjudicated": 0.7755,
+   "pass_adjudicated": 0.776,
    "pass_adjudicated_ci95": [
-    0.7143,
-    0.8316
+    0.724,
+    0.828
    ],
    "fail_labels": {
-    "dropped": 7,
+    "dropped": 9,
     "other": 2,
-    "phonetic": 30,
+    "phonetic": 39,
     "translated": 2,
-    "wrong_word": 3
+    "wrong_word": 4
    },
-   "mean_mer": 0.1451
+   "mean_mer": 0.1356
   },
   {
    "model": "gladia-solaria-1",
@@ -2776,30 +2836,30 @@
    "category": "all",
    "source": "tts",
    "hint": "none",
-   "n": 202,
-   "pass_strict": 0.7921,
+   "n": 250,
+   "pass_strict": 0.784,
    "pass_strict_ci95": [
-    0.7277,
-    0.8465
+    0.728,
+    0.832
    ],
-   "pass_lenient": 0.7921,
+   "pass_lenient": 0.784,
    "pass_lenient_ci95": [
-    0.7277,
-    0.8465
+    0.728,
+    0.832
    ],
-   "pass_adjudicated": 0.7921,
+   "pass_adjudicated": 0.784,
    "pass_adjudicated_ci95": [
-    0.7277,
-    0.8465
+    0.728,
+    0.832
    ],
    "fail_labels": {
-    "dropped": 4,
+    "dropped": 5,
     "other": 2,
-    "phonetic": 34,
-    "translated": 1,
-    "wrong_word": 1
+    "phonetic": 43,
+    "translated": 2,
+    "wrong_word": 2
    },
-   "mean_mer": 0.1245
+   "mean_mer": 0.1293
   },
   {
    "model": "google-chirp-3",
@@ -4027,28 +4087,29 @@
    "category": "all",
    "source": "tts",
    "hint": "none",
-   "n": 169,
-   "pass_strict": 0.6923,
+   "n": 250,
+   "pass_strict": 0.688,
    "pass_strict_ci95": [
-    0.6272,
-    0.7574
+    0.628,
+    0.748
    ],
-   "pass_lenient": 0.6982,
+   "pass_lenient": 0.696,
    "pass_lenient_ci95": [
-    0.6331,
-    0.7633
+    0.636,
+    0.756
    ],
-   "pass_adjudicated": 0.7041,
+   "pass_adjudicated": 0.7,
    "pass_adjudicated_ci95": [
-    0.6391,
-    0.7692
+    0.64,
+    0.76
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 45,
-    "wrong_word": 4
+    "dropped": 2,
+    "partial": 1,
+    "phonetic": 67,
+    "wrong_word": 5
    },
-   "mean_mer": 0.0835
+   "mean_mer": 0.0898
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -4107,6 +4168,36 @@
     "translated": 2
    },
    "mean_mer": 0.1942
+  },
+  {
+   "model": "groq-whisper-large-v3-turbo",
+   "lang": "zh",
+   "category": "all",
+   "source": "tts",
+   "hint": "none",
+   "n": 109,
+   "pass_strict": 0.8716,
+   "pass_strict_ci95": [
+    0.8073,
+    0.9266
+   ],
+   "pass_lenient": 0.8716,
+   "pass_lenient_ci95": [
+    0.8073,
+    0.9266
+   ],
+   "pass_adjudicated": 0.8716,
+   "pass_adjudicated_ci95": [
+    0.8073,
+    0.9266
+   ],
+   "fail_labels": {
+    "dropped": 2,
+    "partial": 1,
+    "phonetic": 9,
+    "translated": 2
+   },
+   "mean_mer": 0.1084
   },
   {
    "model": "mai-transcribe-2",
@@ -8011,30 +8102,30 @@
    "category": "1a",
    "source": "tts",
    "hint": "lang",
-   "n": 144,
-   "pass_strict": 0.4792,
+   "n": 198,
+   "pass_strict": 0.4242,
    "pass_strict_ci95": [
-    0.3958,
-    0.5556
+    0.3586,
+    0.4949
    ],
-   "pass_lenient": 0.4861,
+   "pass_lenient": 0.4293,
    "pass_lenient_ci95": [
-    0.4097,
-    0.5625
+    0.3586,
+    0.5
    ],
-   "pass_adjudicated": 0.4861,
+   "pass_adjudicated": 0.4293,
    "pass_adjudicated_ci95": [
-    0.4097,
-    0.5625
+    0.3586,
+    0.5
    ],
    "fail_labels": {
     "dropped": 7,
     "other": 1,
-    "phonetic": 60,
+    "phonetic": 95,
     "translated": 1,
-    "wrong_word": 5
+    "wrong_word": 9
    },
-   "mean_mer": 0.1536
+   "mean_mer": 0.1713
   },
   {
    "model": "gladia-solaria-1",
@@ -8042,31 +8133,31 @@
    "category": "1a",
    "source": "tts",
    "hint": "none",
-   "n": 137,
-   "pass_strict": 0.4307,
+   "n": 197,
+   "pass_strict": 0.3909,
    "pass_strict_ci95": [
-    0.3504,
-    0.5182
+    0.3299,
+    0.4619
    ],
-   "pass_lenient": 0.438,
+   "pass_lenient": 0.3959,
    "pass_lenient_ci95": [
-    0.3577,
-    0.5255
+    0.335,
+    0.467
    ],
-   "pass_adjudicated": 0.438,
+   "pass_adjudicated": 0.3959,
    "pass_adjudicated_ci95": [
-    0.3577,
-    0.5255
+    0.335,
+    0.467
    ],
    "fail_labels": {
     "dropped": 7,
     "other": 1,
     "partial": 1,
-    "phonetic": 63,
+    "phonetic": 101,
     "translated": 1,
-    "wrong_word": 4
+    "wrong_word": 8
    },
-   "mean_mer": 0.151
+   "mean_mer": 0.173
   },
   {
    "model": "gladia-solaria-1",
@@ -8074,29 +8165,29 @@
    "category": "1b",
    "source": "tts",
    "hint": "lang",
-   "n": 139,
-   "pass_strict": 0.5612,
+   "n": 197,
+   "pass_strict": 0.5178,
    "pass_strict_ci95": [
-    0.4748,
-    0.6403
+    0.4518,
+    0.5888
    ],
-   "pass_lenient": 0.5899,
+   "pass_lenient": 0.5431,
    "pass_lenient_ci95": [
-    0.5036,
-    0.6619
+    0.4772,
+    0.6091
    ],
-   "pass_adjudicated": 0.5971,
+   "pass_adjudicated": 0.5482,
    "pass_adjudicated_ci95": [
-    0.5108,
-    0.6763
+    0.4822,
+    0.6142
    ],
    "fail_labels": {
     "other": 1,
-    "phonetic": 52,
+    "phonetic": 85,
     "translated": 1,
     "wrong_word": 2
    },
-   "mean_mer": 0.1647
+   "mean_mer": 0.1898
   },
   {
    "model": "gladia-solaria-1",
@@ -8104,56 +8195,57 @@
    "category": "1b",
    "source": "tts",
    "hint": "none",
-   "n": 143,
-   "pass_strict": 0.5524,
+   "n": 194,
+   "pass_strict": 0.5412,
    "pass_strict_ci95": [
-    0.4685,
-    0.6364
+    0.4742,
+    0.6082
    ],
-   "pass_lenient": 0.5804,
+   "pass_lenient": 0.567,
    "pass_lenient_ci95": [
-    0.5035,
-    0.6573
-   ],
-   "pass_adjudicated": 0.5874,
-   "pass_adjudicated_ci95": [
-    0.5035,
-    0.6643
-   ],
-   "fail_labels": {
-    "other": 1,
-    "phonetic": 57,
-    "wrong_word": 1
-   },
-   "mean_mer": 0.1683
-  },
-  {
-   "model": "gladia-solaria-1",
-   "lang": "all",
-   "category": "2a",
-   "source": "tts",
-   "hint": "lang",
-   "n": 138,
-   "pass_strict": 0.5797,
-   "pass_strict_ci95": [
     0.5,
-    0.6667
+    0.634
    ],
-   "pass_lenient": 0.8188,
-   "pass_lenient_ci95": [
-    0.7536,
-    0.8841
-   ],
-   "pass_adjudicated": 0.8188,
+   "pass_adjudicated": 0.5722,
    "pass_adjudicated_ci95": [
-    0.7536,
-    0.8841
+    0.5052,
+    0.6392
    ],
    "fail_labels": {
-    "phonetic": 24,
+    "other": 1,
+    "phonetic": 80,
+    "translated": 1,
+    "wrong_word": 1
+   },
+   "mean_mer": 0.1889
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "all",
+   "category": "2a",
+   "source": "tts",
+   "hint": "lang",
+   "n": 198,
+   "pass_strict": 0.4949,
+   "pass_strict_ci95": [
+    0.4293,
+    0.5657
+   ],
+   "pass_lenient": 0.8283,
+   "pass_lenient_ci95": [
+    0.7727,
+    0.8788
+   ],
+   "pass_adjudicated": 0.8283,
+   "pass_adjudicated_ci95": [
+    0.7727,
+    0.8788
+   ],
+   "fail_labels": {
+    "phonetic": 33,
     "translated": 1
    },
-   "mean_mer": 0.1388
+   "mean_mer": 0.1994
   },
   {
    "model": "gladia-solaria-1",
@@ -8161,27 +8253,28 @@
    "category": "2a",
    "source": "tts",
    "hint": "none",
-   "n": 139,
-   "pass_strict": 0.5971,
+   "n": 199,
+   "pass_strict": 0.4874,
    "pass_strict_ci95": [
-    0.5108,
-    0.6835
+    0.4221,
+    0.5628
    ],
-   "pass_lenient": 0.8345,
+   "pass_lenient": 0.8191,
    "pass_lenient_ci95": [
-    0.7698,
-    0.8921
+    0.7588,
+    0.8693
    ],
-   "pass_adjudicated": 0.8345,
+   "pass_adjudicated": 0.8191,
    "pass_adjudicated_ci95": [
-    0.7698,
-    0.8921
+    0.7588,
+    0.8693
    ],
    "fail_labels": {
-    "phonetic": 22,
+    "dropped": 1,
+    "phonetic": 34,
     "translated": 1
    },
-   "mean_mer": 0.1329
+   "mean_mer": 0.2115
   },
   {
    "model": "gladia-solaria-1",
@@ -8189,29 +8282,29 @@
    "category": "2b",
    "source": "tts",
    "hint": "lang",
-   "n": 135,
-   "pass_strict": 0.6074,
+   "n": 198,
+   "pass_strict": 0.4949,
    "pass_strict_ci95": [
-    0.5185,
-    0.6889
+    0.4343,
+    0.5707
    ],
-   "pass_lenient": 0.9333,
+   "pass_lenient": 0.9343,
    "pass_lenient_ci95": [
-    0.8889,
-    0.9704
+    0.899,
+    0.9697
    ],
-   "pass_adjudicated": 0.9333,
+   "pass_adjudicated": 0.9343,
    "pass_adjudicated_ci95": [
-    0.8889,
-    0.9704
+    0.899,
+    0.9697
    ],
    "fail_labels": {
     "dropped": 1,
     "partial": 1,
-    "phonetic": 5,
-    "wrong_word": 2
+    "phonetic": 8,
+    "wrong_word": 3
    },
-   "mean_mer": 0.1475
+   "mean_mer": 0.2023
   },
   {
    "model": "gladia-solaria-1",
@@ -8219,29 +8312,29 @@
    "category": "2b",
    "source": "tts",
    "hint": "none",
-   "n": 143,
-   "pass_strict": 0.6224,
+   "n": 197,
+   "pass_strict": 0.4975,
    "pass_strict_ci95": [
-    0.5455,
-    0.7063
+    0.4315,
+    0.5736
    ],
-   "pass_lenient": 0.9301,
+   "pass_lenient": 0.9391,
    "pass_lenient_ci95": [
-    0.8881,
-    0.972
+    0.9086,
+    0.9695
    ],
-   "pass_adjudicated": 0.9301,
+   "pass_adjudicated": 0.9391,
    "pass_adjudicated_ci95": [
-    0.8881,
-    0.972
+    0.9086,
+    0.9695
    ],
    "fail_labels": {
     "dropped": 1,
     "partial": 1,
-    "phonetic": 7,
+    "phonetic": 9,
     "wrong_word": 1
    },
-   "mean_mer": 0.1439
+   "mean_mer": 0.2022
   },
   {
    "model": "gladia-solaria-1",
@@ -8249,63 +8342,63 @@
    "category": "3",
    "source": "tts",
    "hint": "lang",
-   "n": 140,
-   "pass_strict": 0.8,
+   "n": 196,
+   "pass_strict": 0.7959,
    "pass_strict_ci95": [
-    0.7357,
-    0.8643
+    0.7398,
+    0.852
    ],
-   "pass_lenient": 0.8,
+   "pass_lenient": 0.7959,
    "pass_lenient_ci95": [
-    0.7357,
-    0.8643
+    0.7398,
+    0.852
    ],
-   "pass_adjudicated": 0.8,
+   "pass_adjudicated": 0.7959,
    "pass_adjudicated_ci95": [
-    0.7357,
-    0.8643
+    0.7398,
+    0.852
    ],
    "fail_labels": {
-    "dropped": 17,
+    "dropped": 22,
+    "other": 1,
+    "partial": 1,
+    "phonetic": 4,
+    "translated": 5,
+    "wrong_word": 7
+   },
+   "mean_mer": 0.1618
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "all",
+   "category": "3",
+   "source": "tts",
+   "hint": "none",
+   "n": 200,
+   "pass_strict": 0.83,
+   "pass_strict_ci95": [
+    0.775,
+    0.88
+   ],
+   "pass_lenient": 0.83,
+   "pass_lenient_ci95": [
+    0.775,
+    0.88
+   ],
+   "pass_adjudicated": 0.83,
+   "pass_adjudicated_ci95": [
+    0.775,
+    0.88
+   ],
+   "fail_labels": {
+    "dropped": 18,
     "other": 1,
     "partial": 1,
     "phonetic": 3,
-    "translated": 2,
-    "wrong_word": 4
+    "translated": 5,
+    "wrong_word": 6
    },
-   "mean_mer": 0.1438
-  },
-  {
-   "model": "gladia-solaria-1",
-   "lang": "all",
-   "category": "3",
-   "source": "tts",
-   "hint": "none",
-   "n": 140,
-   "pass_strict": 0.8571,
-   "pass_strict_ci95": [
-    0.8,
-    0.9143
-   ],
-   "pass_lenient": 0.8571,
-   "pass_lenient_ci95": [
-    0.8,
-    0.9143
-   ],
-   "pass_adjudicated": 0.8571,
-   "pass_adjudicated_ci95": [
-    0.8,
-    0.9143
-   ],
-   "fail_labels": {
-    "dropped": 13,
-    "other": 1,
-    "partial": 1,
-    "phonetic": 2,
-    "translated": 1,
-    "wrong_word": 2
-   },
-   "mean_mer": 0.1188
+   "mean_mer": 0.1497
   },
   {
    "model": "google-chirp-3",
@@ -9537,30 +9630,31 @@
    "category": "1a",
    "source": "tts",
    "hint": "none",
-   "n": 84,
-   "pass_strict": 0.4643,
+   "n": 125,
+   "pass_strict": 0.48,
    "pass_strict_ci95": [
-    0.369,
-    0.5714
+    0.392,
+    0.568
    ],
-   "pass_lenient": 0.4762,
+   "pass_lenient": 0.488,
    "pass_lenient_ci95": [
-    0.369,
-    0.5833
+    0.392,
+    0.584
    ],
-   "pass_adjudicated": 0.4762,
+   "pass_adjudicated": 0.488,
    "pass_adjudicated_ci95": [
-    0.369,
-    0.5833
+    0.392,
+    0.584
    ],
    "fail_labels": {
-    "dropped": 4,
+    "dropped": 6,
     "other": 2,
-    "phonetic": 36,
+    "partial": 1,
+    "phonetic": 52,
     "translated": 1,
-    "wrong_word": 1
+    "wrong_word": 2
    },
-   "mean_mer": 0.1316
+   "mean_mer": 0.14
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -9568,27 +9662,28 @@
    "category": "1b",
    "source": "tts",
    "hint": "none",
-   "n": 84,
-   "pass_strict": 0.5119,
+   "n": 119,
+   "pass_strict": 0.5714,
    "pass_strict_ci95": [
-    0.4048,
-    0.619
+    0.4874,
+    0.6639
    ],
-   "pass_lenient": 0.5476,
+   "pass_lenient": 0.605,
    "pass_lenient_ci95": [
-    0.4405,
-    0.6548
+    0.521,
+    0.6975
    ],
-   "pass_adjudicated": 0.5595,
+   "pass_adjudicated": 0.6134,
    "pass_adjudicated_ci95": [
-    0.4643,
-    0.6667
+    0.521,
+    0.7059
    ],
    "fail_labels": {
-    "phonetic": 35,
+    "phonetic": 43,
+    "translated": 1,
     "wrong_word": 2
    },
-   "mean_mer": 0.1458
+   "mean_mer": 0.1449
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -9596,26 +9691,27 @@
    "category": "2a",
    "source": "tts",
    "hint": "none",
-   "n": 87,
-   "pass_strict": 0.3908,
+   "n": 122,
+   "pass_strict": 0.5328,
    "pass_strict_ci95": [
-    0.2989,
-    0.4943
+    0.4426,
+    0.623
    ],
-   "pass_lenient": 0.7701,
+   "pass_lenient": 0.8033,
    "pass_lenient_ci95": [
-    0.6782,
-    0.8506
+    0.7295,
+    0.8689
    ],
-   "pass_adjudicated": 0.7701,
+   "pass_adjudicated": 0.8033,
    "pass_adjudicated_ci95": [
-    0.6782,
-    0.8506
+    0.7295,
+    0.8689
    ],
    "fail_labels": {
-    "phonetic": 20
+    "phonetic": 23,
+    "translated": 1
    },
-   "mean_mer": 0.1854
+   "mean_mer": 0.1418
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -9623,28 +9719,29 @@
    "category": "2b",
    "source": "tts",
    "hint": "none",
-   "n": 79,
-   "pass_strict": 0.3544,
+   "n": 125,
+   "pass_strict": 0.568,
    "pass_strict_ci95": [
-    0.2532,
-    0.4557
+    0.472,
+    0.664
    ],
-   "pass_lenient": 0.9114,
+   "pass_lenient": 0.92,
    "pass_lenient_ci95": [
-    0.8481,
-    0.9747
+    0.872,
+    0.968
    ],
-   "pass_adjudicated": 0.9114,
+   "pass_adjudicated": 0.92,
    "pass_adjudicated_ci95": [
-    0.8481,
-    0.9747
+    0.872,
+    0.968
    ],
    "fail_labels": {
     "other": 1,
-    "phonetic": 5,
+    "partial": 1,
+    "phonetic": 7,
     "wrong_word": 1
    },
-   "mean_mer": 0.1864
+   "mean_mer": 0.1509
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -9652,29 +9749,29 @@
    "category": "3",
    "source": "tts",
    "hint": "none",
-   "n": 85,
-   "pass_strict": 0.8353,
+   "n": 118,
+   "pass_strict": 0.8559,
    "pass_strict_ci95": [
-    0.7529,
-    0.9176
+    0.7966,
+    0.9237
    ],
-   "pass_lenient": 0.8353,
+   "pass_lenient": 0.8559,
    "pass_lenient_ci95": [
-    0.7529,
-    0.9176
+    0.7966,
+    0.9237
    ],
-   "pass_adjudicated": 0.8353,
+   "pass_adjudicated": 0.8559,
    "pass_adjudicated_ci95": [
-    0.7529,
-    0.9176
+    0.7966,
+    0.9237
    ],
    "fail_labels": {
-    "dropped": 10,
+    "dropped": 11,
     "partial": 1,
-    "phonetic": 2,
+    "phonetic": 4,
     "translated": 1
    },
-   "mean_mer": 0.0999
+   "mean_mer": 0.1009
   },
   {
    "model": "mai-transcribe-2",
@@ -18263,6 +18360,285 @@
   },
   {
    "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "1a",
+   "source": "tts",
+   "hint": "lang",
+   "n": 48,
+   "pass_strict": 0.2083,
+   "pass_strict_ci95": [
+    0.0833,
+    0.3333
+   ],
+   "pass_lenient": 0.2083,
+   "pass_lenient_ci95": [
+    0.0833,
+    0.3333
+   ],
+   "pass_adjudicated": 0.2083,
+   "pass_adjudicated_ci95": [
+    0.0833,
+    0.3333
+   ],
+   "fail_labels": {
+    "phonetic": 34,
+    "wrong_word": 4
+   },
+   "mean_mer": 0.233
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "1a",
+   "source": "tts",
+   "hint": "none",
+   "n": 47,
+   "pass_strict": 0.2128,
+   "pass_strict_ci95": [
+    0.0851,
+    0.3404
+   ],
+   "pass_lenient": 0.2128,
+   "pass_lenient_ci95": [
+    0.0851,
+    0.3404
+   ],
+   "pass_adjudicated": 0.2128,
+   "pass_adjudicated_ci95": [
+    0.0851,
+    0.3404
+   ],
+   "fail_labels": {
+    "phonetic": 33,
+    "wrong_word": 4
+   },
+   "mean_mer": 0.2278
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "1b",
+   "source": "tts",
+   "hint": "lang",
+   "n": 47,
+   "pass_strict": 0.4255,
+   "pass_strict_ci95": [
+    0.2766,
+    0.5745
+   ],
+   "pass_lenient": 0.4468,
+   "pass_lenient_ci95": [
+    0.2979,
+    0.5957
+   ],
+   "pass_adjudicated": 0.4468,
+   "pass_adjudicated_ci95": [
+    0.2979,
+    0.5957
+   ],
+   "fail_labels": {
+    "phonetic": 26
+   },
+   "mean_mer": 0.2547
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "1b",
+   "source": "tts",
+   "hint": "none",
+   "n": 44,
+   "pass_strict": 0.4773,
+   "pass_strict_ci95": [
+    0.3409,
+    0.6136
+   ],
+   "pass_lenient": 0.5,
+   "pass_lenient_ci95": [
+    0.3636,
+    0.6364
+   ],
+   "pass_adjudicated": 0.5,
+   "pass_adjudicated_ci95": [
+    0.3636,
+    0.6364
+   ],
+   "fail_labels": {
+    "phonetic": 22
+   },
+   "mean_mer": 0.2461
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "2a",
+   "source": "tts",
+   "hint": "lang",
+   "n": 48,
+   "pass_strict": 0.125,
+   "pass_strict_ci95": [
+    0.0417,
+    0.2292
+   ],
+   "pass_lenient": 0.8125,
+   "pass_lenient_ci95": [
+    0.6875,
+    0.9167
+   ],
+   "pass_adjudicated": 0.8125,
+   "pass_adjudicated_ci95": [
+    0.6875,
+    0.9167
+   ],
+   "fail_labels": {
+    "phonetic": 9
+   },
+   "mean_mer": 0.4235
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "2a",
+   "source": "tts",
+   "hint": "none",
+   "n": 49,
+   "pass_strict": 0.102,
+   "pass_strict_ci95": [
+    0.0204,
+    0.1837
+   ],
+   "pass_lenient": 0.7755,
+   "pass_lenient_ci95": [
+    0.6531,
+    0.8776
+   ],
+   "pass_adjudicated": 0.7755,
+   "pass_adjudicated_ci95": [
+    0.6531,
+    0.8776
+   ],
+   "fail_labels": {
+    "dropped": 1,
+    "phonetic": 10
+   },
+   "mean_mer": 0.4714
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "2b",
+   "source": "tts",
+   "hint": "lang",
+   "n": 48,
+   "pass_strict": 0.0625,
+   "pass_strict_ci95": [
+    0.0,
+    0.1458
+   ],
+   "pass_lenient": 0.9583,
+   "pass_lenient_ci95": [
+    0.8958,
+    1.0
+   ],
+   "pass_adjudicated": 0.9583,
+   "pass_adjudicated_ci95": [
+    0.8958,
+    1.0
+   ],
+   "fail_labels": {
+    "phonetic": 2
+   },
+   "mean_mer": 0.4103
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "2b",
+   "source": "tts",
+   "hint": "none",
+   "n": 47,
+   "pass_strict": 0.0638,
+   "pass_strict_ci95": [
+    0.0,
+    0.1489
+   ],
+   "pass_lenient": 0.9787,
+   "pass_lenient_ci95": [
+    0.9362,
+    1.0
+   ],
+   "pass_adjudicated": 0.9787,
+   "pass_adjudicated_ci95": [
+    0.9362,
+    1.0
+   ],
+   "fail_labels": {
+    "phonetic": 1
+   },
+   "mean_mer": 0.4057
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "3",
+   "source": "tts",
+   "hint": "lang",
+   "n": 46,
+   "pass_strict": 0.7826,
+   "pass_strict_ci95": [
+    0.6522,
+    0.8913
+   ],
+   "pass_lenient": 0.7826,
+   "pass_lenient_ci95": [
+    0.6522,
+    0.8913
+   ],
+   "pass_adjudicated": 0.7826,
+   "pass_adjudicated_ci95": [
+    0.6522,
+    0.8913
+   ],
+   "fail_labels": {
+    "dropped": 3,
+    "phonetic": 1,
+    "translated": 3,
+    "wrong_word": 3
+   },
+   "mean_mer": 0.2108
+  },
+  {
+   "model": "gladia-solaria-1",
+   "lang": "ja",
+   "category": "3",
+   "source": "tts",
+   "hint": "none",
+   "n": 50,
+   "pass_strict": 0.76,
+   "pass_strict_ci95": [
+    0.64,
+    0.86
+   ],
+   "pass_lenient": 0.76,
+   "pass_lenient_ci95": [
+    0.64,
+    0.86
+   ],
+   "pass_adjudicated": 0.76,
+   "pass_adjudicated_ci95": [
+    0.64,
+    0.86
+   ],
+   "fail_labels": {
+    "dropped": 4,
+    "phonetic": 1,
+    "translated": 4,
+    "wrong_word": 3
+   },
+   "mean_mer": 0.2253
+  },
+  {
+   "model": "gladia-solaria-1",
    "lang": "ko",
    "category": "1a",
    "source": "tts",
@@ -18553,28 +18929,28 @@
    "category": "1a",
    "source": "tts",
    "hint": "lang",
-   "n": 44,
-   "pass_strict": 0.5682,
+   "n": 50,
+   "pass_strict": 0.6,
    "pass_strict_ci95": [
-    0.4318,
-    0.7045
+    0.46,
+    0.72
    ],
-   "pass_lenient": 0.5682,
+   "pass_lenient": 0.6,
    "pass_lenient_ci95": [
-    0.4318,
-    0.7045
+    0.46,
+    0.72
    ],
-   "pass_adjudicated": 0.5682,
+   "pass_adjudicated": 0.6,
    "pass_adjudicated_ci95": [
-    0.4318,
-    0.7045
+    0.46,
+    0.72
    ],
    "fail_labels": {
     "dropped": 2,
     "other": 1,
-    "phonetic": 16
+    "phonetic": 17
    },
-   "mean_mer": 0.2046
+   "mean_mer": 0.1925
   },
   {
    "model": "gladia-solaria-1",
@@ -18582,28 +18958,28 @@
    "category": "1a",
    "source": "tts",
    "hint": "none",
-   "n": 37,
-   "pass_strict": 0.4595,
+   "n": 50,
+   "pass_strict": 0.5,
    "pass_strict_ci95": [
-    0.2973,
-    0.6216
+    0.36,
+    0.64
    ],
-   "pass_lenient": 0.4595,
+   "pass_lenient": 0.5,
    "pass_lenient_ci95": [
-    0.2973,
-    0.6216
+    0.36,
+    0.64
    ],
-   "pass_adjudicated": 0.4595,
+   "pass_adjudicated": 0.5,
    "pass_adjudicated_ci95": [
-    0.2973,
-    0.6216
+    0.36,
+    0.64
    ],
    "fail_labels": {
     "dropped": 2,
     "other": 1,
-    "phonetic": 17
+    "phonetic": 22
    },
-   "mean_mer": 0.2036
+   "mean_mer": 0.2044
   },
   {
    "model": "gladia-solaria-1",
@@ -18611,27 +18987,27 @@
    "category": "1b",
    "source": "tts",
    "hint": "lang",
-   "n": 39,
-   "pass_strict": 0.6923,
+   "n": 50,
+   "pass_strict": 0.62,
    "pass_strict_ci95": [
-    0.5385,
-    0.8462
+    0.48,
+    0.76
    ],
-   "pass_lenient": 0.6923,
+   "pass_lenient": 0.62,
    "pass_lenient_ci95": [
-    0.5385,
-    0.8462
+    0.48,
+    0.76
    ],
-   "pass_adjudicated": 0.6923,
+   "pass_adjudicated": 0.62,
    "pass_adjudicated_ci95": [
-    0.5385,
-    0.8462
+    0.48,
+    0.76
    ],
    "fail_labels": {
-    "phonetic": 11,
+    "phonetic": 18,
     "translated": 1
    },
-   "mean_mer": 0.2117
+   "mean_mer": 0.2158
   },
   {
    "model": "gladia-solaria-1",
@@ -18639,26 +19015,27 @@
    "category": "1b",
    "source": "tts",
    "hint": "none",
-   "n": 43,
-   "pass_strict": 0.6279,
+   "n": 50,
+   "pass_strict": 0.64,
    "pass_strict_ci95": [
-    0.4884,
-    0.7674
+    0.52,
+    0.76
    ],
-   "pass_lenient": 0.6279,
+   "pass_lenient": 0.64,
    "pass_lenient_ci95": [
-    0.4884,
-    0.7674
+    0.52,
+    0.76
    ],
-   "pass_adjudicated": 0.6279,
+   "pass_adjudicated": 0.64,
    "pass_adjudicated_ci95": [
-    0.4884,
-    0.7674
+    0.52,
+    0.76
    ],
    "fail_labels": {
-    "phonetic": 16
+    "phonetic": 17,
+    "translated": 1
    },
-   "mean_mer": 0.2102
+   "mean_mer": 0.2158
   },
   {
    "model": "gladia-solaria-1",
@@ -18666,27 +19043,27 @@
    "category": "2a",
    "source": "tts",
    "hint": "lang",
-   "n": 38,
-   "pass_strict": 0.9211,
+   "n": 50,
+   "pass_strict": 0.94,
    "pass_strict_ci95": [
-    0.8158,
+    0.86,
     1.0
    ],
-   "pass_lenient": 0.9211,
+   "pass_lenient": 0.94,
    "pass_lenient_ci95": [
-    0.8158,
+    0.86,
     1.0
    ],
-   "pass_adjudicated": 0.9211,
+   "pass_adjudicated": 0.94,
    "pass_adjudicated_ci95": [
-    0.8158,
+    0.86,
     1.0
    ],
    "fail_labels": {
     "phonetic": 2,
     "translated": 1
    },
-   "mean_mer": 0.0415
+   "mean_mer": 0.0315
   },
   {
    "model": "gladia-solaria-1",
@@ -18694,26 +19071,27 @@
    "category": "2a",
    "source": "tts",
    "hint": "none",
-   "n": 39,
-   "pass_strict": 0.9744,
+   "n": 50,
+   "pass_strict": 0.94,
    "pass_strict_ci95": [
-    0.9231,
+    0.86,
     1.0
    ],
-   "pass_lenient": 0.9744,
+   "pass_lenient": 0.94,
    "pass_lenient_ci95": [
-    0.9231,
+    0.86,
     1.0
    ],
-   "pass_adjudicated": 0.9744,
+   "pass_adjudicated": 0.94,
    "pass_adjudicated_ci95": [
-    0.9231,
+    0.86,
     1.0
    ],
    "fail_labels": {
+    "phonetic": 2,
     "translated": 1
    },
-   "mean_mer": 0.0272
+   "mean_mer": 0.0315
   },
   {
    "model": "gladia-solaria-1",
@@ -18721,24 +19099,27 @@
    "category": "2b",
    "source": "tts",
    "hint": "lang",
-   "n": 35,
-   "pass_strict": 1.0,
+   "n": 50,
+   "pass_strict": 0.96,
    "pass_strict_ci95": [
-    1.0,
+    0.9,
     1.0
    ],
-   "pass_lenient": 1.0,
+   "pass_lenient": 0.96,
    "pass_lenient_ci95": [
-    1.0,
+    0.9,
     1.0
    ],
-   "pass_adjudicated": 1.0,
+   "pass_adjudicated": 0.96,
    "pass_adjudicated_ci95": [
-    1.0,
+    0.9,
     1.0
    ],
-   "fail_labels": {},
-   "mean_mer": 0.0197
+   "fail_labels": {
+    "phonetic": 1,
+    "wrong_word": 1
+   },
+   "mean_mer": 0.0225
   },
   {
    "model": "gladia-solaria-1",
@@ -18746,26 +19127,26 @@
    "category": "2b",
    "source": "tts",
    "hint": "none",
-   "n": 43,
-   "pass_strict": 0.9767,
+   "n": 50,
+   "pass_strict": 0.96,
    "pass_strict_ci95": [
-    0.9302,
+    0.9,
     1.0
    ],
-   "pass_lenient": 0.9767,
+   "pass_lenient": 0.96,
    "pass_lenient_ci95": [
-    0.9302,
+    0.9,
     1.0
    ],
-   "pass_adjudicated": 0.9767,
+   "pass_adjudicated": 0.96,
    "pass_adjudicated_ci95": [
-    0.9302,
+    0.9,
     1.0
    ],
    "fail_labels": {
-    "phonetic": 1
+    "phonetic": 2
    },
-   "mean_mer": 0.0215
+   "mean_mer": 0.0221
   },
   {
    "model": "gladia-solaria-1",
@@ -18773,29 +19154,29 @@
    "category": "3",
    "source": "tts",
    "hint": "lang",
-   "n": 40,
-   "pass_strict": 0.75,
+   "n": 50,
+   "pass_strict": 0.76,
    "pass_strict_ci95": [
-    0.6,
-    0.875
+    0.64,
+    0.88
    ],
-   "pass_lenient": 0.75,
+   "pass_lenient": 0.76,
    "pass_lenient_ci95": [
-    0.6,
-    0.875
+    0.64,
+    0.88
    ],
-   "pass_adjudicated": 0.75,
+   "pass_adjudicated": 0.76,
    "pass_adjudicated_ci95": [
-    0.6,
-    0.875
+    0.64,
+    0.88
    ],
    "fail_labels": {
-    "dropped": 5,
+    "dropped": 7,
     "other": 1,
     "phonetic": 1,
     "wrong_word": 3
    },
-   "mean_mer": 0.2228
+   "mean_mer": 0.2158
   },
   {
    "model": "gladia-solaria-1",
@@ -18803,28 +19184,28 @@
    "category": "3",
    "source": "tts",
    "hint": "none",
-   "n": 40,
-   "pass_strict": 0.9,
+   "n": 50,
+   "pass_strict": 0.88,
    "pass_strict_ci95": [
-    0.8,
-    0.975
+    0.78,
+    0.96
    ],
-   "pass_lenient": 0.9,
+   "pass_lenient": 0.88,
    "pass_lenient_ci95": [
-    0.8,
-    0.975
+    0.78,
+    0.96
    ],
-   "pass_adjudicated": 0.9,
+   "pass_adjudicated": 0.88,
    "pass_adjudicated_ci95": [
-    0.8,
-    0.975
+    0.78,
+    0.96
    ],
    "fail_labels": {
-    "dropped": 2,
+    "dropped": 3,
     "other": 1,
-    "wrong_word": 1
+    "wrong_word": 2
    },
-   "mean_mer": 0.1647
+   "mean_mer": 0.1725
   },
   {
    "model": "google-chirp-3",
@@ -24425,27 +24806,27 @@
    "category": "1a",
    "source": "tts",
    "hint": "none",
-   "n": 34,
-   "pass_strict": 0.4412,
+   "n": 50,
+   "pass_strict": 0.4,
    "pass_strict_ci95": [
-    0.2941,
-    0.6176
+    0.28,
+    0.54
    ],
-   "pass_lenient": 0.4412,
+   "pass_lenient": 0.4,
    "pass_lenient_ci95": [
-    0.2941,
-    0.6176
+    0.28,
+    0.54
    ],
-   "pass_adjudicated": 0.4412,
+   "pass_adjudicated": 0.4,
    "pass_adjudicated_ci95": [
-    0.2941,
-    0.6176
+    0.28,
+    0.54
    ],
    "fail_labels": {
-    "phonetic": 18,
-    "wrong_word": 1
+    "phonetic": 28,
+    "wrong_word": 2
    },
-   "mean_mer": 0.0983
+   "mean_mer": 0.1007
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -24453,27 +24834,27 @@
    "category": "1b",
    "source": "tts",
    "hint": "none",
-   "n": 34,
-   "pass_strict": 0.3529,
+   "n": 50,
+   "pass_strict": 0.4,
    "pass_strict_ci95": [
-    0.2059,
-    0.5294
+    0.26,
+    0.54
    ],
-   "pass_lenient": 0.3824,
+   "pass_lenient": 0.44,
    "pass_lenient_ci95": [
-    0.2353,
-    0.5588
+    0.3,
+    0.58
    ],
-   "pass_adjudicated": 0.4118,
+   "pass_adjudicated": 0.46,
    "pass_adjudicated_ci95": [
-    0.2647,
-    0.5882
+    0.32,
+    0.6
    ],
    "fail_labels": {
-    "phonetic": 18,
+    "phonetic": 25,
     "wrong_word": 2
    },
-   "mean_mer": 0.104
+   "mean_mer": 0.0919
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -24481,26 +24862,26 @@
    "category": "2a",
    "source": "tts",
    "hint": "none",
-   "n": 37,
-   "pass_strict": 0.8919,
+   "n": 50,
+   "pass_strict": 0.86,
    "pass_strict_ci95": [
-    0.7838,
-    0.973
+    0.76,
+    0.96
    ],
-   "pass_lenient": 0.8919,
+   "pass_lenient": 0.86,
    "pass_lenient_ci95": [
-    0.7838,
-    0.973
+    0.76,
+    0.96
    ],
-   "pass_adjudicated": 0.8919,
+   "pass_adjudicated": 0.86,
    "pass_adjudicated_ci95": [
-    0.7838,
-    0.973
+    0.76,
+    0.96
    ],
    "fail_labels": {
-    "phonetic": 4
+    "phonetic": 7
    },
-   "mean_mer": 0.0808
+   "mean_mer": 0.0782
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -24508,27 +24889,28 @@
    "category": "2b",
    "source": "tts",
    "hint": "none",
-   "n": 29,
-   "pass_strict": 0.8276,
+   "n": 50,
+   "pass_strict": 0.86,
    "pass_strict_ci95": [
-    0.6897,
-    0.9655
+    0.76,
+    0.94
    ],
-   "pass_lenient": 0.8276,
+   "pass_lenient": 0.86,
    "pass_lenient_ci95": [
-    0.6897,
-    0.9655
+    0.76,
+    0.94
    ],
-   "pass_adjudicated": 0.8276,
+   "pass_adjudicated": 0.86,
    "pass_adjudicated_ci95": [
-    0.6897,
-    0.9655
+    0.76,
+    0.94
    ],
    "fail_labels": {
-    "phonetic": 4,
+    "partial": 1,
+    "phonetic": 5,
     "wrong_word": 1
    },
-   "mean_mer": 0.1263
+   "mean_mer": 0.1469
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -24536,27 +24918,27 @@
    "category": "3",
    "source": "tts",
    "hint": "none",
-   "n": 35,
-   "pass_strict": 0.9429,
+   "n": 50,
+   "pass_strict": 0.92,
    "pass_strict_ci95": [
-    0.8571,
-    1.0
+    0.84,
+    0.98
    ],
-   "pass_lenient": 0.9429,
+   "pass_lenient": 0.92,
    "pass_lenient_ci95": [
-    0.8571,
-    1.0
+    0.84,
+    0.98
    ],
-   "pass_adjudicated": 0.9429,
+   "pass_adjudicated": 0.92,
    "pass_adjudicated_ci95": [
-    0.8571,
-    1.0
+    0.84,
+    0.98
    ],
    "fail_labels": {
-    "dropped": 1,
-    "phonetic": 1
+    "dropped": 2,
+    "phonetic": 2
    },
-   "mean_mer": 0.0164
+   "mean_mer": 0.0311
   },
   {
    "model": "groq-whisper-large-v3-turbo",
@@ -24726,6 +25108,144 @@
     "translated": 1
    },
    "mean_mer": 0.1584
+  },
+  {
+   "model": "groq-whisper-large-v3-turbo",
+   "lang": "zh",
+   "category": "1a",
+   "source": "tts",
+   "hint": "none",
+   "n": 25,
+   "pass_strict": 0.64,
+   "pass_strict_ci95": [
+    0.44,
+    0.84
+   ],
+   "pass_lenient": 0.64,
+   "pass_lenient_ci95": [
+    0.44,
+    0.84
+   ],
+   "pass_adjudicated": 0.64,
+   "pass_adjudicated_ci95": [
+    0.44,
+    0.84
+   ],
+   "fail_labels": {
+    "dropped": 2,
+    "partial": 1,
+    "phonetic": 6
+   },
+   "mean_mer": 0.1897
+  },
+  {
+   "model": "groq-whisper-large-v3-turbo",
+   "lang": "zh",
+   "category": "1b",
+   "source": "tts",
+   "hint": "none",
+   "n": 19,
+   "pass_strict": 0.8947,
+   "pass_strict_ci95": [
+    0.7368,
+    1.0
+   ],
+   "pass_lenient": 0.8947,
+   "pass_lenient_ci95": [
+    0.7368,
+    1.0
+   ],
+   "pass_adjudicated": 0.8947,
+   "pass_adjudicated_ci95": [
+    0.7368,
+    1.0
+   ],
+   "fail_labels": {
+    "phonetic": 1,
+    "translated": 1
+   },
+   "mean_mer": 0.2072
+  },
+  {
+   "model": "groq-whisper-large-v3-turbo",
+   "lang": "zh",
+   "category": "2a",
+   "source": "tts",
+   "hint": "none",
+   "n": 22,
+   "pass_strict": 0.9545,
+   "pass_strict_ci95": [
+    0.8636,
+    1.0
+   ],
+   "pass_lenient": 0.9545,
+   "pass_lenient_ci95": [
+    0.8636,
+    1.0
+   ],
+   "pass_adjudicated": 0.9545,
+   "pass_adjudicated_ci95": [
+    0.8636,
+    1.0
+   ],
+   "fail_labels": {
+    "translated": 1
+   },
+   "mean_mer": 0.0114
+  },
+  {
+   "model": "groq-whisper-large-v3-turbo",
+   "lang": "zh",
+   "category": "2b",
+   "source": "tts",
+   "hint": "none",
+   "n": 25,
+   "pass_strict": 0.96,
+   "pass_strict_ci95": [
+    0.88,
+    1.0
+   ],
+   "pass_lenient": 0.96,
+   "pass_lenient_ci95": [
+    0.88,
+    1.0
+   ],
+   "pass_adjudicated": 0.96,
+   "pass_adjudicated_ci95": [
+    0.88,
+    1.0
+   ],
+   "fail_labels": {
+    "phonetic": 1
+   },
+   "mean_mer": 0.0182
+  },
+  {
+   "model": "groq-whisper-large-v3-turbo",
+   "lang": "zh",
+   "category": "3",
+   "source": "tts",
+   "hint": "none",
+   "n": 18,
+   "pass_strict": 0.9444,
+   "pass_strict_ci95": [
+    0.8333,
+    1.0
+   ],
+   "pass_lenient": 0.9444,
+   "pass_lenient_ci95": [
+    0.8333,
+    1.0
+   ],
+   "pass_adjudicated": 0.9444,
+   "pass_adjudicated_ci95": [
+    0.8333,
+    1.0
+   ],
+   "fail_labels": {
+    "phonetic": 1
+   },
+   "mean_mer": 0.1353
   },
   {
    "model": "mai-transcribe-2",
