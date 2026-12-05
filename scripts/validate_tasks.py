@@ -82,7 +82,7 @@ def check(path):
 def main():
     root = Path(sys.argv[1] if len(sys.argv) > 1 else "tasks")
     total, all_errors = 0, []
-    for path in sorted(root.glob("*.jsonl")):
+    for path in sorted(root.glob("[a-z][a-z].jsonl")):
         rows, errors = check(path)
         total += len(rows)
         review = sum(1 for r in rows if r.get("review"))

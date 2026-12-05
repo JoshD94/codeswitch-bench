@@ -1,7 +1,9 @@
 import argparse
 import hashlib
 import json
+import os
 import random
+import shlex
 import subprocess
 import sys
 import threading
@@ -23,7 +25,7 @@ SAMPLE = ROOT / "results" / "agreement_sample.jsonl"
 AGREEMENT = ROOT / "results" / "agreement.json"
 PAGE = ROOT / "web" / "public" / "review" / "adjudication.html"
 PAGE_TEMPLATE = ROOT / "eval" / "adjudication_page.html"
-CLAUDE = [str(Path.home() / ".local" / "bin" / "personal"), "claude"]
+CLAUDE = shlex.split(os.environ.get("CLAUDE_CMD", "claude"))
 MODELS = {"haiku": "claude-haiku-5-5", "opus": "claude-opus-5-5"}
 FAIL_LABELS = ["translated", "phonetic", "wrong_word", "partial", "dropped", "other"]
 LABELS = ["formatting", *FAIL_LABELS]

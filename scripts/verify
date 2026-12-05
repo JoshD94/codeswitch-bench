@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+echo "== tasks"
+uv run python scripts/validate_tasks.py
+
+echo "== python syntax and undefined names"
+uvx ruff check --isolated --select E9,F63,F7,F82 eval scripts local
+
+if [[ "${1:-}" == "--web" ]]; then
+  echo "== web"
+  npm --prefix web ci --no-audit --no-fund
+  npm --prefix web run lint
+  npm --prefix web run typecheck
+  npm --prefix web run build
+  echo "== recorder"
+  npm --prefix recorder ci --no-audit --no-fund
+  npm --prefix recorder run build
+fi
+
+echo "verify: ok"
