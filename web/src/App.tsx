@@ -14,8 +14,8 @@ import { Method } from '@/pages/Method'
 export default function App() {
   return (
     <TooltipProvider>
-      <StoreProvider>
-        <BrowserRouter>
+      <BrowserRouter>
+        <StoreProvider>
           <Routes>
             <Route element={<Shell />}>
               <Route index element={<Leaderboard />} />
@@ -27,8 +27,8 @@ export default function App() {
               <Route path="*" element={<EmptyState icon={SearchIcon} title="Page not found" className="py-24" />} />
             </Route>
           </Routes>
-        </BrowserRouter>
-      </StoreProvider>
+        </StoreProvider>
+      </BrowserRouter>
     </TooltipProvider>
   )
 }

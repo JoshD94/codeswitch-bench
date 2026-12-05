@@ -9,18 +9,19 @@ import { Skeleton } from '@/components/ui/skeleton'
 import { EmptyState } from '@/components/ui/empty-state'
 import { MobileSheet } from '@/components/ui/mobile-sheet'
 import { useStore } from '@/app/store'
+import { FiltersButton } from '@/app/filters'
 import { CATEGORY_SHORT, passed, type Example, type Filters, type Results, type Voice } from '@/app/results'
-import { FilterMenu, Highlight, PageHeader, PassDot } from '@/app/ui'
+import { Highlight, PageHeader, PassDot } from '@/app/ui'
 
 const allForms = (e: Example) => e.keys.flatMap((k) => [k.text, ...k.accept])
 const allLenient = (e: Example) => e.keys.flatMap((k) => [k.text, ...k.accept, ...k.acceptTranslit])
 
 function runsFor(e: Example, voice: Voice, f: Filters) {
-  return e.runs.filter((r) => r.voice === voice && r.hint === f.hint)
+  return e.runs.filter((r) => r.voice === voice && (!f.hints.length || f.hints.includes(r.hint)))
 }
 
 function Detail({ example, data, filters }: { example: Example; data: Results; filters: Filters }) {
-  const [voice, setVoice] = React.useState<Voice>(filters.voice === 'tts' ? 'tts' : 'human')
+  const [voice, setVoice] = React.useState<Voice>(filters.voices.length === 1 ? filters.voices[0] : example.runs.some((r) => r.voice === 'human') ? 'human' : 'tts')
   const lang = data.languages.find((l) => l.id === example.lang)?.name
   const runs = runsFor(example, voice, filters)
     .map((r) => ({ run: r, model: data.models.find((m) => m.id === r.model) }))
@@ -87,13 +88,13 @@ export function Examples() {
         (!needle || e.text.toLowerCase().includes(needle) || e.keys.some((k) => k.gloss.toLowerCase().includes(needle))),
     )
   }, [data, filters, q])
-  const voice: Voice = filters.voice === 'tts' ? 'tts' : 'human'
+  const voice: Voice = filters.voices.length === 1 ? filters.voices[0] : data?.examples.some((e) => e.runs.some((r) => r.voice === 'human')) ? 'human' : 'tts'
   const current = list.find((e) => e.id === selected) ?? (phone ? undefined : list[0])
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-gap">
       <PageHeader title="Examples">
         {phone ? null : <Search value={q} onValueChange={setQ} placeholder="Search sentences" wrapperClassName="w-60" />}
-        <FilterMenu data={data} />
+        <FiltersButton />
       </PageHeader>
       {phone ? <Search value={q} onValueChange={setQ} placeholder="Search sentences" /> : null}
       <div className="grid items-start gap-gap md:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">

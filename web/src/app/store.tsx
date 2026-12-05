@@ -1,5 +1,6 @@
 import * as React from 'react'
-import { DEFAULT_FILTERS, defaultVoice, type Filters, type Results } from './results'
+import { useSearchParams } from 'react-router-dom'
+import { DEFAULT_FILTERS, parseFilters, writeFilters, type Filters, type Results } from './results'
 
 interface Store {
   data: Results | null
@@ -14,20 +15,17 @@ const Ctx = React.createContext<Store | null>(null)
 export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [data, setData] = React.useState<Results | null>(null)
   const [error, setError] = React.useState(false)
-  const [filters, setFilters] = React.useState<Filters>(DEFAULT_FILTERS)
-  const [defaults, setDefaults] = React.useState<Filters>(DEFAULT_FILTERS)
+  const [params, setParams] = useSearchParams()
+  const key = params.toString()
+  const filters = React.useMemo(() => parseFilters(new URLSearchParams(key)), [key])
+  const setFilters = React.useCallback((f: Filters) => setParams((p) => writeFilters(f, p), { replace: true }), [setParams])
   React.useEffect(() => {
     fetch('/results.json')
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-      .then((d: Results) => {
-        setData(d)
-        const next = { ...DEFAULT_FILTERS, voice: defaultVoice(d) }
-        setDefaults(next)
-        setFilters((f) => (f === DEFAULT_FILTERS ? next : f))
-      })
+      .then((d: Results) => setData(d))
       .catch(() => setError(true))
   }, [])
-  const value = React.useMemo(() => ({ data, error, filters, defaults, setFilters }), [data, error, filters, defaults])
+  const value = React.useMemo(() => ({ data, error, filters, defaults: DEFAULT_FILTERS, setFilters }), [data, error, filters, setFilters])
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>
 }
 

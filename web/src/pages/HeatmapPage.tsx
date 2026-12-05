@@ -3,8 +3,9 @@ import { useNavigate } from 'react-router-dom'
 import { Card, CardHeader } from '@/components/ui/card'
 import { Select } from '@/components/ui/select'
 import { useStore } from '@/app/store'
-import { CATEGORY_SHORT, score, type Filters, type Results } from '@/app/results'
-import { FilterMenu, Heatmap, PageHeader } from '@/app/ui'
+import { FiltersButton } from '@/app/filters'
+import { CATEGORY_SHORT, score, writeFilters, type Filters, type Results } from '@/app/results'
+import { Heatmap, PageHeader } from '@/app/ui'
 
 const LANGS = ['id', 'ko', 'zh', 'es', 'ja'].map((k) => ({ key: k, label: k }))
 const CATS = ['1a', '1b', '2a', '2b', '3'].map((k) => ({ key: k, label: k }))
@@ -33,7 +34,7 @@ export function ModelHeatmap({ data, filters, model, mode = 'rate', onCell }: { 
 }
 
 export function HeatmapPage() {
-  const { data, filters, setFilters } = useStore()
+  const { data, filters } = useStore()
   const navigate = useNavigate()
   const [model, setModel] = React.useState('all')
   const options = React.useMemo(
@@ -41,18 +42,17 @@ export function HeatmapPage() {
     [data],
   )
   const open = (lang: string, cat: string) => {
-    setFilters({ ...filters, langs: [lang], cats: [cat] })
-    navigate('/examples')
+    navigate({ pathname: '/examples', search: writeFilters({ ...filters, langs: [lang], cats: [cat] }).toString() })
   }
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-gap">
       <PageHeader title="Language × category">
         <Select value={model} onValueChange={setModel} options={options} align="end" />
-        <FilterMenu data={data} />
+        <FiltersButton />
       </PageHeader>
       <div className="grid grid-cols-[minmax(0,1fr)] gap-gap xl:grid-cols-2">
         <Card>
-          <CardHeader title={filters.voice === 'tts' ? 'Pass rate, TTS voice' : filters.voice === 'both' ? 'Pass rate, both voices' : 'Pass rate, human voice'} />
+          <CardHeader title={filters.voices.length !== 1 ? 'Accuracy, both voices' : filters.voices[0] === 'tts' ? 'Accuracy, AI voice' : 'Accuracy, human speaker'} />
           <div className="mt-2">
             <ModelHeatmap data={data} filters={filters} model={model === 'all' ? undefined : model} onCell={open} />
           </div>

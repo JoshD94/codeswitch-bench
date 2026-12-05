@@ -1,26 +1,28 @@
 import * as React from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useLocation, useNavigate } from 'react-router-dom'
 import { Card, CardHeader, MetricCard } from '@/components/ui/card'
 import { Segmented } from '@/components/ui/segmented'
 import { useMediaQuery } from '@/lib/ad-hooks'
 import { useStore } from '@/app/store'
+import { FiltersButton } from '@/app/filters'
 import { CATEGORY_SHORT, pts, rank, score } from '@/app/results'
-import { Dumbbell, FilterMenu, PageHeader, VoiceLegend, type DumbbellRow, TileRow } from '@/app/ui'
+import { Dumbbell, PageHeader, VoiceLegend, type DumbbellRow, TileRow } from '@/app/ui'
 
 const PLACEHOLDER: DumbbellRow[] = Array.from({ length: 18 }, (_, i) => ({ key: String(i), label: ' ', human: 0.5, tts: 0.6 }))
 
 export function HumanVsTts() {
   const { data, filters } = useStore()
   const navigate = useNavigate()
+  const location = useLocation()
   const phone = useMediaQuery('(max-width: 767.98px)')
   const [sort, setSort] = React.useState<'gap' | 'human'>('gap')
   const loading = !data
   const models = React.useMemo<DumbbellRow[]>(() => {
     if (!data) return PLACEHOLDER
     return rank(data, filters)
-      .map((r) => ({ key: r.model.id, label: r.model.name, human: r.human, tts: r.tts, onClick: () => navigate(`/models/${r.model.id}`) }))
+      .map((r) => ({ key: r.model.id, label: r.model.name, human: r.human, tts: r.tts, onClick: () => navigate({ pathname: `/models/${r.model.id}`, search: location.search }) }))
       .sort((a, b) => (sort === 'gap' ? b.tts - b.human - (a.tts - a.human) : b.human - a.human))
-  }, [data, filters, sort, navigate])
+  }, [data, filters, sort, navigate, location.search])
   const byCategory = React.useMemo<DumbbellRow[]>(
     () =>
       data
@@ -51,12 +53,12 @@ export function HumanVsTts() {
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-gap">
       <PageHeader title={everyone ? 'Every model scores higher on TTS than on real voices' : 'Human voice vs TTS'}>
-        <FilterMenu data={data} voice={false} />
+        <FiltersButton />
       </PageHeader>
       <TileRow>
         <MetricCard label="Human voice" value={loading ? '00.0%' : Number.isFinite(human) ? `${(human * 100).toFixed(1)}%` : 'Awaiting recordings'} loading={loading} />
         <MetricCard label="TTS voice" value={loading ? '00.0%' : `${(tts * 100).toFixed(1)}%`} loading={loading} />
-        <MetricCard label="Gap" value={loading ? '+00.0 pts' : Number.isFinite(human) ? `${pts(tts - human)} pts` : 'Awaiting'} loading={loading} primary />
+        <MetricCard label="Gap" value={loading ? '+00.0 pts' : Number.isFinite(human) ? `${pts(tts - human)} pts` : 'Awaiting'} loading={loading} />
       </TileRow>
       <Card>
         <CardHeader
