@@ -3756,3 +3756,9 @@
 {"id": "ko-3-048", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Our biggest client just churn, 사장님이 엄청 화나셨어요.", "seconds_audio": 4.08, "seconds_wall": 0.691, "error": null}
 {"id": "ko-1b-030", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Let's go hiking at Bukhansan on Saturday.", "seconds_audio": 2.304, "seconds_wall": 0.749, "error": null}
 {"id": "ko-2b-008", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "발표 슬라이드 아직 몇 장 남았어? 도와줄까?", "seconds_audio": 2.88, "seconds_wall": 0.823, "error": null}
+{"id": "es-1b-045", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I'm the padrino at my cousin's wedding next month.", "seconds_audio": 2.928, "seconds_wall": 0.778, "error": null}
+{"id": "es-3-006", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "No me gusta el nuevo diseño. It feels too busy.", "seconds_audio": 2.928, "seconds_wall": 0.834, "error": null}
+{"id": "es-1a-042", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We got the contract, so let's celebrate el viernes.", "seconds_audio": 3.144, "seconds_wall": 1.032, "error": null}
+{"id": "es-1b-025", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Half the team lives in La Condesa now.", "seconds_audio": 2.256, "seconds_wall": 0.715, "error": null}
+{"id": "es-3-018", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Ando supercansado esta semana, so I might skip the happy hour.", "seconds_audio": 3.744, "seconds_wall": 0.809, "error": null}
+{"id": "es-1a-048", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The vendor promised the shipment by the end of the May.", "seconds_audio": 3.336, "seconds_wall": 0.745, "error": null}
