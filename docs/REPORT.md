@@ -4,7 +4,7 @@ Frontier AI Evals Hackathon at Cornell, Voice track, 5 December 2026.
 Joshua Dirga, Enzo Hiu, Chimdi Ejiogu, Junghoon Kim.
 Site: [codeswitch-bench.pages.dev](https://codeswitch-bench.pages.dev) · Recorder: [codeswitch-recorder.pages.dev](https://codeswitch-recorder.pages.dev)
 
-Numbers below come from `results/summary.json`, `results/findings.md`, `results/agreement.json` and `results/mini_ablation.md` on `main` at the time of writing (snapshot: commit 81b45eb, 2026-12-05 16:59 -0500).
+Numbers below come from `results/summary.json`, `results/findings.md`, `results/agreement.json` and `results/mini_ablation.md` on `main` at the time of writing (snapshot: commit 23891d3, 2026-12-05 17:05 -0500).
 
 ## Problem
 
@@ -44,7 +44,7 @@ Chimdi Ejiogu reviewed the Spanish set and proposed 29 changes (content words in
 |---|---|---|
 | ElevenLabs voice (`tts`) | `eleven_v4`, voices Sarah and Eric alternating | 1,250 |
 | OpenAI voice (`tts-openai`) | `openai/tts-1-hd` through the Vercel AI Gateway, voices coral and ash, paired to the ElevenLabs voice per clip | 1,250 |
-| Human (`human`) | Phone recorder; 100 sentences = 2 hard + 2 easy per language × category, one speaker per language | 61 of 100 graded |
+| Human (`human`) | Phone recorder; 100 sentences = 2 hard + 2 easy per language × category, one speaker per language | 101 of 100 graded |
 
 Hard and easy were picked from ElevenLabs-voice results (fail-count bands over 21 models) and every pick was hand-reviewed (`tasks/human_subset_review.md`). The recorder lets the speaker play the AI voice before recording, so some human clips may be primed by the TTS pronunciation.
 
@@ -64,7 +64,7 @@ Each clip runs with hint `none` (no language sent) and, where the API takes one,
 3. **Agreement.** On a stratified 150-row sample, Haiku after guardrails agrees with an independent Opus pass on 94.0% of verdicts (Cohen's κ 0.78; `results/agreement.json`). Agreement with human raters is not measured.
 4. **Secondary.** Mixed error rate (CER over CJK, kana and hangul plus WER over Latin words). Pass rates carry 95% bootstrap intervals over sentences.
 
-Across 66,620 graded rows, pass rates are 56.5% strict, 67.3% lenient and 67.6% adjudicated: 179 of 21,778 lenient failures became passes. The code grader carries the score; the adjudicator mainly adds failure labels.
+Across 78,953 graded rows, pass rates are 53.8% strict, 63.7% lenient and 63.9% adjudicated: 184 of 28,661 lenient failures became passes. The code grader carries the score; the adjudicator mainly adds failure labels.
 
 ## Results
 
@@ -80,36 +80,36 @@ No language hint. Strict pass rate with 95% CI; "adj." is the adjudicated pass r
 | 4 | gpt-4o-transcribe | 71.5 (69.2–74.2) | 84.9 | 49.6 (46.8–52.4) | 59.8 | 0.36 |
 | 5 | gpt-transcribe | 67.5 (65.0–70.2) | 80.4 | 49.7 (47.1–52.6) | 59.5 | 0.27 |
 | 6 | Soniox (async) | 67.5 (64.8–70.0) | 80.2 | 54.0 (51.1–56.6) (n=1206) | 62.5 | — |
-| 7 | Whisper large-v3 (open) | 65.1 (62.5–67.8) | 78.4 | — | — | — |
+| 7 | Whisper large-v3 (open) | 65.1 (62.5–67.8) | 78.4 | 44.9 (42.0–47.7) | 53.2 | — |
 | 8 | Voxtral Mini Transcribe 3 | 64.6 (62.0–67.4) | 78.3 | 48.6 (45.8–51.4) | 57.7 | 0.21 |
 | 9 | Google Chirp 3 | 62.9 (60.2–65.5) | 75.8 | 47.3 (44.8–50.3) | 57.9 | — |
-| 10 | Whisper large-v3-turbo (open) | 62.0 (59.4–64.9) | 74.8 | — | — | — |
+| 10 | Whisper large-v3-turbo (open) | 62.0 (59.4–64.9) | 74.8 | 43.2 (40.6–46.0) | 51.0 | — |
 | 11 | Gladia Solaria-1 | 61.5 (59.0–64.3) | 74.6 | 41.9 (39.2–44.6) | 49.1 | — |
 | 12 | AssemblyAI 3.7 | 61.4 (59.0–64.1) | 74.3 | 48.1 (45.4–51.0) | 57.2 | 0.21 |
 | 13 | Grok STT | 60.3 (57.5–63.1) | 72.9 | 46.2 (43.5–49.1) | 54.6 | 0.10 |
 | 14 | Speechmatics Melia-1 | 58.0 (55.4–60.6) | 71.2 | 40.9 (38.2–43.7) | 47.7 | — |
-| 15 | Qwen3-ASR 1.7B (open) | 54.8 (52.2–57.5) | 66.0 | — | — | — |
-| 16 | Fun-ASR-MLT-Nano (open) | 51.8 (49.1–54.5) | 63.0 | — | — | — |
+| 15 | Qwen3-ASR 1.7B (open) | 54.8 (52.2–57.5) | 66.0 | 37.9 (35.3–40.9) | 44.9 | — |
+| 16 | Fun-ASR-MLT-Nano (open) | 51.8 (49.1–54.5) | 63.0 | 37.7 (35.0–40.5) | 43.8 | — |
 | 17 | Deepgram Nova-3 | 51.7 (49.0–54.6) | 63.3 | 35.9 (33.4–38.6) | 42.2 | 0.33 |
-| 18 | Qwen3-ASR 0.6B (open) | 48.4 (45.6–51.1) | 58.2 | — | — | — |
-| 19 | Wispr Flow | 42.2 (37.4–47.0) (n=398) | 62.6 | 41.5 (35.0–48.5) (n=200) | 48.0 | — |
-| 20 | Paraformer-zh (open) | 28.0 (25.5–30.5) | 28.6 | — | — | — |
-| 21 | SenseVoice Small (open) | 27.3 (24.8–29.7) | 38.0 | — | — | — |
-| 22 | Omnilingual CTC 300M (open) | 17.9 (15.9–20.1) | 23.4 | — | — | — |
+| 18 | Qwen3-ASR 0.6B (open) | 48.4 (45.6–51.1) | 58.2 | 34.7 (32.2–37.3) | 39.3 | — |
+| 19 | Wispr Flow | 43.5 (38.9–48.2) (n=409) | 63.3 | 41.5 (35.0–48.5) (n=200) | 48.0 | — |
+| 20 | Paraformer-zh (open) | 28.0 (25.5–30.5) | 28.6 | 25.1 (22.6–27.6) | 25.2 | — |
+| 21 | SenseVoice Small (open) | 27.3 (24.8–29.7) | 38.0 | 21.0 (19.0–23.2) | 23.8 | — |
+| 22 | Omnilingual CTC 300M (open) | 17.9 (15.9–20.1) | 23.4 | 15.6 (13.6–17.5) | 16.7 | — |
 
 The top four are within each other's intervals on the ElevenLabs voice. Rows marked with n cover a subset (Wispr Flow's ElevenLabs-voice clips skew hard), so compare them only on shared clips. On the OpenAI voice the 12 APIs with paired coverage in `results/findings.md` drop by 17 to 25 adjudicated points and the order barely moves (Kendall τ 0.85, 95% CI 0.70–0.91). ElevenLabs Scribe shows no home advantage on ElevenLabs audio: its drop differs from the other models' by −0.5 pts (95% CI −2.4 to +1.4).
 
 ### Human vs TTS
 
-On the 61 recorded sentences, the same 13 API models, no hint, adjudicated:
+On the 101 recorded sentences, the same 13 API models, no hint, adjudicated:
 
 | Audio | Rows | Strict | Adjudicated (95% CI) |
 |---|---|---|---|
-| Human | 793 | 32.9 | 42.0 (38.6–45.5) |
-| ElevenLabs voice | 793 | 67.6 | 80.6 (77.8–83.2) |
-| OpenAI voice | 787 | 48.2 | 55.5 (51.8–59.0) |
+| Human | 2121 | 51.4 | 57.9 (55.7–60.0) |
+| ElevenLabs voice | 2121 | 57.1 | 68.4 (66.4–70.3) |
+| OpenAI voice | 2115 | 38.9 | 44.9 (42.9–47.0) |
 
-Languages with graded human clips so far: es, id, ko. Rows are model × sentence pairs; the interval resamples rows, so it is narrower than one that resamples sentences.
+Languages with graded human clips so far: es, id, ja, ko, zh. Rows are model × sentence pairs; the interval resamples rows, so it is narrower than one that resamples sentences.
 
 Human speech is much harder than either voice, on easy picks as well as hard ones, so the gap is not regression to the mean from choosing hard items (`results/findings.md`, finding 3).
 
@@ -138,10 +138,10 @@ Key position (start, middle, end) makes no measurable difference (start minus en
 
 ## Limitations
 
-- Most graded audio is synthetic. Human audio is one speaker per language, 61 of 100 sentences graded, and the speakers could hear the AI voice first.
+- Most graded audio is synthetic. Human audio is one speaker per language, 101 of 100 sentences graded, and the speakers could hear the AI voice first.
 - Some all-fail tasks reflect TTS pronunciation faults; they remain in the full score.
 - The language hint differs by API (see above), so hint effects are per model and not strictly comparable.
-- Soniox and Wispr Flow have partial coverage on some sources. A Groq adapter (Whisper large-v3-turbo on Groq, in `eval/adapters_extra.py`) exists but was not run to completion because of rate limits; it is excluded, and the same model runs self-hosted. Open-model transcripts on the OpenAI voice are in `results/raw/` but not yet graded in this snapshot.
+- Soniox and Wispr Flow have partial coverage on some sources. A Groq adapter (Whisper large-v3-turbo on Groq, in `eval/adapters_extra.py`) exists but was not run to completion because of rate limits; it is excluded, and the same model runs self-hosted.
 - The adjudicator is an LLM with code guardrails; human agreement is not measured.
 - Spanish is the easiest language and separates models least.
 
