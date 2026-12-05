@@ -75,8 +75,9 @@ export function Leaderboard() {
       })),
     [],
   )
-  const best = ranked[0]
-  const bestOpen = ranked.find((r) => r.model.access === 'open')
+  const best = ranked.find((r) => r.rank > 0)
+  const bestOpen = ranked.find((r) => r.rank > 0 && r.model.access === 'open')
+  const hasPartial = ranked.some((r) => r.rank === 0)
   const total = data ? score(data.cells, filters) : null
   const open = (id: string) => navigate({ pathname: `/models/${id}`, search })
   const scoringLabel = filters.scoring === 'strict' ? 'strict' : filters.scoring === 'lenient' ? 'lenient' : 'adjudicated'
@@ -148,11 +149,12 @@ export function Leaderboard() {
                     ))
                   : ranked.map((r) => (
                       <TRow key={r.model.id} onActivate={() => open(r.model.id)}>
-                        <TD align="right" className="text-ink-muted">{r.rank}</TD>
+                        <TD align="right" className="text-ink-muted">{r.rank || '–'}</TD>
                         <TD maxWidth={phone ? 180 : 280}>
                           <span className="inline-flex items-center gap-2">
                             <span className="size-2 shrink-0 rounded-full" style={{ background: r.model.access === 'open' ? 'var(--cs-open)' : 'var(--cs-closed)' }} />
                             {r.model.name}
+                            {r.model.note ? <span className="whitespace-nowrap text-[11.5px] text-ink-muted">{phone ? `${(r.model.clips ?? 0).toLocaleString()} clips` : r.model.note}</span> : null}
                           </span>
                         </TD>
                         {phone ? null : (
@@ -168,12 +170,15 @@ export function Leaderboard() {
                         )}
                         {phone ? null : <TD align="right" className="text-ink-muted">{r.score.n.toLocaleString()}</TD>}
                         {phone ? null : <TD align="right">{pct(r.score.mer)}</TD>}
-                        {phone ? null : <TD align="right" className={r.model.costPerHour == null ? 'text-ink-muted' : undefined}>{money(r.model.costPerHour)}</TD>}
+                        {phone ? null : <TD align="right" className={r.model.costPerHour == null ? 'text-ink-muted' : undefined}>{money(r.model.costPerHour, r.model)}</TD>}
                       </TRow>
                     ))}
               </TBody>
             </Table>
           </div>
+          {hasPartial ? (
+            <p className="text-[12px] text-ink-muted">Models with a coverage note ran on fewer clips than the full 1,250, so they are listed after the ranked models and not given a rank.</p>
+          ) : null}
         </section>
       </div>
       {wide ? (

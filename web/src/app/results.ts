@@ -20,6 +20,11 @@ export interface Model {
   rows?: number
   humanRows?: number
   ttsRows?: number
+  clips?: number
+  fullClips?: number
+  partial?: boolean
+  note?: string | null
+  priceNote?: string | null
 }
 
 export interface Cell {
@@ -61,6 +66,18 @@ export interface Example {
   runs: Run[]
 }
 
+export interface AgreementStat {
+  n: number
+  agreement: number
+  kappa: number | null
+}
+
+export interface Agreement {
+  rubric: string
+  sample: { n: number }
+  haiku_vs_opus: { raters: string[]; verdict_after_guard: AgreementStat; label_after_guard?: AgreementStat }
+}
+
 export interface Results {
   schemaVersion: number
   preview: boolean
@@ -70,6 +87,7 @@ export interface Results {
   models: Model[]
   cells: Cell[]
   examples: Example[]
+  agreement?: Agreement | null
 }
 
 export type Scoring = 'strict' | 'lenient' | 'adjudicated'
@@ -216,13 +234,13 @@ export function rank(data: Results, f: Filters): Ranked[] {
       tts: score(data.cells, f, { model: model.id, voice: 'tts' }).rate,
     }))
     .filter((r) => r.score.n > 0)
-    .sort((a, b) => b.score.rate - a.score.rate)
-    .map((r, i) => ({ ...r, rank: i + 1 }))
+    .sort((a, b) => Number(!!a.model.partial) - Number(!!b.model.partial) || b.score.rate - a.score.rate)
+    .map((r, i) => ({ ...r, rank: r.model.partial ? 0 : i + 1 }))
 }
 
 export const pct = (v: number, digits = 1) => (Number.isFinite(v) ? `${(v * 100).toFixed(digits)}%` : '–')
 export const pts = (v: number) => (Number.isFinite(v) ? `${v >= 0 ? '+' : '−'}${Math.abs(v * 100).toFixed(1)}` : '–')
-export const money = (v: number | null) => (v == null ? 'Self-hosted' : `$${v.toFixed(2)}`)
+export const money = (v: number | null, model?: Model) => (v != null ? `$${v.toFixed(2)}` : model?.priceNote ? model.priceNote : model && model.access === 'closed' ? '–' : 'Self-hosted')
 
 export const CATEGORY_SHORT: Record<string, string> = {
   '1a': 'EN + foreign word',

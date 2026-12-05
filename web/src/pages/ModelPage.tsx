@@ -56,10 +56,10 @@ export function ModelPage() {
       </div>
       <TileRow>
         <MetricCard label="Pass rate" value={me ? pct(me.score.rate) : '00.0%'} loading={loading} />
-        <MetricCard label={`Rank of ${ranked.length || 18}`} value={me?.rank ?? 0} loading={loading} />
+        <MetricCard label={`Rank of ${ranked.filter((r) => r.rank > 0).length || 18}`} value={me ? me.rank || 'Unranked' : 0} loading={loading} />
         <MetricCard label="TTS gain" value={me ? `${pts(me.tts - me.human)} pts` : '+00.0 pts'} loading={loading} />
         <MetricCard label="MER" value={me ? pct(me.score.mer) : '00.0%'} loading={loading} />
-        <MetricCard label={model?.vendor ? `Cost / hour · ${model.vendor}` : 'Cost / hour'} value={model ? money(model.costPerHour) : '$0.00'} loading={loading} />
+        <MetricCard label={model?.vendor ? `Cost / hour · ${model.vendor}` : 'Cost / hour'} value={model ? money(model.costPerHour, model) : '$0.00'} loading={loading} />
       </TileRow>
       <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-gap xl:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
       <Card>

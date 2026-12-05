@@ -37,6 +37,12 @@ MODELS = {
     "grok-stt": ("xAI Grok STT", "xAI", "closed"),
     "elevenlabs-scribe-v3": ("ElevenLabs Scribe v3", "ElevenLabs", "closed"),
     "deepgram-nova-3": ("Deepgram Nova-3", "Deepgram", "closed"),
+    "speechmatics-melia-1": ("Speechmatics Melia-1", "Speechmatics", "closed"),
+    "gladia-solaria-1": ("Gladia Solaria-1", "Gladia", "closed"),
+    "google-chirp-3": ("Google Chirp 3", "Google Cloud", "closed"),
+    "soniox-stt-async": ("Soniox STT async", "Soniox", "closed"),
+    "wispr-flow": ("Wispr Flow", "Wispr", "closed"),
+    "groq-whisper-large-v3-turbo": ("Whisper v3-turbo (Groq)", "Groq", "open"),
     "whisper-large-v3": ("Whisper large-v3", "OpenAI", "open"),
     "whisper-large-v3-turbo": ("Whisper large-v3-turbo", "OpenAI", "open"),
     "qwen3-asr-1.7b": ("Qwen3-ASR 1.7B", "Alibaba Qwen", "open"),
@@ -57,6 +63,15 @@ MEASURED_SPEND_PER_RUN = {
     "elevenlabs-scribe-v3": 0.26,
     "deepgram-nova-3": 0.37,
 }
+
+LIST_PRICE_PER_HOUR = {
+    "speechmatics-melia-1": 0.30,
+    "gladia-solaria-1": 0.32,
+    "google-chirp-3": 0.96,
+    "soniox-stt-async": 0.10,
+    "groq-whisper-large-v3-turbo": 0.04,
+}
+PRICE_NOTE = {"wispr-flow": "Subscription"}
 
 
 def slug(model):
@@ -108,9 +123,13 @@ def main():
     graded_rows = grade.apply_adjudications([grade.grade_row(r, tasks[r["id"]]) for r in ok_rows], tasks)
 
     counts = defaultdict(lambda: {"rows": 0, "human": 0, "tts": 0})
+    clips = defaultdict(set)
     for r in graded_rows:
         counts[r["model"]]["rows"] += 1
         counts[r["model"]][r["source"]] += 1
+        if r["hint"] == "none":
+            clips[r["model"]].add((r["id"], r["source"]))
+    full_clips = max((len(v) for v in clips.values()), default=0)
     shown = sorted(
         (m for m, c in counts.items() if c["rows"] >= MIN_ROWS and m in MODELS),
         key=lambda m: (MODELS[m][2] != "closed", m),
@@ -121,7 +140,14 @@ def main():
     for m in shown:
         name, vendor, access = MODELS[m]
         spend = MEASURED_SPEND_PER_RUN.get(m)
-        cost = round(spend / hours, 2) if spend and hours else None
+        cost = round(spend / hours, 2) if spend and hours else LIST_PRICE_PER_HOUR.get(m)
+        n_clips = len(clips[m])
+        if m == "wispr-flow":
+            note = f"{n_clips:,}-clip subset"
+        elif n_clips < full_clips:
+            note = f"Partial: {n_clips:,} of {full_clips:,} clips"
+        else:
+            note = None
         models.append(
             {
                 "id": slug(m),
@@ -132,6 +158,11 @@ def main():
                 "rows": counts[m]["rows"],
                 "humanRows": counts[m]["human"],
                 "ttsRows": counts[m]["tts"],
+                "clips": n_clips,
+                "fullClips": full_clips,
+                "partial": note is not None,
+                "note": note,
+                "priceNote": PRICE_NOTE.get(m),
             }
         )
 
@@ -212,7 +243,7 @@ def main():
     OUT.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{OUT}: {len(models)} models, {len(cells)} cells, {len(examples)} examples, {OUT.stat().st_size // 1024} KB")
     for m in models:
-        print(f"  {m['id']:28} {m['access']:6} rows={m['rows']:5} human={m['humanRows']:4} cost/h={m['costPerHour']}")
+        print(f"  {m['id']:28} {m['access']:6} rows={m['rows']:5} clips={m['clips']:5} cost/h={m['costPerHour']} {m['note'] or ''}")
     skipped = sorted(m for m in counts if m not in shown_set)
     if skipped:
         print(f"hidden (<{MIN_ROWS} rows):", ", ".join(f"{m}={counts[m]['rows']}" for m in skipped))

@@ -31,6 +31,7 @@ function Tip({ d, series, scoring }: { d: BarDatum; series: BarSeries[] | null; 
         <span className="text-ink-muted">
           {d.model.vendor} · {d.model.access === 'open' ? 'Open weights' : 'Closed'}
         </span>
+        {d.model.note ? <span className="text-ink-muted">{d.model.note}, not ranked</span> : null}
       </div>
       <div className="grid grid-cols-[1fr_auto] gap-x-4 gap-y-1 tabular-nums">
         <span className="text-ink-muted">Accuracy ({scoring})</span>
@@ -165,7 +166,7 @@ export function ModelBars({
                 )}
                 style={{ left: i * slot, width: slot }}
               >
-                {loading ? '' : d.model.name}
+                {loading ? '' : d.model.note ? `${d.model.name} (${(d.model.clips ?? 0).toLocaleString()} clips)` : d.model.name}
               </span>
             ))}
           </div>
