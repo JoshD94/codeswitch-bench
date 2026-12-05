@@ -36,7 +36,7 @@ uv run python eval/grade.py                         # results/graded.jsonl + res
 
 ## Mini-50 (Vals AI upload)
 
-A 50-clip version of the benchmark (2 per language and category) for the hosted Vals AI platform. Review page: [codeswitch-bench.pages.dev/review/mini50.html](https://codeswitch-bench.pages.dev/review/mini50.html).
+A 50-clip version of the benchmark (2 per language and category) for the hosted Vals AI platform. Review page: [codeswitch-bench.pages.dev/review/mini50](https://codeswitch-bench.pages.dev/review/mini50.html).
 
 - `scripts/pick_mini.py` (seeded) compares four selection methods on held-out models and writes `tasks/mini50_selection.json` and [`results/mini_ablation.md`](results/mini_ablation.md). Hand-review swaps live in `tasks/mini50_swaps.json`.
 - `scripts/build_mini.py` writes `tasks/mini50.jsonl` (id, lang, category, audio path and URL, reference, keys with accept lists and a regex each) and `mini50/`: `audio/*.mp3` (ElevenLabs TTS), `vals_suite.json` (Vals SDK/CLI), `vals_import.zip` (web import), `regex_check.json`, and this page.
