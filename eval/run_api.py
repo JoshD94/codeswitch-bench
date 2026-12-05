@@ -62,9 +62,9 @@ def load_tasks():
 def find_audio(source, task):
     base = AUDIO / source / task["lang"]
     for ext in AUDIO_EXTS:
-        p = base / f"{task['id']}{ext}"
-        if p.exists() and p.stat().st_size > 0 and time.time() - p.stat().st_mtime > 20:
-            return p
+        for p in [base / f"{task['id']}{ext}", *sorted(base.glob(f"{task['id']}__*{ext}"))]:
+            if p.exists() and p.stat().st_size > 0 and time.time() - p.stat().st_mtime > 20:
+                return p
     return None
 
 

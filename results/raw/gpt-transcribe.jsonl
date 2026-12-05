@@ -3748,3 +3748,125 @@
 {"id": "es-2a-002", "model": "gpt-transcribe", "source": "tts-openai", "hint": "none", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 2.88, "seconds_wall": 0.497, "error": null}
 {"id": "es-3-015", "model": "gpt-transcribe", "source": "tts-openai", "hint": "none", "text": "Necesito que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 3.792, "seconds_wall": 1.701, "error": null}
 {"id": "es-3-001", "model": "gpt-transcribe", "source": "tts-openai", "hint": "none", "text": "Si el cliente no paga a tiempo, we're pausing the project.", "seconds_audio": 3.504, "seconds_wall": 0.653, "error": null}
+{"id": "es-2b-021", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Mi manejero no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 0.831, "error": null}
+{"id": "es-1b-050", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "I'm going to the Pioneers to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 0.954, "error": null}
+{"id": "es-1a-031", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 1.062, "error": null}
+{"id": "es-2b-009", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Vamos a la call, rápida a las tres.", "seconds_audio": 3.12, "seconds_wall": 1.101, "error": null}
+{"id": "es-3-049", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "The aircraft during the pitch, quevergüenza con el cliente nuevo.", "seconds_audio": 4.68, "seconds_wall": 1.133, "error": null}
+{"id": "es-1b-043", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Asked the licenciado to review the contract first.", "seconds_audio": 3.48, "seconds_wall": 1.192, "error": null}
+{"id": "es-1b-014", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "We should keep the children in Nogada for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 0.698, "error": null}
+{"id": "es-2a-021", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 0.518, "error": null}
+{"id": "es-3-015", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Necesito que alguien revise el código because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 0.571, "error": null}
+{"id": "es-3-026", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Ahorita el proposal, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 0.687, "error": null}
+{"id": "es-3-026", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Ahorita el proposal, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 0.665, "error": null}
+{"id": "es-3-020", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Se acabó el café en la cocina. ¿Quieres amor?", "seconds_audio": 4.14, "seconds_wall": 0.595, "error": null}
+{"id": "es-2b-021", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Mi manejer no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 0.583, "error": null}
+{"id": "es-2a-045", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Y llegar tarde a la junta porque había mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 0.526, "error": null}
+{"id": "es-2b-037", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Necesito que me formalices el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 0.596, "error": null}
+{"id": "es-2b-011", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "¿Ya están listas las slides?", "seconds_audio": 2.52, "seconds_wall": 0.665, "error": null}
+{"id": "es-1a-035", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 0.587, "error": null}
+{"id": "es-1a-019", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Can you grab the Yaves before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 0.597, "error": null}
+{"id": "es-3-020", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Ya se acabó el café en la cocina. ¿Quieres amor?", "seconds_audio": 4.14, "seconds_wall": 0.54, "error": null}
+{"id": "es-1a-019", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Can you grab the Yaves before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 0.602, "error": null}
+{"id": "es-2a-021", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 0.523, "error": null}
+{"id": "es-2a-026", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 4.08, "seconds_wall": 0.468, "error": null}
+{"id": "es-2a-002", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 0.585, "error": null}
+{"id": "es-1b-028", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "We met the investors at a café in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 0.582, "error": null}
+{"id": "es-2a-045", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Y llegar tarde a la junta porque había mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 0.583, "error": null}
+{"id": "es-1a-035", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 0.675, "error": null}
+{"id": "es-1b-043", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Ask the licenciado to review the contract first.", "seconds_audio": 3.48, "seconds_wall": 0.565, "error": null}
+{"id": "id-1a-015", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.53, "error": null}
+{"id": "es-2b-011", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "¿Ya están listas las slides?", "seconds_audio": 2.52, "seconds_wall": 0.53, "error": null}
+{"id": "es-3-049", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "The app crashed during the pitch, qué vergüenza con el cliente nuevo.", "seconds_audio": 4.68, "seconds_wall": 3.221, "error": null}
+{"id": "es-2b-037", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Necesito que me formalices el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 0.692, "error": null}
+{"id": "es-3-015", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Le digo que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 0.66, "error": null}
+{"id": "es-1b-028", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "We met the investors at a cafe in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 0.697, "error": null}
+{"id": "es-1a-015", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "I heard the server crash twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 0.676, "error": null}
+{"id": "id-1a-015", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.417, "error": null}
+{"id": "es-2b-009", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Hablamos una call, rápida a las tres.", "seconds_audio": 3.12, "seconds_wall": 0.556, "error": null}
+{"id": "es-2a-002", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 0.625, "error": null}
+{"id": "es-1b-014", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "We should keep the children in Nogada for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 0.555, "error": null}
+{"id": "es-2a-026", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 4.08, "seconds_wall": 0.605, "error": null}
+{"id": "es-1a-031", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 0.707, "error": null}
+{"id": "es-1a-015", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "I heard the server crash twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 1.106, "error": null}
+{"id": "es-1b-050", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "I'm going to Italianese to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 1.488, "error": null}
+{"id": "id-2a-036", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.534, "error": null}
+{"id": "id-3-035", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.593, "error": null}
+{"id": "id-1a-048", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.611, "error": null}
+{"id": "id-2a-005", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.785, "error": null}
+{"id": "ko-1a-016", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "His phone number isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 0.979, "error": null}
+{"id": "ko-2a-030", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "솔직히 그 사람 비헤이비어가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 1.098, "error": null}
+{"id": "ko-2b-046", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 0.662, "error": null}
+{"id": "id-3-005", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.675, "error": null}
+{"id": "ko-1a-040", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Don't forget to bring your 여권.", "seconds_audio": 2.34, "seconds_wall": 0.714, "error": null}
+{"id": "ko-1b-016", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 0.608, "error": null}
+{"id": "id-2a-007", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.574, "error": null}
+{"id": "ko-1a-040", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Don't forget to bring your yakwon.", "seconds_audio": 2.34, "seconds_wall": 0.712, "error": null}
+{"id": "id-2b-017", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.492, "error": null}
+{"id": "id-1a-023", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.494, "error": null}
+{"id": "ko-2a-039", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "이 일정이면 솔직히 말해서 거의 impossible이에요.", "seconds_audio": 4.44, "seconds_wall": 0.604, "error": null}
+{"id": "ko-3-001", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 0.656, "error": null}
+{"id": "ko-1a-033", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "I'm so tired. All this yagun is killing me.", "seconds_audio": 3.9, "seconds_wall": 0.648, "error": null}
+{"id": "ko-2a-007", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 0.553, "error": null}
+{"id": "ko-1b-007", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "My mom always makes miyeokguk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 0.639, "error": null}
+{"id": "ko-1b-022", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "My cousin runs a cafe in Seongsu-dong.", "seconds_audio": 3.3, "seconds_wall": 0.658, "error": null}
+{"id": "ko-1a-033", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "I'm so tired. All this yagun is killing me.", "seconds_audio": 3.9, "seconds_wall": 0.598, "error": null}
+{"id": "ko-3-041", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "My mom is visiting this week. 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 0.65, "error": null}
+{"id": "ko-2a-030", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "솔직히 그 사람 비헤이비어가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 0.573, "error": null}
+{"id": "ko-1a-001", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "Hey, it starts at 3, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 0.543, "error": null}
+{"id": "ko-3-022", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "면접 결과 나왔어. And they want a second round.", "seconds_audio": 3.6, "seconds_wall": 0.716, "error": null}
+{"id": "ko-1b-007", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "My mom always makes miyeokguk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 0.579, "error": null}
+{"id": "ko-2b-006", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 0.574, "error": null}
+{"id": "id-2a-007", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.512, "error": null}
+{"id": "id-1b-038", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.161, "error": null}
+{"id": "ko-3-017", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "발표 자료 아직 못 받았는데, Did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 0.624, "error": null}
+{"id": "id-2b-032", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.465, "error": null}
+{"id": "ko-2a-007", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 0.646, "error": null}
+{"id": "id-1a-023", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.466, "error": null}
+{"id": "id-1a-016", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.415, "error": null}
+{"id": "id-2b-026", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.435, "error": null}
+{"id": "id-3-018", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.503, "error": null}
+{"id": "ko-3-001", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 0.557, "error": null}
+{"id": "id-3-035", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.498, "error": null}
+{"id": "id-2a-005", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.482, "error": null}
+{"id": "id-1b-036", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.358, "error": null}
+{"id": "id-1b-038", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.501, "error": null}
+{"id": "ko-1a-016", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "His telephone number isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 0.631, "error": null}
+{"id": "id-2b-026", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.452, "error": null}
+{"id": "id-1a-048", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.384, "error": null}
+{"id": "id-2b-024", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.445, "error": null}
+{"id": "id-1a-016", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.559, "error": null}
+{"id": "ko-2b-010", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "그거는 제가 팔로업 할게요.", "seconds_audio": 2.94, "seconds_wall": 0.713, "error": null}
+{"id": "ko-1b-016", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 0.496, "error": null}
+{"id": "ko-1a-001", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "Hey, it starts at 3, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 0.527, "error": null}
+{"id": "id-1b-036", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.491, "error": null}
+{"id": "ko-2a-010", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "네이버로드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 0.717, "error": null}
+{"id": "ko-2b-005", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 0.72, "error": null}
+{"id": "id-2a-003", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.417, "error": null}
+{"id": "ko-1a-038", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "The whole team is still waiting on your dapjang.", "seconds_audio": 3.54, "seconds_wall": 0.832, "error": null}
+{"id": "ko-1b-013", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "We had gamjatang at 2 a.m. after the deadline.", "seconds_audio": 3.66, "seconds_wall": 0.579, "error": null}
+{"id": "id-1b-032", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.454, "error": null}
+{"id": "id-3-005", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.711, "error": null}
+{"id": "ko-2b-005", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 0.565, "error": null}
+{"id": "ko-1a-038", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "The whole team is still waiting on your 답장.", "seconds_audio": 3.54, "seconds_wall": 0.732, "error": null}
+{"id": "ko-2b-006", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 0.683, "error": null}
+{"id": "ko-1b-022", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "My cousin runs a cafe in Seongsu-dong.", "seconds_audio": 3.3, "seconds_wall": 0.59, "error": null}
+{"id": "ko-1b-013", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "We had gamjatang at 2 a.m. after the deadline.", "seconds_audio": 3.66, "seconds_wall": 0.57, "error": null}
+{"id": "ko-2b-010", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "그거는 제가 팔게요.", "seconds_audio": 2.94, "seconds_wall": 0.48, "error": null}
+{"id": "id-3-016", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.55, "error": null}
+{"id": "id-1b-014", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.347, "error": null}
+{"id": "id-3-016", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.413, "error": null}
+{"id": "ko-3-041", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "My mom is visiting this week. 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 0.876, "error": null}
+{"id": "id-3-018", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.441, "error": null}
+{"id": "ko-3-022", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "면접 결과 나왔어. And they want a second round.", "seconds_audio": 3.6, "seconds_wall": 0.487, "error": null}
+{"id": "id-2a-003", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.445, "error": null}
+{"id": "ko-2a-010", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "네이버로드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 0.618, "error": null}
+{"id": "ko-2a-039", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "이 일정이면 솔직히 말해서 거의 impossible이에요.", "seconds_audio": 4.44, "seconds_wall": 0.482, "error": null}
+{"id": "id-2a-036", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.661, "error": null}
+{"id": "id-2b-017", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.651, "error": null}
+{"id": "id-2b-032", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.789, "error": null}
+{"id": "id-2b-024", "model": "gpt-transcribe", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.566, "error": null}
+{"id": "ko-2b-046", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 0.666, "error": null}
+{"id": "id-1b-032", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.353, "error": null}
+{"id": "ko-3-017", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "발표 자료 아직 못 받았는데, Did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 0.645, "error": null}
+{"id": "id-1b-014", "model": "gpt-transcribe", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 2.692, "error": null}

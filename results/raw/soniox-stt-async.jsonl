@@ -3748,3 +3748,125 @@
 {"id": "es-1b-031", "model": "soniox-stt-async", "source": "tts-openai", "hint": "none", "text": "The client has warehouses in Guadalajara and Querétaro.", "seconds_audio": 3.432, "seconds_wall": 1.305, "error": null}
 {"id": "es-2a-039", "model": "soniox-stt-async", "source": "tts-openai", "hint": "none", "text": "Terminamos el proyecto antes de lo planeado. So proud.", "seconds_audio": 3.216, "seconds_wall": 1.313, "error": null}
 {"id": "es-2b-041", "model": "soniox-stt-async", "source": "tts-openai", "hint": "none", "text": "El checklist de lanzamiento ya está en la carpeta.", "seconds_audio": 2.568, "seconds_wall": 2.637, "error": null}
+{"id": "ko-2a-010", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "네이버가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 2.739, "error": null}
+{"id": "ko-3-001", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 2.745, "error": null}
+{"id": "ko-2a-030", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "솔직히 그 사람 behavior가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 2.747, "error": null}
+{"id": "ko-1b-022", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "My cousin runs a café in Seongsu-dong.", "seconds_audio": 3.3, "seconds_wall": 2.766, "error": null}
+{"id": "ko-2b-010", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "그 건은 제가 팔로우업할게요.", "seconds_audio": 2.94, "seconds_wall": 2.749, "error": null}
+{"id": "ko-1a-038", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "The whole team is still waiting on your 답장.", "seconds_audio": 3.54, "seconds_wall": 2.77, "error": null}
+{"id": "ko-3-017", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "발표 자료 아직 못 받았는데, did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 1.319, "error": null}
+{"id": "ko-1a-016", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 1.317, "error": null}
+{"id": "ko-3-041", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "My mom is visiting this week. 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 1.332, "error": null}
+{"id": "ko-2b-046", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 1.304, "error": null}
+{"id": "ko-3-022", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "면접 결과 나왔어, and they want a second round.", "seconds_audio": 3.6, "seconds_wall": 1.396, "error": null}
+{"id": "ko-1b-016", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 1.396, "error": null}
+{"id": "ko-2b-046", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 1.338, "error": null}
+{"id": "ko-1a-001", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Training starts at 3, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 1.333, "error": null}
+{"id": "ko-1b-013", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "We had 감자탕 at 2 AM after the deadline.", "seconds_audio": 3.66, "seconds_wall": 1.34, "error": null}
+{"id": "ko-2b-006", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 1.354, "error": null}
+{"id": "ko-2a-039", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "이 일정이면 솔직히 말해서 거의 impossible이에요.", "seconds_audio": 4.44, "seconds_wall": 2.723, "error": null}
+{"id": "ko-2a-007", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 2.878, "error": null}
+{"id": "ko-1a-040", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Don't forget to bring your 여권.", "seconds_audio": 2.34, "seconds_wall": 2.617, "error": null}
+{"id": "ko-3-041", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "My mom is visiting this week. 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 2.637, "error": null}
+{"id": "ko-2b-005", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 2.627, "error": null}
+{"id": "ko-1b-007", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "My mom always makes miyeokguk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 2.639, "error": null}
+{"id": "ko-3-017", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "발표 자료 아직 못 받았는데, did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 1.348, "error": null}
+{"id": "ko-2a-039", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "이 일정이면 솔직히 말해서 거의 impossible이에요.", "seconds_audio": 4.44, "seconds_wall": 1.443, "error": null}
+{"id": "ko-1a-033", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "I'm so tired. All this 야근 is killing me.", "seconds_audio": 3.9, "seconds_wall": 2.634, "error": null}
+{"id": "ko-2b-010", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "그 건은 제가 follow up 할게요.", "seconds_audio": 2.94, "seconds_wall": 2.63, "error": null}
+{"id": "ko-1a-016", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 2.655, "error": null}
+{"id": "ko-1a-038", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "The whole team is still waiting on your 답장.", "seconds_audio": 3.54, "seconds_wall": 2.682, "error": null}
+{"id": "ko-2a-030", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "솔직히 그 사람 비헤이비어가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 2.599, "error": null}
+{"id": "ko-1b-013", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "We had 감자탕 at 2 AM after the deadline.", "seconds_audio": 3.66, "seconds_wall": 2.689, "error": null}
+{"id": "ko-3-001", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 1.329, "error": null}
+{"id": "ko-2b-005", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 1.321, "error": null}
+{"id": "ko-1b-022", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "My cousin runs a café in Seongsu-dong.", "seconds_audio": 3.3, "seconds_wall": 1.306, "error": null}
+{"id": "ko-1a-033", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "I'm so tired. All this yagon is killing me.", "seconds_audio": 3.9, "seconds_wall": 1.398, "error": null}
+{"id": "ko-2b-006", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 1.335, "error": null}
+{"id": "ko-1b-007", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "My mom always makes miyeokguk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 1.305, "error": null}
+{"id": "ko-2a-010", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "네이버가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 1.32, "error": null}
+{"id": "ko-1a-001", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Training starts at 3, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 1.34, "error": null}
+{"id": "ko-2a-007", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 1.308, "error": null}
+{"id": "ko-1b-016", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 2.702, "error": null}
+{"id": "ko-1a-040", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Don't forget to bring your 여권.", "seconds_audio": 2.34, "seconds_wall": 2.628, "error": null}
+{"id": "ko-3-022", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "면접 결과 나왔어, and they want a second round.", "seconds_audio": 3.6, "seconds_wall": 2.643, "error": null}
+{"id": "id-1b-032", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.365, "error": null}
+{"id": "id-2a-005", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.367, "error": null}
+{"id": "id-1b-014", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 1.373, "error": null}
+{"id": "id-2a-036", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.368, "error": null}
+{"id": "id-3-016", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.379, "error": null}
+{"id": "id-2a-003", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.376, "error": null}
+{"id": "id-1a-023", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.29, "error": null}
+{"id": "id-3-018", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.297, "error": null}
+{"id": "id-3-035", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.295, "error": null}
+{"id": "id-1b-038", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.298, "error": null}
+{"id": "id-1a-016", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.307, "error": null}
+{"id": "id-2b-032", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 1.307, "error": null}
+{"id": "id-3-005", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.604, "error": null}
+{"id": "id-1b-014", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 2.606, "error": null}
+{"id": "id-1a-023", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.621, "error": null}
+{"id": "id-1b-036", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 2.617, "error": null}
+{"id": "id-1a-015", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 2.616, "error": null}
+{"id": "id-2a-007", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.638, "error": null}
+{"id": "id-1a-048", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.284, "error": null}
+{"id": "id-2a-036", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.278, "error": null}
+{"id": "id-1b-038", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.284, "error": null}
+{"id": "id-1b-036", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 1.275, "error": null}
+{"id": "id-2a-007", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.31, "error": null}
+{"id": "id-2a-003", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.317, "error": null}
+{"id": "id-2b-024", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 2.608, "error": null}
+{"id": "id-3-018", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.613, "error": null}
+{"id": "id-1a-048", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.626, "error": null}
+{"id": "id-3-035", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.631, "error": null}
+{"id": "id-2a-005", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.622, "error": null}
+{"id": "id-2b-032", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 2.621, "error": null}
+{"id": "id-1b-032", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.285, "error": null}
+{"id": "id-2b-026", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.284, "error": null}
+{"id": "id-2b-017", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.292, "error": null}
+{"id": "id-1a-015", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 1.281, "error": null}
+{"id": "id-2b-026", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.288, "error": null}
+{"id": "id-3-016", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.295, "error": null}
+{"id": "id-2b-017", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.518, "error": null}
+{"id": "id-2b-024", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.516, "error": null}
+{"id": "id-3-005", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.564, "error": null}
+{"id": "id-1a-016", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.57, "error": null}
+{"id": "es-2b-009", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Hagamos una call rápida a las 3.", "seconds_audio": 3.12, "seconds_wall": 1.449, "error": null}
+{"id": "es-3-049", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "The app crashed during the pitch. ¿Qué veremos con el cliente nuevo?", "seconds_audio": 4.68, "seconds_wall": 1.453, "error": null}
+{"id": "es-1a-031", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Right in the middle of the demo, mi computadora frunz—", "seconds_audio": 3.3, "seconds_wall": 1.457, "error": null}
+{"id": "es-2a-002", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 1.46, "error": null}
+{"id": "es-1b-043", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Ask the Lice de Diado to review the contract first.", "seconds_audio": 3.48, "seconds_wall": 1.482, "error": null}
+{"id": "es-2a-026", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 4.08, "seconds_wall": 1.489, "error": null}
+{"id": "es-2b-021", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Mi manejer no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 1.326, "error": null}
+{"id": "es-3-020", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Ya se acabó el café en la cocina. Que no sea un horror de muerte.", "seconds_audio": 4.14, "seconds_wall": 1.341, "error": null}
+{"id": "es-3-015", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Necesito que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 1.334, "error": null}
+{"id": "es-2a-045", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Y que tarde la multa porque había mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 1.343, "error": null}
+{"id": "es-3-026", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Ahora hice el proposal, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 1.321, "error": null}
+{"id": "es-3-026", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Ahorita está en proposal, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 2.65, "error": null}
+{"id": "es-3-020", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Ya sasa akawa huyu kapteni la kusina, akinitamua namuona.", "seconds_audio": 4.14, "seconds_wall": 2.654, "error": null}
+{"id": "es-1a-019", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Can you grab the llaves before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 2.65, "error": null}
+{"id": "es-3-049", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "The app crashed during the pitch. ¿Qué vergüenza con el cliente nuevo.", "seconds_audio": 4.68, "seconds_wall": 1.315, "error": null}
+{"id": "es-1a-019", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Can you grab the Javas before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 2.64, "error": null}
+{"id": "es-1a-035", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "I think we should ask to climb from un tiempo.", "seconds_audio": 2.76, "seconds_wall": 1.312, "error": null}
+{"id": "es-1b-028", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "We met the investors at a café in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 1.316, "error": null}
+{"id": "es-2b-011", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Just don't list us last slides.", "seconds_audio": 2.52, "seconds_wall": 2.662, "error": null}
+{"id": "es-1b-028", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "We met the investors at a café in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 1.334, "error": null}
+{"id": "es-2a-021", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Tengo que ir al banc antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 1.323, "error": null}
+{"id": "es-1a-015", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "I heard the server crashed twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 1.324, "error": null}
+{"id": "es-2b-037", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Necesito que me forwardes el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 1.321, "error": null}
+{"id": "es-1a-031", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Right in the middle of the demo, my computer froze.", "seconds_audio": 3.3, "seconds_wall": 1.321, "error": null}
+{"id": "es-1b-014", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "We should cater to the end of the night for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 1.363, "error": null}
+{"id": "es-1b-043", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Ask the Licenciado to review the contract first.", "seconds_audio": 3.48, "seconds_wall": 1.355, "error": null}
+{"id": "es-1b-050", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "I'm going to the DLEs to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 2.66, "error": null}
+{"id": "es-1a-015", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "I heard the server crashed twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 2.672, "error": null}
+{"id": "es-2a-021", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Tengo que ir al banc antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 2.676, "error": null}
+{"id": "es-2b-037", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Necesito que me forwardes el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 2.668, "error": null}
+{"id": "es-3-015", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Necesito que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 2.663, "error": null}
+{"id": "es-2b-009", "model": "soniox-stt-async", "source": "human", "hint": "none", "text": "Hagamos una call rápida a las 3.", "seconds_audio": 3.12, "seconds_wall": 1.34, "error": null}
+{"id": "es-1b-050", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "I'm going to the DLEs to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 1.3, "error": null}
+{"id": "es-2a-045", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Y que está regalando porque ha habido mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 1.326, "error": null}
+{"id": "es-1b-014", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "We should keep the students in the lobby for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 1.332, "error": null}
+{"id": "es-2a-002", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 1.32, "error": null}
+{"id": "es-2b-011", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "¿Ya están listas las slides?", "seconds_audio": 2.52, "seconds_wall": 1.304, "error": null}
+{"id": "es-2b-021", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Mi manejer no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 1.335, "error": null}
+{"id": "es-1a-035", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "I think we should ask to climb for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 2.636, "error": null}
+{"id": "es-2a-026", "model": "soniox-stt-async", "source": "human", "hint": "lang", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 4.08, "seconds_wall": 2.657, "error": null}

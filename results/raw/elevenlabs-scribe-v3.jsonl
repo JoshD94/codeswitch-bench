@@ -3748,3 +3748,125 @@
 {"id": "es-2b-043", "model": "elevenlabs-scribe-v3", "source": "tts-openai", "hint": "none", "text": "El cliente defigura en MOSFET.", "seconds_audio": 2.184, "seconds_wall": 0.317, "error": null}
 {"id": "es-1a-044", "model": "elevenlabs-scribe-v3", "source": "tts-openai", "hint": "none", "text": "Can you call me back in un ratito?", "seconds_audio": 2.088, "seconds_wall": 0.27, "error": null}
 {"id": "es-1b-028", "model": "elevenlabs-scribe-v3", "source": "tts-openai", "hint": "none", "text": "We met the investors at a café in Chapeltepec.", "seconds_audio": 2.616, "seconds_wall": 0.396, "error": null}
+{"id": "id-2a-007", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.448, "error": null}
+{"id": "id-2a-005", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.463, "error": null}
+{"id": "es-1a-031", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 0.513, "error": null}
+{"id": "es-2a-026", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Vamos a necesitar más \"chairs\" para la sala de juntas.", "seconds_audio": 4.08, "seconds_wall": 0.564, "error": null}
+{"id": "es-2b-011", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Jeste li vidite sla slajds?", "seconds_audio": 2.52, "seconds_wall": 0.594, "error": null}
+{"id": "es-1b-043", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Ask Debbie Santiago to review the contract first.", "seconds_audio": 3.48, "seconds_wall": 0.748, "error": null}
+{"id": "es-1b-050", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "I'm going to the piano east to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 0.313, "error": null}
+{"id": "es-2b-021", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Mi gerente no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 0.297, "error": null}
+{"id": "id-1b-014", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.262, "error": null}
+{"id": "id-1a-048", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.254, "error": null}
+{"id": "es-3-049", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "\"The app crashed during the pitch. Qué vergüenza con el cliente nuevo\".", "seconds_audio": 4.68, "seconds_wall": 0.404, "error": null}
+{"id": "es-2b-009", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Hagamos una \"call\" rápida a las 3:00 p.m.", "seconds_audio": 3.12, "seconds_wall": 0.577, "error": null}
+{"id": "es-1b-050", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "I'm going to the cantina to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 0.28, "error": null}
+{"id": "es-3-015", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Necesito que alguien revise el código, \"because I'm out tomorrow\".", "seconds_audio": 4.26, "seconds_wall": 0.412, "error": null}
+{"id": "id-1b-038", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.29, "error": null}
+{"id": "id-1a-015", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.261, "error": null}
+{"id": "es-3-020", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Esakaor kapen lakosima, kensamuroromua.", "seconds_audio": 4.14, "seconds_wall": 0.561, "error": null}
+{"id": "es-1a-015", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "I noticed the server crashed twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 0.334, "error": null}
+{"id": "es-1a-035", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 0.341, "error": null}
+{"id": "id-1a-016", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.25, "error": null}
+{"id": "es-2b-037", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Necesito que me formalés el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 0.296, "error": null}
+{"id": "id-1b-032", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.295, "error": null}
+{"id": "id-1a-023", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.283, "error": null}
+{"id": "es-2b-009", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Hagamos una \"call\" rápida a las 3:00 p.m.", "seconds_audio": 3.12, "seconds_wall": 0.497, "error": null}
+{"id": "es-3-026", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Arisa te propuso, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 0.45, "error": null}
+{"id": "id-1b-036", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.252, "error": null}
+{"id": "es-1b-014", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "We should cater juniors and Nobara for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 0.426, "error": null}
+{"id": "es-1b-028", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "We met the investors at a café in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 0.437, "error": null}
+{"id": "id-1a-016", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.253, "error": null}
+{"id": "es-2a-021", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 0.341, "error": null}
+{"id": "es-1a-031", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 0.356, "error": null}
+{"id": "es-1a-019", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Can you grab the Yavez before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 0.275, "error": null}
+{"id": "es-2a-045", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Y que está real la 1 porque ha habido mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 0.597, "error": null}
+{"id": "es-1a-019", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Can you grab the Yavez before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 0.319, "error": null}
+{"id": "es-1b-043", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Ask Debbie Santiago to review the contract first.", "seconds_audio": 3.48, "seconds_wall": 0.306, "error": null}
+{"id": "es-1a-015", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "I noticed the server crashed twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 0.305, "error": null}
+{"id": "es-2a-002", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "\"Anyway\", mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 0.392, "error": null}
+{"id": "es-1b-014", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "We should cater shooters and Nobara for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 0.484, "error": null}
+{"id": "id-1a-015", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.286, "error": null}
+{"id": "id-2a-003", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.348, "error": null}
+{"id": "es-2b-021", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Mi gerente no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 0.297, "error": null}
+{"id": "id-2a-003", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.538, "error": null}
+{"id": "es-2b-037", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Necesito que me formalés el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 0.382, "error": null}
+{"id": "id-1a-048", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.452, "error": null}
+{"id": "es-2a-026", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 4.08, "seconds_wall": 0.528, "error": null}
+{"id": "es-1b-028", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "We met the investors at a café in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 0.477, "error": null}
+{"id": "id-1b-038", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.29, "error": null}
+{"id": "es-2a-045", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Y que está real la multa porque ha habido mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 0.64, "error": null}
+{"id": "es-1a-035", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 0.321, "error": null}
+{"id": "id-2a-007", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.244, "error": null}
+{"id": "es-3-015", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Necesito que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 0.497, "error": null}
+{"id": "es-2b-011", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "¿Ya están listas las \"slides\"?", "seconds_audio": 2.52, "seconds_wall": 0.506, "error": null}
+{"id": "es-2a-021", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 0.345, "error": null}
+{"id": "es-2a-002", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "\"Anyway\", mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 0.332, "error": null}
+{"id": "id-1b-014", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.273, "error": null}
+{"id": "id-1b-032", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.385, "error": null}
+{"id": "id-1a-023", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.752, "error": null}
+{"id": "es-3-026", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Arisa te propuso, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 0.298, "error": null}
+{"id": "id-2a-005", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.263, "error": null}
+{"id": "es-3-020", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Esakaol kapen lakosina ken samulunmua.", "seconds_audio": 4.14, "seconds_wall": 0.543, "error": null}
+{"id": "id-1b-036", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.289, "error": null}
+{"id": "es-3-049", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "\"The app crashed during the pitch\". Qué vergüenza con el cliente nuevo.", "seconds_audio": 4.68, "seconds_wall": 0.391, "error": null}
+{"id": "ko-1a-040", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Don't forget to bring your 약관.", "seconds_audio": 2.34, "seconds_wall": 0.424, "error": null}
+{"id": "ko-1a-001", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Meeting starts at 3:00, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 0.508, "error": null}
+{"id": "ko-2a-010", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Neighborhood가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 0.542, "error": null}
+{"id": "ko-2a-007", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Contract 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 0.593, "error": null}
+{"id": "ko-2b-006", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 0.578, "error": null}
+{"id": "ko-1b-016", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 0.604, "error": null}
+{"id": "id-2a-036", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.259, "error": null}
+{"id": "ko-1a-016", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 0.331, "error": null}
+{"id": "ko-1b-016", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 0.324, "error": null}
+{"id": "ko-1b-013", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "We had gamjatang at 2:00 AM after the deadline.", "seconds_audio": 3.66, "seconds_wall": 0.411, "error": null}
+{"id": "id-2b-024", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.322, "error": null}
+{"id": "ko-1b-022", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "My cousin runs a cafe in Seongsu-dong.", "seconds_audio": 3.3, "seconds_wall": 0.412, "error": null}
+{"id": "ko-1b-007", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "My mom always makes miyeokguk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 0.547, "error": null}
+{"id": "id-3-035", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.301, "error": null}
+{"id": "id-2b-026", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.292, "error": null}
+{"id": "ko-2b-006", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 0.446, "error": null}
+{"id": "id-3-018", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.268, "error": null}
+{"id": "ko-2a-039", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "이 일정이면 솔직히 말해서 거의 임파서블이에요.", "seconds_audio": 4.44, "seconds_wall": 0.364, "error": null}
+{"id": "id-2b-017", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.342, "error": null}
+{"id": "id-2b-026", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.289, "error": null}
+{"id": "ko-2a-007", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Contract 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 0.376, "error": null}
+{"id": "id-2b-017", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.257, "error": null}
+{"id": "id-3-035", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.395, "error": null}
+{"id": "ko-1b-013", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "We had gamjatang at 2:00 a.m. after the deadline.", "seconds_audio": 3.66, "seconds_wall": 0.334, "error": null}
+{"id": "ko-2a-010", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Neighborhood가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 0.486, "error": null}
+{"id": "id-2b-032", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.234, "error": null}
+{"id": "id-3-016", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.33, "error": null}
+{"id": "id-3-005", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.352, "error": null}
+{"id": "ko-1a-033", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "I'm so tired. All this 야근 is killing me.", "seconds_audio": 3.9, "seconds_wall": 0.36, "error": null}
+{"id": "ko-1a-016", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 0.321, "error": null}
+{"id": "ko-1b-007", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "My mom always makes miyeokguk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 0.436, "error": null}
+{"id": "ko-1a-001", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "Meeting starts at 3:00, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 0.334, "error": null}
+{"id": "ko-2a-030", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "솔직히 그 사람 비헤이비어가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 0.562, "error": null}
+{"id": "ko-3-022", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "면접 결과 나왔어. And they want a second round.", "seconds_audio": 3.6, "seconds_wall": 0.313, "error": null}
+{"id": "ko-1a-040", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "Don't forget to bring your 약관.", "seconds_audio": 2.34, "seconds_wall": 0.375, "error": null}
+{"id": "ko-2b-005", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 0.369, "error": null}
+{"id": "id-3-018", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.301, "error": null}
+{"id": "ko-3-017", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "발표 자료 아직 못 받았는데, did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 0.386, "error": null}
+{"id": "ko-2b-010", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "그 건은 제가 팔로우업 할게요.", "seconds_audio": 2.94, "seconds_wall": 0.296, "error": null}
+{"id": "id-3-005", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.294, "error": null}
+{"id": "ko-1a-038", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "The whole team is still waiting on your tap jang.", "seconds_audio": 3.54, "seconds_wall": 0.364, "error": null}
+{"id": "ko-1b-022", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "My cousin runs a café in Seongsu-dong.", "seconds_audio": 3.3, "seconds_wall": 0.457, "error": null}
+{"id": "ko-3-041", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "My mom is visiting this week. 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 0.368, "error": null}
+{"id": "ko-3-041", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "My mom is visiting this week. 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 0.788, "error": null}
+{"id": "ko-2a-030", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "솔직히 그 사람 behavior가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 0.388, "error": null}
+{"id": "ko-3-017", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "발표 자료 아직 못 받았는데, did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 0.506, "error": null}
+{"id": "ko-2a-039", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "이 일정이면 솔직히 말해서 거의 임파서블이에요.", "seconds_audio": 4.44, "seconds_wall": 0.457, "error": null}
+{"id": "ko-2b-005", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 0.4, "error": null}
+{"id": "id-2b-024", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.36, "error": null}
+{"id": "id-2a-036", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.419, "error": null}
+{"id": "ko-1a-038", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "The whole team is still waiting on your 탑장.", "seconds_audio": 3.54, "seconds_wall": 0.318, "error": null}
+{"id": "ko-3-022", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "면접 결과 나왔어. And they want a second round.", "seconds_audio": 3.6, "seconds_wall": 0.402, "error": null}
+{"id": "id-3-016", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.231, "error": null}
+{"id": "ko-3-001", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 0.346, "error": null}
+{"id": "ko-1a-033", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "I'm so tired. All this jargon is killing me.", "seconds_audio": 3.9, "seconds_wall": 0.286, "error": null}
+{"id": "ko-2b-046", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 0.382, "error": null}
+{"id": "id-2b-032", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.342, "error": null}
+{"id": "ko-2b-010", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "그 건은 제가 팔로우업 할게요.", "seconds_audio": 2.94, "seconds_wall": 0.376, "error": null}
+{"id": "ko-2b-046", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 0.315, "error": null}
+{"id": "ko-3-001", "model": "elevenlabs-scribe-v3", "source": "human", "hint": "lang", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 0.608, "error": null}

@@ -3751,3 +3751,125 @@
 {"id": "id-1a-001", "model": "mai-transcribe-2", "source": "tts", "hint": "lang", "text": "", "seconds_audio": 3.265, "seconds_wall": 0.357, "error": "RuntimeError: HTTP 400: {\"error\":{\"message\":\"invalid azure provider options\",\"type\":\"AI_InvalidArgumentError\",\"param\":{\"error\":\"invalid azure provider options\",\"statusCode\":400,\"name\":\"AI_InvalidArgumentError\",\"message\":\"invalid azure provider options\",\"argument\":\"providerOptions\",\"type\":\"AI_InvalidArgumentError\"}},\"provid"}
 {"id": "ja-1a-005", "model": "mai-transcribe-2", "source": "tts", "hint": "lang", "text": "", "seconds_audio": 3.344, "seconds_wall": 0.372, "error": "RuntimeError: HTTP 400: {\"error\":{\"message\":\"invalid azure provider options\",\"type\":\"AI_InvalidArgumentError\",\"param\":{\"error\":\"invalid azure provider options\",\"statusCode\":400,\"name\":\"AI_InvalidArgumentError\",\"message\":\"invalid azure provider options\",\"argument\":\"providerOptions\",\"type\":\"AI_InvalidArgumentError\"}},\"provid"}
 {"id": "zh-1a-001", "model": "mai-transcribe-2", "source": "tts", "hint": "lang", "text": "", "seconds_audio": 2.534, "seconds_wall": 0.401, "error": "RuntimeError: HTTP 400: {\"error\":{\"message\":\"invalid azure provider options\",\"type\":\"AI_InvalidArgumentError\",\"param\":{\"error\":\"invalid azure provider options\",\"statusCode\":400,\"name\":\"AI_InvalidArgumentError\",\"message\":\"invalid azure provider options\",\"argument\":\"providerOptions\",\"type\":\"AI_InvalidArgumentError\"}},\"provid"}
+{"id": "id-1a-023", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.361, "error": null}
+{"id": "es-2a-026", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 4.08, "seconds_wall": 0.569, "error": null}
+{"id": "es-1b-028", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "We met the investors at a café in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 0.768, "error": null}
+{"id": "es-3-049", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "The app crashed during the pitch. Qué vergüenza con el cliente nuevo.", "seconds_audio": 4.68, "seconds_wall": 0.766, "error": null}
+{"id": "es-1b-043", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Ask the Lisa Viano to review the country first.", "seconds_audio": 3.48, "seconds_wall": 0.794, "error": null}
+{"id": "es-3-015", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Necesito que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 0.523, "error": null}
+{"id": "es-1b-043", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Ask the Lisa Viano to review the country first.", "seconds_audio": 3.48, "seconds_wall": 0.894, "error": null}
+{"id": "es-1b-014", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "We should keep the chiles en nogada for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 0.338, "error": null}
+{"id": "id-1b-036", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.306, "error": null}
+{"id": "es-2a-002", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 0.354, "error": null}
+{"id": "es-1a-019", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Can you grab the llaves before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 0.371, "error": null}
+{"id": "id-1a-016", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.324, "error": null}
+{"id": "id-1a-015", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.391, "error": null}
+{"id": "id-1a-023", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.193, "error": null}
+{"id": "es-1a-035", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 0.302, "error": null}
+{"id": "id-1b-032", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.194, "error": null}
+{"id": "es-3-026", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Already sent the proposal, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 0.399, "error": null}
+{"id": "es-2a-021", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 0.288, "error": null}
+{"id": "es-2b-037", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Necesito que me formalices el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 0.252, "error": null}
+{"id": "id-1a-048", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.192, "error": null}
+{"id": "es-1b-014", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "We should keep the chiles en nogada for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 0.284, "error": null}
+{"id": "es-1b-050", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "I'm going to the Pyongis to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 0.256, "error": null}
+{"id": "id-1b-036", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.26, "error": null}
+{"id": "es-1a-031", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 0.237, "error": null}
+{"id": "es-3-026", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Already sent the proposal, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 0.258, "error": null}
+{"id": "es-2b-009", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Hagamos una call rápida a las 3.", "seconds_audio": 3.12, "seconds_wall": 0.261, "error": null}
+{"id": "es-2b-009", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Hagamos una call rápida a las 3.", "seconds_audio": 3.12, "seconds_wall": 0.235, "error": null}
+{"id": "id-1a-048", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.237, "error": null}
+{"id": "id-1b-032", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.183, "error": null}
+{"id": "es-2a-021", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 0.229, "error": null}
+{"id": "es-2b-011", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Ya están listas las slides.", "seconds_audio": 2.52, "seconds_wall": 0.252, "error": null}
+{"id": "es-1a-031", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 0.312, "error": null}
+{"id": "es-1a-015", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Ayer, the server crashed twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 0.262, "error": null}
+{"id": "es-1a-015", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Ayer, the server crashed twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 0.238, "error": null}
+{"id": "es-2a-045", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Y que tarde a la punta porque había mucho traffic.", "seconds_audio": 4.08, "seconds_wall": 0.255, "error": null}
+{"id": "es-2a-002", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 0.299, "error": null}
+{"id": "es-2b-011", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Yes, not Lister's last slides.", "seconds_audio": 2.52, "seconds_wall": 0.243, "error": null}
+{"id": "es-3-020", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Yes, I call all cut pain la cocina. Can someone order more?", "seconds_audio": 4.14, "seconds_wall": 0.28, "error": null}
+{"id": "es-3-015", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Necesito que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 1.287, "error": null}
+{"id": "id-1a-016", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.211, "error": null}
+{"id": "es-2a-026", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Vamos a necesitar más chairs para la sala de untas.", "seconds_audio": 4.08, "seconds_wall": 0.299, "error": null}
+{"id": "es-1b-028", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "We met the investors at a cafe in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 0.257, "error": null}
+{"id": "id-1b-014", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.182, "error": null}
+{"id": "es-1b-050", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "I'm going to the Pyongis to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 0.331, "error": null}
+{"id": "es-1a-035", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 0.326, "error": null}
+{"id": "es-2a-045", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Y que tarde a la punta porque había mucho traffic.", "seconds_audio": 4.08, "seconds_wall": 0.277, "error": null}
+{"id": "es-1a-019", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Can you grab the llaves before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 0.228, "error": null}
+{"id": "es-2b-037", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Necesito que me formalices el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 0.272, "error": null}
+{"id": "id-1a-015", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.177, "error": null}
+{"id": "es-3-020", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Es acá all que al final cocina. ¿Can someone order more?", "seconds_audio": 4.14, "seconds_wall": 0.335, "error": null}
+{"id": "id-1b-014", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 0.228, "error": null}
+{"id": "es-2b-021", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Mi manager no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 0.267, "error": null}
+{"id": "es-3-049", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "The app crashed during the pitch. ¡Qué vergüenza con el cliente nuevo!", "seconds_audio": 4.68, "seconds_wall": 0.402, "error": null}
+{"id": "es-2b-021", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Mi manager no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 3.197, "error": null}
+{"id": "id-1b-038", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.313, "error": null}
+{"id": "id-2a-005", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.373, "error": null}
+{"id": "ko-2b-010", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "그 건은 제가 팔로우업 할게요.", "seconds_audio": 2.94, "seconds_wall": 0.617, "error": null}
+{"id": "id-2a-036", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.304, "error": null}
+{"id": "ko-3-022", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "면접 결과 나왔어, and they want a second round.", "seconds_audio": 3.6, "seconds_wall": 0.632, "error": null}
+{"id": "ko-2a-030", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "솔직히 그 사람 behavior가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 0.658, "error": null}
+{"id": "ko-1b-007", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "My mom always makes biak guk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 0.692, "error": null}
+{"id": "ko-1a-038", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "The whole team is still waiting on your 답장.", "seconds_audio": 3.54, "seconds_wall": 0.358, "error": null}
+{"id": "id-2a-003", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.277, "error": null}
+{"id": "id-3-016", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.418, "error": null}
+{"id": "ko-1b-013", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "We had gamjatang at 2 a.m. after the deadline.", "seconds_audio": 3.66, "seconds_wall": 0.504, "error": null}
+{"id": "ko-1b-007", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "My mom always makes biak guk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 0.381, "error": null}
+{"id": "ko-3-017", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "발표 자료 아직 못 받았는데, did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 0.525, "error": null}
+{"id": "ko-1a-016", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 0.492, "error": null}
+{"id": "ko-2a-007", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 0.316, "error": null}
+{"id": "id-2b-026", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.205, "error": null}
+{"id": "id-2a-003", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.258, "error": null}
+{"id": "id-1b-038", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.237, "error": null}
+{"id": "ko-2b-046", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 0.284, "error": null}
+{"id": "id-3-018", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.219, "error": null}
+{"id": "id-3-016", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.199, "error": null}
+{"id": "ko-1a-038", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "The whole team is still waiting on your 답장.", "seconds_audio": 3.54, "seconds_wall": 0.385, "error": null}
+{"id": "ko-1a-001", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Huayi starts at 3, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 0.263, "error": null}
+{"id": "id-2b-024", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.167, "error": null}
+{"id": "ko-3-041", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "My mom is visiting this week, 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 0.297, "error": null}
+{"id": "ko-2a-007", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 0.322, "error": null}
+{"id": "id-2b-032", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.207, "error": null}
+{"id": "ko-3-041", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "My mom is visiting this week, 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 0.295, "error": null}
+{"id": "ko-2b-010", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "그 건은 제가 팔로우업 할게요.", "seconds_audio": 2.94, "seconds_wall": 0.319, "error": null}
+{"id": "ko-2b-046", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 0.274, "error": null}
+{"id": "id-2a-005", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.179, "error": null}
+{"id": "id-2b-017", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.264, "error": null}
+{"id": "id-3-035", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.181, "error": null}
+{"id": "id-3-005", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.183, "error": null}
+{"id": "id-2b-026", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.186, "error": null}
+{"id": "id-2a-007", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.213, "error": null}
+{"id": "ko-3-001", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 0.289, "error": null}
+{"id": "ko-3-022", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "면접 결과 나왔어, and they want a second round.", "seconds_audio": 3.6, "seconds_wall": 0.301, "error": null}
+{"id": "id-3-035", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.326, "error": null}
+{"id": "id-3-005", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.184, "error": null}
+{"id": "ko-2a-010", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "네이버후드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 0.285, "error": null}
+{"id": "id-2a-007", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.185, "error": null}
+{"id": "ko-2b-005", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 0.348, "error": null}
+{"id": "ko-2b-005", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 0.281, "error": null}
+{"id": "ko-2a-030", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "솔직히 그 사람 behavior가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 0.281, "error": null}
+{"id": "ko-1a-040", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Don't forget to bring your 여권.", "seconds_audio": 2.34, "seconds_wall": 0.215, "error": null}
+{"id": "ko-1b-016", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 0.334, "error": null}
+{"id": "ko-1a-033", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "I'm so tired. All this yagan is killing me.", "seconds_audio": 3.9, "seconds_wall": 0.312, "error": null}
+{"id": "id-2a-036", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.247, "error": null}
+{"id": "ko-2a-039", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "이 일정이면 솔직히 말해서 거의 impossible이에요.", "seconds_audio": 4.44, "seconds_wall": 0.301, "error": null}
+{"id": "id-2b-017", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.226, "error": null}
+{"id": "ko-1a-016", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 0.392, "error": null}
+{"id": "ko-2a-010", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "네이버후드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 0.274, "error": null}
+{"id": "ko-1a-040", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "Don't forget to bring your 여권.", "seconds_audio": 2.34, "seconds_wall": 0.438, "error": null}
+{"id": "ko-1b-022", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "My cousin runs a cafe in Seongsudong.", "seconds_audio": 3.3, "seconds_wall": 0.287, "error": null}
+{"id": "ko-1b-016", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 0.266, "error": null}
+{"id": "ko-1b-022", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "My cousin runs a cafe in Seongsudong.", "seconds_audio": 3.3, "seconds_wall": 0.29, "error": null}
+{"id": "ko-1a-001", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "Huayi starts at 3, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 0.347, "error": null}
+{"id": "ko-2b-006", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 0.256, "error": null}
+{"id": "ko-2b-006", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 0.341, "error": null}
+{"id": "id-2b-024", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 0.244, "error": null}
+{"id": "ko-3-017", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "발표 자료 아직 못 받았는데, did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 0.27, "error": null}
+{"id": "ko-1a-033", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "I'm so tired. All this yagan is killing me.", "seconds_audio": 3.9, "seconds_wall": 0.243, "error": null}
+{"id": "ko-3-001", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 0.384, "error": null}
+{"id": "ko-2a-039", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "이 일정이면 솔직히 말해서 거의 impossible이에요.", "seconds_audio": 4.44, "seconds_wall": 0.361, "error": null}
+{"id": "id-3-018", "model": "mai-transcribe-2", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 0.279, "error": null}
+{"id": "id-2b-032", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 0.285, "error": null}
+{"id": "ko-1b-013", "model": "mai-transcribe-2", "source": "human", "hint": "none", "text": "We had gamjatang at 2 a.m. after the deadline.", "seconds_audio": 3.66, "seconds_wall": 0.36, "error": null}

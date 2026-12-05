@@ -3748,3 +3748,125 @@
 {"id": "es-2a-022", "model": "speechmatics-melia-1", "source": "tts-openai", "hint": "none", "text": "El reporte está casi ready. Nomás falta revisarlo.", "seconds_audio": 3.168, "seconds_wall": 1.686, "error": null}
 {"id": "es-2a-031", "model": "speechmatics-melia-1", "source": "tts-openai", "hint": "none", "text": "Tenemos que llegar early para preparar la sala.", "seconds_audio": 2.616, "seconds_wall": 1.605, "error": null}
 {"id": "es-2a-049", "model": "speechmatics-melia-1", "source": "tts-openai", "hint": "none", "text": "Esa propuesta nos va a salir muy expensive.", "seconds_audio": 2.592, "seconds_wall": 1.603, "error": null}
+{"id": "ko-1b-022", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "My cousin runs a cafe in Hongseong.", "seconds_audio": 3.3, "seconds_wall": 2.151, "error": null}
+{"id": "ko-2a-007", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "contract 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 2.158, "error": null}
+{"id": "ko-1b-016", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 2.261, "error": null}
+{"id": "ko-1a-040", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Don't forget to bring your.", "seconds_audio": 2.34, "seconds_wall": 2.325, "error": null}
+{"id": "ko-3-017", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "발표 자료 아직 못 받았는데 Did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 2.44, "error": null}
+{"id": "ko-3-022", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "면접 결과 나왔어, and they won a second round.", "seconds_audio": 3.6, "seconds_wall": 2.464, "error": null}
+{"id": "ko-1a-016", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "His jenwabonho isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 1.784, "error": null}
+{"id": "ko-1a-001", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Huayi starts at three so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 1.598, "error": null}
+{"id": "ko-2a-039", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "이 일정이면 솔직히 말해서 거의 임파서블 이에요.", "seconds_audio": 4.44, "seconds_wall": 1.999, "error": null}
+{"id": "ko-1b-007", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "My mom always makes miyokook on my birthday.", "seconds_audio": 3.18, "seconds_wall": 1.778, "error": null}
+{"id": "ko-2b-006", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 1.921, "error": null}
+{"id": "ko-2a-030", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "솔직히 그 사람 behavior가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 2.0, "error": null}
+{"id": "ko-1a-038", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "The whole team is still waiting on your dapjang.", "seconds_audio": 3.54, "seconds_wall": 1.612, "error": null}
+{"id": "ko-2b-010", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "그거는 제가 팔로우업 할게요.", "seconds_audio": 2.94, "seconds_wall": 1.683, "error": null}
+{"id": "ko-1a-038", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "The whole team is still waiting on your dapjang.", "seconds_audio": 3.54, "seconds_wall": 1.807, "error": null}
+{"id": "ko-1a-033", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "I'm so tired. all this 예약은 is killing me.", "seconds_audio": 3.9, "seconds_wall": 1.808, "error": null}
+{"id": "ko-3-017", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "발표 자료 아직 못 받았는데 Did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 1.886, "error": null}
+{"id": "ko-2b-046", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 1.9, "error": null}
+{"id": "ko-1b-022", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "My cousin runs a cafe in Hongseong.", "seconds_audio": 3.3, "seconds_wall": 1.598, "error": null}
+{"id": "ko-2b-010", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "그거는 제가 팔로우업 할게요.", "seconds_audio": 2.94, "seconds_wall": 1.609, "error": null}
+{"id": "ko-1a-016", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "His jenwabonho isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 2.091, "error": null}
+{"id": "ko-2b-006", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 1.677, "error": null}
+{"id": "ko-2a-030", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "솔직히 그 사람 behavior가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 1.79, "error": null}
+{"id": "ko-2a-010", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "네이버후드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 1.813, "error": null}
+{"id": "ko-2b-005", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 1.691, "error": null}
+{"id": "ko-3-022", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "면접 결과 나왔어, and they won a second round.", "seconds_audio": 3.6, "seconds_wall": 1.693, "error": null}
+{"id": "ko-1b-013", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "We had gamjia tang at 2 a.m. after the deadline.", "seconds_audio": 3.66, "seconds_wall": 1.998, "error": null}
+{"id": "ko-2a-007", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "contract 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 1.699, "error": null}
+{"id": "ko-1a-033", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "I'm so tired. all this 예약은 is killing me.", "seconds_audio": 3.9, "seconds_wall": 1.593, "error": null}
+{"id": "ko-3-041", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 1.796, "error": null}
+{"id": "ko-3-041", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 1.705, "error": null}
+{"id": "ko-1a-040", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Don't forget to bring your.", "seconds_audio": 2.34, "seconds_wall": 1.605, "error": null}
+{"id": "ko-1b-007", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "My mom always makes miyokook on my birthday.", "seconds_audio": 3.18, "seconds_wall": 1.798, "error": null}
+{"id": "ko-2b-046", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 1.712, "error": null}
+{"id": "ko-2a-039", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "이 일정이면 솔직히 말해서 거의 임파서블 이에요.", "seconds_audio": 4.44, "seconds_wall": 3.096, "error": null}
+{"id": "ko-3-001", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "보고서 초안은 다 썼는데 I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 2.902, "error": null}
+{"id": "ko-1b-013", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "We had gamjia tang at 2 a.m. after the deadline.", "seconds_audio": 3.66, "seconds_wall": 1.702, "error": null}
+{"id": "ko-1b-016", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 1.576, "error": null}
+{"id": "ko-1a-001", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Huayi starts at three so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 1.696, "error": null}
+{"id": "ko-2b-005", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 1.684, "error": null}
+{"id": "ko-2a-010", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "네이버후드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 1.607, "error": null}
+{"id": "ko-3-001", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "보고서 초안은 다 썼는데 I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 1.697, "error": null}
+{"id": "id-1a-015", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 1.895, "error": null}
+{"id": "id-1a-016", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.893, "error": null}
+{"id": "id-2a-003", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.982, "error": null}
+{"id": "id-3-016", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.087, "error": null}
+{"id": "id-2a-007", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.127, "error": null}
+{"id": "id-3-005", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.393, "error": null}
+{"id": "id-1a-023", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.697, "error": null}
+{"id": "id-2a-036", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.771, "error": null}
+{"id": "id-1a-048", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.792, "error": null}
+{"id": "id-1a-023", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.803, "error": null}
+{"id": "id-1b-014", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 1.86, "error": null}
+{"id": "id-1a-048", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.795, "error": null}
+{"id": "id-2b-026", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.602, "error": null}
+{"id": "id-2b-017", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.53, "error": null}
+{"id": "id-2b-032", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 1.605, "error": null}
+{"id": "id-1b-036", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 1.592, "error": null}
+{"id": "id-2a-005", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.602, "error": null}
+{"id": "id-1b-014", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 1.6, "error": null}
+{"id": "id-1b-032", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.59, "error": null}
+{"id": "id-3-018", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.599, "error": null}
+{"id": "id-2b-024", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.507, "error": null}
+{"id": "id-2a-036", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.628, "error": null}
+{"id": "id-2a-007", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.586, "error": null}
+{"id": "id-1b-036", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 1.593, "error": null}
+{"id": "id-2b-032", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 1.586, "error": null}
+{"id": "id-1a-015", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 1.593, "error": null}
+{"id": "id-3-035", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.704, "error": null}
+{"id": "id-2a-003", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.581, "error": null}
+{"id": "id-3-018", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.605, "error": null}
+{"id": "id-1b-038", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.602, "error": null}
+{"id": "id-3-005", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.611, "error": null}
+{"id": "id-1a-016", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.599, "error": null}
+{"id": "id-2b-026", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.594, "error": null}
+{"id": "id-1b-032", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 1.596, "error": null}
+{"id": "id-3-035", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.602, "error": null}
+{"id": "id-1b-038", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 1.602, "error": null}
+{"id": "id-3-016", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.118, "error": null}
+{"id": "id-2a-005", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.196, "error": null}
+{"id": "id-2b-017", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 2.199, "error": null}
+{"id": "id-2b-024", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 2.241, "error": null}
+{"id": "es-2a-045", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Y que tarde a la unta porque había mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 2.226, "error": null}
+{"id": "es-2a-021", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 2.31, "error": null}
+{"id": "es-1a-031", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 2.333, "error": null}
+{"id": "es-2a-021", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 2.33, "error": null}
+{"id": "es-1b-050", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "I'm going to the Tiang Yi's to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 2.337, "error": null}
+{"id": "es-2b-021", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Mi manejer no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 2.337, "error": null}
+{"id": "es-2a-002", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 1.727, "error": null}
+{"id": "es-1a-015", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "I added the server crash twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 1.783, "error": null}
+{"id": "es-2b-011", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Ya están vistas las slides?", "seconds_audio": 2.52, "seconds_wall": 1.798, "error": null}
+{"id": "es-2b-009", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Hagamos una col rápida a las tres.", "seconds_audio": 3.12, "seconds_wall": 1.809, "error": null}
+{"id": "es-1b-014", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "We should cater chiles in Nogada for the clientele.", "seconds_audio": 3.3, "seconds_wall": 2.001, "error": null}
+{"id": "es-2b-037", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Necesito que me forwardes el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 1.893, "error": null}
+{"id": "es-1a-015", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "I added the server crash twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 1.786, "error": null}
+{"id": "es-1b-014", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "We should cater chiles in Nogada for the clientele.", "seconds_audio": 3.3, "seconds_wall": 1.898, "error": null}
+{"id": "es-1b-043", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Hasta licenciado to review the control first.", "seconds_audio": 3.48, "seconds_wall": 1.919, "error": null}
+{"id": "es-1b-043", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Hasta licenciado to review the control first.", "seconds_audio": 3.48, "seconds_wall": 1.81, "error": null}
+{"id": "es-2b-037", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Necesito que me forwardes el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 1.943, "error": null}
+{"id": "es-2a-045", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Y que tarde a la unta porque había mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 1.905, "error": null}
+{"id": "es-2b-011", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Ya están vistas las slides?", "seconds_audio": 2.52, "seconds_wall": 1.596, "error": null}
+{"id": "es-2a-026", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Vamos a necesitar más chairs para la sala de untas.", "seconds_audio": 4.08, "seconds_wall": 1.704, "error": null}
+{"id": "es-1a-019", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Can you grab the llaves before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 1.602, "error": null}
+{"id": "es-1a-031", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 1.704, "error": null}
+{"id": "es-1a-035", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "I think we should ask the client for more tempo.", "seconds_audio": 2.76, "seconds_wall": 1.753, "error": null}
+{"id": "es-3-049", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "The app crash during the pitch Qué vergüenza con el cliente nuevo.", "seconds_audio": 4.68, "seconds_wall": 1.701, "error": null}
+{"id": "es-3-015", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Necesito que alguien revise el código. Because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 1.591, "error": null}
+{"id": "es-3-026", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Ahorita te propuso pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 1.694, "error": null}
+{"id": "es-3-020", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Yes I can hold the cafe in the cocina. Can someone hold more?", "seconds_audio": 4.14, "seconds_wall": 1.815, "error": null}
+{"id": "es-2b-009", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Hagamos una col rápida a las tres.", "seconds_audio": 3.12, "seconds_wall": 1.688, "error": null}
+{"id": "es-1b-028", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "We met the investors at a cafe in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 1.637, "error": null}
+{"id": "es-3-015", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Necesito que alguien revise el código. Because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 1.71, "error": null}
+{"id": "es-1a-035", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "I think we should ask the client for more tempo.", "seconds_audio": 2.76, "seconds_wall": 1.575, "error": null}
+{"id": "es-3-049", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "The app crash during the pitch Qué vergüenza con el cliente nuevo.", "seconds_audio": 4.68, "seconds_wall": 1.695, "error": null}
+{"id": "es-3-026", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Ahorita te propuso pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 1.698, "error": null}
+{"id": "es-2a-026", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Vamos a necesitar más chairs para la sala de untas.", "seconds_audio": 4.08, "seconds_wall": 1.648, "error": null}
+{"id": "es-2b-021", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Mi manejer no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 1.795, "error": null}
+{"id": "es-2a-002", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 1.687, "error": null}
+{"id": "es-1a-019", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "Can you grab the llaves before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 1.612, "error": null}
+{"id": "es-1b-028", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "We met the investors at a cafe in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 1.695, "error": null}
+{"id": "es-3-020", "model": "speechmatics-melia-1", "source": "human", "hint": "none", "text": "Yes I can hold the cafe in the cocina. Can someone hold more?", "seconds_audio": 4.14, "seconds_wall": 1.591, "error": null}
+{"id": "es-1b-050", "model": "speechmatics-melia-1", "source": "human", "hint": "lang", "text": "I'm going to the Tiang Yi's to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 1.591, "error": null}

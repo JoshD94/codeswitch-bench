@@ -3748,3 +3748,125 @@
 {"id": "es-1a-005", "model": "assemblyai-stt-3.7", "source": "tts-openai", "hint": "none", "text": "Oygun, the deadline moved to Thursday.", "seconds_audio": 2.352, "seconds_wall": 3.48, "error": null}
 {"id": "es-1b-047", "model": "assemblyai-stt-3.7", "source": "tts-openai", "hint": "none", "text": "My Colombian coworker calls everyone parce.", "seconds_audio": 2.688, "seconds_wall": 3.523, "error": null}
 {"id": "es-2a-004", "model": "assemblyai-stt-3.7", "source": "tts-openai", "hint": "none", "text": "Seriously, ¿otra junta a las 6 de la tarde?", "seconds_audio": 2.88, "seconds_wall": 3.504, "error": null}
+{"id": "id-1a-015", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 3.919, "error": null}
+{"id": "es-2b-011", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "You guys don't list us last slide.", "seconds_audio": 2.52, "seconds_wall": 4.037, "error": null}
+{"id": "es-1b-050", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "I'm going to the deli to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 4.074, "error": null}
+{"id": "es-1b-043", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Ask the licenciado to review the contract first.", "seconds_audio": 3.48, "seconds_wall": 4.138, "error": null}
+{"id": "es-1a-015", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "I heard the server crash twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 4.213, "error": null}
+{"id": "es-2a-045", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Y que tarda la junta porque había mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 4.263, "error": null}
+{"id": "id-1a-016", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 3.493, "error": null}
+{"id": "id-1b-014", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.596, "seconds_wall": 3.474, "error": null}
+{"id": "id-1b-014", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 3.532, "error": null}
+{"id": "es-3-015", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Necesito que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 3.722, "error": null}
+{"id": "es-3-020", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Ya se acabó el café en la cocina. Pensamos en el amor.", "seconds_audio": 4.14, "seconds_wall": 3.743, "error": null}
+{"id": "es-2b-021", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Mi manager no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 4.084, "error": null}
+{"id": "es-1a-019", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Can you grab the Javits before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 3.712, "error": null}
+{"id": "es-3-026", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Ari sente el propósito, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 3.52, "error": null}
+{"id": "es-2b-011", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Ya están listas las slides.", "seconds_audio": 2.52, "seconds_wall": 3.731, "error": null}
+{"id": "es-3-049", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "The app crashed during the pitch. ¡Qué vergüenza con el cliente nuevo!", "seconds_audio": 4.68, "seconds_wall": 3.785, "error": null}
+{"id": "es-1a-035", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 3.691, "error": null}
+{"id": "es-2b-037", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Necesito que me proveáis el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 3.698, "error": null}
+{"id": "es-1a-015", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "I heard the server crash twice during the demo.", "seconds_audio": 3.18, "seconds_wall": 3.549, "error": null}
+{"id": "es-2a-002", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 3.699, "error": null}
+{"id": "id-1a-048", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.492, "error": null}
+{"id": "es-1b-043", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Ask the licenciado to review the contract first.", "seconds_audio": 3.48, "seconds_wall": 3.571, "error": null}
+{"id": "es-3-026", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Ari senta el proposal, pero la directora todavía no contesta.", "seconds_audio": 4.14, "seconds_wall": 3.909, "error": null}
+{"id": "es-2b-037", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Necesito que me formulees el correo del cliente.", "seconds_audio": 3.78, "seconds_wall": 4.213, "error": null}
+{"id": "es-2a-026", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 4.08, "seconds_wall": 3.572, "error": null}
+{"id": "es-2a-002", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Anyway, mañana revisamos el presupuesto con calma.", "seconds_audio": 3.96, "seconds_wall": 3.576, "error": null}
+{"id": "es-2b-021", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Mi manager no me aprobó las vacaciones.", "seconds_audio": 3.06, "seconds_wall": 3.777, "error": null}
+{"id": "es-1b-014", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "We should get the chiles en nogada for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 3.755, "error": null}
+{"id": "es-3-015", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Necesito que alguien revise el código, because I'm out tomorrow.", "seconds_audio": 4.26, "seconds_wall": 3.559, "error": null}
+{"id": "id-1a-016", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 3.448, "error": null}
+{"id": "id-1a-048", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.741, "error": null}
+{"id": "id-1a-015", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.596, "seconds_wall": 3.597, "error": null}
+{"id": "es-1a-031", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 3.8, "error": null}
+{"id": "es-1a-019", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Can you grab the Javits before you leave the office?", "seconds_audio": 3.06, "seconds_wall": 3.765, "error": null}
+{"id": "es-2a-045", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Y que tarda la junta porque había mucho tráfico.", "seconds_audio": 4.08, "seconds_wall": 3.541, "error": null}
+{"id": "es-2a-026", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Vamos a necesitar más chairs para la sala de juntas.", "seconds_audio": 4.08, "seconds_wall": 3.529, "error": null}
+{"id": "es-2a-021", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 3.741, "error": null}
+{"id": "es-1b-028", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "We met the investors at a cafe in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 3.79, "error": null}
+{"id": "es-1b-028", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "We met the investors at a cafe in Chapultepec.", "seconds_audio": 4.14, "seconds_wall": 3.536, "error": null}
+{"id": "id-1a-023", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.977, "error": null}
+{"id": "es-1a-035", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.76, "seconds_wall": 3.701, "error": null}
+{"id": "id-1a-023", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.824, "error": null}
+{"id": "es-2a-021", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Tengo que ir al banco antes de que cierre.", "seconds_audio": 3.06, "seconds_wall": 3.582, "error": null}
+{"id": "es-2b-009", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Hagamos una call rápida a las 3.", "seconds_audio": 3.12, "seconds_wall": 3.519, "error": null}
+{"id": "es-1b-014", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "We should get the chiles en nogada for the client dinner.", "seconds_audio": 3.3, "seconds_wall": 3.54, "error": null}
+{"id": "es-3-020", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Ya se acabó el café en la cocina. Pensamos en el amor.", "seconds_audio": 4.14, "seconds_wall": 3.519, "error": null}
+{"id": "es-1b-050", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "I'm going to the deli to grab lunch.", "seconds_audio": 2.52, "seconds_wall": 3.502, "error": null}
+{"id": "es-3-049", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "The app crashed during the pitch. ¡Qué vergüenza con el cliente nuevo!", "seconds_audio": 4.68, "seconds_wall": 3.584, "error": null}
+{"id": "es-1a-031", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Right in the middle of the demo, my computadora froze.", "seconds_audio": 3.3, "seconds_wall": 4.639, "error": null}
+{"id": "es-2b-009", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Hagamos una call rápida a las 3.", "seconds_audio": 3.12, "seconds_wall": 7.038, "error": null}
+{"id": "id-3-018", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.801, "error": null}
+{"id": "id-2b-032", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 3.828, "error": null}
+{"id": "ko-3-041", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "My mom is visiting this week. 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 3.926, "error": null}
+{"id": "ko-1a-040", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Don't forget to bring your yokon.", "seconds_audio": 2.34, "seconds_wall": 4.095, "error": null}
+{"id": "ko-1a-033", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "I'm so tired, all this yapping is killing me.", "seconds_audio": 3.9, "seconds_wall": 4.341, "error": null}
+{"id": "ko-1b-013", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "We had gamjatang at 2 AM after the deadline.", "seconds_audio": 3.66, "seconds_wall": 6.658, "error": null}
+{"id": "id-2a-005", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.839, "error": null}
+{"id": "id-2a-036", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.83, "error": null}
+{"id": "id-2a-003", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.975, "error": null}
+{"id": "id-3-016", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.825, "error": null}
+{"id": "ko-1a-038", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "The whole team is still waiting on your tap-jong.", "seconds_audio": 3.54, "seconds_wall": 3.668, "error": null}
+{"id": "id-1b-038", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.79, "error": null}
+{"id": "id-3-035", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Terima kasih.", "seconds_audio": 0.575, "seconds_wall": 3.682, "error": null}
+{"id": "ko-1b-016", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 3.729, "error": null}
+{"id": "id-2b-026", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.507, "error": null}
+{"id": "ko-2a-030", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "솔직히 그 사람 비헤이브가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 3.852, "error": null}
+{"id": "ko-2a-030", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "솔직히 그 사람 비헤이브가 좀 이상하지 않아?", "seconds_audio": 3.9, "seconds_wall": 3.796, "error": null}
+{"id": "ko-2a-039", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "이 일정이면 솔직히 말해서 거의 임퍼스블이에요.", "seconds_audio": 4.44, "seconds_wall": 3.744, "error": null}
+{"id": "id-1b-032", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 3.618, "error": null}
+{"id": "id-3-005", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.444, "error": null}
+{"id": "ko-3-001", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 3.732, "error": null}
+{"id": "ko-3-041", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "My mom is visiting this week. 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.56, "seconds_wall": 3.88, "error": null}
+{"id": "ko-3-022", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "면접 결과 나왔어. And they won a second round.", "seconds_audio": 3.6, "seconds_wall": 3.74, "error": null}
+{"id": "ko-1b-007", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "My mom always makes miyeokguk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 3.744, "error": null}
+{"id": "id-1b-036", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.617, "seconds_wall": 3.514, "error": null}
+{"id": "ko-1a-001", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Huiyi starts at 3, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 3.801, "error": null}
+{"id": "ko-2b-010", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "그거는 제가 팔로업 할게요.", "seconds_audio": 2.94, "seconds_wall": 3.591, "error": null}
+{"id": "ko-3-017", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "발표 자료 아직 못 받았는데, Did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 3.795, "error": null}
+{"id": "ko-2b-005", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 3.893, "error": null}
+{"id": "ko-2a-007", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 3.755, "error": null}
+{"id": "id-2b-017", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.498, "error": null}
+{"id": "id-2b-017", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.428, "error": null}
+{"id": "id-1b-036", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 3.524, "error": null}
+{"id": "ko-1a-001", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Huiyi starts at 3, so please don't be late.", "seconds_audio": 3.3, "seconds_wall": 3.657, "error": null}
+{"id": "ko-1b-013", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "We had gamjatang at 2 AM after the deadline.", "seconds_audio": 3.66, "seconds_wall": 3.717, "error": null}
+{"id": "id-2a-007", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.534, "error": null}
+{"id": "ko-1b-022", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "My cousin runs a cafe in Seongsu-dong.", "seconds_audio": 3.3, "seconds_wall": 3.652, "error": null}
+{"id": "id-2b-026", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.569, "error": null}
+{"id": "id-2b-024", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 3.496, "error": null}
+{"id": "ko-3-022", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "면접 결과 나왔어. And they won a second round.", "seconds_audio": 3.6, "seconds_wall": 3.715, "error": null}
+{"id": "ko-1a-033", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "I'm so tired, all this yapping is killing me.", "seconds_audio": 3.9, "seconds_wall": 3.703, "error": null}
+{"id": "ko-1b-022", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "My cousin runs a cafe in Seongsu-dong.", "seconds_audio": 3.3, "seconds_wall": 3.687, "error": null}
+{"id": "id-3-016", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.49, "error": null}
+{"id": "id-3-035", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.499, "error": null}
+{"id": "ko-3-017", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "발표 자료 아직 못 받았는데, Did you upload it somewhere?", "seconds_audio": 3.9, "seconds_wall": 3.693, "error": null}
+{"id": "ko-2b-046", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 3.705, "error": null}
+{"id": "ko-2b-006", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 3.707, "error": null}
+{"id": "ko-2b-010", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "그거는 제가 팔로업 할게요.", "seconds_audio": 2.94, "seconds_wall": 3.627, "error": null}
+{"id": "id-2a-007", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.442, "error": null}
+{"id": "ko-2b-005", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요.", "seconds_audio": 3.72, "seconds_wall": 3.603, "error": null}
+{"id": "ko-1a-016", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 3.507, "error": null}
+{"id": "ko-2a-007", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "컨트랙트 조건이 좀 이상한 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 3.714, "error": null}
+{"id": "ko-1b-016", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.48, "seconds_wall": 3.557, "error": null}
+{"id": "id-2a-036", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.597, "error": null}
+{"id": "id-2b-024", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.553, "seconds_wall": 3.536, "error": null}
+{"id": "id-2a-005", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Terima kasih.", "seconds_audio": 0.575, "seconds_wall": 3.471, "error": null}
+{"id": "ko-2a-039", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "이 일정이면 솔직히 말해서 거의 임퍼스블이에요.", "seconds_audio": 4.44, "seconds_wall": 3.764, "error": null}
+{"id": "id-1b-032", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.553, "seconds_wall": 3.601, "error": null}
+{"id": "ko-2b-046", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 3.3, "seconds_wall": 3.751, "error": null}
+{"id": "id-2a-003", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.546, "error": null}
+{"id": "id-3-018", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "Sampai jumpa.", "seconds_audio": 0.575, "seconds_wall": 3.474, "error": null}
+{"id": "ko-1a-038", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "The whole team is still waiting on your tap-jong.", "seconds_audio": 3.54, "seconds_wall": 3.607, "error": null}
+{"id": "ko-1a-040", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "Don't forget to bring your yokon.", "seconds_audio": 2.34, "seconds_wall": 3.532, "error": null}
+{"id": "id-3-005", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.466, "error": null}
+{"id": "ko-2a-010", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "네이버헤드가 조용해서 이사오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 3.711, "error": null}
+{"id": "id-2b-032", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "", "seconds_audio": 0.617, "seconds_wall": 3.537, "error": null}
+{"id": "ko-1b-007", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "My mom always makes miyokguk on my birthday.", "seconds_audio": 3.18, "seconds_wall": 3.882, "error": null}
+{"id": "ko-1a-016", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "His 전화번호 isn't in the company directory.", "seconds_audio": 3.96, "seconds_wall": 3.778, "error": null}
+{"id": "id-1b-038", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "", "seconds_audio": 0.575, "seconds_wall": 3.495, "error": null}
+{"id": "ko-2b-006", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "갑자기 비 와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.84, "seconds_wall": 3.622, "error": null}
+{"id": "ko-2a-010", "model": "assemblyai-stt-3.7", "source": "human", "hint": "lang", "text": "네이버헤드가 조용해서 이사오길 진짜 잘했어.", "seconds_audio": 3.84, "seconds_wall": 3.633, "error": null}
+{"id": "ko-3-001", "model": "assemblyai-stt-3.7", "source": "human", "hint": "none", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.8, "seconds_wall": 3.726, "error": null}
