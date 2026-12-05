@@ -48,6 +48,10 @@ MODELS = {
     "google-chirp-3": ("Google Chirp 3", "Google Cloud", "closed"),
     "soniox-stt-async": ("Soniox STT async", "Soniox", "closed"),
     "wispr-flow": ("Wispr Flow", "Wispr", "closed"),
+    "speechmatics-melia-1": ("Speechmatics Melia-1", "Speechmatics", "closed"),
+    "gladia-solaria-1": ("Gladia Solaria-1", "Gladia", "closed"),
+    "google-chirp-3": ("Google Chirp 3", "Google", "closed"),
+    "soniox-stt-async": ("Soniox stt-async-v6", "Soniox", "closed"),
     "groq-whisper-large-v3-turbo": ("Whisper v3-turbo (Groq)", "Groq", "open"),
     "whisper-large-v3": ("Whisper large-v3", "OpenAI", "open"),
     "whisper-large-v3-turbo": ("Whisper large-v3-turbo", "OpenAI", "open"),
@@ -57,6 +61,7 @@ MODELS = {
     "sensevoice-small": ("SenseVoice Small", "Alibaba FunAudioLLM", "open"),
     "paraformer-zh": ("Paraformer-zh", "Alibaba FunAudioLLM", "open"),
     "omnilingual-ctc-300m": ("Omnilingual CTC 300M", "Meta", "open"),
+    "groq-whisper-large-v3-turbo": ("Whisper large-v3-turbo (Groq API)", "Groq", "open"),
 }
 MEASURED_SPEND_PER_RUN = {
     "gpt-transcribe": 0.36,
@@ -68,6 +73,9 @@ MEASURED_SPEND_PER_RUN = {
     "grok-stt": 0.12,
     "elevenlabs-scribe-v3": 0.26,
     "deepgram-nova-3": 0.37,
+    "gladia-solaria-1": 0.37,
+    "google-chirp-3": 1.12,
+    "groq-whisper-large-v3-turbo": 0.14,
 }
 
 LIST_PRICE_PER_HOUR = {
