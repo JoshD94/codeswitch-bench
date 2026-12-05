@@ -18,9 +18,10 @@ def load_tasks(root):
     return tasks
 
 
-def order_key(t):
+def order_key(t, langs=()):
     num = int(t["id"].rsplit("-", 1)[1])
-    return (num, t["category"], t["lang"])
+    rank = langs.index(t["lang"]) if t["lang"] in langs else len(langs)
+    return (rank, num, t["category"], t["lang"])
 
 
 def hint_language(task, hint):
@@ -105,13 +106,15 @@ def main():
     ap.add_argument("--threads", type=int, default=8)
     ap.add_argument("--wait-until", type=float, default=0)
     ap.add_argument("--retry-errors", action="store_true")
+    ap.add_argument("--lang-order", default="")
     args = ap.parse_args()
 
     root = Path(args.root)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     hints = args.hints.split(",")
-    tasks = sorted(load_tasks(root), key=order_key)
+    lang_order = tuple(x for x in args.lang_order.split(",") if x)
+    tasks = sorted(load_tasks(root), key=lambda t: order_key(t, lang_order))
     run = load_mlx(args.model) if args.backend == "mlx" else load_local(args.model, args.threads)
     done = read_done(out, args.retry_errors)
     print(f"loaded {args.model}; {len(done)} rows already done", flush=True)
