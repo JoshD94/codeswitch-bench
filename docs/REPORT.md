@@ -2,7 +2,7 @@
 
 Frontier AI Evals Hackathon at Cornell, Voice track, 5 December 2026.
 Joshua Dirga, Enzo Hiu, Chimdi Ejiogu, Junghoon Kim.
-Site: [codeswitch-bench.pages.dev](https://codeswitch-bench.pages.dev) · Recorder: [codeswitch-recorder.pages.dev](https://codeswitch-recorder.pages.dev)
+Site: [codeswitchbench.pages.dev](https://codeswitchbench.pages.dev) · Recorder: [codeswitch-recorder.pages.dev](https://codeswitch-recorder.pages.dev)
 
 Numbers below come from `results/summary.json`, `results/findings.md`, `results/agreement.json` and `results/mini_ablation.md` on `main` at the time of writing (snapshot: commit 0948296, 2026-12-05 17:14 -0500).
 
