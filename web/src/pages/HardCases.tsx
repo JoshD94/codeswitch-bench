@@ -82,7 +82,7 @@ export function HardCases() {
       .then(setHard)
       .catch(() => setFailed(true))
   }, [])
-  const modelName = React.useCallback((id: string) => data?.models.find((m) => m.id === id)?.name ?? id, [data])
+  const modelName = React.useCallback((id: string) => data?.models.find((m) => m.id === id.replace(/\./g, '-'))?.name ?? id, [data])
   const langs = hard ? [...new Set(hard.cases.map((c) => c.lang))] : []
   const list = hard ? hard.cases.filter((c) => lang === 'all' || c.lang === lang) : []
   return (
