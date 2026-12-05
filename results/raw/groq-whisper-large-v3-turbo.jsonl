@@ -1361,3 +1361,12 @@
 {"id": "ko-1a-025", "model": "groq-whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "I heard the new Ji-guan starts on Monday.", "seconds_audio": 2.377, "seconds_wall": 6.632, "error": null}
 {"id": "ko-1b-044", "model": "groq-whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "My grandma still wears a hanbok for the holidays.", "seconds_audio": 3.109, "seconds_wall": 6.675, "error": null}
 {"id": "ko-2a-049", "model": "groq-whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "출시 일정 맞춘 거 진짜 임프레시브하다.", "seconds_audio": 3.5, "seconds_wall": 6.831, "error": null}
+{"id": "ko-1b-046", "model": "groq-whisper-large-v3-turbo", "source": "tts-openai", "hint": "none", "text": "That old ballad is so full of Hun, honestly.", "seconds_audio": 2.592, "seconds_wall": 0.292, "error": null}
+{"id": "ko-2a-041", "model": "groq-whisper-large-v3-turbo", "source": "tts-openai", "hint": "none", "text": "그 고객 요청은 좀 unreasonable 한 것 같아요.", "seconds_audio": 2.952, "seconds_wall": 3.521, "error": null}
+{"id": "ko-2b-030", "model": "groq-whisper-large-v3-turbo", "source": "tts-openai", "hint": "none", "text": "이 문서 열어보니까 포맷이 다 깨졌어요.", "seconds_audio": 2.856, "seconds_wall": 6.616, "error": null}
+{"id": "ko-3-011", "model": "groq-whisper-large-v3-turbo", "source": "tts-openai", "hint": "none", "text": "회식 장소는 강남으로 정했어. I'll send you the address.", "seconds_audio": 3.648, "seconds_wall": 6.7, "error": null}
+{"id": "ko-1a-049", "model": "groq-whisper-large-v3-turbo", "source": "tts-openai", "hint": "none", "text": "The app crashes every time I open Sartang.", "seconds_audio": 2.424, "seconds_wall": 6.708, "error": null}
+{"id": "ko-3-041", "model": "groq-whisper-large-v3-turbo", "source": "tts-openai", "hint": "none", "text": "My mom is visiting this week. Karissa, come you in?", "seconds_audio": 3.84, "seconds_wall": 6.725, "error": null}
+{"id": "ko-3-031", "model": "groq-whisper-large-v3-turbo", "source": "tts-openai", "hint": "none", "text": "I'm stuck in traffic. Manjo hei shiakaseyo.", "seconds_audio": 2.928, "seconds_wall": 6.718, "error": null}
+{"id": "ko-3-004", "model": "groq-whisper-large-v3-turbo", "source": "tts-openai", "hint": "none", "text": "Chumshin Mokko hey she law wah we'll go over the deck together", "seconds_audio": 3.792, "seconds_wall": 6.676, "error": null}
+{"id": "ko-3-018", "model": "groq-whisper-large-v3-turbo", "source": "tts-openai", "hint": "none", "text": "Chumare isaheya deso, I can't come to picnic.", "seconds_audio": 3.384, "seconds_wall": 6.608, "error": null}

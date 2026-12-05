@@ -2498,3 +2498,209 @@
 {"id": "es-1a-008", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Los recibos from the trip are in my backpack.", "seconds_audio": 2.795, "seconds_wall": 0.743, "error": null}
 {"id": "es-2b-024", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Ventas ya tiene listo su dashboard.", "seconds_audio": 2.534, "seconds_wall": 0.631, "error": null}
 {"id": "es-2b-019", "model": "google-chirp-3", "source": "tts", "hint": "none", "text": "Antes de las 6 tiene que salir el deploy.", "seconds_audio": 2.612, "seconds_wall": 0.643, "error": null}
+{"id": "ko-1a-048", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We should push them for a bigger hunting.", "seconds_audio": 2.208, "seconds_wall": 0.959, "error": null}
+{"id": "ko-1a-012", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The sodium still need a signature from legal.", "seconds_audio": 2.736, "seconds_wall": 0.981, "error": null}
+{"id": "ko-1b-016", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 2.856, "seconds_wall": 0.997, "error": null}
+{"id": "ko-3-038", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Thanks for covering for me. 다음에 밥 살게.", "seconds_audio": 2.88, "seconds_wall": 1.001, "error": null}
+{"id": "ko-3-007", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "계약서에 서명했으니까, we can start on Monday.", "seconds_audio": 3.216, "seconds_wall": 1.313, "error": null}
+{"id": "ko-1a-049", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The app crashes every time I open Sarthak.", "seconds_audio": 2.424, "seconds_wall": 1.034, "error": null}
+{"id": "ko-2a-023", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이번에 새로 산 사무실 체어가 진짜 너무 편해.", "seconds_audio": 2.952, "seconds_wall": 1.061, "error": null}
+{"id": "ko-3-042", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The numbers don't add up. 회계팀에 다시 물어봐야겠어.", "seconds_audio": 3.648, "seconds_wall": 1.08, "error": null}
+{"id": "ko-2a-043", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "마감 전에 이걸 다 끝내면 진짜 미라클이야.", "seconds_audio": 3.168, "seconds_wall": 0.696, "error": null}
+{"id": "ko-1b-001", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Let's grab double key after work today.", "seconds_audio": 1.944, "seconds_wall": 0.679, "error": null}
+{"id": "ko-1b-029", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The new office is near Yeouido by the river.", "seconds_audio": 2.832, "seconds_wall": 0.782, "error": null}
+{"id": "ko-2b-043", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그거는 최대한 ASAP로 처리해 주세요. 부탁해요.", "seconds_audio": 3.696, "seconds_wall": 0.853, "error": null}
+{"id": "ko-1b-032", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "There's a lot of jong on this team, honestly.", "seconds_audio": 2.424, "seconds_wall": 0.779, "error": null}
+{"id": "ko-2a-018", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "오늘 저녁에 집에 가서 런드리 좀 돌려야 돼.", "seconds_audio": 3.216, "seconds_wall": 0.933, "error": null}
+{"id": "ko-1a-017", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "So, Bagham got moved up to Wednesday.", "seconds_audio": 2.136, "seconds_wall": 0.869, "error": null}
+{"id": "ko-1b-024", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We walked along Cheonggyecheon after the client lunch.", "seconds_audio": 3.024, "seconds_wall": 0.832, "error": null}
+{"id": "ko-1b-026", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I took the KTX from Seoul to Daegu for the pitch.", "seconds_audio": 2.952, "seconds_wall": 0.787, "error": null}
+{"id": "ko-2a-015", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "shareholders가 이번 분기 결과에 불만이 많대요.", "seconds_audio": 3.504, "seconds_wall": 0.762, "error": null}
+{"id": "ko-1b-039", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Everyone stood up when the Hwejangnim walked in.", "seconds_audio": 2.568, "seconds_wall": 0.691, "error": null}
+{"id": "ko-1a-006", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Wait, premium bonus for the share drive changed again?", "seconds_audio": 3.264, "seconds_wall": 0.74, "error": null}
+{"id": "ko-2a-005", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "웨어하우스에 재고 지금 얼마나 남았는지 알아요?", "seconds_audio": 3.216, "seconds_wall": 0.8, "error": null}
+{"id": "ko-1b-041", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We're visiting family for Chuseok, so I'm off Thursday.", "seconds_audio": 3.144, "seconds_wall": 0.779, "error": null}
+{"id": "ko-1b-045", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Making kimchi with my aunts takes the whole weekend.", "seconds_audio": 2.976, "seconds_wall": 1.761, "error": null}
+{"id": "ko-1a-026", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Our team needs a better jock for next year.", "seconds_audio": 2.784, "seconds_wall": 0.676, "error": null}
+{"id": "ko-3-009", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "지하철이 갑자기 멈춰서 I'll be about 10 minutes late.", "seconds_audio": 3.864, "seconds_wall": 0.881, "error": null}
+{"id": "ko-1a-009", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The Young Soo Jung for the client dinner is in my bag.", "seconds_audio": 3.0, "seconds_wall": 0.83, "error": null}
+{"id": "ko-1b-038", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Our bujangnim wants the deck by tomorrow morning.", "seconds_audio": 3.0, "seconds_wall": 0.72, "error": null}
+{"id": "ko-3-004", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "점심 먹고 회의실로.", "seconds_audio": 3.792, "seconds_wall": 0.728, "error": null}
+{"id": "ko-2b-012", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "고객사에 지난달 인보이스 보냈는지 확인해 줄래요?", "seconds_audio": 3.576, "seconds_wall": 0.846, "error": null}
+{"id": "ko-3-013", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "예산이 부족하니까 let's cut the travel costs first.", "seconds_audio": 3.504, "seconds_wall": 0.813, "error": null}
+{"id": "ko-1b-034", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "My son helped me fix the deployment script.", "seconds_audio": 2.616, "seconds_wall": 0.762, "error": null}
+{"id": "ko-3-035", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I'm heading out now. 다들 오늘 수고 많았어요.", "seconds_audio": 3.048, "seconds_wall": 0.854, "error": null}
+{"id": "ko-3-032", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The invoice is overdue. 거래처에 다시 연락해 볼게요.", "seconds_audio": 3.72, "seconds_wall": 0.734, "error": null}
+{"id": "ko-2a-049", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "출시 일정 맞춘 거 진짜 인상적이다.", "seconds_audio": 2.64, "seconds_wall": 0.734, "error": null}
+{"id": "ko-1b-050", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "My emo is flying in from LA tomorrow.", "seconds_audio": 2.4, "seconds_wall": 0.767, "error": null}
+{"id": "ko-2a-037", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 계획은 솔직히 좀 데인저러스 해 보여요.", "seconds_audio": 2.856, "seconds_wall": 0.813, "error": null}
+{"id": "ko-1a-021", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Let me grab my U-Sun before we head out.", "seconds_audio": 2.472, "seconds_wall": 0.717, "error": null}
+{"id": "ko-3-044", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "신입 한 명 더 뽑을까요?", "seconds_audio": 3.072, "seconds_wall": 0.867, "error": null}
+{"id": "ko-2b-024", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "다음 스프린트의 2티켓을 끊으세요.", "seconds_audio": 2.472, "seconds_wall": 0.768, "error": null}
+{"id": "ko-1a-041", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We should all celebrate after the church.", "seconds_audio": 2.352, "seconds_wall": 0.633, "error": null}
+{"id": "ko-2a-017", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "택스 신고 마감이 정확히 언제까지인지 아세요?", "seconds_audio": 2.928, "seconds_wall": 0.722, "error": null}
+{"id": "ko-3-024", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "세금 신고 마감이 다음 주라서 I need all your receipts.", "seconds_audio": 3.912, "seconds_wall": 0.799, "error": null}
+{"id": "ko-1a-034", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Let's take a short hysik after this section.", "seconds_audio": 2.64, "seconds_wall": 0.711, "error": null}
+{"id": "ko-2b-025", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 PR 리뷰 끝났으면 머지해도 돼요.", "seconds_audio": 2.496, "seconds_wall": 0.634, "error": null}
+{"id": "ko-3-047", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "점심은 그냥 편의점에서 떼웠어.", "seconds_audio": 3.528, "seconds_wall": 0.701, "error": null}
+{"id": "ko-2a-016", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그라마가 반찬을 잔뜩 보내 주셔서 냉장고가 꽉 찼어.", "seconds_audio": 3.984, "seconds_wall": 0.782, "error": null}
+{"id": "ko-2b-028", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 고객이 배송 때문에 또 컴플레인 걸었어요.", "seconds_audio": 3.336, "seconds_wall": 0.716, "error": null}
+{"id": "ko-2b-029", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이번 프로젝트 끝나면 휴가 갈 거야.", "seconds_audio": 2.52, "seconds_wall": 0.771, "error": null}
+{"id": "ko-2b-037", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Wie target der Tür, die geht es was?", "seconds_audio": 2.448, "seconds_wall": 0.708, "error": null}
+{"id": "ko-3-028", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "배고파 죽겠어.", "seconds_audio": 2.328, "seconds_wall": 0.619, "error": null}
+{"id": "ko-2a-011", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "병원 잠깐 들렀다가 오후에 바로 출근할게요.", "seconds_audio": 3.144, "seconds_wall": 0.741, "error": null}
+{"id": "ko-2a-029", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이번 주말에 마트 가서 그로서리 좀 사 와야 돼.", "seconds_audio": 3.168, "seconds_wall": 0.821, "error": null}
+{"id": "ko-2a-044", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이 버그 고치는데 하루 종일 걸렸어. 완전 나이트메어.", "seconds_audio": 3.864, "seconds_wall": 0.834, "error": null}
+{"id": "ko-2a-032", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "요즘 우리 회사 애트머스피어가 많이 안 좋아요.", "seconds_audio": 2.376, "seconds_wall": 0.737, "error": null}
+{"id": "ko-1a-045", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The audit found a gap in our 1.", "seconds_audio": 2.208, "seconds_wall": 0.687, "error": null}
+{"id": "ko-3-003", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "내일 출장 가야 돼서 I won't make the stand up.", "seconds_audio": 2.904, "seconds_wall": 0.711, "error": null}
+{"id": "ko-2b-046", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 2.496, "seconds_wall": 0.642, "error": null}
+{"id": "ko-2b-007", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "코드 리뷰 끝나면 바로 스테이징에 보할게요.", "seconds_audio": 3.48, "seconds_wall": 0.755, "error": null}
+{"id": "ko-1a-046", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "After this launch, I really need a sugar.", "seconds_audio": 2.424, "seconds_wall": 1.401, "error": null}
+{"id": "ko-2b-017", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "제대로 하겠어요. 콜 드릴게요.", "seconds_audio": 2.832, "seconds_wall": 0.704, "error": null}
+{"id": "ko-1b-036", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "My only at work covered my shift.", "seconds_audio": 2.16, "seconds_wall": 0.684, "error": null}
+{"id": "ko-1a-023", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I left my cheek up at the restaurant last night.", "seconds_audio": 2.784, "seconds_wall": 0.855, "error": null}
+{"id": "ko-2a-050", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "어제 회식 끝나고 나왔는데 밖이 완전 프리징이었어.", "seconds_audio": 3.984, "seconds_wall": 0.708, "error": null}
+{"id": "ko-3-027", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The client called again. 내일 약속 시간 바꾸고 싶대요.", "seconds_audio": 3.504, "seconds_wall": 0.746, "error": null}
+{"id": "ko-2a-041", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 고객 요청은 좀 unreasonable 한 거 같아요.", "seconds_audio": 2.952, "seconds_wall": 0.704, "error": null}
+{"id": "ko-1b-011", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "There's a great peeping pub spot near the client's office.", "seconds_audio": 3.48, "seconds_wall": 0.707, "error": null}
+{"id": "ko-2a-024", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "우리 집 주방에 있는 refrigerator가 또 고장 났어.", "seconds_audio": 3.576, "seconds_wall": 0.765, "error": null}
+{"id": "ko-2a-010", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "네이버 후드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.528, "seconds_wall": 0.879, "error": null}
+{"id": "ko-1b-005", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We ordered Chimex to celebrate the launch.", "seconds_audio": 2.52, "seconds_wall": 1.053, "error": null}
+{"id": "ko-3-049", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The deck is due Friday. 표지는 제가 맡을게요.", "seconds_audio": 3.0, "seconds_wall": 0.729, "error": null}
+{"id": "ko-2b-009", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "베이록 업데이트는 안에 팀에스 공유해 주세요.", "seconds_audio": 3.096, "seconds_wall": 1.167, "error": null}
+{"id": "ko-2b-038", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 계약은 법무팀 검토 때문에 아직 펜딩 상태예요.", "seconds_audio": 3.96, "seconds_wall": 0.722, "error": null}
+{"id": "ko-2b-011", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이번 분기 KPI 달성 못 할 거 같아요.", "seconds_audio": 2.232, "seconds_wall": 0.614, "error": null}
+{"id": "ko-1a-043", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Finance keeps asking about the travel PO.", "seconds_audio": 2.664, "seconds_wall": 0.689, "error": null}
+{"id": "ko-3-002", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "고객이 가격을 다시 물어봤어. So, can you send the updated quote?", "seconds_audio": 4.464, "seconds_wall": 0.855, "error": null}
+{"id": "ko-2b-014", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "부장님이 어프로브 해 주셔야 진행할 수 있어요.", "seconds_audio": 3.12, "seconds_wall": 0.765, "error": null}
+{"id": "ko-2a-042", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이번에 새로운 인턴 진짜 딜리전트 해요.", "seconds_audio": 2.496, "seconds_wall": 0.753, "error": null}
+{"id": "ko-3-022", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "면접 결과 나왔어.", "seconds_audio": 3.096, "seconds_wall": 0.627, "error": null}
+{"id": "ko-2b-020", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "신제품 런칭 날짜 아직 확정 안 됐어요?", "seconds_audio": 3.216, "seconds_wall": 0.716, "error": null}
+{"id": "ko-1b-008", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Can we get jajangmyeon delivered to the office?", "seconds_audio": 2.64, "seconds_wall": 0.674, "error": null}
+{"id": "ko-1a-039", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I already told the vendor about the Monday.", "seconds_audio": 2.4, "seconds_wall": 0.64, "error": null}
+{"id": "ko-2a-047", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이번 분기 실적은 솔직히 좀 디사포인팅이에요.", "seconds_audio": 3.216, "seconds_wall": 0.737, "error": null}
+{"id": "ko-1b-019", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We're holding the workshop on tejido in April.", "seconds_audio": 2.76, "seconds_wall": 0.82, "error": null}
+{"id": "ko-2b-022", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "서버 디플로이는 사람 없는 오늘 밤에 할게요.", "seconds_audio": 2.976, "seconds_wall": 0.763, "error": null}
+{"id": "ko-1b-015", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Our first off-site is in Busan next month.", "seconds_audio": 2.592, "seconds_wall": 0.683, "error": null}
+{"id": "ko-3-014", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 개발자 진짜 잘해. We should try to hire him full time.", "seconds_audio": 3.864, "seconds_wall": 0.737, "error": null}
+{"id": "ko-2b-021", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 기능 아직 테스트.", "seconds_audio": 2.112, "seconds_wall": 0.743, "error": null}
+{"id": "ko-3-037", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "If the build fails again, 개발팀에 바로 알려 주세요.", "seconds_audio": 3.696, "seconds_wall": 0.698, "error": null}
+{"id": "ko-1a-028", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Did you remember to pay the worse say this month?", "seconds_audio": 2.688, "seconds_wall": 0.71, "error": null}
+{"id": "ko-3-012", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "어제 야근해서 너무 피곤해. So I'm working from home today.", "seconds_audio": 3.816, "seconds_wall": 0.88, "error": null}
+{"id": "ko-1b-020", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Our sole office is right by Quawaman.", "seconds_audio": 2.424, "seconds_wall": 0.675, "error": null}
+{"id": "ko-3-034", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "My laptop just died. 충전기 좀 빌려 줄 수 있어?", "seconds_audio": 3.288, "seconds_wall": 1.072, "error": null}
+{"id": "ko-2b-036", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "제가 오늘 이메일로 정리해서 다 보낼게요.", "seconds_audio": 3.0, "seconds_wall": 0.665, "error": null}
+{"id": "ko-2a-009", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "샐러리 협상은 다음 주 월요일에 하기로 했어요.", "seconds_audio": 3.384, "seconds_wall": 0.699, "error": null}
+{"id": "ko-2b-047", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "투자자 피치가 갑자기 다음 주로 잡혔어요.", "seconds_audio": 3.072, "seconds_wall": 1.295, "error": null}
+{"id": "ko-2b-023", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 파일 나한테 쉐어 해 줄 수 있어?", "seconds_audio": 2.496, "seconds_wall": 0.667, "error": null}
+{"id": "ko-1b-047", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "There's no charge for extra punch in at that place.", "seconds_audio": 3.024, "seconds_wall": 0.751, "error": null}
+{"id": "ko-1b-031", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "You really need some noonchi in client meetings.", "seconds_audio": 2.664, "seconds_wall": 0.721, "error": null}
+{"id": "ko-3-031", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I'm stuck in traffic. 먼저 회의 시작하세요.", "seconds_audio": 2.928, "seconds_wall": 0.759, "error": null}
+{"id": "ko-2a-027", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 거래처는 아직 탭트가 꽤 많이 남아 있어요.", "seconds_audio": 3.048, "seconds_wall": 0.72, "error": null}
+{"id": "ko-2b-010", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그거는 제가 펄로업 할게요.", "seconds_audio": 2.232, "seconds_wall": 0.716, "error": null}
+{"id": "ko-2b-040", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이번 주 컨퍼런스 콜 몇 시예요?", "seconds_audio": 1.896, "seconds_wall": 0.769, "error": null}
+{"id": "ko-1b-048", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Bring a bottle of soda to the team dinner.", "seconds_audio": 2.568, "seconds_wall": 0.638, "error": null}
+{"id": "ko-2b-032", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "오늘 오후에 인터뷰가 두 개 있어요.", "seconds_audio": 2.688, "seconds_wall": 0.671, "error": null}
+{"id": "ko-2a-007", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "컨트랙트 조건이 좀 이상한 거 같아요.", "seconds_audio": 2.64, "seconds_wall": 0.894, "error": null}
+{"id": "ko-1a-015", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "My first work up from the new job just came in.", "seconds_audio": 2.928, "seconds_wall": 0.884, "error": null}
+{"id": "ko-2b-002", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이 숫자들 오늘까지 한 번만 체크해 주세요.", "seconds_audio": 3.312, "seconds_wall": 0.788, "error": null}
+{"id": "ko-1b-003", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Nothing beats a bowl of soondubu jjigae on a cold day.", "seconds_audio": 3.168, "seconds_wall": 0.74, "error": null}
+{"id": "ko-2a-048", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 회사랑 협상하는 거 너무 이그조스팅 해.", "seconds_audio": 3.096, "seconds_wall": 0.698, "error": null}
+{"id": "ko-3-016", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "날씨가 너무 추워서 let's just order delivery tonight.", "seconds_audio": 3.648, "seconds_wall": 1.025, "error": null}
+{"id": "ko-3-019", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "할머니 생신이라서 I'm taking Friday off.", "seconds_audio": 2.712, "seconds_wall": 0.783, "error": null}
+{"id": "ko-1b-049", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Rainy days always make me want makgeolli.", "seconds_audio": 2.376, "seconds_wall": 0.693, "error": null}
+{"id": "ko-1a-014", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Every time I check my email before coffee.", "seconds_audio": 2.568, "seconds_wall": 0.776, "error": null}
+{"id": "ko-1b-017", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The team dinner is somewhere in Hongdae tonight.", "seconds_audio": 2.664, "seconds_wall": 0.638, "error": null}
+{"id": "ko-2b-049", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "회의 너무 길었으니까 TLDR만 말해 줘.", "seconds_audio": 2.832, "seconds_wall": 0.708, "error": null}
+{"id": "ko-1b-021", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "That startup is based in Pangyo like everyone else.", "seconds_audio": 3.0, "seconds_wall": 0.692, "error": null}
+{"id": "ko-1a-008", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Our yes and got cut by 20% this quarter.", "seconds_audio": 3.096, "seconds_wall": 1.117, "error": null}
+{"id": "ko-2a-006", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "어카운턴트가 세금 서류 다시 보내 달래.", "seconds_audio": 2.808, "seconds_wall": 1.149, "error": null}
+{"id": "ko-2a-012", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "electricity 요금이 이번 달에 두 배 나왔어.", "seconds_audio": 2.784, "seconds_wall": 1.076, "error": null}
+{"id": "ko-1a-010", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Her singing is on Thursday, so let's get a cake.", "seconds_audio": 2.88, "seconds_wall": 1.553, "error": null}
+{"id": "ko-2a-004", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "커스터머 쪽에서 아직 답장이 하나도 없어요.", "seconds_audio": 3.144, "seconds_wall": 1.338, "error": null}
+{"id": "ko-1a-019", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Can you send me the audio before the call?", "seconds_audio": 2.448, "seconds_wall": 1.256, "error": null}
+{"id": "ko-3-033", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Don't worry about it. 내가 부장님한테 말해 볼게.", "seconds_audio": 3.336, "seconds_wall": 0.759, "error": null}
+{"id": "ko-1a-044", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Everyone is waiting for the boss's final decision.", "seconds_audio": 2.904, "seconds_wall": 0.668, "error": null}
+{"id": "ko-1a-020", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We still need the singing from finance first.", "seconds_audio": 2.664, "seconds_wall": 0.628, "error": null}
+{"id": "ko-2b-042", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "릴리즈 전에 QA 한 번 더 돌려요.", "seconds_audio": 2.4, "seconds_wall": 0.752, "error": null}
+{"id": "ko-3-020", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이 오류는 내가 고칠게.", "seconds_audio": 3.744, "seconds_wall": 0.951, "error": null}
+{"id": "ko-1a-035", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Let's talk about it over jumshim.", "seconds_audio": 1.92, "seconds_wall": 0.618, "error": null}
+{"id": "ko-1b-007", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "My mom always makes biryani on my birthday.", "seconds_audio": 2.688, "seconds_wall": 0.711, "error": null}
+{"id": "ko-1a-032", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We should hire another K byte for the back end.", "seconds_audio": 2.808, "seconds_wall": 0.793, "error": null}
+{"id": "ko-3-021", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "환율이 너무 올랐어.", "seconds_audio": 3.576, "seconds_wall": 0.718, "error": null}
+{"id": "ko-1b-018", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Let's meet at Itaewon station at 7:00.", "seconds_audio": 2.496, "seconds_wall": 0.712, "error": null}
+{"id": "ko-2b-034", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 아이디어로 브레인스토밍 한번 해 봐요.", "seconds_audio": 3.024, "seconds_wall": 0.761, "error": null}
+{"id": "ko-1a-013", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "This year, I'm finally catching up on sleep.", "seconds_audio": 2.832, "seconds_wall": 1.184, "error": null}
+{"id": "ko-3-001", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "보고서 초안은 다 썼는데 I still need the numbers from finance.", "seconds_audio": 4.32, "seconds_wall": 1.314, "error": null}
+{"id": "ko-1a-030", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Please double-check the true so on the invoice.", "seconds_audio": 2.688, "seconds_wall": 0.687, "error": null}
+{"id": "ko-2b-019", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이 프로젝트 매니저가 누구인지 아시는 분?", "seconds_audio": 2.808, "seconds_wall": 0.739, "error": null}
+{"id": "ko-2b-044", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "올해 상반기 퍼포먼스 평가는 언제 시작해요?", "seconds_audio": 3.432, "seconds_wall": 0.71, "error": null}
+{"id": "ko-1a-050", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I'll finish the slides after Tonya.", "seconds_audio": 2.208, "seconds_wall": 0.641, "error": null}
+{"id": "ko-3-017", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "발표 자료 아직 못 받았는데. Did you upload it somewhere?", "seconds_audio": 3.528, "seconds_wall": 0.769, "error": null}
+{"id": "ko-2a-025", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "월급 들어와도 이번 달 빌스 다 내고 나면 남는 게 없어.", "seconds_audio": 3.816, "seconds_wall": 0.896, "error": null}
+{"id": "ko-3-046", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I'll be working remotely tomorrow. 급한 일 있으면 카톡 주세요.", "seconds_audio": 4.32, "seconds_wall": 0.772, "error": null}
+{"id": "ko-1b-014", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Grab some poongapang on your way back.", "seconds_audio": 2.28, "seconds_wall": 0.757, "error": null}
+{"id": "ko-2a-002", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "랜드로드가 다음 달부터 월세 또 올린대.", "seconds_audio": 2.928, "seconds_wall": 0.792, "error": null}
+{"id": "ko-3-008", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "엄마가 김치 보내 주셨어.", "seconds_audio": 3.456, "seconds_wall": 0.728, "error": null}
+{"id": "ko-3-043", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I already sent the files. 받은 편지함 한번 확인해 보세요.", "seconds_audio": 3.6, "seconds_wall": 0.784, "error": null}
+{"id": "ko-1a-002", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Nail, I have to send the final report to the client.", "seconds_audio": 3.312, "seconds_wall": 0.715, "error": null}
+{"id": "ko-1a-004", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Um, Koge just called about the delayed shipment.", "seconds_audio": 3.024, "seconds_wall": 0.712, "error": null}
+{"id": "ko-2b-041", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 디자인 이슈 아직 해결 안 됐어요.", "seconds_audio": 2.736, "seconds_wall": 0.784, "error": null}
+{"id": "ko-3-026", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I finished the slides. 근데 숫자가 좀 안 맞아요.", "seconds_audio": 3.36, "seconds_wall": 0.674, "error": null}
+{"id": "ko-2a-022", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이 보고서 마지막 컨클루전 부분 좀 다시 써 줄래요?", "seconds_audio": 3.744, "seconds_wall": 0.76, "error": null}
+{"id": "ko-1b-002", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I packed kimbap for the drive to the office retreat.", "seconds_audio": 3.12, "seconds_wall": 1.125, "error": null}
+{"id": "ko-2a-026", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "혹시 이 서류에 윗니 쓰 서명도 따로 필요한가요?", "seconds_audio": 3.36, "seconds_wall": 1.332, "error": null}
+{"id": "ko-1b-025", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The flight out of Yinchuan got delayed 3 hours.", "seconds_audio": 2.976, "seconds_wall": 0.792, "error": null}
+{"id": "ko-2a-035", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이번 달 전기세 진짜 왜 이렇게 익스펜시브 해?", "seconds_audio": 2.88, "seconds_wall": 0.757, "error": null}
+{"id": "ko-2b-048", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "매출 데이터 정리해서 팀 대시보드에 올려 주세요.", "seconds_audio": 3.72, "seconds_wall": 1.07, "error": null}
+{"id": "ko-3-025", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이번 휴가는 제주도로 가기로 했어.", "seconds_audio": 4.224, "seconds_wall": 0.704, "error": null}
+{"id": "ko-3-015", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "영수증 꼭 챙겨.", "seconds_audio": 3.528, "seconds_wall": 1.045, "error": null}
+{"id": "ko-2a-031", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "죄송해요. 저 지금 트래픽에 갇혀서 좀 늦을 거 같아요.", "seconds_audio": 3.456, "seconds_wall": 0.894, "error": null}
+{"id": "ko-1a-011", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Our sandwich is moving to the fifth floor next month.", "seconds_audio": 2.904, "seconds_wall": 0.722, "error": null}
+{"id": "ko-1b-004", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The client dinner is at a samgyupsal place near the office.", "seconds_audio": 3.528, "seconds_wall": 0.696, "error": null}
+{"id": "ko-3-030", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We close the deal. 오늘 저녁은 내가 쏠게.", "seconds_audio": 2.904, "seconds_wall": 0.738, "error": null}
+{"id": "ko-3-006", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "비밀번호를 까먹어서 I'm locked out of my account.", "seconds_audio": 3.504, "seconds_wall": 1.092, "error": null}
+{"id": "ko-2b-027", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "잠깐만요. 오늘 오후 스케줄 좀 확인해 볼게요.", "seconds_audio": 2.784, "seconds_wall": 0.868, "error": null}
+{"id": "ko-2b-003", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "어제 보낸 디자인 시안 컨펌 받았어요?", "seconds_audio": 2.736, "seconds_wall": 0.801, "error": null}
+{"id": "ko-2a-039", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이 일정이면 솔직히 말해서 거의 임파서블이에요.", "seconds_audio": 3.408, "seconds_wall": 0.639, "error": null}
+{"id": "ko-1b-035", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Ask Opa if he can pick us up from the airport.", "seconds_audio": 2.832, "seconds_wall": 0.793, "error": null}
+{"id": "ko-2a-038", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "오늘 오후 회의는 진짜 너무 보링 했어.", "seconds_audio": 2.952, "seconds_wall": 1.522, "error": null}
+{"id": "ko-3-050", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I'm so nervous about the launch. 어제 잠을 한숨도 못 잤어.", "seconds_audio": 4.008, "seconds_wall": 0.799, "error": null}
+{"id": "ko-1b-022", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "My cousin runs a cafe in Song Sudo.", "seconds_audio": 2.232, "seconds_wall": 0.829, "error": null}
+{"id": "ko-1a-001", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Play starts at 3:00, so please don't be late.", "seconds_audio": 2.712, "seconds_wall": 0.839, "error": null}
+{"id": "ko-2a-003", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "로열한테 계약서 먼저 보내 주세요. 검토 받을게요.", "seconds_audio": 3.528, "seconds_wall": 0.709, "error": null}
+{"id": "ko-1a-027", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I can't find the white oak anywhere on the drive.", "seconds_audio": 2.88, "seconds_wall": 0.702, "error": null}
+{"id": "ko-2b-018", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "다음 주 프레젠테이션 준비 다 했어?", "seconds_audio": 2.016, "seconds_wall": 0.73, "error": null}
+{"id": "ko-3-036", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The demo went great. 투자자들이 엄청 좋아했어.", "seconds_audio": 3.288, "seconds_wall": 0.719, "error": null}
+{"id": "ko-2a-040", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "출장 준비 다 했어? 여권이랑 러기지까지?", "seconds_audio": 3.0, "seconds_wall": 0.781, "error": null}
+{"id": "ko-1a-033", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I'm so tired all this yagan is killing me.", "seconds_audio": 2.52, "seconds_wall": 0.834, "error": null}
+{"id": "ko-3-023", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "택배 상자가 아직 안 왔어. Can you check the tracking number?", "seconds_audio": 3.768, "seconds_wall": 0.716, "error": null}
+{"id": "ko-1b-012", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I'm craving hook from the street stalls.", "seconds_audio": 2.592, "seconds_wall": 0.805, "error": null}
+{"id": "ko-3-029", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "Can you review my PR?", "seconds_audio": 2.904, "seconds_wall": 0.682, "error": null}
+{"id": "ko-2b-016", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 이메일 나한테 포워드 좀 해 줄래?", "seconds_audio": 2.496, "seconds_wall": 0.727, "error": null}
+{"id": "ko-1b-006", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "After that long flight, I just want kimchi jjigae.", "seconds_audio": 2.928, "seconds_wall": 0.751, "error": null}
+{"id": "ko-1b-033", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I can't skip the wash tonight. My boss is going.", "seconds_audio": 2.736, "seconds_wall": 0.737, "error": null}
+{"id": "ko-2b-031", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "다음 주 워크샵 장소는 아직 안 정해졌어요?", "seconds_audio": 2.952, "seconds_wall": 0.686, "error": null}
+{"id": "ko-1b-023", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I want to visit Gyeongbokgung when my parents come.", "seconds_audio": 2.904, "seconds_wall": 1.372, "error": null}
+{"id": "ko-2a-030", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "솔직히 그 사람 비헤이비어가 좀 이상하지 않아?", "seconds_audio": 2.856, "seconds_wall": 0.85, "error": null}
+{"id": "ko-3-045", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "That restaurant was amazing. 갈비가 진짜 부드러웠어.", "seconds_audio": 3.6, "seconds_wall": 0.769, "error": null}
+{"id": "ko-2a-021", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 회사 작년에 엠플로이 다 그만 뒀대.", "seconds_audio": 3.0, "seconds_wall": 0.737, "error": null}
+{"id": "ko-3-039", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "The contract looks fine. 그런데 위약금 조항은 다시 봐야 해요.", "seconds_audio": 3.864, "seconds_wall": 0.774, "error": null}
+{"id": "ko-3-005", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이번 달 매출이 많이 떨어졌어.", "seconds_audio": 3.696, "seconds_wall": 1.236, "error": null}
+{"id": "ko-1b-046", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "That old ballad is so full of fun, honestly.", "seconds_audio": 2.592, "seconds_wall": 0.648, "error": null}
+{"id": "ko-1b-040", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We're flying home for Sunday next week.", "seconds_audio": 2.328, "seconds_wall": 0.637, "error": null}
+{"id": "ko-2a-036", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "점심 먹고 나니까 갑자기 너무 슬리피 해.", "seconds_audio": 2.904, "seconds_wall": 0.723, "error": null}
+{"id": "ko-1b-027", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We did a quick day trip to Kongju last weekend.", "seconds_audio": 2.88, "seconds_wall": 0.808, "error": null}
+{"id": "ko-1b-044", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "My grandma still wears a humbug for the holidays.", "seconds_audio": 2.784, "seconds_wall": 0.781, "error": null}
+{"id": "ko-1b-043", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "I spent all Sunday at a jjimjilbang to recover.", "seconds_audio": 2.76, "seconds_wall": 0.704, "error": null}
+{"id": "ko-1a-024", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "We have to fix that audio before the demo.", "seconds_audio": 2.112, "seconds_wall": 0.697, "error": null}
+{"id": "ko-2a-028", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "회의 끝나고 나서 미니츠 정리해서 메일로 보내 줄래요?", "seconds_audio": 4.176, "seconds_wall": 0.812, "error": null}
+{"id": "ko-2a-045", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "새로운 대표님 말투가 좀 스트릭하더라.", "seconds_audio": 2.832, "seconds_wall": 0.674, "error": null}
+{"id": "ko-2b-039", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "고객사 가기 전에 브리핑 좀 해 주세요.", "seconds_audio": 2.712, "seconds_wall": 0.684, "error": null}
+{"id": "ko-2a-013", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "어그리먼트 초안 보내 드렸는데 혹시 확인하셨어요?", "seconds_audio": 3.648, "seconds_wall": 0.73, "error": null}
+{"id": "ko-2b-030", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "이 문서 열어 보니까 포맷이 다 깨졌어요.", "seconds_audio": 2.856, "seconds_wall": 0.67, "error": null}
+{"id": "ko-2a-033", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "고객사에서 지금 공식 어폴로지 요구하고 있어요.", "seconds_audio": 3.984, "seconds_wall": 1.186, "error": null}
+{"id": "ko-1a-016", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "His phone number isn't in the company directory.", "seconds_audio": 2.952, "seconds_wall": 1.001, "error": null}
+{"id": "ko-2b-015", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "그 일정 리스케줄 해야 할 거 같아요.", "seconds_audio": 2.784, "seconds_wall": 1.054, "error": null}
+{"id": "ko-3-011", "model": "google-chirp-3", "source": "tts-openai", "hint": "none", "text": "회식 장소는 강남으로 정했어. I'll send you the address.", "seconds_audio": 3.648, "seconds_wall": 1.024, "error": null}

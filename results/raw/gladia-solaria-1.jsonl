@@ -2498,3 +2498,11 @@
 {"id": "es-1b-019", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "I'm meeting the client for coffee in Coyoacan.", "seconds_audio": 2.534, "seconds_wall": 41.18, "error": null}
 {"id": "es-2a-048", "model": "gladia-solaria-1", "source": "tts", "hint": "lang", "text": "Ya cerramos el trato con el cliente. Thank God.", "seconds_audio": 3.736, "seconds_wall": 40.911, "error": null}
 {"id": "es-1b-004", "model": "gladia-solaria-1", "source": "tts", "hint": "none", "text": "Lunch today is Pozole at the place across the street.", "seconds_audio": 3.5, "seconds_wall": 42.442, "error": null}
+{"id": "ko-2a-012", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "2 렉트리시티 요금이 이번 달에 두 배 나왔어!", "seconds_audio": 2.784, "seconds_wall": 91.562, "error": null}
+{"id": "ko-1a-012", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "The soryu still need a signature from legal.", "seconds_audio": 2.736, "seconds_wall": 91.616, "error": null}
+{"id": "ko-2b-003", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "어제 보낸 디자인 시안 confirm 받았어요?", "seconds_audio": 2.736, "seconds_wall": 91.79, "error": null}
+{"id": "ko-2b-026", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "회의, agenda는 제가 미리 메일로 보내드릴게요.", "seconds_audio": 3.528, "seconds_wall": 91.866, "error": null}
+{"id": "ko-2b-013", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "이번 분기 마케팅 버젤이 반으로 줄었어.", "seconds_audio": 2.952, "seconds_wall": 92.121, "error": null}
+{"id": "ko-3-041", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "My mom is visiting this week. Karissa, come you in?", "seconds_audio": 3.84, "seconds_wall": 92.63, "error": null}
+{"id": "ko-1b-011", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "There's a great P-Beamp-Up spot near the client's office.", "seconds_audio": 3.48, "seconds_wall": 92.8, "error": null}
+{"id": "ko-2a-003", "model": "gladia-solaria-1", "source": "tts-openai", "hint": "none", "text": "로이한테 계약서 먼저 보내주세요. 검토 받게요.", "seconds_audio": 3.528, "seconds_wall": 96.978, "error": null}
