@@ -120,7 +120,7 @@ function renderName() {
 function renderLangs() {
   app.replaceChildren(
     el("div", { class: "row" }, el("h1", { class: "grow" }, "Pick a language"), el("button", { class: "small", onclick: () => { speaker = ""; store.set("speaker", ""); render(); } }, speaker)),
-    el("p", { class: "muted" }, "10 short sentences each. Read them naturally, English parts too."),
+    el("p", { class: "muted" }, "20 short sentences each. Read them naturally, English parts too."),
     el("div", { class: "langs" }, LANGS.map(([c, en, nat]) => el("button", { "data-lang": c, onclick: () => chooseLang(c) }, nat, el("small", {}, en)))),
   );
 }

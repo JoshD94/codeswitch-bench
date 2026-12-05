@@ -1,0 +1,930 @@
+{
+ "version": 2,
+ "seed": 20261205,
+ "rule": "TTS audio, no language hint, every model with all 1,250 tasks graded; fail share = share of those models failing the adjudicated grade (lenient where no adjudication). Per language and category take the 2 hardest, skipping tasks every model fails; a task from human_subset_v1 replaces a harder one if within 6 points; ties prefer a new key position, then a new domain, then a seeded shuffle.",
+ "models": [
+  "assemblyai-stt-3.7",
+  "deepgram-nova-3",
+  "elevenlabs-scribe-v3",
+  "fun-asr-mlt-nano",
+  "gemini-3.5-transcribe",
+  "google-chirp-3",
+  "gpt-4o-transcribe",
+  "gpt-transcribe",
+  "grok-stt",
+  "mai-transcribe-2",
+  "omnilingual-ctc-300m",
+  "paraformer-zh",
+  "qwen3-asr-0.6b",
+  "qwen3-asr-1.7b",
+  "sensevoice-small",
+  "speechmatics-melia-1",
+  "voxtral-mini-transcribe-3",
+  "whisper-large-v3",
+  "whisper-large-v3-turbo"
+ ],
+ "source": "tts",
+ "hint": "none",
+ "grading": "adjudicated",
+ "per_category": 2,
+ "recorded_kept": [
+  "ko-1a-001"
+ ],
+ "items": [
+  {
+   "id": "id-1a-036",
+   "lang": "id",
+   "category": "1a",
+   "pick": "hard",
+   "position": "end",
+   "domain": "food",
+   "fail_share": 0.9474,
+   "mean_mer": 0.1,
+   "in_v1": false
+  },
+  {
+   "id": "id-1a-047",
+   "lang": "id",
+   "category": "1a",
+   "pick": "hard",
+   "position": "end",
+   "domain": "daily",
+   "fail_share": 0.9474,
+   "mean_mer": 0.0789,
+   "in_v1": false
+  },
+  {
+   "id": "id-1b-028",
+   "lang": "id",
+   "category": "1b",
+   "pick": "hard",
+   "position": "start",
+   "domain": "place",
+   "fail_share": 0.8947,
+   "mean_mer": 0.1287,
+   "in_v1": true
+  },
+  {
+   "id": "id-1b-049",
+   "lang": "id",
+   "category": "1b",
+   "pick": "hard",
+   "position": "end",
+   "domain": "culture",
+   "fail_share": 0.8947,
+   "mean_mer": 0.1174,
+   "in_v1": false
+  },
+  {
+   "id": "id-2a-023",
+   "lang": "id",
+   "category": "2a",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "business",
+   "fail_share": 0.9474,
+   "mean_mer": 0.3553,
+   "in_v1": true
+  },
+  {
+   "id": "id-2a-008",
+   "lang": "id",
+   "category": "2a",
+   "pick": "hard",
+   "position": "start",
+   "domain": "tech",
+   "fail_share": 0.8947,
+   "mean_mer": 0.4152,
+   "in_v1": true
+  },
+  {
+   "id": "id-2b-019",
+   "lang": "id",
+   "category": "2b",
+   "pick": "hard",
+   "position": "start",
+   "domain": "business",
+   "fail_share": 0.8947,
+   "mean_mer": 0.4,
+   "in_v1": true
+  },
+  {
+   "id": "id-2b-023",
+   "lang": "id",
+   "category": "2b",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "business",
+   "fail_share": 0.7368,
+   "mean_mer": 0.2789,
+   "in_v1": true
+  },
+  {
+   "id": "id-3-036",
+   "lang": "id",
+   "category": "3",
+   "pick": "hard",
+   "position": "english-first",
+   "domain": "tech",
+   "fail_share": 0.6316,
+   "mean_mer": 0.2368,
+   "in_v1": true
+  },
+  {
+   "id": "id-3-016",
+   "lang": "id",
+   "category": "3",
+   "pick": "hard",
+   "position": "foreign-first",
+   "domain": "daily",
+   "fail_share": 0.3684,
+   "mean_mer": 0.2024,
+   "in_v1": true
+  },
+  {
+   "id": "ko-1a-012",
+   "lang": "ko",
+   "category": "1a",
+   "pick": "hard",
+   "position": "start",
+   "domain": "business",
+   "fail_share": 0.9474,
+   "mean_mer": 0.2515,
+   "in_v1": false
+  },
+  {
+   "id": "ko-1a-042",
+   "lang": "ko",
+   "category": "1a",
+   "pick": "hard",
+   "position": "end",
+   "domain": "business",
+   "fail_share": 0.9474,
+   "mean_mer": 0.2281,
+   "in_v1": false
+  },
+  {
+   "id": "ko-1b-033",
+   "lang": "ko",
+   "category": "1b",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "business",
+   "fail_share": 0.9474,
+   "mean_mer": 0.1579,
+   "in_v1": true
+  },
+  {
+   "id": "ko-1b-050",
+   "lang": "ko",
+   "category": "1b",
+   "pick": "hard",
+   "position": "start",
+   "domain": "culture",
+   "fail_share": 0.8421,
+   "mean_mer": 0.269,
+   "in_v1": true
+  },
+  {
+   "id": "ko-2a-048",
+   "lang": "ko",
+   "category": "2a",
+   "pick": "hard",
+   "position": "end",
+   "domain": "business",
+   "fail_share": 0.9474,
+   "mean_mer": 0.3279,
+   "in_v1": true
+  },
+  {
+   "id": "ko-2a-020",
+   "lang": "ko",
+   "category": "2a",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "business",
+   "fail_share": 0.9474,
+   "mean_mer": 0.2229,
+   "in_v1": true
+  },
+  {
+   "id": "ko-2b-025",
+   "lang": "ko",
+   "category": "2b",
+   "pick": "hard",
+   "position": "end",
+   "domain": "tech",
+   "fail_share": 0.6316,
+   "mean_mer": 0.2591,
+   "in_v1": true
+  },
+  {
+   "id": "ko-2b-014",
+   "lang": "ko",
+   "category": "2b",
+   "pick": "hard",
+   "position": "start",
+   "domain": "business",
+   "fail_share": 0.4737,
+   "mean_mer": 0.2467,
+   "in_v1": false
+  },
+  {
+   "id": "ko-3-045",
+   "lang": "ko",
+   "category": "3",
+   "pick": "hard",
+   "position": "english-first",
+   "domain": "food",
+   "fail_share": 0.3158,
+   "mean_mer": 0.2707,
+   "in_v1": true
+  },
+  {
+   "id": "ko-3-015",
+   "lang": "ko",
+   "category": "3",
+   "pick": "hard",
+   "position": "foreign-first",
+   "domain": "business",
+   "fail_share": 0.3158,
+   "mean_mer": 0.3114,
+   "in_v1": true
+  },
+  {
+   "id": "zh-1a-020",
+   "lang": "zh",
+   "category": "1a",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "tech",
+   "fail_share": 0.9474,
+   "mean_mer": 0.2584,
+   "in_v1": true
+  },
+  {
+   "id": "zh-1a-041",
+   "lang": "zh",
+   "category": "1a",
+   "pick": "hard",
+   "position": "end",
+   "domain": "business",
+   "fail_share": 0.8947,
+   "mean_mer": 0.1722,
+   "in_v1": true
+  },
+  {
+   "id": "zh-1b-013",
+   "lang": "zh",
+   "category": "1b",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "culture",
+   "fail_share": 0.9474,
+   "mean_mer": 0.1538,
+   "in_v1": true
+  },
+  {
+   "id": "zh-1b-039",
+   "lang": "zh",
+   "category": "1b",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "place",
+   "fail_share": 0.8947,
+   "mean_mer": 0.2412,
+   "in_v1": true
+  },
+  {
+   "id": "zh-2a-033",
+   "lang": "zh",
+   "category": "2a",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "business",
+   "fail_share": 0.5263,
+   "mean_mer": 0.1158,
+   "in_v1": true
+  },
+  {
+   "id": "zh-2a-015",
+   "lang": "zh",
+   "category": "2a",
+   "pick": "hard",
+   "position": "start",
+   "domain": "daily",
+   "fail_share": 0.2105,
+   "mean_mer": 0.0409,
+   "in_v1": true
+  },
+  {
+   "id": "zh-2b-042",
+   "lang": "zh",
+   "category": "2b",
+   "pick": "hard",
+   "position": "end",
+   "domain": "tech",
+   "fail_share": 0.6842,
+   "mean_mer": 0.0622,
+   "in_v1": true
+  },
+  {
+   "id": "zh-2b-028",
+   "lang": "zh",
+   "category": "2b",
+   "pick": "hard",
+   "position": "start",
+   "domain": "business",
+   "fail_share": 0.3158,
+   "mean_mer": 0.11,
+   "in_v1": true
+  },
+  {
+   "id": "zh-3-006",
+   "lang": "zh",
+   "category": "3",
+   "pick": "hard",
+   "position": "foreign-first",
+   "domain": "tech",
+   "fail_share": 0.4211,
+   "mean_mer": 0.2316,
+   "in_v1": true
+  },
+  {
+   "id": "zh-3-007",
+   "lang": "zh",
+   "category": "3",
+   "pick": "hard",
+   "position": "foreign-first",
+   "domain": "daily",
+   "fail_share": 0.3684,
+   "mean_mer": 0.2348,
+   "in_v1": true
+  },
+  {
+   "id": "es-1a-048",
+   "lang": "es",
+   "category": "1a",
+   "pick": "hard",
+   "position": "end",
+   "domain": "business",
+   "fail_share": 0.8947,
+   "mean_mer": 0.0813,
+   "in_v1": true
+  },
+  {
+   "id": "es-1a-029",
+   "lang": "es",
+   "category": "1a",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "business",
+   "fail_share": 0.7895,
+   "mean_mer": 0.0766,
+   "in_v1": true
+  },
+  {
+   "id": "es-1b-020",
+   "lang": "es",
+   "category": "1b",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "place",
+   "fail_share": 0.9474,
+   "mean_mer": 0.1382,
+   "in_v1": true
+  },
+  {
+   "id": "es-1b-012",
+   "lang": "es",
+   "category": "1b",
+   "pick": "hard",
+   "position": "start",
+   "domain": "food",
+   "fail_share": 0.7895,
+   "mean_mer": 0.1776,
+   "in_v1": true
+  },
+  {
+   "id": "es-2a-017",
+   "lang": "es",
+   "category": "2a",
+   "pick": "hard",
+   "position": "start",
+   "domain": "business",
+   "fail_share": 0.9474,
+   "mean_mer": 0.2961,
+   "in_v1": true
+  },
+  {
+   "id": "es-2a-033",
+   "lang": "es",
+   "category": "2a",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "business",
+   "fail_share": 0.8947,
+   "mean_mer": 0.2932,
+   "in_v1": true
+  },
+  {
+   "id": "es-2b-028",
+   "lang": "es",
+   "category": "2b",
+   "pick": "hard",
+   "position": "start",
+   "domain": "business",
+   "fail_share": 0.8421,
+   "mean_mer": 0.2105,
+   "in_v1": true
+  },
+  {
+   "id": "es-2b-049",
+   "lang": "es",
+   "category": "2b",
+   "pick": "hard",
+   "position": "start",
+   "domain": "daily",
+   "fail_share": 0.6316,
+   "mean_mer": 0.2303,
+   "in_v1": true
+  },
+  {
+   "id": "es-3-036",
+   "lang": "es",
+   "category": "3",
+   "pick": "hard",
+   "position": "english-first",
+   "domain": "business",
+   "fail_share": 0.3684,
+   "mean_mer": 0.2325,
+   "in_v1": true
+  },
+  {
+   "id": "es-3-018",
+   "lang": "es",
+   "category": "3",
+   "pick": "hard",
+   "position": "foreign-first",
+   "domain": "daily",
+   "fail_share": 0.2105,
+   "mean_mer": 0.1009,
+   "in_v1": true
+  },
+  {
+   "id": "ja-1a-016",
+   "lang": "ja",
+   "category": "1a",
+   "pick": "hard",
+   "position": "start",
+   "domain": "tech",
+   "fail_share": 0.9474,
+   "mean_mer": 0.2584,
+   "in_v1": true
+  },
+  {
+   "id": "ja-1a-004",
+   "lang": "ja",
+   "category": "1a",
+   "pick": "hard",
+   "position": "start",
+   "domain": "business",
+   "fail_share": 0.8947,
+   "mean_mer": 0.2632,
+   "in_v1": true
+  },
+  {
+   "id": "ja-1b-022",
+   "lang": "ja",
+   "category": "1b",
+   "pick": "hard",
+   "position": "start",
+   "domain": "culture",
+   "fail_share": 0.9474,
+   "mean_mer": 0.3053,
+   "in_v1": true
+  },
+  {
+   "id": "ja-1b-007",
+   "lang": "ja",
+   "category": "1b",
+   "pick": "hard",
+   "position": "end",
+   "domain": "place",
+   "fail_share": 0.9474,
+   "mean_mer": 0.2398,
+   "in_v1": true
+  },
+  {
+   "id": "ja-2a-007",
+   "lang": "ja",
+   "category": "2a",
+   "pick": "hard",
+   "position": "start",
+   "domain": "business",
+   "fail_share": 0.8947,
+   "mean_mer": 0.3355,
+   "in_v1": true
+  },
+  {
+   "id": "ja-2a-038",
+   "lang": "ja",
+   "category": "2a",
+   "pick": "hard",
+   "position": "end",
+   "domain": "business",
+   "fail_share": 0.8421,
+   "mean_mer": 0.4123,
+   "in_v1": true
+  },
+  {
+   "id": "ja-2b-010",
+   "lang": "ja",
+   "category": "2b",
+   "pick": "hard",
+   "position": "middle",
+   "domain": "business",
+   "fail_share": 0.9474,
+   "mean_mer": 0.3651,
+   "in_v1": true
+  },
+  {
+   "id": "ja-2b-043",
+   "lang": "ja",
+   "category": "2b",
+   "pick": "hard",
+   "position": "start",
+   "domain": "business",
+   "fail_share": 0.2632,
+   "mean_mer": 0.1128,
+   "in_v1": true
+  },
+  {
+   "id": "ja-3-040",
+   "lang": "ja",
+   "category": "3",
+   "pick": "hard",
+   "position": "english-first",
+   "domain": "daily",
+   "fail_share": 0.9474,
+   "mean_mer": 0.5385,
+   "in_v1": true
+  },
+  {
+   "id": "ja-3-002",
+   "lang": "ja",
+   "category": "3",
+   "pick": "hard",
+   "position": "foreign-first",
+   "domain": "business",
+   "fail_share": 0.8947,
+   "mean_mer": 0.3129,
+   "in_v1": true
+  }
+ ],
+ "excluded_all_fail": [
+  {
+   "id": "id-1a-002",
+   "text": "Kemarin the server went down for almost two hours.",
+   "keys": [
+    "Kemarin"
+   ]
+  },
+  {
+   "id": "id-1a-007",
+   "text": "Pelan-pelan, explain the pricing model to me again.",
+   "keys": [
+    "Pelan-pelan"
+   ]
+  },
+  {
+   "id": "id-1a-019",
+   "text": "We need to be more hemat with the marketing budget this quarter.",
+   "keys": [
+    "hemat"
+   ]
+  },
+  {
+   "id": "id-1a-021",
+   "text": "The client was super ramah during the whole call.",
+   "keys": [
+    "ramah"
+   ]
+  },
+  {
+   "id": "id-1a-025",
+   "text": "Traffic was so macet that I missed the morning standup.",
+   "keys": [
+    "macet"
+   ]
+  },
+  {
+   "id": "id-1a-027",
+   "text": "He always says siap but never actually delivers.",
+   "keys": [
+    "siap"
+   ]
+  },
+  {
+   "id": "id-1a-030",
+   "text": "The office wifi is lemot again this afternoon.",
+   "keys": [
+    "lemot"
+   ]
+  },
+  {
+   "id": "id-1a-033",
+   "text": "The new design looks rapi and very professional.",
+   "keys": [
+    "rapi"
+   ]
+  },
+  {
+   "id": "id-1a-042",
+   "text": "The vendor's new office is really jauh.",
+   "keys": [
+    "jauh"
+   ]
+  },
+  {
+   "id": "id-1b-003",
+   "text": "Nothing beats a cold es cendol after a long site visit.",
+   "keys": [
+    "es cendol"
+   ]
+  },
+  {
+   "id": "id-1b-009",
+   "text": "My favorite late-night snack after overtime is pecel lele.",
+   "keys": [
+    "pecel lele"
+   ]
+  },
+  {
+   "id": "id-1b-029",
+   "text": "Let's meet at Sarinah after work, it's right by the station.",
+   "keys": [
+    "Sarinah"
+   ]
+  },
+  {
+   "id": "id-1b-040",
+   "text": "Don't forget to bring oleh-oleh for the Singapore team.",
+   "keys": [
+    "oleh-oleh"
+   ]
+  },
+  {
+   "id": "id-1b-041",
+   "text": "He bought the expensive car purely for gengsi.",
+   "keys": [
+    "gengsi"
+   ]
+  },
+  {
+   "id": "ko-1a-001",
+   "text": "회의 starts at three, so please don't be late.",
+   "keys": [
+    "회의"
+   ]
+  },
+  {
+   "id": "ko-1a-007",
+   "text": "My 열쇠 must be somewhere in this office.",
+   "keys": [
+    "열쇠"
+   ]
+  },
+  {
+   "id": "ko-1a-013",
+   "text": "This 주말 I'm finally catching up on sleep.",
+   "keys": [
+    "주말"
+   ]
+  },
+  {
+   "id": "ko-1a-024",
+   "text": "We have to fix that 오류 before the demo.",
+   "keys": [
+    "오류"
+   ]
+  },
+  {
+   "id": "ko-1a-031",
+   "text": "My manager said our 매출 dropped last month.",
+   "keys": [
+    "매출"
+   ]
+  },
+  {
+   "id": "ko-1a-041",
+   "text": "We should all celebrate after the 출시.",
+   "keys": [
+    "출시"
+   ]
+  },
+  {
+   "id": "ko-1a-043",
+   "text": "Finance keeps asking about the travel 비용.",
+   "keys": [
+    "비용"
+   ]
+  },
+  {
+   "id": "ko-1a-045",
+   "text": "The audit found a gap in our 보안.",
+   "keys": [
+    "보안"
+   ]
+  },
+  {
+   "id": "zh-1a-005",
+   "text": "合同 still hasn't been signed by legal.",
+   "keys": [
+    "合同"
+   ]
+  },
+  {
+   "id": "zh-1b-017",
+   "text": "The 臭豆腐 at the night market smells insane but tastes great.",
+   "keys": [
+    "臭豆腐"
+   ]
+  },
+  {
+   "id": "zh-1b-040",
+   "text": "The view of the 外滩 from our office is unreal.",
+   "keys": [
+    "外滩"
+   ]
+  },
+  {
+   "id": "es-1a-001",
+   "text": "Oye, did you see the email from the client?",
+   "keys": [
+    "Oye"
+   ]
+  },
+  {
+   "id": "es-2a-010",
+   "text": "Finally llegó el pago del cliente de Monterrey.",
+   "keys": [
+    "Finally"
+   ]
+  },
+  {
+   "id": "es-2b-045",
+   "text": "El team de ventas está muy motivado este mes.",
+   "keys": [
+    "team"
+   ]
+  },
+  {
+   "id": "ja-1a-002",
+   "text": "My 上司 wants the report on his desk by noon.",
+   "keys": [
+    "上司"
+   ]
+  },
+  {
+   "id": "ja-1a-006",
+   "text": "The 請求書 went out to the client this morning.",
+   "keys": [
+    "請求書"
+   ]
+  },
+  {
+   "id": "ja-1a-007",
+   "text": "My 同僚 covered for me during the standup.",
+   "keys": [
+    "同僚"
+   ]
+  },
+  {
+   "id": "ja-1a-013",
+   "text": "My 携帯 died right before the client call.",
+   "keys": [
+    "携帯"
+   ]
+  },
+  {
+   "id": "ja-1a-028",
+   "text": "Text me your 番号 so we can coordinate.",
+   "keys": [
+    "番号"
+   ]
+  },
+  {
+   "id": "ja-1a-032",
+   "text": "He's been at the 病院 all morning with his kid.",
+   "keys": [
+    "病院"
+   ]
+  },
+  {
+   "id": "ja-1a-034",
+   "text": "I can't find my 眼鏡 anywhere today.",
+   "keys": [
+    "眼鏡"
+   ]
+  },
+  {
+   "id": "ja-1a-041",
+   "text": "My flight leaves early, so I'm going straight to the 空港.",
+   "keys": [
+    "空港"
+   ]
+  },
+  {
+   "id": "ja-1a-046",
+   "text": "Can you resend that email with the 添付?",
+   "keys": [
+    "添付"
+   ]
+  },
+  {
+   "id": "ja-1a-048",
+   "text": "I still have to clean up my 机.",
+   "keys": [
+    "机"
+   ]
+  },
+  {
+   "id": "ja-1b-008",
+   "text": "There's a great coffee spot in 中目黒.",
+   "keys": [
+    "中目黒"
+   ]
+  },
+  {
+   "id": "ja-1b-010",
+   "text": "You need to do some 根回し before the board meeting.",
+   "keys": [
+    "根回し"
+   ]
+  },
+  {
+   "id": "ja-1b-015",
+   "text": "We need to address the letter to 山田様.",
+   "keys": [
+    "山田様"
+   ]
+  },
+  {
+   "id": "ja-1b-018",
+   "text": "Let's do the team 花見 next Saturday.",
+   "keys": [
+    "花見"
+   ]
+  },
+  {
+   "id": "ja-1b-021",
+   "text": "The proposal still needs a 稟議 from three departments.",
+   "keys": [
+    "稟議"
+   ]
+  },
+  {
+   "id": "ja-1b-023",
+   "text": "Our 部長 has to sign off on the budget.",
+   "keys": [
+    "部長"
+   ]
+  },
+  {
+   "id": "ja-1b-029",
+   "text": "Let's just get 牛丼 before the flight.",
+   "keys": [
+    "牛丼"
+   ]
+  },
+  {
+   "id": "ja-1b-034",
+   "text": "We're flying into 博多 for the Fukuoka client.",
+   "keys": [
+    "博多"
+   ]
+  },
+  {
+   "id": "ja-1b-039",
+   "text": "Honestly, the 建前 in that meeting was exhausting.",
+   "keys": [
+    "建前"
+   ]
+  },
+  {
+   "id": "ja-1b-048",
+   "text": "My 後輩 is handling the slides this time.",
+   "keys": [
+    "後輩"
+   ]
+  },
+  {
+   "id": "ja-2a-025",
+   "text": "この cough、全然治らないんだよね。",
+   "keys": [
+    "cough"
+   ]
+  }
+ ]
+}

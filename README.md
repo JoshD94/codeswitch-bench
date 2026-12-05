@@ -48,7 +48,7 @@ Joshua Dirga, Enzo Hiu, Chimdi Ejiogu, Junghoon Kim
 
 ## Human voice recorder
 
-`recorder/` is a phone-friendly Vercel app (https://codeswitch-recorder.vercel.app) where speakers record the 50 human sentences per language (ids 001–010 of each category). Clips go to a private Vercel Blob store as `human/<lang>/<id>.<ext>` with a `<id>.json` sidecar holding the speaker name.
+`recorder/` is a phone-friendly Vercel app (https://codeswitch-recorder.vercel.app) where speakers record the 100-sentence human set: 20 per language, 2 hard and 2 easy per category, chosen by `scripts/pick_human.py` from the TTS fail shares and reviewed by hand (`tasks/human_subset.json`, review notes in `tasks/human_subset_review.md`; the earlier 50-hard set is `tasks/human_subset_hard50.json`). The recorder never shows hard/easy to speakers. Clips go to a private Vercel Blob store as `human/<lang>/<id>.<ext>` with a `<id>.json` sidecar holding the speaker name.
 
 Pull everything (needs `BLOB_READ_WRITE_TOKEN` in `.env`, plus `ffmpeg` and `curl`):
 
