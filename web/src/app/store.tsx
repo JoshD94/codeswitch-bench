@@ -1,0 +1,31 @@
+import * as React from 'react'
+import { DEFAULT_FILTERS, type Filters, type Results } from './results'
+
+interface Store {
+  data: Results | null
+  error: boolean
+  filters: Filters
+  setFilters: (f: Filters) => void
+}
+
+const Ctx = React.createContext<Store | null>(null)
+
+export function StoreProvider({ children }: { children: React.ReactNode }) {
+  const [data, setData] = React.useState<Results | null>(null)
+  const [error, setError] = React.useState(false)
+  const [filters, setFilters] = React.useState<Filters>(DEFAULT_FILTERS)
+  React.useEffect(() => {
+    fetch('/results.json')
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((d: Results) => setData(d))
+      .catch(() => setError(true))
+  }, [])
+  const value = React.useMemo(() => ({ data, error, filters, setFilters }), [data, error, filters])
+  return <Ctx.Provider value={value}>{children}</Ctx.Provider>
+}
+
+export function useStore() {
+  const s = React.useContext(Ctx)
+  if (!s) throw new Error('StoreProvider missing')
+  return s
+}

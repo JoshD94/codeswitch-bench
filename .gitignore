@@ -8,3 +8,5 @@ node_modules/
 audio/raw/
 results/tmp/
 audio/human/
+.vercel
+.env*

@@ -4,6 +4,8 @@ Frontier AI Evals Hackathon at Cornell, Voice track (December 5, 2026).
 
 Speech-to-text models score about 98% word accuracy, but they still miss the one word that matters when a speaker switches language mid-sentence: "i wanna go 洗澡 now", "meeting-nya di-reschedule ya". This eval tests that on real speech.
 
+Results: [codeswitch-bench.vercel.app](https://codeswitch-bench.vercel.app) (source in [`web/`](web/README.md)).
+
 ## What it tests
 
 - English sentences with a single foreign word or phrase
