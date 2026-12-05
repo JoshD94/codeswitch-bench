@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T22:06:29Z",
+ "generatedAt": "2026-12-05T22:08:57Z",
  "panel": 20,
  "rows": 76884,
  "human_ids": 101,
@@ -230,8 +230,8 @@
   {
    "id": "human",
    "chart_idea": "Dumbbell per model: human vs ElevenLabs vs OpenAI voice on the same sentences, split easy/hard.",
-   "title": "Real voices fail far more often than the ElevenLabs voice",
-   "claim": "On the 101 recorded sentences, 21 API models pass 58% of human clips and 68% of ElevenLabs clips of the same sentences: +10 pts (95% CI +5 to +16). The gap holds on the easy picks (+18 pts, n=50) as well as the hard picks (+3 pts, n=50), so it is not regression to the mean from choosing hard items. The OpenAI voice sits closer to human speech (−13 pts (95% CI −19 to −7)).",
+   "title": "Real speech scores between the two synthetic voices",
+   "claim": "On the 101 recorded sentences (one speaker per language), 21 models pass 58% of human clips. The same sentences score 68% with the ElevenLabs voice (10 pts (95% CI 5–16) above human) and 44% with the OpenAI voice (13 pts (95% CI 7–19) below human, paired on the 20 models run on that voice). The ElevenLabs gap is 18 pts on the easy picks and 3 pts on the hard picks (CI crosses zero). The hard picks were chosen where the ElevenLabs voice failed, which biases that half toward ElevenLabs failing (regression to the mean); the easy half and the OpenAI voice, which played no part in picking, are the cleaner comparisons. Model order on human clips tracks the ElevenLabs order (Kendall τ 0.83, 95% CI 0.66–0.85).",
    "stat": {
     "value": "+10",
     "unit": "pts",
@@ -239,7 +239,7 @@
     "lo": "+5",
     "hi": "+16"
    },
-   "n": "101 sentences × 21 models, one speaker per language, no hint",
+   "n": "101 sentences (50 easy, 50 hard) × 21 models, one speaker per language, no hint",
    "significant": true,
    "exploratory": false,
    "chart": {
@@ -293,7 +293,7 @@
    "id": "voice",
    "chart_idea": "Difference bars per model (ElevenLabs minus OpenAI voice) with CIs, all right of zero.",
    "title": "The OpenAI voice is harder for every model, and the ranking barely moves",
-   "claim": "The same 1,250 sentences read by OpenAI's voice score 19 pts (95% CI 18–21) lower than ElevenLabs' voice. All 20 models drop, by 3 to 25 pts, and the model order stays close (Kendall τ 0.86, 95% CI 0.80–0.91). ElevenLabs Scribe gets no home advantage on ElevenLabs audio: its drop differs from the other models' by +1.3 pts (95% CI −0.7 to +3.3). OpenAI's own models gain none on the OpenAI voice either: they drop 4.2 pts (95% CI 2.4–6.1) more than the rest.",
+   "claim": "The same 1,250 sentences read by OpenAI's voice score 19 pts (95% CI 18–21) lower than ElevenLabs' voice. 20 of 20 models drop with a CI clear of zero, by 3 to 25 pts, and the model order stays close (Kendall τ 0.86, 95% CI 0.80–0.91). ElevenLabs Scribe gets no home advantage on ElevenLabs audio: its drop differs from the other models' by +1.3 pts (95% CI −0.7 to +3.3). OpenAI's own models gain none on the OpenAI voice either: they drop 4.2 pts (95% CI 2.4–6.1) more than the rest.",
    "stat": {
     "value": "+19",
     "unit": "pts",
@@ -788,7 +788,7 @@
    "id": "open",
    "chart_idea": "Price (x, log $/h) vs pass rate (y) scatter, open models at x=0 or a separate strip, CI whiskers.",
    "title": "The best open model trails the best closed API by 7 points",
-   "claim": "ElevenLabs Scribe v3 passes 86% and the best open model, Whisper large-v3, 78%: +7.3 pts (95% CI +5.3 to +9.4). In Mandarin the gap closes (Paraformer 2 pts behind, CI crosses zero). Price and accuracy are unrelated across the 12 priced APIs (Spearman ρ -0.22, exploratory): Azure MAI-Transcribe-2 costs $0.10 per hour and is within CI of first, while the most expensive, Google Chirp 3 at $0.96, places mid-table.",
+   "claim": "ElevenLabs Scribe v3 passes 86% and the best open model, Whisper large-v3, 78%: +7.3 pts (95% CI +5.3 to +9.4). In Mandarin the gap closes (Paraformer 2 pts behind, CI crosses zero). Price and accuracy are unrelated across the 12 priced APIs (Spearman ρ −0.22, exploratory): Azure MAI-Transcribe-2 costs $0.10 per hour and is within CI of first, while the most expensive, Google Chirp 3 at $0.96, places mid-table.",
    "stat": {
     "value": "+7.3",
     "unit": "pts",
@@ -940,7 +940,7 @@
    "id": "wispr",
    "chart_idea": "Difference bars: Wispr Flow minus each API on the same clips.",
    "title": "Wispr Flow lands mid-table on the clips it was run on",
-   "claim": "On 710 shared clips, Wispr Flow passes 60%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (71%, −11 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API. On 101 human clips it passes 72%.",
+   "claim": "On 710 shared clips, Wispr Flow passes 60%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (71%, −11 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API. On the 101 human clips it passes 72%, rank 5 of 13; no API beats it there with a CI clear of zero (best: OpenAI gpt-4o-transcribe, 77%).",
    "stat": {
     "value": "60%",
     "unit": "",
@@ -957,8 +957,8 @@
      {
       "label": "Azure MAI-Transcribe-2",
       "v": -0.1056,
-      "lo": -0.1338,
-      "hi": -0.0746,
+      "lo": -0.1366,
+      "hi": -0.0732,
       "note": null
      },
      {
@@ -971,64 +971,64 @@
      {
       "label": "Gemini 3.5 Transcribe",
       "v": -0.0761,
-      "lo": -0.1113,
-      "hi": -0.0423,
+      "lo": -0.1085,
+      "hi": -0.0437,
       "note": null
      },
      {
       "label": "OpenAI gpt-4o-transcribe",
       "v": -0.0761,
-      "lo": -0.1113,
-      "hi": -0.0408,
+      "lo": -0.1099,
+      "hi": -0.0394,
       "note": null
      },
      {
       "label": "OpenAI gpt-transcribe",
       "v": -0.007,
-      "lo": -0.0394,
+      "lo": -0.0352,
       "hi": 0.0254,
       "note": null
      },
      {
       "label": "AssemblyAI Universal 3.7",
       "v": -0.0014,
-      "lo": -0.038,
-      "hi": 0.0366,
+      "lo": -0.0394,
+      "hi": 0.0338,
       "note": null
      },
      {
       "label": "Mistral Voxtral Mini Transcribe",
       "v": -0.0014,
       "lo": -0.0324,
-      "hi": 0.031,
+      "hi": 0.0296,
       "note": null
      },
      {
       "label": "Google Chirp 3",
       "v": 0.0085,
-      "lo": -0.0197,
-      "hi": 0.0381,
+      "lo": -0.024,
+      "hi": 0.0395,
       "note": null
      },
      {
       "label": "Gladia Solaria-1",
       "v": 0.0352,
-      "lo": -0.0056,
-      "hi": 0.0704,
+      "lo": 0.0014,
+      "hi": 0.069,
       "note": null
      },
      {
       "label": "Speechmatics Melia-1",
       "v": 0.0606,
-      "lo": 0.0239,
-      "hi": 0.0958,
+      "lo": 0.0268,
+      "hi": 0.0944,
       "note": null
      },
      {
       "label": "xAI Grok STT",
       "v": 0.069,
-      "lo": 0.0352,
-      "hi": 0.1014,
+      "lo": 0.0366,
+      "hi": 0.0986,
       "note": null
      },
      {

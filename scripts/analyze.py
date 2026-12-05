@@ -674,6 +674,7 @@ def main():
             )
             om = item_means(ix, oa_h, "tts-openai", "none", sel)
             hum[band]["openai"] = sum(om.values()) / len(om) if om else None
+            hum[band]["n_openai_models"] = len(oa_h)
     A["human"] = hum
     if len(h_ids) >= 20 and len(h_models) >= 5:
         A["rank_human_vs_el"] = tau_ci(
@@ -797,6 +798,32 @@ def main():
             if not ok(ix[("wispr-flow", s, "none", i)])
         )
         wis["fail_labels"] = dict(wfl)
+        hp = [i for i, s_ in pairs if s_ == "human"]
+        hv = []
+        for m in api:
+            d = [
+                ok(ix[("wispr-flow", "human", "none", i)])
+                - ok(ix[(m, "human", "none", i)])
+                for i in hp
+                if (m, "human", "none", i) in ix
+            ]
+            if len(d) >= 30:
+                hv.append(
+                    {
+                        "model": m,
+                        "name": name_of.get(site_id(m), m),
+                        "n": len(d),
+                        "rate": sum(
+                            ok(ix[(m, "human", "none", i)])
+                            for i in hp
+                            if (m, "human", "none", i) in ix
+                        )
+                        / len(d),
+                        **paired_ci(d, rng, b=1000),
+                    }
+                )
+        hv.sort(key=lambda x: -x["rate"])
+        wis["human_vs"] = hv
         wcat = Counter(tasks[i]["category"] for i, _ in pairs)
         wis["cats"] = dict(wcat)
     A["wispr"] = wis
@@ -994,6 +1021,10 @@ def pt(x, d=0):
     return f"{'+' if v > 0 else '−' if v < 0 else ''}{abs(v):.{d}f}"
 
 
+def fmt_signed(x):
+    return f"{'−' if x < 0 else ''}{abs(x):.2f}"
+
+
 def ab(x, d=0):
     return f"{abs(x) * 100:.{d}f}"
 
@@ -1101,8 +1132,8 @@ def build_findings(A, tasks):
             {
                 "id": "human",
                 "chart_idea": "Dumbbell per model: human vs ElevenLabs vs OpenAI voice on the same sentences, split easy/hard.",
-                "title": "Real voices fail far more often than the ElevenLabs voice",
-                "claim": f"On the {h['ids']} recorded sentences, {len(h['models'])} API models pass {pc(h['all']['human'])} of human clips and {pc(h['all']['elevenlabs'])} of ElevenLabs clips of the same sentences: {ci_pts(h['all']['el_minus_human'])}. The gap holds on the easy picks ({pt(h['easy']['el_minus_human']['diff'])} pts, n={h['easy']['n_items']}) as well as the hard picks ({pt(h['hard']['el_minus_human']['diff'])} pts, n={h['hard']['n_items']}), so it is not regression to the mean from choosing hard items. The OpenAI voice sits closer to human speech ({ci_pts(h['all']['openai_minus_human'])}).",
+                "title": "Real speech scores between the two synthetic voices",
+                "claim": f"On the {h['ids']} recorded sentences (one speaker per language), {len(h['models'])} models pass {pc(h['all']['human'])} of human clips. The same sentences score {pc(h['all']['elevenlabs'])} with the ElevenLabs voice ({ci_abs(h['all']['el_minus_human'])} above human) and {pc(h['all']['openai'])} with the OpenAI voice ({ci_abs(h['all']['openai_minus_human'])} below human, paired on the {h['all']['n_openai_models']} models run on that voice). The ElevenLabs gap is {ab(h['easy']['el_minus_human']['diff'])} pts on the easy picks and {ab(h['hard']['el_minus_human']['diff'])} pts on the hard picks{' (CI crosses zero)' if not sig(h['hard']['el_minus_human']) else ''}. The hard picks were chosen where the ElevenLabs voice failed, which biases that half toward ElevenLabs failing (regression to the mean); the easy half and the OpenAI voice, which played no part in picking, are the cleaner comparisons. Model order on human clips tracks the ElevenLabs order (Kendall τ {A['rank_human_vs_el']['tau']:.2f}, 95% CI {A['rank_human_vs_el']['lo']:.2f}–{A['rank_human_vs_el']['hi']:.2f}).",
                 "stat": {
                     "value": pt(h["all"]["el_minus_human"]["diff"]),
                     "unit": "pts",
@@ -1110,7 +1141,7 @@ def build_findings(A, tasks):
                     "lo": pt(h["all"]["el_minus_human"]["lo"]),
                     "hi": pt(h["all"]["el_minus_human"]["hi"]),
                 },
-                "n": f"{h['ids']} sentences × {len(h['models'])} models, one speaker per language, no hint",
+                "n": f"{h['ids']} sentences ({h['easy']['n_items']} easy, {h['hard']['n_items']} hard) × {len(h['models'])} models, one speaker per language, no hint",
                 "significant": sig(h["all"]["el_minus_human"]),
                 "exploratory": h["ids"] < 30,
                 "chart": {
@@ -1144,8 +1175,8 @@ def build_findings(A, tasks):
         {
             "id": "voice",
             "chart_idea": "Difference bars per model (ElevenLabs minus OpenAI voice) with CIs, all right of zero.",
-            "title": "The OpenAI voice is harder for every model, and the ranking barely moves",
-            "claim": f"The same 1,250 sentences read by OpenAI's voice score {ci_abs(v['by_category']['all'])} lower than ElevenLabs' voice. All {len(pm)} models drop, by {min(x['diff'] for x in pm.values()) * 100:.0f} to {max(x['diff'] for x in pm.values()) * 100:.0f} pts, and the model order stays close (Kendall τ {A['rank_el_vs_openai']['tau']:.2f}, 95% CI {A['rank_el_vs_openai']['lo']:.2f}–{A['rank_el_vs_openai']['hi']:.2f}). ElevenLabs Scribe gets no home advantage on ElevenLabs audio: its drop differs from the other models' by {ci_pts(v['same_vendor_elevenlabs'], 1)}. OpenAI's own models gain none on the OpenAI voice either: they drop {ci_abs(v['same_vendor_openai'], 1)} more than the rest.",
+            "title": f"The OpenAI voice is harder for {'every' if all(x['lo'] > 0 for x in pm.values()) else 'almost every'} model, and the ranking barely moves",
+            "claim": f"The same 1,250 sentences read by OpenAI's voice score {ci_abs(v['by_category']['all'])} lower than ElevenLabs' voice. {sum(1 for x in pm.values() if x['lo'] > 0)} of {len(pm)} models drop with a CI clear of zero, by {min(x['diff'] for x in pm.values()) * 100:.0f} to {max(x['diff'] for x in pm.values()) * 100:.0f} pts, and the model order stays close (Kendall τ {A['rank_el_vs_openai']['tau']:.2f}, 95% CI {A['rank_el_vs_openai']['lo']:.2f}–{A['rank_el_vs_openai']['hi']:.2f}). ElevenLabs Scribe gets no home advantage on ElevenLabs audio: its drop differs from the other models' by {ci_pts(v['same_vendor_elevenlabs'], 1)}. OpenAI's own models gain none on the OpenAI voice either: they drop {ci_abs(v['same_vendor_openai'], 1)} more than the rest.",
             "stat": {
                 "value": pt(v["by_category"]["all"]["diff"]),
                 "unit": "pts",
@@ -1293,7 +1324,7 @@ def build_findings(A, tasks):
             "id": "open",
             "chart_idea": "Price (x, log $/h) vs pass rate (y) scatter, open models at x=0 or a separate strip, CI whiskers.",
             "title": f"The best open model trails the best closed API by {ab(bc['diff'])} points",
-            "claim": f"{name_for(A, bc['closed'])} passes {pc(next(m['mean'] for m in models if m['model'] == bc['closed']))} and the best open model, {name_for(A, bc['open'])}, {pc(next(m['mean'] for m in models if m['model'] == bc['open']))}: {ci_pts(bc, 1)}. In Mandarin the gap closes (Paraformer {ab(A['best_by_lang']['zh']['diff'])} pts behind, CI crosses zero). Price and accuracy are {'unrelated' if abs(A['price_corr']['rho']) < 0.3 else 'weakly related'} across the {A['price_corr']['n']} priced APIs (Spearman ρ {A['price_corr']['rho']:.2f}, exploratory): {name_for(A, 'mai-transcribe-2')} costs $0.10 per hour and is within CI of first, while the most expensive, Google Chirp 3 at $0.96, places mid-table.",
+            "claim": f"{name_for(A, bc['closed'])} passes {pc(next(m['mean'] for m in models if m['model'] == bc['closed']))} and the best open model, {name_for(A, bc['open'])}, {pc(next(m['mean'] for m in models if m['model'] == bc['open']))}: {ci_pts(bc, 1)}. In Mandarin the gap closes (Paraformer {ab(A['best_by_lang']['zh']['diff'])} pts behind, CI crosses zero). Price and accuracy are {'unrelated' if abs(A['price_corr']['rho']) < 0.3 else 'weakly related'} across the {A['price_corr']['n']} priced APIs (Spearman ρ {fmt_signed(A['price_corr']['rho'])}, exploratory): {name_for(A, 'mai-transcribe-2')} costs $0.10 per hour and is within CI of first, while the most expensive, Google Chirp 3 at $0.96, places mid-table.",
             "stat": {
                 "value": pt(bc["diff"], 1),
                 "unit": "pts",
@@ -1326,6 +1357,14 @@ def build_findings(A, tasks):
         top = w["vs"][0]
         better = [x for x in w["vs"] if x["hi"] < 0]
         hn = w["n_by_source"].get("human", 0)
+        hv = w.get("human_vs") or []
+        hb = [x for x in hv if x["hi"] < 0]
+        hr = 1 + sum(1 for x in hv if x["rate"] > w["by_source"].get("human", 0))
+        human_rank = (
+            f" On the {hn} human clips it passes {pc(w['by_source']['human'])}, rank {hr} of {len(hv) + 1}; {(str(len(hb)) + ' API' + ('s beat' if len(hb) != 1 else ' beats')) if hb else 'no API beats'} it there with a CI clear of zero{(' (best: ' + hv[0]['name'] + ', ' + pc(hv[0]['rate']) + ')') if hv else ''}."
+            if hn >= 30 and hv
+            else ""
+        )
         human_note = (
             f" On {hn} human clips it passes {pc(w['by_source']['human'])} (too few to compare)."
             if 0 < hn < 30
@@ -1340,7 +1379,7 @@ def build_findings(A, tasks):
                 "id": "wispr",
                 "chart_idea": "Difference bars: Wispr Flow minus each API on the same clips.",
                 "title": "Wispr Flow lands mid-table on the clips it was run on",
-                "claim": f"On {w['rows']} shared clips, Wispr Flow passes {pc(w['wispr'])}. {len(better)} APIs beat it with a CI clear of zero, led by {top['name']} ({pc(top['rate'])}, {pt(top['diff'])} pts for Wispr). It falls from {pc(w['by_source'].get('tts', 0))} on the ElevenLabs voice to {pc(w['by_source'].get('tts-openai', 0))} on the OpenAI voice, the same direction as every API.{human_note}",
+                "claim": f"On {w['rows']} shared clips, Wispr Flow passes {pc(w['wispr'])}. {len(better)} APIs beat it with a CI clear of zero, led by {top['name']} ({pc(top['rate'])}, {pt(top['diff'])} pts for Wispr). It falls from {pc(w['by_source'].get('tts', 0))} on the ElevenLabs voice to {pc(w['by_source'].get('tts-openai', 0))} on the OpenAI voice, the same direction as every API.{human_rank or human_note}",
                 "stat": {
                     "value": pc(w["wispr"]),
                     "unit": "",
@@ -1435,8 +1474,8 @@ def markdown(F):
     out += [
         "## Caveats",
         "",
-        f"- Data snapshot: {F['rows']:,} graded rows. Human audio is one speaker per language and {F['human_ids']} of 100 sentences so far; those sentences were picked as easy or hard from ElevenLabs-voice results, so human comparisons are split by band.",
-        "- TTS rows use two synthetic voices; absolute pass rates on real speech are much lower (finding 3).",
+        f"- Data snapshot: {F['rows']:,} graded rows. Human audio is one speaker per language on {F['human_ids']} sentences (the 100-sentence subset plus one kept from an earlier round); those sentences were picked as easy or hard from ElevenLabs-voice results, so human comparisons are split by band.",
+        "- TTS rows use two synthetic voices; real speech scores between them (finding 3), so absolute TTS pass rates depend on the voice.",
         "- Adjudicated grades come from an LLM judge with code guardrails; Haiku vs Opus agreement on a 150-row sample is kappa 0.78 before the consensus rule (`results/agreement.json`).",
         "- The model panel includes language-specific open models (Paraformer is Mandarin-only, SenseVoice covers zh/en/ja/ko), which pull down open-model averages; finding 9 compares best-to-best for that reason.",
         "- Wispr Flow is a consumer app run on a subset; its numbers are paired only with the same clips.",

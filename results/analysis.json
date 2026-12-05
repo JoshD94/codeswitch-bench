@@ -1614,7 +1614,8 @@
     "n": 101,
     "p_perm": 0.0005
    },
-   "openai": 0.4426
+   "openai": 0.4426,
+   "n_openai_models": 20
   },
   "easy": {
    "n_items": 50,
@@ -1634,7 +1635,8 @@
     "n": 50,
     "p_perm": 0.0105
    },
-   "openai": 0.535
+   "openai": 0.535,
+   "n_openai_models": 20
   },
   "hard": {
    "n_items": 50,
@@ -1654,7 +1656,8 @@
     "n": 50,
     "p_perm": 0.001
    },
-   "openai": 0.359
+   "openai": 0.359,
+   "n_openai_models": 20
   }
  },
  "rank_human_vs_el": {
@@ -2095,8 +2098,8 @@
     "n": 710,
     "rate": 0.7085,
     "diff": -0.1056,
-    "lo": -0.1338,
-    "hi": -0.0746,
+    "lo": -0.1366,
+    "hi": -0.0732,
     "p_perm": 0.001
    },
    {
@@ -2115,8 +2118,8 @@
     "n": 710,
     "rate": 0.6789,
     "diff": -0.0761,
-    "lo": -0.1113,
-    "hi": -0.0423,
+    "lo": -0.1085,
+    "hi": -0.0437,
     "p_perm": 0.001
    },
    {
@@ -2125,8 +2128,8 @@
     "n": 710,
     "rate": 0.6789,
     "diff": -0.0761,
-    "lo": -0.1113,
-    "hi": -0.0408,
+    "lo": -0.1099,
+    "hi": -0.0394,
     "p_perm": 0.001
    },
    {
@@ -2135,9 +2138,9 @@
     "n": 710,
     "rate": 0.6099,
     "diff": -0.007,
-    "lo": -0.0394,
+    "lo": -0.0352,
     "hi": 0.0254,
-    "p_perm": 0.7373
+    "p_perm": 0.7333
    },
    {
     "model": "assemblyai-stt-3.7",
@@ -2145,8 +2148,8 @@
     "n": 710,
     "rate": 0.6042,
     "diff": -0.0014,
-    "lo": -0.038,
-    "hi": 0.0366,
+    "lo": -0.0394,
+    "hi": 0.0338,
     "p_perm": 1.0
    },
    {
@@ -2156,7 +2159,7 @@
     "rate": 0.6042,
     "diff": -0.0014,
     "lo": -0.0324,
-    "hi": 0.031,
+    "hi": 0.0296,
     "p_perm": 1.0
    },
    {
@@ -2165,9 +2168,9 @@
     "n": 709,
     "rate": 0.5952,
     "diff": 0.0085,
-    "lo": -0.0197,
-    "hi": 0.0381,
-    "p_perm": 0.6523
+    "lo": -0.024,
+    "hi": 0.0395,
+    "p_perm": 0.6344
    },
    {
     "model": "gladia-solaria-1",
@@ -2175,9 +2178,9 @@
     "n": 710,
     "rate": 0.5676,
     "diff": 0.0352,
-    "lo": -0.0056,
-    "hi": 0.0704,
-    "p_perm": 0.0809
+    "lo": 0.0014,
+    "hi": 0.069,
+    "p_perm": 0.0659
    },
    {
     "model": "speechmatics-melia-1",
@@ -2185,8 +2188,8 @@
     "n": 710,
     "rate": 0.5423,
     "diff": 0.0606,
-    "lo": 0.0239,
-    "hi": 0.0958,
+    "lo": 0.0268,
+    "hi": 0.0944,
     "p_perm": 0.002
    },
    {
@@ -2195,8 +2198,8 @@
     "n": 710,
     "rate": 0.5338,
     "diff": 0.069,
-    "lo": 0.0352,
-    "hi": 0.1014,
+    "lo": 0.0366,
+    "hi": 0.0986,
     "p_perm": 0.001
    },
    {
@@ -2217,24 +2220,146 @@
   },
   "n_by_source": {
    "tts": 409,
-   "tts-openai": 200,
-   "human": 101
+   "human": 101,
+   "tts-openai": 200
   },
   "fail_labels": {
-   "phonetic": 218,
-   "wrong_word": 5,
-   "other": 35,
    "translated": 17,
+   "wrong_word": 5,
+   "phonetic": 218,
+   "other": 35,
    "dropped": 4,
    "unadjudicated": 1,
    "partial": 2
   },
+  "human_vs": [
+   {
+    "model": "gpt-4o-transcribe",
+    "name": "OpenAI gpt-4o-transcribe",
+    "n": 101,
+    "rate": 0.7723,
+    "diff": -0.0495,
+    "lo": -0.1584,
+    "hi": 0.0495,
+    "p_perm": 0.4835
+   },
+   {
+    "model": "mai-transcribe-2",
+    "name": "Azure MAI-Transcribe-2",
+    "n": 101,
+    "rate": 0.7624,
+    "diff": -0.0396,
+    "lo": -0.1188,
+    "hi": 0.0396,
+    "p_perm": 0.4675
+   },
+   {
+    "model": "gemini-3.5-transcribe",
+    "name": "Gemini 3.5 Transcribe",
+    "n": 101,
+    "rate": 0.7525,
+    "diff": -0.0297,
+    "lo": -0.1287,
+    "hi": 0.0594,
+    "p_perm": 0.7043
+   },
+   {
+    "model": "elevenlabs-scribe-v3",
+    "name": "ElevenLabs Scribe v3",
+    "n": 101,
+    "rate": 0.7426,
+    "diff": -0.0198,
+    "lo": -0.1089,
+    "hi": 0.0693,
+    "p_perm": 0.8302
+   },
+   {
+    "model": "google-chirp-3",
+    "name": "Google Chirp 3",
+    "n": 101,
+    "rate": 0.703,
+    "diff": 0.0198,
+    "lo": -0.0594,
+    "hi": 0.099,
+    "p_perm": 0.7882
+   },
+   {
+    "model": "gpt-transcribe",
+    "name": "OpenAI gpt-transcribe",
+    "n": 101,
+    "rate": 0.703,
+    "diff": 0.0198,
+    "lo": -0.0693,
+    "hi": 0.1188,
+    "p_perm": 0.8392
+   },
+   {
+    "model": "voxtral-mini-transcribe-3",
+    "name": "Mistral Voxtral Mini Transcribe",
+    "n": 101,
+    "rate": 0.6832,
+    "diff": 0.0396,
+    "lo": -0.0495,
+    "hi": 0.1287,
+    "p_perm": 0.5594
+   },
+   {
+    "model": "speechmatics-melia-1",
+    "name": "Speechmatics Melia-1",
+    "n": 101,
+    "rate": 0.6436,
+    "diff": 0.0792,
+    "lo": -0.0198,
+    "hi": 0.1782,
+    "p_perm": 0.1878
+   },
+   {
+    "model": "assemblyai-stt-3.7",
+    "name": "AssemblyAI Universal 3.7",
+    "n": 101,
+    "rate": 0.5842,
+    "diff": 0.1386,
+    "lo": 0.0396,
+    "hi": 0.2574,
+    "p_perm": 0.024
+   },
+   {
+    "model": "gladia-solaria-1",
+    "name": "Gladia Solaria-1",
+    "n": 101,
+    "rate": 0.5842,
+    "diff": 0.1386,
+    "lo": 0.0297,
+    "hi": 0.2475,
+    "p_perm": 0.017
+   },
+   {
+    "model": "grok-stt",
+    "name": "xAI Grok STT",
+    "n": 101,
+    "rate": 0.5743,
+    "diff": 0.1485,
+    "lo": 0.0396,
+    "hi": 0.2475,
+    "p_perm": 0.016
+   },
+   {
+    "model": "deepgram-nova-3",
+    "name": "Deepgram Nova-3",
+    "n": 101,
+    "rate": 0.495,
+    "diff": 0.2277,
+    "lo": 0.1188,
+    "hi": 0.3267,
+    "p_perm": 0.001
+   }
+  ],
   "cats": {
-   "2b": 142,
-   "3": 141,
-   "1b": 142,
+   "1a": 143,
    "2a": 142,
-   "1a": 143
+   "1b": 142,
+   "2b": 142,
+   "3": 141
   }
  },
  "examples": {
@@ -2335,5 +2460,5 @@
    "label": "phonetic"
   }
  },
- "generatedAt": "2026-12-05T22:06:29Z"
+ "generatedAt": "2026-12-05T22:08:57Z"
 }
