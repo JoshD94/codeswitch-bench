@@ -1,5 +1,6 @@
 import { upload } from "@vercel/blob/client";
 
+const AI_AUDIO = "https://codeswitch-bench.vercel.app/audio/tts";
 const LANGS = [
   ["id", "Indonesian", "Bahasa Indonesia"],
   ["ko", "Korean", "한국어"],
@@ -163,7 +164,10 @@ function renderRecord() {
     el("div", { class: "bar" }, el("i", { style: `width:${pct}%` })),
     el("div", { class: "card" },
       el("div", { class: "cat" }, `${idx + 1} of ${list.length} · ${CATS[cat] || cat}${isDone ? " · ✓ saved" : ""}`),
-      sentenceNode(t)),
+      sentenceNode(t),
+      state === "review" || isDone
+        ? el("div", { class: "ai" }, el("div", { class: "cat" }, "AI voice"), el("audio", { controls: "", preload: "none", src: `${AI_AUDIO}/${lang}/${t.id}.mp3`, id: "ai-voice" }))
+        : null),
     actions,
     el("div", { id: "status", class: "status " + message.kind }, message.text),
     dots,
