@@ -4,7 +4,7 @@ Frontier AI Evals Hackathon at Cornell, Voice track, 5 December 2026.
 Joshua Dirga, Enzo Hiu, Chimdi Ejiogu, Junghoon Kim.
 Site: [codeswitch-bench.pages.dev](https://codeswitch-bench.pages.dev) · Recorder: [codeswitch-recorder.pages.dev](https://codeswitch-recorder.pages.dev)
 
-Numbers below come from `results/summary.json`, `results/findings.md`, `results/agreement.json` and `results/mini_ablation.md` on `main` at the time of writing (snapshot: commit e83012b, 2026-12-05 16:56 -0500).
+Numbers below come from `results/summary.json`, `results/findings.md`, `results/agreement.json` and `results/mini_ablation.md` on `main` at the time of writing (snapshot: commit dfecf75, 2026-12-05 16:58 -0500).
 
 ## Problem
 
@@ -98,7 +98,7 @@ No language hint. Strict pass rate with 95% CI; "adj." is the adjudicated pass r
 | 22 | SenseVoice Small (open) | 27.3 (24.8–29.7) | 38.0 | — | — | — |
 | 23 | Omnilingual CTC 300M (open) | 17.9 (15.9–20.1) | 23.4 | — | — | — |
 
-The top four are within each other's intervals on the ElevenLabs voice. On the OpenAI voice every model drops by 17 to 25 points and the order barely moves (Kendall τ 0.85, 95% CI 0.70–0.91). ElevenLabs Scribe shows no home advantage on ElevenLabs audio: its drop differs from the other models' by −0.5 pts (95% CI −2.4 to +1.4).
+The top four are within each other's intervals on the ElevenLabs voice. Rows marked with n cover a subset (Wispr Flow's ElevenLabs-voice clips skew hard), so compare them only on shared clips. On the OpenAI voice the 12 APIs with paired coverage in `results/findings.md` drop by 17 to 25 adjudicated points and the order barely moves (Kendall τ 0.85, 95% CI 0.70–0.91). ElevenLabs Scribe shows no home advantage on ElevenLabs audio: its drop differs from the other models' by −0.5 pts (95% CI −2.4 to +1.4).
 
 ### Human vs TTS
 
@@ -142,7 +142,7 @@ Key position (start, middle, end) makes no measurable difference (start minus en
 - Most graded audio is synthetic. Human audio is one speaker per language, 61 of 100 sentences graded, and the speakers could hear the AI voice first.
 - Some all-fail tasks reflect TTS pronunciation faults; they remain in the full score.
 - The language hint differs by API (see above), so hint effects are per model and not strictly comparable.
-- Groq, Soniox and Wispr Flow have partial coverage on some sources; open models have no OpenAI-voice grades in this snapshot.
+- Groq, Soniox and Wispr Flow have partial coverage on some sources. Open-model transcripts on the OpenAI voice are in `results/raw/` but not yet graded in this snapshot.
 - The adjudicator is an LLM with code guardrails; human agreement is not measured.
 - Spanish is the easiest language and separates models least.
 
