@@ -1,6 +1,6 @@
 # CodeSwitch Bench findings
 
-Generated 2026-12-05T21:54:54Z by `scripts/analyze.py` (seed 20261205, 2000 bootstrap resamples over sentences). Primary metric: adjudicated key pass rate, ElevenLabs voice, no language hint, the 21 models with all 1,250 sentences, unless a finding says otherwise. Paired comparisons average the per-sentence difference over models and bootstrap over sentences; p-values come from a sign-flip permutation test on those per-sentence differences.
+Generated 2026-12-05T21:56:15Z by `scripts/analyze.py` (seed 20261205, 2000 bootstrap resamples over sentences). Primary metric: adjudicated key pass rate, ElevenLabs voice, no language hint, the 21 models with all 1,250 sentences, unless a finding says otherwise. Paired comparisons average the per-sentence difference over models and bootstrap over sentences; p-values come from a sign-flip permutation test on those per-sentence differences.
 
 ## 1. A foreign word inside an English sentence is the hardest switch
 
@@ -34,7 +34,7 @@ On the 61 recorded sentences, 13 API models pass 42% of human clips and 81% of E
 
 ## 4. The OpenAI voice is harder for every model, and the ranking barely moves
 
-The same 1,250 sentences read by OpenAI's voice score 21 pts (95% CI 19–23) lower than ElevenLabs' voice. All 12 models drop, by 17 to 25 pts, and the model order stays close (Kendall τ 0.85, 95% CI 0.70–0.91). ElevenLabs Scribe gets no home advantage on ElevenLabs audio: its drop differs from the other models' by −0.5 pts (95% CI −2.4 to +1.4). OpenAI's own models gain none on the OpenAI voice either (−2.5 pts (95% CI −4.2 to −0.7)).
+The same 1,250 sentences read by OpenAI's voice score 21 pts (95% CI 19–23) lower than ElevenLabs' voice. All 12 models drop, by 17 to 25 pts, and the model order stays close (Kendall τ 0.85, 95% CI 0.70–0.91). ElevenLabs Scribe gets no home advantage on ElevenLabs audio: its drop differs from the other models' by −0.5 pts (95% CI −2.4 to +1.4). OpenAI's own models gain none on the OpenAI voice either: they drop 2.5 pts (95% CI 0.7–4.2) more than the rest.
 
 - Number: +21 pts ElevenLabs minus OpenAI voice (95% CI +19 to +23)
 - n: 1,250 sentences × 12 models, paired
@@ -92,10 +92,10 @@ ElevenLabs Scribe v3 passes 86% and the best open model, Whisper large-v3, 78%: 
 
 ## 10. Wispr Flow lands mid-table on the clips it was run on
 
-On 598 shared clips, Wispr Flow passes 58%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (69%, −12 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API.
+On 602 shared clips, Wispr Flow passes 58%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (70%, −12 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API.
 
 - Number: 58% Wispr Flow pass rate
-- n: 598 clips (ElevenLabs + OpenAI voices), paired with each API
+- n: 602 clips (ElevenLabs + OpenAI voices), paired with each API
 - Survives CI: yes
 - Chart idea: Difference bars: Wispr Flow minus each API on the same clips. Data: `web/public/findings.json`, finding `wispr`.
 - Example (wispr-flow, es-1a-001): said "Oye, did you see the email from the client?" → heard "Oi! Did you see the email from the client?"
@@ -111,7 +111,7 @@ Keys at the start pass 66%, in the middle 70% and at the end 67% (1a, 2a, 2b). S
 
 ## Caveats
 
-- Data snapshot: 66,592 graded rows. Human audio is one speaker per language and 61 of 100 sentences so far; those sentences were picked as easy or hard from ElevenLabs-voice results, so human comparisons are split by band.
+- Data snapshot: 66,620 graded rows. Human audio is one speaker per language and 61 of 100 sentences so far; those sentences were picked as easy or hard from ElevenLabs-voice results, so human comparisons are split by band.
 - TTS rows use two synthetic voices; absolute pass rates on real speech are much lower (finding 3).
 - Adjudicated grades come from an LLM judge with code guardrails; Haiku vs Opus agreement on a 150-row sample is kappa 0.78 before the consensus rule (`results/agreement.json`).
 - The 21-model panel includes language-specific open models (Paraformer is Mandarin-only, SenseVoice covers zh/en/ja/ko), which pull down open-model averages; finding 9 compares best-to-best for that reason.

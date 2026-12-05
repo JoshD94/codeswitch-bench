@@ -22,7 +22,7 @@
   "whisper-large-v3",
   "whisper-large-v3-turbo"
  ],
- "rows": 66592,
+ "rows": 66620,
  "overall": {
   "mean": 0.6834,
   "lo": 0.667,
@@ -1993,163 +1993,164 @@
   "rho": -0.1515
  },
  "wispr": {
-  "rows": 598,
-  "wispr": 0.5769,
+  "rows": 602,
+  "wispr": 0.5764,
   "vs": [
    {
     "model": "mai-transcribe-2",
     "name": "Azure MAI-Transcribe-2",
-    "n": 598,
-    "rate": 0.694,
-    "diff": -0.1171,
-    "lo": -0.1522,
-    "hi": -0.0836,
+    "n": 602,
+    "rate": 0.696,
+    "diff": -0.1196,
+    "lo": -0.1561,
+    "hi": -0.0864,
     "p_perm": 0.001
    },
    {
     "model": "elevenlabs-scribe-v3",
     "name": "ElevenLabs Scribe v3",
-    "n": 598,
-    "rate": 0.6789,
-    "diff": -0.102,
-    "lo": -0.1338,
-    "hi": -0.0702,
+    "n": 602,
+    "rate": 0.6777,
+    "diff": -0.1013,
+    "lo": -0.1346,
+    "hi": -0.0714,
     "p_perm": 0.001
    },
    {
     "model": "gemini-3.5-transcribe",
     "name": "Gemini 3.5 Transcribe",
-    "n": 598,
-    "rate": 0.6605,
-    "diff": -0.0836,
-    "lo": -0.1221,
-    "hi": -0.0468,
+    "n": 602,
+    "rate": 0.6611,
+    "diff": -0.0847,
+    "lo": -0.1213,
+    "hi": -0.0498,
     "p_perm": 0.001
    },
    {
     "model": "gpt-4o-transcribe",
     "name": "OpenAI gpt-4o-transcribe",
-    "n": 598,
-    "rate": 0.6589,
-    "diff": -0.0819,
-    "lo": -0.1187,
-    "hi": -0.0435,
+    "n": 602,
+    "rate": 0.6611,
+    "diff": -0.0847,
+    "lo": -0.1229,
+    "hi": -0.0482,
     "p_perm": 0.001
    },
    {
     "model": "assemblyai-stt-3.7",
     "name": "AssemblyAI Universal 3.7",
-    "n": 598,
-    "rate": 0.6003,
-    "diff": -0.0234,
-    "lo": -0.0602,
-    "hi": 0.0151,
-    "p_perm": 0.2677
+    "n": 602,
+    "rate": 0.5997,
+    "diff": -0.0233,
+    "lo": -0.0581,
+    "hi": 0.0133,
+    "p_perm": 0.2777
    },
    {
     "model": "groq-whisper-large-v3-turbo",
     "name": "Whisper large-v3-turbo (Groq API)",
-    "n": 471,
-    "rate": 0.5945,
-    "diff": 0.0085,
-    "lo": -0.034,
-    "hi": 0.0488,
-    "p_perm": 0.7702
+    "n": 476,
+    "rate": 0.5924,
+    "diff": 0.0126,
+    "lo": -0.0294,
+    "hi": 0.0546,
+    "p_perm": 0.6294
    },
    {
     "model": "gpt-transcribe",
     "name": "OpenAI gpt-transcribe",
-    "n": 598,
-    "rate": 0.587,
+    "n": 602,
+    "rate": 0.5864,
     "diff": -0.01,
-    "lo": -0.0435,
-    "hi": 0.0251,
-    "p_perm": 0.6144
+    "lo": -0.0415,
+    "hi": 0.0216,
+    "p_perm": 0.6533
    },
    {
     "model": "voxtral-mini-transcribe-3",
     "name": "Mistral Voxtral Mini Transcribe",
-    "n": 598,
-    "rate": 0.5836,
-    "diff": -0.0067,
-    "lo": -0.0401,
-    "hi": 0.0268,
-    "p_perm": 0.7672
+    "n": 602,
+    "rate": 0.5847,
+    "diff": -0.0083,
+    "lo": -0.0415,
+    "hi": 0.0249,
+    "p_perm": 0.7063
    },
    {
     "model": "google-chirp-3",
     "name": "Google Chirp 3",
-    "n": 597,
-    "rate": 0.5695,
-    "diff": 0.0084,
-    "lo": -0.0268,
-    "hi": 0.0402,
-    "p_perm": 0.6883
+    "n": 601,
+    "rate": 0.5691,
+    "diff": 0.0083,
+    "lo": -0.025,
+    "hi": 0.0383,
+    "p_perm": 0.6933
    },
    {
     "model": "gladia-solaria-1",
     "name": "Gladia Solaria-1",
-    "n": 598,
-    "rate": 0.5585,
-    "diff": 0.0184,
-    "lo": -0.0184,
-    "hi": 0.0552,
-    "p_perm": 0.3816
+    "n": 602,
+    "rate": 0.5598,
+    "diff": 0.0166,
+    "lo": -0.0199,
+    "hi": 0.0565,
+    "p_perm": 0.4605
    },
    {
     "model": "grok-stt",
     "name": "xAI Grok STT",
-    "n": 598,
-    "rate": 0.5184,
-    "diff": 0.0585,
-    "lo": 0.0268,
-    "hi": 0.0903,
-    "p_perm": 0.002
+    "n": 602,
+    "rate": 0.5183,
+    "diff": 0.0581,
+    "lo": 0.0249,
+    "hi": 0.0897,
+    "p_perm": 0.001
    },
    {
     "model": "speechmatics-melia-1",
     "name": "Speechmatics Melia-1",
-    "n": 598,
-    "rate": 0.5184,
-    "diff": 0.0585,
-    "lo": 0.0201,
-    "hi": 0.097,
-    "p_perm": 0.002
+    "n": 602,
+    "rate": 0.5183,
+    "diff": 0.0581,
+    "lo": 0.0216,
+    "hi": 0.098,
+    "p_perm": 0.006
    },
    {
     "model": "deepgram-nova-3",
     "name": "Deepgram Nova-3",
-    "n": 598,
-    "rate": 0.4147,
-    "diff": 0.1622,
-    "lo": 0.1271,
-    "hi": 0.2007,
+    "n": 602,
+    "rate": 0.4136,
+    "diff": 0.1628,
+    "lo": 0.1246,
+    "hi": 0.201,
     "p_perm": 0.001
    }
   ],
   "by_source": {
    "tts": 0.6256,
    "tts-openai": 0.48,
-   "human": 0.0
+   "human": 0.5
   },
   "n_by_source": {
    "tts": 398,
-   "tts-openai": 200
+   "tts-openai": 200,
+   "human": 4
   },
   "fail_labels": {
-   "phonetic": 201,
-   "translated": 14,
+   "phonetic": 202,
+   "other": 32,
    "wrong_word": 3,
-   "dropped": 2,
-   "other": 31,
-   "partial": 2
+   "translated": 14,
+   "partial": 2,
+   "dropped": 2
   },
   "cats": {
-   "1a": 122,
-   "1b": 122,
+   "2b": 122,
    "3": 110,
    "2a": 122,
-   "2b": 122
+   "1a": 126,
+   "1b": 122
   }
  },
  "examples": {
@@ -2250,5 +2251,5 @@
    "label": "phonetic"
   }
  },
- "generatedAt": "2026-12-05T21:54:54Z"
+ "generatedAt": "2026-12-05T21:56:15Z"
 }

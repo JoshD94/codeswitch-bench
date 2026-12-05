@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-05T21:54:54Z",
+ "generatedAt": "2026-12-05T21:56:15Z",
  "panel": 21,
- "rows": 66592,
+ "rows": 66620,
  "human_ids": 61,
  "overall": {
   "mean": 0.6834,
@@ -293,7 +293,7 @@
    "id": "voice",
    "chart_idea": "Difference bars per model (ElevenLabs minus OpenAI voice) with CIs, all right of zero.",
    "title": "The OpenAI voice is harder for every model, and the ranking barely moves",
-   "claim": "The same 1,250 sentences read by OpenAI's voice score 21 pts (95% CI 19–23) lower than ElevenLabs' voice. All 12 models drop, by 17 to 25 pts, and the model order stays close (Kendall τ 0.85, 95% CI 0.70–0.91). ElevenLabs Scribe gets no home advantage on ElevenLabs audio: its drop differs from the other models' by −0.5 pts (95% CI −2.4 to +1.4). OpenAI's own models gain none on the OpenAI voice either (−2.5 pts (95% CI −4.2 to −0.7)).",
+   "claim": "The same 1,250 sentences read by OpenAI's voice score 21 pts (95% CI 19–23) lower than ElevenLabs' voice. All 12 models drop, by 17 to 25 pts, and the model order stays close (Kendall τ 0.85, 95% CI 0.70–0.91). ElevenLabs Scribe gets no home advantage on ElevenLabs audio: its drop differs from the other models' by −0.5 pts (95% CI −2.4 to +1.4). OpenAI's own models gain none on the OpenAI voice either: they drop 2.5 pts (95% CI 0.7–4.2) more than the rest.",
    "stat": {
     "value": "+21",
     "unit": "pts",
@@ -884,7 +884,7 @@
    "id": "wispr",
    "chart_idea": "Difference bars: Wispr Flow minus each API on the same clips.",
    "title": "Wispr Flow lands mid-table on the clips it was run on",
-   "claim": "On 598 shared clips, Wispr Flow passes 58%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (69%, −12 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API.",
+   "claim": "On 602 shared clips, Wispr Flow passes 58%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (70%, −12 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API.",
    "stat": {
     "value": "58%",
     "unit": "",
@@ -892,7 +892,7 @@
     "lo": null,
     "hi": null
    },
-   "n": "598 clips (ElevenLabs + OpenAI voices), paired with each API",
+   "n": "602 clips (ElevenLabs + OpenAI voices), paired with each API",
    "significant": true,
    "exploratory": false,
    "chart": {
@@ -900,93 +900,93 @@
     "rows": [
      {
       "label": "Azure MAI-Transcribe-2",
-      "v": -0.1171,
-      "lo": -0.1522,
-      "hi": -0.0836,
+      "v": -0.1196,
+      "lo": -0.1561,
+      "hi": -0.0864,
       "note": null
      },
      {
       "label": "ElevenLabs Scribe v3",
-      "v": -0.102,
-      "lo": -0.1338,
-      "hi": -0.0702,
+      "v": -0.1013,
+      "lo": -0.1346,
+      "hi": -0.0714,
       "note": null
      },
      {
       "label": "Gemini 3.5 Transcribe",
-      "v": -0.0836,
-      "lo": -0.1221,
-      "hi": -0.0468,
+      "v": -0.0847,
+      "lo": -0.1213,
+      "hi": -0.0498,
       "note": null
      },
      {
       "label": "OpenAI gpt-4o-transcribe",
-      "v": -0.0819,
-      "lo": -0.1187,
-      "hi": -0.0435,
+      "v": -0.0847,
+      "lo": -0.1229,
+      "hi": -0.0482,
       "note": null
      },
      {
       "label": "AssemblyAI Universal 3.7",
-      "v": -0.0234,
-      "lo": -0.0602,
-      "hi": 0.0151,
+      "v": -0.0233,
+      "lo": -0.0581,
+      "hi": 0.0133,
       "note": null
      },
      {
       "label": "Whisper large-v3-turbo (Groq API)",
-      "v": 0.0085,
-      "lo": -0.034,
-      "hi": 0.0488,
+      "v": 0.0126,
+      "lo": -0.0294,
+      "hi": 0.0546,
       "note": null
      },
      {
       "label": "OpenAI gpt-transcribe",
       "v": -0.01,
-      "lo": -0.0435,
-      "hi": 0.0251,
+      "lo": -0.0415,
+      "hi": 0.0216,
       "note": null
      },
      {
       "label": "Mistral Voxtral Mini Transcribe",
-      "v": -0.0067,
-      "lo": -0.0401,
-      "hi": 0.0268,
+      "v": -0.0083,
+      "lo": -0.0415,
+      "hi": 0.0249,
       "note": null
      },
      {
       "label": "Google Chirp 3",
-      "v": 0.0084,
-      "lo": -0.0268,
-      "hi": 0.0402,
+      "v": 0.0083,
+      "lo": -0.025,
+      "hi": 0.0383,
       "note": null
      },
      {
       "label": "Gladia Solaria-1",
-      "v": 0.0184,
-      "lo": -0.0184,
-      "hi": 0.0552,
+      "v": 0.0166,
+      "lo": -0.0199,
+      "hi": 0.0565,
       "note": null
      },
      {
       "label": "xAI Grok STT",
-      "v": 0.0585,
-      "lo": 0.0268,
-      "hi": 0.0903,
+      "v": 0.0581,
+      "lo": 0.0249,
+      "hi": 0.0897,
       "note": null
      },
      {
       "label": "Speechmatics Melia-1",
-      "v": 0.0585,
-      "lo": 0.0201,
-      "hi": 0.097,
+      "v": 0.0581,
+      "lo": 0.0216,
+      "hi": 0.098,
       "note": null
      },
      {
       "label": "Deepgram Nova-3",
-      "v": 0.1622,
-      "lo": 0.1271,
-      "hi": 0.2007,
+      "v": 0.1628,
+      "lo": 0.1246,
+      "hi": 0.201,
       "note": null
      }
     ],
