@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T22:08:57Z",
+ "generatedAt": "2026-12-05T22:09:19Z",
  "panel": 20,
  "rows": 76884,
  "human_ids": 101,
@@ -958,21 +958,21 @@
       "label": "Azure MAI-Transcribe-2",
       "v": -0.1056,
       "lo": -0.1366,
-      "hi": -0.0732,
+      "hi": -0.0761,
       "note": null
      },
      {
       "label": "ElevenLabs Scribe v3",
       "v": -0.0901,
-      "lo": -0.1197,
+      "lo": -0.1211,
       "hi": -0.0606,
       "note": null
      },
      {
       "label": "Gemini 3.5 Transcribe",
       "v": -0.0761,
-      "lo": -0.1085,
-      "hi": -0.0437,
+      "lo": -0.1113,
+      "hi": -0.0423,
       "note": null
      },
      {
@@ -985,57 +985,57 @@
      {
       "label": "OpenAI gpt-transcribe",
       "v": -0.007,
-      "lo": -0.0352,
-      "hi": 0.0254,
+      "lo": -0.0394,
+      "hi": 0.0282,
       "note": null
      },
      {
       "label": "AssemblyAI Universal 3.7",
       "v": -0.0014,
-      "lo": -0.0394,
-      "hi": 0.0338,
+      "lo": -0.038,
+      "hi": 0.0352,
       "note": null
      },
      {
       "label": "Mistral Voxtral Mini Transcribe",
       "v": -0.0014,
-      "lo": -0.0324,
-      "hi": 0.0296,
+      "lo": -0.0338,
+      "hi": 0.031,
       "note": null
      },
      {
       "label": "Google Chirp 3",
       "v": 0.0085,
-      "lo": -0.024,
-      "hi": 0.0395,
+      "lo": -0.0226,
+      "hi": 0.0381,
       "note": null
      },
      {
       "label": "Gladia Solaria-1",
       "v": 0.0352,
       "lo": 0.0014,
-      "hi": 0.069,
+      "hi": 0.0676,
       "note": null
      },
      {
       "label": "Speechmatics Melia-1",
       "v": 0.0606,
-      "lo": 0.0268,
-      "hi": 0.0944,
+      "lo": 0.0239,
+      "hi": 0.0958,
       "note": null
      },
      {
       "label": "xAI Grok STT",
       "v": 0.069,
-      "lo": 0.0366,
-      "hi": 0.0986,
+      "lo": 0.038,
+      "hi": 0.1,
       "note": null
      },
      {
       "label": "Deepgram Nova-3",
       "v": 0.1718,
-      "lo": 0.138,
-      "hi": 0.2056,
+      "lo": 0.1352,
+      "hi": 0.207,
       "note": null
      }
     ],
