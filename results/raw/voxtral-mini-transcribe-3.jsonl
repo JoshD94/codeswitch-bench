@@ -2497,3 +2497,4 @@
 {"id": "es-1a-043", "model": "voxtral-mini-transcribe-3", "source": "tts", "hint": "lang", "text": "My laptop died in the middle of the presentation. Qué vergüenza.", "seconds_audio": 4.232, "seconds_wall": 0.794, "error": null}
 {"id": "ja-2b-037", "model": "voxtral-mini-transcribe-3", "source": "tts", "hint": "none", "text": "本番でまたバグが出たみたい。", "seconds_audio": 2.717, "seconds_wall": 2.66, "error": null}
 {"id": "es-1a-021", "model": "voxtral-mini-transcribe-3", "source": "tts", "hint": "lang", "text": "I'll put the factura in the shared folder today.", "seconds_audio": 2.534, "seconds_wall": 8.031, "error": null}
+{"id": "es-3-023", "model": "voxtral-mini-transcribe-3", "source": "tts", "hint": "none", "text": "Tengo que recoger a mi hija a las cuatro, so I'll leave early.", "seconds_audio": 4.075, "seconds_wall": 16.026, "error": null}
