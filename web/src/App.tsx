@@ -10,6 +10,7 @@ import { HeatmapPage } from '@/pages/HeatmapPage'
 import { ModelPage } from '@/pages/ModelPage'
 import { Examples } from '@/pages/Examples'
 import { Method } from '@/pages/Method'
+import { HardCases } from '@/pages/HardCases'
 
 export default function App() {
   return (
@@ -23,6 +24,7 @@ export default function App() {
               <Route path="heatmap" element={<HeatmapPage />} />
               <Route path="models/:id" element={<ModelPage />} />
               <Route path="examples" element={<Examples />} />
+              <Route path="hard-cases" element={<HardCases />} />
               <Route path="method" element={<Method />} />
               <Route path="*" element={<EmptyState icon={SearchIcon} title="Page not found" className="py-24" />} />
             </Route>

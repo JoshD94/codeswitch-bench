@@ -1,7 +1,9 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const langs = ["id", "ko", "zh", "es", "ja"];
-const subset = JSON.parse(readFileSync("../tasks/human_subset.json", "utf8")).items;
+const file = JSON.parse(readFileSync("../tasks/human_subset.json", "utf8"));
+const subset = file.items;
+const kept = new Set(file.recorded_kept || []);
 
 function rng(seed) {
   let a = seed >>> 0;
@@ -16,7 +18,9 @@ function rng(seed) {
 
 const out = {};
 langs.forEach((lang, li) => {
-  const want = new Set(subset.filter((s) => s.lang === lang).map((s) => s.id));
+  const picked = subset.filter((s) => s.lang === lang).map((s) => s.id);
+  const extra = [...kept].filter((id) => id.startsWith(`${lang}-`) && !picked.includes(id));
+  const want = new Set([...picked, ...extra]);
   const rows = readFileSync(`../tasks/${lang}.jsonl`, "utf8")
     .split("\n")
     .filter(Boolean)
@@ -30,7 +34,7 @@ langs.forEach((lang, li) => {
     const j = Math.floor(rand() * (i + 1));
     [rows[i], rows[j]] = [rows[j], rows[i]];
   }
-  out[lang] = rows;
+  out[lang] = [...rows.filter((r) => !extra.includes(r.id)), ...rows.filter((r) => extra.includes(r.id))];
 });
 writeFileSync("public/tasks.json", JSON.stringify(out));
 console.log(Object.entries(out).map(([k, v]) => `${k}:${v.length}`).join(" "));
