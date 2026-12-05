@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T22:59:39Z",
+ "generatedAt": "2026-12-05T23:20:02Z",
  "panel": 20,
  "rows": 76932,
  "human_ids": 101,
@@ -958,83 +958,83 @@
       "label": "Azure MAI-Transcribe-2",
       "v": -0.1016,
       "lo": -0.1306,
-      "hi": -0.0699,
+      "hi": -0.0726,
       "note": null
      },
      {
       "label": "ElevenLabs Scribe v3",
       "v": -0.0844,
       "lo": -0.1135,
-      "hi": -0.0554,
+      "hi": -0.0594,
       "note": null
      },
      {
       "label": "OpenAI gpt-4o-transcribe",
       "v": -0.0739,
-      "lo": -0.1095,
-      "hi": -0.0396,
+      "lo": -0.1082,
+      "hi": -0.0422,
       "note": null
      },
      {
       "label": "Gemini 3.5 Transcribe",
       "v": -0.0712,
-      "lo": -0.1055,
-      "hi": -0.0396,
+      "lo": -0.1029,
+      "hi": -0.0356,
       "note": null
      },
      {
       "label": "OpenAI gpt-transcribe",
       "v": -0.0013,
       "lo": -0.033,
-      "hi": 0.0317,
+      "hi": 0.0277,
       "note": null
      },
      {
       "label": "Mistral Voxtral Mini Transcribe",
       "v": 0.004,
-      "lo": -0.0264,
-      "hi": 0.0343,
+      "lo": -0.0277,
+      "hi": 0.0356,
       "note": null
      },
      {
       "label": "Google Chirp 3",
       "v": 0.0132,
-      "lo": -0.0172,
-      "hi": 0.0423,
+      "lo": -0.0159,
+      "hi": 0.0436,
       "note": null
      },
      {
       "label": "AssemblyAI Universal 3.7",
       "v": 0.0172,
       "lo": -0.0185,
-      "hi": 0.0515,
+      "hi": 0.0541,
       "note": null
      },
      {
       "label": "Gladia Solaria-1",
       "v": 0.0488,
-      "lo": 0.0145,
-      "hi": 0.0831,
+      "lo": 0.0132,
+      "hi": 0.0858,
       "note": null
      },
      {
       "label": "Speechmatics Melia-1",
       "v": 0.0501,
-      "lo": 0.0185,
-      "hi": 0.0831,
+      "lo": 0.0198,
+      "hi": 0.0858,
       "note": null
      },
      {
       "label": "xAI Grok STT",
       "v": 0.0792,
-      "lo": 0.0462,
+      "lo": 0.0475,
       "hi": 0.1095,
       "note": null
      },
      {
       "label": "Deepgram Nova-3",
       "v": 0.1649,
-      "lo": 0.1319,
+      "lo": 0.1293,
       "hi": 0.1979,
       "note": null
      }
