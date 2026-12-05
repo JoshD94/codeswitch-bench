@@ -1,6 +1,6 @@
 # CodeSwitch Bench findings
 
-Generated 2026-12-05T23:20:02Z by `scripts/analyze.py` (seed 20261205, 2000 bootstrap resamples over sentences). Primary metric: adjudicated key pass rate, ElevenLabs voice, no language hint, the 20 models with all 1,250 sentences, unless a finding says otherwise. Paired comparisons average the per-sentence difference over models and bootstrap over sentences; p-values come from a sign-flip permutation test on those per-sentence differences.
+Generated 2026-12-05T23:40:26Z by `scripts/analyze.py` (seed 20261205, 2000 bootstrap resamples over sentences). Primary metric: adjudicated key pass rate, ElevenLabs voice, no language hint, the 20 models with all 1,250 sentences, unless a finding says otherwise. Paired comparisons average the per-sentence difference over models and bootstrap over sentences; p-values come from a sign-flip permutation test on those per-sentence differences.
 
 ## 1. A foreign word inside an English sentence is the hardest switch
 
