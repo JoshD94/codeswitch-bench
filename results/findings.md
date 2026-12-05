@@ -1,6 +1,6 @@
 # CodeSwitch Bench findings
 
-Generated 2026-12-05T22:09:19Z by `scripts/analyze.py` (seed 20261205, 2000 bootstrap resamples over sentences). Primary metric: adjudicated key pass rate, ElevenLabs voice, no language hint, the 20 models with all 1,250 sentences, unless a finding says otherwise. Paired comparisons average the per-sentence difference over models and bootstrap over sentences; p-values come from a sign-flip permutation test on those per-sentence differences.
+Generated 2026-12-05T22:18:50Z by `scripts/analyze.py` (seed 20261205, 2000 bootstrap resamples over sentences). Primary metric: adjudicated key pass rate, ElevenLabs voice, no language hint, the 20 models with all 1,250 sentences, unless a finding says otherwise. Paired comparisons average the per-sentence difference over models and bootstrap over sentences; p-values come from a sign-flip permutation test on those per-sentence differences.
 
 ## 1. A foreign word inside an English sentence is the hardest switch
 
@@ -32,11 +32,11 @@ On the 101 recorded sentences (one speaker per language), 21 models pass 58% of 
 - Chart idea: Dumbbell per model: human vs ElevenLabs vs OpenAI voice on the same sentences, split easy/hard. Data: `web/public/findings.json`, finding `human`.
 - Example (gpt-4o-transcribe, es-1b-014): said "We should cater chiles en nogada for the client dinner." → heard "We should give the students en nogada on the client dinner."
 
-## 4. The OpenAI voice is harder for every model, and the ranking barely moves
+## 4. The OpenAI voice is harder for almost every model, and the ranking barely moves
 
-The same 1,250 sentences read by OpenAI's voice score 19 pts (95% CI 18–21) lower than ElevenLabs' voice. 20 of 20 models drop with a CI clear of zero, by 3 to 25 pts, and the model order stays close (Kendall τ 0.86, 95% CI 0.80–0.91). ElevenLabs Scribe gets no home advantage on ElevenLabs audio: its drop differs from the other models' by +1.3 pts (95% CI −0.7 to +3.3). OpenAI's own models gain none on the OpenAI voice either: they drop 4.2 pts (95% CI 2.4–6.1) more than the rest.
+The same 1,250 sentences read by OpenAI's voice score 19 pts (95% CI 17–21) lower than ElevenLabs' voice. 19 of 20 models drop with a CI clear of zero, by 2 to 25 pts, and the model order stays close (Kendall τ 0.86, 95% CI 0.80–0.91). ElevenLabs Scribe gets no home advantage on ElevenLabs audio: its drop differs from the other models' by +1.5 pts (95% CI −0.5 to +3.5). OpenAI's own models gain none on the OpenAI voice either: they drop 4.5 pts (95% CI 2.7–6.3) more than the rest.
 
-- Number: +19 pts ElevenLabs minus OpenAI voice (95% CI +18 to +21)
+- Number: +19 pts ElevenLabs minus OpenAI voice (95% CI +17 to +21)
 - n: 1,250 sentences × 20 models, paired
 - Survives CI: yes
 - Chart idea: Difference bars per model (ElevenLabs minus OpenAI voice) with CIs, all right of zero. Data: `web/public/findings.json`, finding `voice`.
@@ -92,10 +92,10 @@ ElevenLabs Scribe v3 passes 86% and the best open model, Whisper large-v3, 78%: 
 
 ## 10. Wispr Flow lands mid-table on the clips it was run on
 
-On 710 shared clips, Wispr Flow passes 60%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (71%, −11 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API. On the 101 human clips it passes 72%, rank 5 of 13; no API beats it there with a CI clear of zero (best: OpenAI gpt-4o-transcribe, 77%).
+On 758 shared clips, Wispr Flow passes 61%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (71%, −10 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API. On the 101 human clips it passes 72%, rank 5 of 13; no API beats it there with a CI clear of zero (best: OpenAI gpt-4o-transcribe, 77%).
 
-- Number: 60% Wispr Flow pass rate
-- n: 710 clips (ElevenLabs + OpenAI voices), paired with each API
+- Number: 61% Wispr Flow pass rate
+- n: 758 clips (ElevenLabs + OpenAI voices), paired with each API
 - Survives CI: yes
 - Chart idea: Difference bars: Wispr Flow minus each API on the same clips. Data: `web/public/findings.json`, finding `wispr`.
 - Example (wispr-flow, es-1a-001): said "Oye, did you see the email from the client?" → heard "Oi! Did you see the email from the client?"
@@ -111,7 +111,7 @@ Keys at the start pass 66%, in the middle 69% and at the end 67% (1a, 2a, 2b). S
 
 ## Caveats
 
-- Data snapshot: 76,884 graded rows. Human audio is one speaker per language on 101 sentences (the 100-sentence subset plus one kept from an earlier round); those sentences were picked as easy or hard from ElevenLabs-voice results, so human comparisons are split by band.
+- Data snapshot: 76,932 graded rows. Human audio is one speaker per language on 101 sentences (the 100-sentence subset plus one kept from an earlier round); those sentences were picked as easy or hard from ElevenLabs-voice results, so human comparisons are split by band.
 - TTS rows use two synthetic voices; real speech scores between them (finding 3), so absolute TTS pass rates depend on the voice.
 - Adjudicated grades come from an LLM judge with code guardrails; Haiku vs Opus agreement on a 150-row sample is kappa 0.78 before the consensus rule (`results/agreement.json`).
 - The model panel includes language-specific open models (Paraformer is Mandarin-only, SenseVoice covers zh/en/ja/ko), which pull down open-model averages; finding 9 compares best-to-best for that reason.
