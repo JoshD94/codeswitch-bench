@@ -2,7 +2,7 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
-from build_site_data import LANGUAGES, MODELS
+from build_site_data import EXCLUDED, LANGUAGES, MODELS
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "web" / "public" / "explorer-data"
@@ -30,7 +30,7 @@ def main():
         if not line.strip():
             continue
         r = json.loads(line)
-        if r["source"] not in SOURCES or r["hint"] not in HINTS:
+        if r["source"] not in SOURCES or r["hint"] not in HINTS or r["model"] in EXCLUDED:
             continue
         seen.add(r["model"])
         runs[(r["id"], r["source"], r["hint"])][r["model"]] = r

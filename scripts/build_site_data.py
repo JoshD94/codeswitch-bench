@@ -12,6 +12,7 @@ import grade
 OUT = ROOT / "web" / "public" / "results.json"
 AGREEMENT = ROOT / "results" / "agreement.json"
 MIN_ROWS = 200
+EXCLUDED = {"groq-whisper-large-v3-turbo"}
 VOICES = [
     {"id": "tts", "name": "ElevenLabs voice"},
     {"id": "tts-openai", "name": "OpenAI voice"},
@@ -131,7 +132,7 @@ def main():
     raw_rows = [
         r
         for r in grade.load_raw()
-        if r["id"] in tasks and not (r["model"] in grade.HINT_IGNORED and r["hint"] == "lang")
+        if r["id"] in tasks and r["model"] not in EXCLUDED and not (r["model"] in grade.HINT_IGNORED and r["hint"] == "lang")
     ]
     ok_rows = [r for r in raw_rows if r.get("error") is None]
     graded_rows = grade.apply_adjudications([grade.grade_row(r, tasks[r["id"]]) for r in ok_rows], tasks)
