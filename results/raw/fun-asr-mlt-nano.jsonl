@@ -229,3 +229,193 @@
 {"id": "ko-1a-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Hers hang it is on Thursday, so let's get a cake.", "seconds_audio": 3.2, "seconds_wall": 3.338, "error": null}
 {"id": "zh-1a-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Kongzi finally came in this morning, thank God!", "seconds_audio": 3.44, "seconds_wall": 2.872, "error": null}
 {"id": "es-1b-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Somebody brought Gonchas for the morning meeting.", "seconds_audio": 2.56, "seconds_wall": 2.384, "error": null}
+{"id": "id-1b-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Buxo is basically the unofficial lunch of our office.", "seconds_audio": 3.68, "seconds_wall": 2.932, "error": null}
+{"id": "ja-1b-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "You need to do some ganamashu before the board meeting.", "seconds_audio": 3.28, "seconds_wall": 3.2, "error": null}
+{"id": "ko-1b-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Let's do put it together for the team lunch.", "seconds_audio": 2.64, "seconds_wall": 2.656, "error": null}
+{"id": "zh-1b-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Don't correct him in front of the team. He'll lose Mianzi.", "seconds_audio": 3.52, "seconds_wall": 3.64, "error": null}
+{"id": "es-2a-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Finalmente llegó el pago del cliente de Monterrey.", "seconds_audio": 3.04, "seconds_wall": 2.689, "error": null}
+{"id": "id-2a-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Aku forget bawa laptop, jadi presentasinya pakai punya kamu ya.", "seconds_audio": 4.88, "seconds_wall": 4.154, "error": null}
+{"id": "ja-2a-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "イエスタデイの打ち合わせ、六番ある。", "seconds_audio": 2.88, "seconds_wall": 2.955, "error": null}
+{"id": "ko-2a-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "네이버 후드가 조용해서 이사 오길 진짜 잘했어.", "seconds_audio": 3.68, "seconds_wall": 4.069, "error": null}
+{"id": "zh-2a-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "printer 又卡纸了，烦死了。", "seconds_audio": 3.04, "seconds_wall": 2.562, "error": null}
+{"id": "es-2b-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "necesito un update del proyecto para el lunes", "seconds_audio": 2.96, "seconds_wall": 2.901, "error": null}
+{"id": "id-2b-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Aku udah di approve sama Pak Budi buat cuti minggu depan.", "seconds_audio": 3.52, "seconds_wall": 4.138, "error": null}
+{"id": "ja-2b-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "その件は一旦 ペンダントにしておきましょう。", "seconds_audio": 3.12, "seconds_wall": 3.231, "error": null}
+{"id": "ko-2b-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "그거는 제가 팔로워 팔게요.", "seconds_audio": 2.24, "seconds_wall": 3.017, "error": null}
+{"id": "zh-2b-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "有什么 update 随时告诉我。", "seconds_audio": 2.48, "seconds_wall": 2.389, "error": null}
+{"id": "es-3-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Si nos aprueban el presupuesto,", "seconds_audio": 4.32, "seconds_wall": 2.666, "error": null}
+{"id": "id-3-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Gudangnya penuh banget, so deliveries will be delayed.", "seconds_audio": 4.16, "seconds_wall": 3.792, "error": null}
+{"id": "ja-3-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "梅が降りそうだから。", "seconds_audio": 3.76, "seconds_wall": 2.39, "error": null}
+{"id": "ko-3-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "팀장님이 승인해 주시면, We can launch next week.", "seconds_audio": 3.28, "seconds_wall": 3.934, "error": null}
+{"id": "zh-3-010", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "这个功能下周上线，所以 freeze the code by Friday。", "seconds_audio": 4.24, "seconds_wall": 3.192, "error": null}
+{"id": "id-1a-011", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "\"Smoga, the client signs the proposal this week.", "seconds_audio": 3.04, "seconds_wall": 3.003, "error": null}
+{"id": "ko-1a-011", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Ours Hamoshir is moving to the fifth floor next month.", "seconds_audio": 3.12, "seconds_wall": 3.368, "error": null}
+{"id": "zh-1a-011", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "股票跌了10%。", "seconds_audio": 2.72, "seconds_wall": 2.201, "error": null}
+{"id": "id-1b-011", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I brought Koilapis for everyone in the design team.", "seconds_audio": 2.88, "seconds_wall": 2.905, "error": null}
+{"id": "ko-1b-011", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "There's a great peeping pop spot near the client's office.", "seconds_audio": 3.04, "seconds_wall": 3.251, "error": null}
+{"id": "id-2a-011", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Gue tayar banget, habis rapat tiga jam tadi.", "seconds_audio": 3.36, "seconds_wall": 3.882, "error": null}
+{"id": "ko-2a-011", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "호스피털 잠깐 들렸다가 오후에 바로 출근할게요.", "seconds_audio": 3.52, "seconds_wall": 4.504, "error": null}
+{"id": "id-2b-011", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Selainnya, tolong dirapikan sebelum presentasi besok.", "seconds_audio": 3.28, "seconds_wall": 3.737, "error": null}
+{"id": "ko-2b-011", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "이번 분기 KPI 달성 못할 것 같아요.", "seconds_audio": 3.36, "seconds_wall": 3.651, "error": null}
+{"id": "id-3-011", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Laporan keuangannya belum selesai, but I'll send a draft tonight.", "seconds_audio": 4.24, "seconds_wall": 3.97, "error": null}
+{"id": "ko-3-011", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "회식 장소는 강남으로 정했어.", "seconds_audio": 3.84, "seconds_wall": 3.13, "error": null}
+{"id": "id-1a-012", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Pokoknya, the report has to be done by Friday.", "seconds_audio": 3.44, "seconds_wall": 3.197, "error": null}
+{"id": "ko-1a-012", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "The soldiers still need a signature from legal.", "seconds_audio": 2.8, "seconds_wall": 2.534, "error": null}
+{"id": "zh-1a-012", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Bogao is due at five. Can you check it?", "seconds_audio": 2.88, "seconds_wall": 3.17, "error": null}
+{"id": "id-1b-012", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Honestly, the best thing about Fridays is the free show my.", "seconds_audio": 3.921, "seconds_wall": 3.575, "error": null}
+{"id": "ko-1b-012", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I'm craving hot dog from the street stalls.", "seconds_audio": 2.96, "seconds_wall": 2.795, "error": null}
+{"id": "id-2a-012", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Rain dress banget dari pagi. Aku kerja dari rumah aja.", "seconds_audio": 4.24, "seconds_wall": 4.041, "error": null}
+{"id": "ko-2a-012", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "일렉트릭 쓰리 요금이 이번 달에 (2배) 나왔어.", "seconds_audio": 3.44, "seconds_wall": 4.34, "error": null}
+{"id": "id-2b-012", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Tolong forward email itu ke aku ya, aku belum terima.", "seconds_audio": 3.6, "seconds_wall": 3.37, "error": null}
+{"id": "ko-2b-012", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "고객사에 지난달 인보이스 보냈는지 확인해 줄래요?", "seconds_audio": 4.0, "seconds_wall": 4.18, "error": null}
+{"id": "id-3-012", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Kalau hujannya deras, kita harus segera mulai dari rumah.", "seconds_audio": 3.68, "seconds_wall": 3.946, "error": null}
+{"id": "ko-3-012", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "어제 야근해서 너무 피곤해.", "seconds_audio": 5.2, "seconds_wall": 3.059, "error": null}
+{"id": "id-1a-013", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Harusnya, the payment came in yesterday afternoon.", "seconds_audio": 3.12, "seconds_wall": 2.671, "error": null}
+{"id": "ko-1a-013", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "この車は、私は最後に眠りを追う。", "seconds_audio": 3.2, "seconds_wall": 3.112, "error": null}
+{"id": "zh-1a-013", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Mama keeps texting me during work hours.", "seconds_audio": 2.8, "seconds_wall": 2.462, "error": null}
+{"id": "id-1b-013", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "The hotel breakfast had bubur ayam and fresh fruit.", "seconds_audio": 3.44, "seconds_wall": 2.893, "error": null}
+{"id": "ko-1b-013", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "We had Kamzatang at 2 AM after the deadline.", "seconds_audio": 3.12, "seconds_wall": 3.067, "error": null}
+{"id": "id-2a-013", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Harganya sudah cip, kok, dibanding vendor lain.", "seconds_audio": 3.12, "seconds_wall": 3.165, "error": null}
+{"id": "ko-2a-013", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "어그리먼트 초안 보내드렸는데, 혹시 확인하셨어요?", "seconds_audio": 3.76, "seconds_wall": 3.964, "error": null}
+{"id": "id-2b-013", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Rapat sama klien diriskan ke hari Senin.", "seconds_audio": 3.12, "seconds_wall": 3.029, "error": null}
+{"id": "ko-2b-013", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "이번 분기 마케팅 버짓이 반으로 줄었어.", "seconds_audio": 3.36, "seconds_wall": 3.614, "error": null}
+{"id": "id-3-013", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Pelanggan kita makin banyak, so we need to hire more support staff.", "seconds_audio": 4.8, "seconds_wall": 3.797, "error": null}
+{"id": "ko-3-013", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "예산이 부족하니까.", "seconds_audio": 3.76, "seconds_wall": 2.482, "error": null}
+{"id": "id-1a-014", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "My atasan wants the numbers by tonight.", "seconds_audio": 2.64, "seconds_wall": 2.263, "error": null}
+{"id": "ko-1a-014", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Every at Tim, I check my email before coffee.", "seconds_audio": 3.6, "seconds_wall": 2.819, "error": null}
+{"id": "zh-1a-014", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Shao Wu, I'm stuck in back to back calls.", "seconds_audio": 3.28, "seconds_wall": 3.046, "error": null}
+{"id": "id-1b-014", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "We celebrated closing the deal with Sate Padang.", "seconds_audio": 3.2, "seconds_wall": 2.693, "error": null}
+{"id": "ko-1b-014", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Grab some bungo bung on your way back.", "seconds_audio": 2.24, "seconds_wall": 2.792, "error": null}
+{"id": "id-2a-014", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Teacher, anakku minta ketemu hari Sabtu.", "seconds_audio": 2.64, "seconds_wall": 2.772, "error": null}
+{"id": "ko-2a-014", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "레비뇨 목표를 다시 잡아야 할 것 같아요.", "seconds_audio": 3.04, "seconds_wall": 3.795, "error": null}
+{"id": "id-2b-014", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Feedbacknya dari klien lumayan positif, kok.", "seconds_audio": 2.88, "seconds_wall": 3.021, "error": null}
+{"id": "ko-2b-014", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "부장님이 어프로브 해주셔야 진행할 수 있어요.", "seconds_audio": 3.2, "seconds_wall": 3.977, "error": null}
+{"id": "id-3-014", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Atasan aku lagi cuti, so the approval will take a while.", "seconds_audio": 4.24, "seconds_wall": 3.732, "error": null}
+{"id": "ko-3-014", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "그 개발자 진짜 잘해.", "seconds_audio": 4.32, "seconds_wall": 2.84, "error": null}
+{"id": "id-1a-015", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Our pelanggan keep asking for a mobile app.", "seconds_audio": 2.96, "seconds_wall": 2.809, "error": null}
+{"id": "ko-1a-015", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "My first woke up from the new job just came in.", "seconds_audio": 2.96, "seconds_wall": 3.141, "error": null}
+{"id": "zh-1a-015", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Mima expired again on the company VPN.", "seconds_audio": 3.44, "seconds_wall": 2.733, "error": null}
+{"id": "id-1b-015", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Pempek is what my coworker from Palembang always brings back.", "seconds_audio": 3.52, "seconds_wall": 3.839, "error": null}
+{"id": "ko-1b-015", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Our first off-site is in Pusan next month.", "seconds_audio": 2.72, "seconds_wall": 2.829, "error": null}
+{"id": "id-2a-015", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Kita latih lima belas menit ke rapat klien tadi.", "seconds_audio": 2.88, "seconds_wall": 3.945, "error": null}
+{"id": "ko-2a-015", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "셰어 홀더 스가 이번 분기 결과에 불만이 많대요.", "seconds_audio": 3.921, "seconds_wall": 4.281, "error": null}
+{"id": "id-2b-015", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "KPI tim kita bulan ini belum tercapai.", "seconds_audio": 3.6, "seconds_wall": 3.206, "error": null}
+{"id": "ko-2b-015", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "그 일정 리스케줄 해야 할 것 같아요.", "seconds_audio": 3.12, "seconds_wall": 3.485, "error": null}
+{"id": "id-3-015", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Mesin fotokopinya rusak lagi, so I printed everything at home.", "seconds_audio": 4.48, "seconds_wall": 4.126, "error": null}
+{"id": "ko-3-015", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "영수증 꼭 챙겨.", "seconds_audio": 4.24, "seconds_wall": 3.036, "error": null}
+{"id": "id-1a-016", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "The rapat got moved to 3 o'clock.", "seconds_audio": 2.48, "seconds_wall": 2.831, "error": null}
+{"id": "ko-1a-016", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "His tonal bono isn't in the company directory.", "seconds_audio": 3.04, "seconds_wall": 3.072, "error": null}
+{"id": "zh-1a-016", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "好累。", "seconds_audio": 3.921, "seconds_wall": 1.841, "error": null}
+{"id": "id-1b-016", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "The client sent the whole team a box of clip on.", "seconds_audio": 3.2, "seconds_wall": 3.009, "error": null}
+{"id": "ko-1b-016", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I booked a hotel in Gangnam for the client visit.", "seconds_audio": 3.28, "seconds_wall": 3.086, "error": null}
+{"id": "id-2a-016", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Gak lupa, on vlog buat tagihannya ditaruh di mana?", "seconds_audio": 3.84, "seconds_wall": 4.267, "error": null}
+{"id": "ko-2a-016", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "그랜마가 반찬을 잔뜩 보내주셔서 냉장고가 꽉 찼어.", "seconds_audio": 4.72, "seconds_wall": 5.784, "error": null}
+{"id": "id-2b-016", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Kasih TL, diarnya aja. Aku enggak sempet baca semuanya.", "seconds_audio": 4.56, "seconds_wall": 5.239, "error": null}
+{"id": "ko-2b-016", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "그 이메일 나한테 포워드 좀 해줄래?", "seconds_audio": 2.96, "seconds_wall": 3.541, "error": null}
+{"id": "id-3-016", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Tiketnya udah aku pesan.", "seconds_audio": 3.84, "seconds_wall": 2.833, "error": null}
+{"id": "ko-3-016", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "날씨가 너무 추워서 (let's just order delivery tonight.)", "seconds_audio": 4.16, "seconds_wall": 3.776, "error": null}
+{"id": "id-1a-017", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Baggy, baggy, I already got three emails from the client.", "seconds_audio": 3.44, "seconds_wall": 3.659, "error": null}
+{"id": "ko-1a-017", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "So magam got moved up to Wednesday.", "seconds_audio": 2.8, "seconds_wall": 2.497, "error": null}
+{"id": "zh-1a-017", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "数据 looks wrong in the quarterly dashboard .", "seconds_audio": 3.12, "seconds_wall": 2.46, "error": null}
+{"id": "id-1b-017", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I always get keto prak from the cart outside our building.", "seconds_audio": 3.04, "seconds_wall": 3.234, "error": null}
+{"id": "ko-1b-017", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "The team dinner is somewhere in Hongdae tonight.", "seconds_audio": 2.96, "seconds_wall": 2.707, "error": null}
+{"id": "id-2a-017", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Kiruang arsip di bawah siapa ya?", "seconds_audio": 2.08, "seconds_wall": 2.916, "error": null}
+{"id": "ko-2a-017", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "텍스 신고 마감이 정확히 언제까지인지 아세요?", "seconds_audio": 3.52, "seconds_wall": 3.867, "error": null}
+{"id": "id-2b-017", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Filenya sudah aku upload ke drive kantor.", "seconds_audio": 2.56, "seconds_wall": 2.742, "error": null}
+{"id": "ko-2b-017", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "제가 내일 아침에 고객사의 콜 드릴게요.", "seconds_audio": 2.96, "seconds_wall": 4.311, "error": null}
+{"id": "id-3-017", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Kerjaan aku numpuk banget, so I can't join dinner tonight.", "seconds_audio": 4.32, "seconds_wall": 4.54, "error": null}
+{"id": "ko-3-017", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "발표 자료 아직 못 받았는데.", "seconds_audio": 4.08, "seconds_wall": 3.067, "error": null}
+{"id": "id-1a-018", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I think the new intern is really rajin, honestly.", "seconds_audio": 3.68, "seconds_wall": 3.222, "error": null}
+{"id": "ko-1a-018", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I think the piper went really well today.", "seconds_audio": 2.88, "seconds_wall": 2.766, "error": null}
+{"id": "zh-1a-018", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I want to go see Zoe now. Call you later.", "seconds_audio": 2.48, "seconds_wall": 3.107, "error": null}
+{"id": "id-1b-018", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Let's have nasi padang. It's quick and everyone likes it.", "seconds_audio": 3.68, "seconds_wall": 3.907, "error": null}
+{"id": "ko-1b-018", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Let's meet at Itaewon Station at seven.", "seconds_audio": 2.72, "seconds_wall": 3.053, "error": null}
+{"id": "id-2a-018", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Tolong taruh kontraknya di drawer paling bawah, ya.", "seconds_audio": 2.88, "seconds_wall": 3.835, "error": null}
+{"id": "ko-2a-018", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "오늘 저녁에 집에 가서 런들이 좀 돌려야 돼.", "seconds_audio": 3.28, "seconds_wall": 4.542, "error": null}
+{"id": "id-2b-018", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Nanti aku share screen ya, pas rapet sama klien.", "seconds_audio": 3.12, "seconds_wall": 3.47, "error": null}
+{"id": "ko-2b-018", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "다음 주 프레젠테이션 준비 다 했어?", "seconds_audio": 2.72, "seconds_wall": 3.871, "error": null}
+{"id": "id-3-018", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Ruang rapatnya kecil banget, so let's book the bigger one.", "seconds_audio": 4.08, "seconds_wall": 4.287, "error": null}
+{"id": "ko-3-018", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "주말에 이사해야 돼서 (I can't come to the picnic.)", "seconds_audio": 3.6, "seconds_wall": 4.241, "error": null}
+{"id": "id-1a-019", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "We need to be more hemmet with the marketing budget this quarter.", "seconds_audio": 3.36, "seconds_wall": 3.578, "error": null}
+{"id": "ko-1a-019", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Can you send me the tatio before the call?", "seconds_audio": 2.32, "seconds_wall": 3.028, "error": null}
+{"id": "zh-1a-019", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Can you send the fop out to finance today?", "seconds_audio": 2.48, "seconds_wall": 2.912, "error": null}
+{"id": "id-1b-019", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Is there any sambal mata left from the team lunch?", "seconds_audio": 2.96, "seconds_wall": 3.241, "error": null}
+{"id": "ko-1b-019", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "We're holding the workshop on Tejudo in April.", "seconds_audio": 3.12, "seconds_wall": 3.135, "error": null}
+{"id": "id-2a-019", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Aku udah kirim semua dokumennya kemarin, afternoon ke kantor mereka.", "seconds_audio": 4.16, "seconds_wall": 4.696, "error": null}
+{"id": "ko-2a-019", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "팀 장님 이 금요일 까지 우리 팀 프로그래스 를 한번 확인 하고, 싶 대요.", "seconds_audio": 4.64, "seconds_wall": 6.335, "error": null}
+{"id": "id-2b-019", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Tolong di sisi Ingo Rina di email ke klien.", "seconds_audio": 3.04, "seconds_wall": 3.801, "error": null}
+{"id": "ko-2b-019", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "이 프로젝트 매니저가 누구인지 아시는 분?", "seconds_audio": 2.64, "seconds_wall": 3.68, "error": null}
+{"id": "id-3-019", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Anak aku lagi demam, so I'll work from home today.", "seconds_audio": 3.84, "seconds_wall": 3.745, "error": null}
+{"id": "ko-3-019", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "할머니 생신이라서 I'm taking Friday off.", "seconds_audio": 3.28, "seconds_wall": 3.374, "error": null}
+{"id": "id-1a-020", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Can you ask the vendor for the harga before we decide?", "seconds_audio": 3.36, "seconds_wall": 3.195, "error": null}
+{"id": "ko-1a-020", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "We still need the singing from finance first.", "seconds_audio": 2.96, "seconds_wall": 2.618, "error": null}
+{"id": "zh-1a-020", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Looks like the food seat went down again last night.", "seconds_audio": 3.04, "seconds_wall": 2.503, "error": null}
+{"id": "id-1b-020", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "We ordered Rawon for the late meeting with the Surabaya team.", "seconds_audio": 3.44, "seconds_wall": 3.188, "error": null}
+{"id": "ko-1b-020", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Our sole office is right by Kwang Hua Moon.", "seconds_audio": 2.72, "seconds_wall": 2.697, "error": null}
+{"id": "id-2a-020", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Klien minta kita datang lebih early besok pagi.", "seconds_audio": 3.04, "seconds_wall": 3.073, "error": null}
+{"id": "ko-2a-020", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "어제 회의 끝나고 컬렉이랑 둘이서 술 한잔했어.", "seconds_audio": 4.0, "seconds_wall": 4.276, "error": null}
+{"id": "id-2b-020", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Aku udah nge-push kodenya ke branch develop.", "seconds_audio": 2.8, "seconds_wall": 2.67, "error": null}
+{"id": "ko-2b-020", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "신제품 런칭 날짜 아직 확정 안 됐어요?", "seconds_audio": 3.2, "seconds_wall": 3.295, "error": null}
+{"id": "id-3-020", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Suaranya putus-putus.", "seconds_audio": 3.12, "seconds_wall": 2.215, "error": null}
+{"id": "ko-3-020", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "이 오류는 내가 고칠게.", "seconds_audio": 4.08, "seconds_wall": 2.32, "error": null}
+{"id": "id-1a-021", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "The client was super-rama during the whole call.", "seconds_audio": 3.28, "seconds_wall": 2.482, "error": null}
+{"id": "ko-1a-021", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Let me grab my Wuhan before we head out.", "seconds_audio": 2.56, "seconds_wall": 2.33, "error": null}
+{"id": "zh-1a-021", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "We need to talk to the jingli about the rays.", "seconds_audio": 2.88, "seconds_wall": 2.565, "error": null}
+{"id": "id-1b-021", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Our new office is right next to the station in Kebayoran Baru.", "seconds_audio": 3.68, "seconds_wall": 3.244, "error": null}
+{"id": "ko-1b-021", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "That startup is based in Pangal, like everyone else.", "seconds_audio": 3.2, "seconds_wall": 2.569, "error": null}
+{"id": "id-2a-021", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Proyek ini bikin aku sangat buruk dari minggu lalu.", "seconds_audio": 3.44, "seconds_wall": 2.964, "error": null}
+{"id": "ko-2a-021", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "그 회사 작년에 인플로이즈가 거의 다 그만뒀대.", "seconds_audio": 3.921, "seconds_wall": 3.519, "error": null}
+{"id": "id-2b-021", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Aplikasinya nge-crash terus kalau dibuka di HP lama.", "seconds_audio": 3.6, "seconds_wall": 3.654, "error": null}
+{"id": "ko-2b-021", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "그 기능 아직 테스트 안 해봤어요.", "seconds_audio": 2.72, "seconds_wall": 2.457, "error": null}
+{"id": "id-3-021", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Biayanya terlalu tinggi buat kuartal ini, so we need to cut something.", "seconds_audio": 4.48, "seconds_wall": 4.087, "error": null}
+{"id": "ko-3-021", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "환율이 너무 올라서.", "seconds_audio": 4.56, "seconds_wall": 2.251, "error": null}
+{"id": "id-1a-022", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I left my kunci at the office again today.", "seconds_audio": 3.04, "seconds_wall": 2.327, "error": null}
+{"id": "ko-1a-022", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "She said the Yizhong is too tight for the launch.", "seconds_audio": 3.52, "seconds_wall": 2.856, "error": null}
+{"id": "zh-1a-022", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I left my yosh at the office again.", "seconds_audio": 2.72, "seconds_wall": 2.145, "error": null}
+{"id": "id-1b-022", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Block M is the easiest place to meet the client.", "seconds_audio": 3.28, "seconds_wall": 2.438, "error": null}
+{"id": "ko-1b-022", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "My cousin runs a cafe in Songsu Dong.", "seconds_audio": 2.64, "seconds_wall": 2.195, "error": null}
+{"id": "id-2a-022", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Tolong cek lagi angkanya, kayaknya wrong di halaman tiga.", "seconds_audio": 4.16, "seconds_wall": 3.553, "error": null}
+{"id": "ko-2a-022", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "이 보고서 마지막 (conclusion) 부분 좀 다시 써줄래요?", "seconds_audio": 4.16, "seconds_wall": 3.675, "error": null}
+{"id": "id-2b-022", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Geng Ahendol Kliyan yang dari Surabaya aja.", "seconds_audio": 2.88, "seconds_wall": 2.948, "error": null}
+{"id": "ko-2b-022", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "서버 딥 플로이는 사람 없는 오늘 밤에 할게요.", "seconds_audio": 3.6, "seconds_wall": 3.465, "error": null}
+{"id": "id-3-022", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Makan siangnya disediain kantor, so don't bring your own.", "seconds_audio": 4.08, "seconds_wall": 3.611, "error": null}
+{"id": "ko-3-022", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "연습 결과 나왔어.", "seconds_audio": 3.921, "seconds_wall": 2.045, "error": null}
+{"id": "id-1a-023", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Please double-check the Joomla on the second invoice.", "seconds_audio": 2.96, "seconds_wall": 2.324, "error": null}
+{"id": "ko-1a-023", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I left my cigar at the restaurant last night.", "seconds_audio": 2.8, "seconds_wall": 2.185, "error": null}
+{"id": "zh-1a-023", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Looks like our lead run dropped a lot this quarter.", "seconds_audio": 3.2, "seconds_wall": 2.518, "error": null}
+{"id": "id-1b-023", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "The conference this year is at Senayan again.", "seconds_audio": 2.72, "seconds_wall": 2.209, "error": null}
+{"id": "ko-1b-023", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I want to visit Chongbokgung when my parents come.", "seconds_audio": 2.96, "seconds_wall": 2.911, "error": null}
+{"id": "id-2a-023", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Aku taruh struknya di bak kamu tadi pagi.", "seconds_audio": 2.72, "seconds_wall": 2.873, "error": null}
+{"id": "ko-2a-023", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "이번에 새로 산 사무실 체허가 진짜 너무 편해.", "seconds_audio": 3.84, "seconds_wall": 3.999, "error": null}
+{"id": "id-2b-023", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Kontrak ini harus disangka direktur dulu sebelum dikirim balik.", "seconds_audio": 3.84, "seconds_wall": 3.448, "error": null}
+{"id": "ko-2b-023", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "그 파일 나한테 쉐어해줄 수 있어?", "seconds_audio": 2.48, "seconds_wall": 2.653, "error": null}
+{"id": "id-3-023", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Penjualan bulan ini naik, so the bonus should be bigger.", "seconds_audio": 3.68, "seconds_wall": 3.061, "error": null}
+{"id": "ko-3-023", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "택배 상자가 아직 안 왔어.", "seconds_audio": 3.76, "seconds_wall": 2.419, "error": null}
+{"id": "id-1a-024", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "That presentation was really bogus. The client loved it.", "seconds_audio": 4.24, "seconds_wall": 2.567, "error": null}
+{"id": "ko-1a-024", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "We have to fix that audio before the demo.", "seconds_audio": 2.88, "seconds_wall": 2.179, "error": null}
+{"id": "zh-1a-024", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Please double check the ja ge before sending the quote.", "seconds_audio": 3.2, "seconds_wall": 2.343, "error": null}
+{"id": "id-1b-024", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I'm flying to Yogyakarta for the vendor visit next week.", "seconds_audio": 3.28, "seconds_wall": 2.992, "error": null}
+{"id": "ko-1b-024", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "We walked along Tungateon after the client lunch.", "seconds_audio": 3.2, "seconds_wall": 2.601, "error": null}
+{"id": "id-2a-024", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Bos minta laporan ini dibuat lebih short dan jelas.", "seconds_audio": 3.76, "seconds_wall": 3.147, "error": null}
+{"id": "ko-2a-024", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "우리 집 주방에 있는 레퍼지게이터가 또 고장 났어.", "seconds_audio": 3.68, "seconds_wall": 4.121, "error": null}
+{"id": "id-2b-024", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Progresnya gimana? Udah sampai mana sekarang?", "seconds_audio": 3.04, "seconds_wall": 2.879, "error": null}
+{"id": "ko-2b-024", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "다음 스프린트에, 이 티켓 넣어 주세요.", "seconds_audio": 2.96, "seconds_wall": 3.586, "error": null}
+{"id": "id-3-024", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Supirnya udah nunggu di bawah, so let's head out now.", "seconds_audio": 3.52, "seconds_wall": 3.536, "error": null}
+{"id": "ko-3-024", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "세금 신고 마감이 다음 주라서 (I need all your receipts.)", "seconds_audio": 4.32, "seconds_wall": 3.727, "error": null}
+{"id": "id-1a-025", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Traffic was so massed that I missed the morning stand-up.", "seconds_audio": 3.36, "seconds_wall": 2.675, "error": null}
+{"id": "ko-1a-025", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I heard the new Tsiguan starts on Monday.", "seconds_audio": 2.32, "seconds_wall": 2.377, "error": null}
+{"id": "zh-1a-025", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I had to pay today for forty minutes at the bank.", "seconds_audio": 3.04, "seconds_wall": 2.529, "error": null}
+{"id": "id-1b-025", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Traffic from Bekasi to Sudirman took me two hours today.", "seconds_audio": 3.921, "seconds_wall": 3.005, "error": null}
+{"id": "ko-1b-025", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "The flight out of Inton got delayed three hours.", "seconds_audio": 3.52, "seconds_wall": 2.513, "error": null}
+{"id": "id-2a-025", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Jangan lupa matiin lights ruang rapat sebelum pulang.", "seconds_audio": 3.12, "seconds_wall": 3.26, "error": null}
+{"id": "ko-2a-025", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "월급 들어와도 이번 달 빌스 다 내고 나면 남는 게 없어.", "seconds_audio": 4.56, "seconds_wall": 4.218, "error": null}
+{"id": "id-2b-025", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Tolong bikin samarinya buat rapat direksi besok.", "seconds_audio": 2.72, "seconds_wall": 3.079, "error": null}
+{"id": "ko-2b-025", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "그 피알 리뷰 끝났으면 뭐지 해도 돼요?", "seconds_audio": 2.72, "seconds_wall": 3.469, "error": null}
+{"id": "id-3-025", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "コピーにはビスディパンチリー。", "seconds_audio": 4.0, "seconds_wall": 2.375, "error": null}
+{"id": "ko-3-025", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "이번 휴가는 제주도로 가기로 했어.", "seconds_audio": 4.8, "seconds_wall": 3.688, "error": null}
+{"id": "id-1a-026", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "The new laptop is way too berat to carry every day.", "seconds_audio": 3.68, "seconds_wall": 2.81, "error": null}
+{"id": "ko-1a-026", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Our team needs a better tory luck for next year.", "seconds_audio": 2.88, "seconds_wall": 2.483, "error": null}
+{"id": "zh-1a-026", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Did you eat Xiao fan before the stand up?", "seconds_audio": 2.48, "seconds_wall": 2.189, "error": null}
+{"id": "id-1b-026", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "The warehouse is in Chikarang, so deliveries take a while.", "seconds_audio": 3.921, "seconds_wall": 3.075, "error": null}
+{"id": "ko-1b-026", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "I took the KTX from Seoul to Peku for the pitch.", "seconds_audio": 3.68, "seconds_wall": 3.049, "error": null}
+{"id": "id-2a-026", "model": "fun-asr-mlt-nano", "source": "tts", "hint": "none", "text": "Kita harus kerja together sama tim gudang minggu ini.", "seconds_audio": 3.52, "seconds_wall": 2.943, "error": null}
