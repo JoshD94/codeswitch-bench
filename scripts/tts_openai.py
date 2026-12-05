@@ -80,7 +80,7 @@ async def one(client, sem, task, voice_name, out_root, manifest, lock, stats):
 async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--audio-root", default=str(ROOT / "audio"))
-    ap.add_argument("--subset", default=str(ROOT / "tasks" / "human_subset_v1.json"))
+    ap.add_argument("--subset", default=str(ROOT / "tasks" / "subsets" / "human_subset_v1.json"))
     ap.add_argument("--concurrency", type=int, default=16)
     args = ap.parse_args()
     load_env()

@@ -7,8 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GRADED = ROOT / "results" / "graded.jsonl"
 TASKS = ROOT / "tasks"
-OUT = TASKS / "human_subset_hard50.json"
-V1 = TASKS / "human_subset_v1.json"
+OUT = TASKS / "subsets" / "human_subset_hard50.json"
+V1 = TASKS / "subsets" / "human_subset_v1.json"
 SITE = ROOT / "web" / "public" / "hard_cases.json"
 LANGS = ["id", "ko", "zh", "es", "ja"]
 CATS = ["1a", "1b", "2a", "2b", "3"]

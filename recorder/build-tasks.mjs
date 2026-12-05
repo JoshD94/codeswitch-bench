@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const langs = ["id", "ko", "zh", "es", "ja"];
-const file = JSON.parse(readFileSync("../tasks/human_subset.json", "utf8"));
+const file = JSON.parse(readFileSync("../tasks/subsets/human_subset.json", "utf8"));
 const subset = file.items;
 const kept = new Set(file.recorded_kept || []);
 

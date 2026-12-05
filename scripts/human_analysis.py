@@ -7,7 +7,7 @@ from build_site_data import LANGUAGES, MODELS
 
 ROOT = Path(__file__).resolve().parent.parent
 GRADED = ROOT / "results" / "graded.jsonl"
-SUBSET = ROOT / "tasks" / "human_subset.json"
+SUBSET = ROOT / "tasks" / "subsets" / "human_subset.json"
 QA = ROOT / "audio" / "human" / "qa.json"
 OUT_MD = ROOT / "results" / "human_analysis.md"
 OUT_JSON = ROOT / "results" / "human_analysis.json"

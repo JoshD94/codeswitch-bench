@@ -48,7 +48,7 @@ Nine FLEURS test clips (3 zh, 3 id, 3 en, 7 to 14 s each), one at a time. RTF is
 
 `bench_run.py` runs one model over `tasks/*.jsonl` and `audio/<source>/<lang>/<id>.mp3` and appends rows to `results/raw/<model>.jsonl` (`id, model, source, hint, text, seconds_audio, seconds_wall, error`). It skips rows already present, so a rerun resumes. `--hints none,lang` adds the matrix-language hint (`en` for 1a/1b, the task language otherwise). `--backend mlx` runs Whisper on Apple silicon through mlx-whisper.
 
-`modal_app.py` runs the same loop with inference on a Modal L4 GPU: `modal run local/modal_app.py --model qwen3-asr-1.7b --root . --out results/raw/qwen3-asr-1.7b.jsonl` (Modal tokens from `.env`). It serves `qwen3-asr-*`, `whisper-large-v3`, `fun-asr-mlt-nano`, `sensevoice-small` and `paraformer-zh`.
+`modal_app.py` runs the same loop with inference on a Modal L4 GPU: `modal run open-models/modal_app.py --model qwen3-asr-1.7b --root . --out results/raw/qwen3-asr-1.7b.jsonl` (Modal tokens from `.env`). It serves `qwen3-asr-*`, `whisper-large-v3`, `fun-asr-mlt-nano`, `sensevoice-small` and `paraformer-zh`.
 
 | Model | Host | Hints |
 |---|---|---|

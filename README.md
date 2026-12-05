@@ -20,16 +20,18 @@ uv run python eval/run_api.py --models gpt-4o-transcribe --langs zh --limit 10
 uv run python eval/grade.py
 ```
 
-`scripts/verify` checks the task files and Python sources; `scripts/verify --web` also lints, typechecks and builds the site and the recorder. The full run list (all models, sources, adjudication, open models on Modal) is in the [report](docs/REPORT.md#reproduce).
+`scripts/verify` checks the task files and Python sources; `scripts/verify --web` also lints, typechecks and builds the site and the recorder. The Mini-50 (`tasks/subsets/mini50.jsonl`) is a 50-clip subset that keeps the full ranking (held-out Kendall τ 0.849, MAE 4.2 pts over 100 splits of 20 models; [details](results/mini_ablation.md)). It is uploaded to the Vals AI platform as a test suite but not yet run there (a run needs a provider key), so no Vals scores are claimed. The full run list (all models, sources, adjudication, open models on Modal) is in the [report](docs/REPORT.md#reproduce).
 
 ## Layout
 
 | Path | What it holds |
 |---|---|
-| `tasks/` | Benchmark data: `<lang>.jsonl` (250 tasks each), `SPEC.md`, the human recording set, Mini-50 |
+| `tasks/` | Benchmark data: `<lang>.jsonl` (250 tasks each) and `SPEC.md` |
+| `tasks/subsets/` | The human recording set (`human_subset*`, review notes) and the Mini-50 (`mini50*`) |
+| `mini50/` | Mini-50 audio and the Vals AI suite files |
 | `audio/` | Synthetic audio: `tts/` (ElevenLabs), `tts-openai/` (OpenAI); human clips are pulled to `audio/human/` and gitignored |
 | `eval/` | Runners for API models (`run_api.py`, `adapters_extra.py`), grading (`grade.py`), LLM adjudication (`adjudicate.py`, `rubric.md`) |
-| `local/` | Runners for open models, locally or on Modal |
+| `open-models/` | Runners for open models, locally or on Modal |
 | `results/` | Raw transcripts (`raw/<model>.jsonl`), grades, summary, agreement, findings, Mini-50 ablation |
 | `scripts/` | Task validation, TTS generation, subset picking, site data builds, deploy |
 | `web/` | Results site (Vite + React) |

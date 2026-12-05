@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TASKS = ROOT / "tasks"
-SEL = TASKS / "mini50_selection.json"
+SEL = TASKS / "subsets" / "mini50_selection.json"
 OUT = ROOT / "mini50"
 PAGE = ROOT / "web" / "public" / "review" / "mini50.html"
 GRADED = ROOT / "results" / "graded.jsonl"
@@ -93,7 +93,7 @@ def main():
             "grading": "pass when every key matches its regex (any accept or accept_translit form, case-insensitive) in the transcript",
             "full_bench_pass_rate": t["pass_rate"],
         })
-    with (TASKS / "mini50.jsonl").open("w") as f:
+    with (TASKS / "subsets" / "mini50.jsonl").open("w") as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 

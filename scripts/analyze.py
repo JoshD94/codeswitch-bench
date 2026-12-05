@@ -642,7 +642,7 @@ def main():
         "same_vendor_openai": paired_ci(did_oa, rng),
     }
 
-    subset = json.loads((TASKS / "human_subset.json").read_text())
+    subset = json.loads((TASKS / "subsets" / "human_subset.json").read_text())
     diff_of = {it["id"]: it["difficulty"] for it in subset["items"]}
     h_models = sorted(
         {r["model"] for r in rows if r["source"] == "human" and r["hint"] == "none"}

@@ -9,10 +9,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GRADED = ROOT / "results" / "graded.jsonl"
 TASKS = ROOT / "tasks"
-OUT = TASKS / "human_subset.json"
-REVIEW_IN = TASKS / "human_subset_decisions.json"
-REVIEW_MD = TASKS / "human_subset_review.md"
-V1 = TASKS / "human_subset_v1.json"
+OUT = TASKS / "subsets" / "human_subset.json"
+REVIEW_IN = TASKS / "subsets" / "human_subset_decisions.json"
+REVIEW_MD = TASKS / "subsets" / "human_subset_review.md"
+V1 = TASKS / "subsets" / "human_subset_v1.json"
 LANGS = ["id", "ko", "zh", "es", "ja"]
 CATS = ["1a", "1b", "2a", "2b", "3"]
 PER_SLOT = 2

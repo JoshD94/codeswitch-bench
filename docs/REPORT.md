@@ -36,7 +36,7 @@ Each key lists every accepted spelling (native script, simplified and traditiona
 
 Chimdi Ejiogu reviewed the Spanish set and proposed 29 changes (content words in place of sentence-initial interjections in 1a, more end positions in 2b, harder keys). 25 were applied. Four were reverted: three because the results showed those items already separate models, one because it was in the human recording set. The changed sentences were re-synthesized and re-run.
 
-49 tasks are failed by every model. Hand review found most of these are TTS or key artifacts (the voice mispronounces 報連相, swallows a syllable of 服务器, or Monterrey and Monterey sound identical). They stay in the full 1,250 score and are excluded from the human recording set and the mini-benchmark (`tasks/human_subset_hard50.json`, `results/mini_ablation.md`).
+49 tasks are failed by every model. Hand review found most of these are TTS or key artifacts (the voice mispronounces 報連相, swallows a syllable of 服务器, or Monterrey and Monterey sound identical). They stay in the full 1,250 score and are excluded from the human recording set and the mini-benchmark (`tasks/subsets/human_subset_hard50.json`, `results/mini_ablation.md`).
 
 ## Audio
 
@@ -46,13 +46,13 @@ Chimdi Ejiogu reviewed the Spanish set and proposed 29 changes (content words in
 | OpenAI voice (`tts-openai`) | `openai/tts-1-hd` through the Vercel AI Gateway, voices coral and ash, paired to the ElevenLabs voice per clip | 1,250 |
 | Human (`human`) | Phone recorder; 2 hard + 2 easy sentences per language × category, one speaker per language | 101 graded |
 
-Hard and easy were picked from ElevenLabs-voice results (fail-count bands over 21 models) and every pick was hand-reviewed (`tasks/human_subset_review.md`). The recorder lets the speaker play the AI voice before recording, so some human clips may be primed by the TTS pronunciation.
+Hard and easy were picked from ElevenLabs-voice results (fail-count bands over 21 models) and every pick was hand-reviewed (`tasks/subsets/human_subset_review.md`). The recorder lets the speaker play the AI voice before recording, so some human clips may be primed by the TTS pronunciation.
 
 ## Models and how they were run
 
 - Vercel AI Gateway: gpt-transcribe, gpt-4o-transcribe, Gemini 3.5 Transcribe, AssemblyAI 3.7, MAI-Transcribe-2, Voxtral Mini Transcribe 3, Grok STT (`eval/run_api.py`).
 - Direct APIs: ElevenLabs Scribe v3, Deepgram Nova-3, Soniox, Speechmatics Melia-1, Gladia Solaria-1, Google Chirp 3 (`eval/run_api.py`, `eval/adapters_extra.py`).
-- Open models on a Modal L4 GPU or locally: Whisper large-v3 and large-v3-turbo, Qwen3-ASR 0.6B and 1.7B, Fun-ASR-MLT-Nano, Paraformer-zh, SenseVoice Small, Omnilingual CTC 300M (`local/`).
+- Open models on a Modal L4 GPU or locally: Whisper large-v3 and large-v3-turbo, Qwen3-ASR 0.6B and 1.7B, Fun-ASR-MLT-Nano, Paraformer-zh, SenseVoice Small, Omnilingual CTC 300M (`open-models/`).
 - Wispr Flow, a consumer dictation app, on subsets: audio played into it through a virtual microphone.
 
 Each clip runs with hint `none` (no language sent) and, where the API takes one, hint `lang`. The hint is not uniform across APIs, which limits the hint comparison: gpt-transcribe, Soniox, Speechmatics, Gladia and Chirp 3 receive both languages; MAI-Transcribe-2 takes one locale; the rest, ElevenLabs and Deepgram included, receive the sentence's main language (English for 1a/1b, the task language for 2a/2b/3). Gemini accepted no language option through the gateway, so it has only `none`.
@@ -134,7 +134,9 @@ Key position (start, middle, end) makes no measurable difference (start minus en
 
 ## Mini-benchmark (Mini-50)
 
-`tasks/mini50.jsonl` is a 50-clip subset (2 per language × category) for quick runs such as Vals AI. The pool excludes 178 tasks that fewer than 3 models pass, plus 12 hand-review swaps for TTS or key faults. Four selection methods were compared on 100 random half-splits of the 21 models: pick on one half, score on the other. The chosen greedy method keeps the ranking (held-out Kendall τ 0.833, 95% range 0.548–0.982) with the lowest error (MAE 4.2 pts, range 2.3–6.4); stratified random gets τ 0.824 and MAE 5.9. On all 21 models the final set has τ 0.986 and MAE 1.9 pts against the full benchmark (in-sample, optimistic). Details: `results/mini_ablation.md`. These numbers include Groq; the Mini-50 is being regenerated without it, so check that file for the current figures.
+`tasks/subsets/mini50.jsonl` is a 50-clip subset (2 per language × category) for quick runs. The pool excludes 178 tasks that fewer than 3 models pass, plus 12 hand-review swaps for TTS or key faults. Selection uses the 20 models with all 1,250 tasks graded (Groq excluded; rerunning without it changed 39 of the 50 items). Four selection methods were compared on 100 random half-splits of the 20 models: pick on one half, score on the other. The chosen greedy method keeps the ranking (held-out Kendall τ 0.849, 95% range 0.674–0.989) with the lowest error (MAE 4.2 pts, range 2.2–6.3); stratified random over 1,000 seeds gets τ 0.838 and MAE 5.7. On all 20 models the final set has τ 0.989 and MAE 2.0 pts against the full benchmark (in-sample, optimistic). Details: `results/mini_ablation.md`.
+
+The Mini-50 is uploaded to the Vals AI platform as a test suite (`mini50/vals_suite.json`, `mini50/vals_import.zip`). It has not been run there yet, because a run needs a provider key, so no Vals scores are reported.
 
 ## Limitations
 
@@ -156,7 +158,7 @@ uv run python eval/grade.py                     # results/graded.jsonl + results
 uv run python eval/adjudicate.py run            # Haiku adjudication
 uv run python eval/adjudicate.py confirm        # Opus confirmation of spelling-gap passes
 uv run python eval/adjudicate.py agree          # Haiku vs Opus agreement
-modal run local/modal_app.py --model qwen3-asr-1.7b --root . --out results/raw/qwen3-asr-1.7b.jsonl
+modal run open-models/modal_app.py --model qwen3-asr-1.7b --root . --out results/raw/qwen3-asr-1.7b.jsonl
 ```
 
 API keys go in `.env` (names in `.env.example`). Runs resume by skipping finished rows.
