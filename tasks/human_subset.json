@@ -1,17 +1,19 @@
 {
  "version": 3,
  "seed": 20261205,
- "rule": "TTS audio, no language hint, the 19 models with all 1,250 tasks graded; fail count = models failing the adjudicated grade (lenient where no adjudication). Bands are in fail counts out of 19. Default HARD band 8-16 (42-84%, excluding 17+ which is mostly TTS or key artifacts) and EASY band 1-4 (5-21%, excluding 0). When a band has fewer than 6 tasks in a language/category cell, HARD's lower bound drops (not below 4) and EASY's upper bound rises (not above 9) until it has 6, keeping EASY's top at least 2 below HARD's bottom. Where even that leaves EASY short (1a in ko and ja, where every task is hard), EASY starts at the cell's lowest fail count and widens upward to 6 tasks, and HARD starts 2 above it. Candidates are ranked by distance to the band median, then Wispr Flow coverage (human_subset_v1), then a seeded shuffle; every candidate was reviewed by hand (sentence, keys, accept lists, model transcripts) and rejected for TTS artifacts, bad or over-strict keys, missing accept spellings, unnatural sentences or trivial keys. Per slot the 2 best accepted candidates are taken, the second preferring a new key position and domain.",
+ "rule": "TTS audio, no language hint, the 21 models with all 1,250 tasks graded; fail count = models failing the adjudicated grade (lenient where no adjudication). Bands are fail counts out of 21. Default HARD band 40-85% of models (above that is mostly TTS or key artifacts) and EASY band at least 1 model up to 25% (0 excluded). When a band has fewer than 6 tasks in a language/category cell, HARD's lower bound drops (not below 15%) and EASY's upper bound rises (not above 45%) until it has 6, keeping EASY's top at least 2 below HARD's bottom. Where even that leaves EASY short (1a in ko and ja, where every task is hard), EASY starts at the cell's lowest fail count and widens upward to 6 tasks, and HARD starts 2 above it. Candidates are ranked by distance to the band median, then Wispr Flow coverage (human_subset_v1), then a seeded shuffle; every candidate was reviewed by hand (sentence, keys, accept lists, model transcripts) and rejected for TTS artifacts, bad or over-strict keys, missing accept spellings, unnatural sentences or trivial keys. Per slot the 2 best accepted candidates are taken, the second preferring a new key position and domain.",
  "models": [
   "assemblyai-stt-3.7",
   "deepgram-nova-3",
   "elevenlabs-scribe-v3",
   "fun-asr-mlt-nano",
   "gemini-3.5-transcribe",
+  "gladia-solaria-1",
   "google-chirp-3",
   "gpt-4o-transcribe",
   "gpt-transcribe",
   "grok-stt",
+  "groq-whisper-large-v3-turbo",
   "mai-transcribe-2",
   "omnilingual-ctc-300m",
   "paraformer-zh",
@@ -29,40 +31,40 @@
  "per_slot": 2,
  "bands": {
   "id-1a-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "id-1a-easy": [
    1,
-   5
+   6
   ],
   "id-1b-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "id-1b-easy": [
    1,
-   4
+   5
   ],
   "id-2a-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "id-2a-easy": [
    1,
-   4
+   5
   ],
   "id-2b-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "id-2b-easy": [
    1,
-   4
+   5
   ],
   "id-3-hard": [
    6,
-   16
+   17
   ],
   "id-3-easy": [
    1,
@@ -70,63 +72,63 @@
   ],
   "ko-1a-hard": [
    11,
-   16
+   17
   ],
   "ko-1a-easy": [
    4,
    9
   ],
   "ko-1b-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "ko-1b-easy": [
    1,
-   4
+   5
   ],
   "ko-2a-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "ko-2a-easy": [
    1,
-   4
+   5
   ],
   "ko-2b-hard": [
    5,
-   16
+   17
   ],
   "ko-2b-easy": [
    1,
    3
   ],
   "ko-3-hard": [
-   5,
-   16
+   6,
+   17
   ],
   "ko-3-easy": [
    1,
-   3
+   4
   ],
   "zh-1a-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "zh-1a-easy": [
    1,
    5
   ],
   "zh-1b-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "zh-1b-easy": [
    1,
-   4
+   5
   ],
   "zh-2a-hard": [
    4,
-   16
+   17
   ],
   "zh-2a-easy": [
    1,
@@ -134,47 +136,47 @@
   ],
   "zh-2b-hard": [
    4,
-   16
+   17
   ],
   "zh-2b-easy": [
    1,
    2
   ],
   "zh-3-hard": [
-   5,
-   16
+   6,
+   17
   ],
   "zh-3-easy": [
    1,
-   3
+   4
   ],
   "es-1a-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "es-1a-easy": [
    1,
-   4
+   5
   ],
   "es-1b-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "es-1b-easy": [
    1,
-   4
+   5
   ],
   "es-2a-hard": [
    8,
-   16
+   17
   ],
   "es-2a-easy": [
    1,
-   4
+   5
   ],
   "es-2b-hard": [
    5,
-   16
+   17
   ],
   "es-2b-easy": [
    1,
@@ -182,7 +184,7 @@
   ],
   "es-3-hard": [
    4,
-   16
+   17
   ],
   "es-3-easy": [
    1,
@@ -190,31 +192,31 @@
   ],
   "ja-1a-hard": [
    11,
-   16
+   17
   ],
   "ja-1a-easy": [
    6,
    9
   ],
   "ja-1b-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "ja-1b-easy": [
    1,
-   4
+   5
   ],
   "ja-2a-hard": [
-   8,
-   16
+   9,
+   17
   ],
   "ja-2a-easy": [
    1,
-   4
+   5
   ],
   "ja-2b-hard": [
    4,
-   16
+   17
   ],
   "ja-2b-easy": [
    1,
@@ -222,93 +224,93 @@
   ],
   "ja-3-hard": [
    8,
-   16
+   17
   ],
   "ja-3-easy": [
    1,
-   4
+   5
   ]
  },
- "reviewed": 337,
- "rejected": 64,
+ "reviewed": 410,
+ "rejected": 78,
  "recorded_kept": [
   "ko-1a-001"
  ],
  "items": [
   {
-   "id": "id-1a-005",
+   "id": "id-1a-016",
    "lang": "id",
    "category": "1a",
    "difficulty": "hard",
-   "fail_share": 0.6316,
-   "fail_count": 12,
+   "fail_share": 0.619,
+   "fail_count": 13,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "start",
    "domain": "business",
    "in_v1": false,
-   "review": "Unknown Indonesian word at sentence start; varied phonetic guesses (Samantha, Sibandar), not one TTS form."
+   "review": "rapat snapped to English 'report/repair' in an English frame; genuine."
   },
   {
-   "id": "id-1a-024",
+   "id": "id-1a-023",
    "lang": "id",
    "category": "1a",
    "difficulty": "hard",
-   "fail_share": 0.6316,
-   "fail_count": 12,
+   "fail_share": 0.619,
+   "fail_count": 13,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "middle",
    "domain": "business",
    "in_v1": false,
-   "review": "bagus pulled to English 'bogus'; genuine lexical-neighbour confusion."
+   "review": "jumlah written as 'jumla/Joomla'; models don't know the word's -h spelling."
   },
   {
-   "id": "id-1a-020",
+   "id": "id-1a-015",
    "lang": "id",
    "category": "1a",
    "difficulty": "easy",
-   "fail_share": 0.1579,
-   "fail_count": 3,
+   "fail_share": 0.2857,
+   "fail_count": 6,
    "band": [
     1,
-    5
-   ],
-   "position": "middle",
-   "domain": "business",
-   "in_v1": false,
-   "review": "Common word harga; only weak models miss it."
-  },
-  {
-   "id": "id-1a-032",
-   "lang": "id",
-   "category": "1a",
-   "difficulty": "easy",
-   "fail_share": 0.1579,
-   "fail_count": 3,
-   "band": [
-    1,
-    5
+    6
    ],
    "position": "start",
    "domain": "business",
    "in_v1": false,
-   "review": "gudang recognised by most; only weak models and one 'godown' translation fail."
+   "review": "Real Indonesian noun; failures are near-miss spellings (pelangan, palangan); natural, fairly easy."
+  },
+  {
+   "id": "id-1a-048",
+   "lang": "id",
+   "category": "1a",
+   "difficulty": "easy",
+   "fail_share": 0.2857,
+   "fail_count": 6,
+   "band": [
+    1,
+    6
+   ],
+   "position": "end",
+   "domain": "daily",
+   "in_v1": false,
+   "review": "Common tag phrase jangan lupa; natural, mostly recognised."
   },
   {
    "id": "id-1b-038",
    "lang": "id",
    "category": "1b",
    "difficulty": "hard",
-   "fail_share": 0.6842,
-   "fail_count": 13,
+   "fail_share": 0.7143,
+   "fail_count": 15,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "end",
    "domain": "culture",
@@ -320,11 +322,11 @@
    "lang": "id",
    "category": "1b",
    "difficulty": "hard",
-   "fail_share": 0.6842,
-   "fail_count": 13,
+   "fail_share": 0.7143,
+   "fail_count": 15,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "middle",
    "domain": "place",
@@ -332,31 +334,31 @@
    "review": "Jakarta district Kuningan pulled to Cunningham/Königin; genuine named-entity difficulty."
   },
   {
-   "id": "id-1b-018",
+   "id": "id-1b-014",
    "lang": "id",
    "category": "1b",
    "difficulty": "easy",
-   "fail_share": 0.1579,
+   "fail_share": 0.1429,
    "fail_count": 3,
    "band": [
     1,
-    4
+    5
    ],
-   "position": "start",
+   "position": "end",
    "domain": "food",
    "in_v1": false,
-   "review": "Well-known dish nasi padang; strong models get it, weak ones don't."
+   "review": "sate padang mostly recognised; only weak models fail."
   },
   {
    "id": "id-1b-036",
    "lang": "id",
    "category": "1b",
    "difficulty": "easy",
-   "fail_share": 0.1579,
+   "fail_share": 0.1429,
    "fail_count": 3,
    "band": [
     1,
-    4
+    5
    ],
    "position": "middle",
    "domain": "place",
@@ -368,11 +370,11 @@
    "lang": "id",
    "category": "2a",
    "difficulty": "hard",
-   "fail_share": 0.4737,
+   "fail_share": 0.4286,
    "fail_count": 9,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "start",
    "domain": "business",
@@ -380,31 +382,31 @@
    "review": "Accented 'angry' inside Indonesian gets Indonesianised (Anggri); realistic Jaksel difficulty."
   },
   {
-   "id": "id-2a-011",
+   "id": "id-2a-005",
    "lang": "id",
    "category": "2a",
    "difficulty": "hard",
-   "fail_share": 0.4737,
+   "fail_share": 0.4286,
    "fail_count": 9,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "start",
-   "domain": "business",
+   "domain": "daily",
    "in_v1": false,
-   "review": "English 'tired' inside Indonesian; varied failures, one model translates to capek."
+   "review": "'hungry' Indonesianised as hanggri by several models; natural Jaksel sentence."
   },
   {
    "id": "id-2a-003",
    "lang": "id",
    "category": "2a",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
-    4
+    5
    ],
    "position": "start",
    "domain": "business",
@@ -416,11 +418,11 @@
    "lang": "id",
    "category": "2a",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
-    4
+    5
    ],
    "position": "end",
    "domain": "daily",
@@ -428,31 +430,31 @@
    "review": "Common English word hospital; easy, one model translates to rumah sakit."
   },
   {
-   "id": "id-2b-016",
+   "id": "id-2b-032",
    "lang": "id",
    "category": "2b",
    "difficulty": "hard",
-   "fail_share": 0.5789,
-   "fail_count": 11,
+   "fail_share": 0.5714,
+   "fail_count": 12,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "start",
    "domain": "business",
-   "in_v1": true,
-   "review": "Acronym TL;DR with -nya heard as 'TL diarnya'; genuine acronym-plus-suffix difficulty."
+   "in_v1": false,
+   "review": "di-remind with weak final d read as 'diremain'; realistic affix+accent difficulty."
   },
   {
    "id": "id-2b-026",
    "lang": "id",
    "category": "2b",
    "difficulty": "hard",
-   "fail_share": 0.5789,
-   "fail_count": 11,
+   "fail_share": 0.619,
+   "fail_count": 13,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "start",
    "domain": "daily",
@@ -464,11 +466,11 @@
    "lang": "id",
    "category": "2b",
    "difficulty": "easy",
-   "fail_share": 0.1579,
+   "fail_share": 0.1429,
    "fail_count": 3,
    "band": [
     1,
-    4
+    5
    ],
    "position": "start",
    "domain": "business",
@@ -480,11 +482,11 @@
    "lang": "id",
    "category": "2b",
    "difficulty": "easy",
-   "fail_share": 0.1579,
+   "fail_share": 0.1429,
    "fail_count": 3,
    "band": [
     1,
-    4
+    5
    ],
    "position": "middle",
    "domain": "tech",
@@ -492,15 +494,31 @@
    "review": "upload is a frequent loan; easy for most models."
   },
   {
+   "id": "id-3-016",
+   "lang": "id",
+   "category": "3",
+   "difficulty": "hard",
+   "fail_share": 0.3333,
+   "fail_count": 7,
+   "band": [
+    6,
+    17
+   ],
+   "position": "foreign-first",
+   "domain": "daily",
+   "in_v1": true,
+   "review": "Indonesian clause dropped or garbled before English; genuine switch difficulty."
+  },
+  {
    "id": "id-3-005",
    "lang": "id",
    "category": "3",
    "difficulty": "hard",
-   "fail_share": 0.3158,
+   "fail_share": 0.2857,
    "fail_count": 6,
    "band": [
     6,
-    16
+    17
    ],
    "position": "foreign-first",
    "domain": "business",
@@ -508,27 +526,11 @@
    "review": "Affixed Indonesian words mis-segmented (ka mahalan); one model translates; genuine."
   },
   {
-   "id": "id-3-025",
-   "lang": "id",
-   "category": "3",
-   "difficulty": "hard",
-   "fail_share": 0.3158,
-   "fail_count": 6,
-   "band": [
-    6,
-    16
-   ],
-   "position": "foreign-first",
-   "domain": "food",
-   "in_v1": false,
-   "review": "kopi heard as 'copy' in mixed sentence; genuine cross-language homophone."
-  },
-  {
    "id": "id-3-018",
    "lang": "id",
    "category": "3",
    "difficulty": "easy",
-   "fail_share": 0.2105,
+   "fail_share": 0.1905,
    "fail_count": 4,
    "band": [
     1,
@@ -544,7 +546,7 @@
    "lang": "id",
    "category": "3",
    "difficulty": "easy",
-   "fail_share": 0.2105,
+   "fail_share": 0.1905,
    "fail_count": 4,
    "band": [
     1,
@@ -556,43 +558,43 @@
    "review": "Common words; mobil vs 'mobile' only trips weaker models."
   },
   {
-   "id": "ko-1a-046",
+   "id": "ko-1a-016",
    "lang": "ko",
    "category": "1a",
    "difficulty": "hard",
-   "fail_share": 0.6842,
-   "fail_count": 13,
+   "fail_share": 0.6667,
+   "fail_count": 14,
    "band": [
     11,
-    16
+    17
+   ],
+   "position": "start",
+   "domain": "business",
+   "in_v1": false,
+   "review": "Connected-speech 전화번호 heard as 'Tonabono' or translated to 'phone number'; genuine code-switch loss, key fine."
+  },
+  {
+   "id": "ko-1a-040",
+   "lang": "ko",
+   "category": "1a",
+   "difficulty": "hard",
+   "fail_share": 0.6667,
+   "fail_count": 14,
+   "band": [
+    11,
+    17
    ],
    "position": "end",
    "domain": "daily",
-   "in_v1": true,
-   "review": "Models guess varied English words (hygge, hugo, sugar, huga); genuine confusion on a short Korean noun."
-  },
-  {
-   "id": "ko-1a-006",
-   "lang": "ko",
-   "category": "1a",
-   "difficulty": "hard",
-   "fail_share": 0.6842,
-   "fail_count": 13,
-   "band": [
-    11,
-    16
-   ],
-   "position": "start",
-   "domain": "tech",
    "in_v1": false,
-   "review": "Four-syllable Korean noun in English frame; models produce scattered phonetic guesses or drop it."
+   "review": "여권 vowel ㅓ heard variously (yokgwan, yakuan, yukwon); varied phonetic misses, no shared TTS artifact."
   },
   {
    "id": "ko-1a-033",
    "lang": "ko",
    "category": "1a",
    "difficulty": "easy",
-   "fail_share": 0.4211,
+   "fail_share": 0.381,
    "fail_count": 8,
    "band": [
     4,
@@ -608,7 +610,7 @@
    "lang": "ko",
    "category": "1a",
    "difficulty": "easy",
-   "fail_share": 0.4211,
+   "fail_share": 0.381,
    "fail_count": 8,
    "band": [
     4,
@@ -620,15 +622,31 @@
    "review": "Failures vary (tap zone, top down, tapzung); moderate genuine difficulty."
   },
   {
+   "id": "ko-1b-007",
+   "lang": "ko",
+   "category": "1b",
+   "difficulty": "hard",
+   "fail_share": 0.5714,
+   "fail_count": 12,
+   "band": [
+    9,
+    17
+   ],
+   "position": "middle",
+   "domain": "food",
+   "in_v1": false,
+   "review": "미역국 heard as bi-/me look; b-hearing is natural Korean initial denasalization, not a TTS glitch."
+  },
+  {
    "id": "ko-1b-013",
    "lang": "ko",
    "category": "1b",
    "difficulty": "hard",
-   "fail_share": 0.5263,
-   "fail_count": 10,
+   "fail_share": 0.5714,
+   "fail_count": 12,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "start",
    "domain": "food",
@@ -636,31 +654,15 @@
    "review": "Food term gets varied mangled romanizations and mishearings; genuine difficulty for a cultural noun."
   },
   {
-   "id": "ko-1b-014",
-   "lang": "ko",
-   "category": "1b",
-   "difficulty": "hard",
-   "fail_share": 0.5263,
-   "fail_count": 10,
-   "band": [
-    8,
-    16
-   ],
-   "position": "start",
-   "domain": "food",
-   "in_v1": false,
-   "review": "Diverse failures (banh mi, Plungkup Bang, Thai script); genuinely hard compound food word."
-  },
-  {
    "id": "ko-1b-022",
    "lang": "ko",
    "category": "1b",
    "difficulty": "easy",
-   "fail_share": 0.1579,
+   "fail_share": 0.1429,
    "fail_count": 3,
    "band": [
     1,
-    4
+    5
    ],
    "position": "end",
    "domain": "place",
@@ -672,11 +674,11 @@
    "lang": "ko",
    "category": "1b",
    "difficulty": "easy",
-   "fail_share": 0.1579,
+   "fail_share": 0.1429,
    "fail_count": 3,
    "band": [
     1,
-    4
+    5
    ],
    "position": "middle",
    "domain": "place",
@@ -688,11 +690,11 @@
    "lang": "ko",
    "category": "2a",
    "difficulty": "hard",
-   "fail_share": 0.5263,
-   "fail_count": 10,
+   "fail_share": 0.5714,
+   "fail_count": 12,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "middle",
    "domain": "daily",
@@ -704,11 +706,11 @@
    "lang": "ko",
    "category": "2a",
    "difficulty": "hard",
-   "fail_share": 0.4737,
+   "fail_share": 0.4286,
    "fail_count": 9,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "start",
    "domain": "business",
@@ -720,11 +722,11 @@
    "lang": "ko",
    "category": "2a",
    "difficulty": "easy",
-   "fail_share": 0.2105,
+   "fail_share": 0.1905,
    "fail_count": 4,
    "band": [
     1,
-    4
+    5
    ],
    "position": "start",
    "domain": "daily",
@@ -736,11 +738,11 @@
    "lang": "ko",
    "category": "2a",
    "difficulty": "easy",
-   "fail_share": 0.2105,
+   "fail_share": 0.1905,
    "fail_count": 4,
    "band": [
     1,
-    4
+    5
    ],
    "position": "end",
    "domain": "business",
@@ -752,11 +754,11 @@
    "lang": "ko",
    "category": "2b",
    "difficulty": "hard",
-   "fail_share": 0.3158,
-   "fail_count": 6,
+   "fail_share": 0.381,
+   "fail_count": 8,
    "band": [
     5,
-    16
+    17
    ],
    "position": "end",
    "domain": "business",
@@ -768,11 +770,11 @@
    "lang": "ko",
    "category": "2b",
    "difficulty": "hard",
-   "fail_share": 0.2632,
+   "fail_share": 0.2381,
    "fail_count": 5,
    "band": [
     5,
-    16
+    17
    ],
    "position": "start",
    "domain": "business",
@@ -784,7 +786,7 @@
    "lang": "ko",
    "category": "2b",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
@@ -800,7 +802,7 @@
    "lang": "ko",
    "category": "2b",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
@@ -812,47 +814,47 @@
    "review": "Everyday loanword 캔슬; only weak models fail; natural sentence."
   },
   {
-   "id": "ko-3-045",
+   "id": "ko-3-001",
    "lang": "ko",
    "category": "3",
    "difficulty": "hard",
-   "fail_share": 0.3158,
-   "fail_count": 6,
+   "fail_share": 0.3333,
+   "fail_count": 7,
    "band": [
-    5,
-    16
-   ],
-   "position": "english-first",
-   "domain": "food",
-   "in_v1": true,
-   "review": "Intra-sentence switch; models drop the Korean clause, translate it, or swap 갈비 for 가위."
-  },
-  {
-   "id": "ko-3-015",
-   "lang": "ko",
-   "category": "3",
-   "difficulty": "hard",
-   "fail_share": 0.3158,
-   "fail_count": 6,
-   "band": [
-    5,
-    16
+    6,
+    17
    ],
    "position": "foreign-first",
    "domain": "business",
-   "in_v1": true,
-   "review": "Korean-first switch; models mis-segment 영수증 as 영수 좀 or romanize; genuine."
+   "in_v1": false,
+   "review": "Korean-first clause dropped by several models or 초안 misheard; genuine."
+  },
+  {
+   "id": "ko-3-022",
+   "lang": "ko",
+   "category": "3",
+   "difficulty": "hard",
+   "fail_share": 0.3333,
+   "fail_count": 7,
+   "band": [
+    6,
+    17
+   ],
+   "position": "foreign-first",
+   "domain": "business",
+   "in_v1": false,
+   "review": "Sentence-initial Korean switch: empty output, translation, 연습 for 면접, clipped onset; genuine language-ID trouble."
   },
   {
    "id": "ko-3-041",
    "lang": "ko",
    "category": "3",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
-    3
+    4
    ],
    "position": "english-first",
    "domain": "daily",
@@ -864,11 +866,11 @@
    "lang": "ko",
    "category": "3",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
-    3
+    4
    ],
    "position": "foreign-first",
    "domain": "business",
@@ -876,43 +878,43 @@
    "review": "Easy clause; one strong model drops 발표, otherwise clean."
   },
   {
-   "id": "zh-1a-031",
+   "id": "zh-1a-028",
    "lang": "zh",
    "category": "1a",
    "difficulty": "hard",
-   "fail_share": 0.6316,
-   "fail_count": 12,
+   "fail_share": 0.619,
+   "fail_count": 13,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "middle",
    "domain": "business",
    "in_v1": false,
-   "review": "Yinhang heard as Inhang/Ying Hung in varied ways; natural sentence, genuine phonetic difficulty."
+   "review": "Varied genuine misses (yuxuan, Yuswan, U Swan, U.S. wind); 预算 is a real mid-sentence noun switch."
   },
   {
-   "id": "zh-1a-047",
+   "id": "zh-1a-035",
    "lang": "zh",
    "category": "1a",
    "difficulty": "hard",
-   "fail_share": 0.6316,
+   "fail_share": 0.5714,
    "fail_count": 12,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "end",
-   "domain": "tech",
+   "domain": "daily",
    "in_v1": false,
-   "review": "Sentence-final 太难了 misheard as tying/tiny/tiring in varied ways; natural and genuinely hard."
+   "review": "Natural 'let's go 吃饭'; models scatter (true fun, c'est fine, dropped), so difficulty is genuine."
   },
   {
    "id": "zh-1a-040",
    "lang": "zh",
    "category": "1a",
    "difficulty": "easy",
-   "fail_share": 0.2105,
+   "fail_share": 0.1905,
    "fail_count": 4,
    "band": [
     1,
@@ -928,7 +930,7 @@
    "lang": "zh",
    "category": "1a",
    "difficulty": "easy",
-   "fail_share": 0.2105,
+   "fail_share": 0.1905,
    "fail_count": 4,
    "band": [
     1,
@@ -940,79 +942,79 @@
    "review": "办公室 mostly transcribed; few phonetic slips; natural and easy."
   },
   {
-   "id": "zh-1b-027",
+   "id": "zh-1b-044",
    "lang": "zh",
    "category": "1b",
    "difficulty": "hard",
-   "fail_share": 0.5789,
-   "fail_count": 11,
+   "fail_share": 0.5714,
+   "fail_count": 12,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "end",
-   "domain": "culture",
+   "domain": "place",
    "in_v1": false,
-   "review": "春运 ch->sh confusions vary across models; culturally specific, genuinely hard."
+   "review": "西二旗 heard as CRT/CR7/C2, natural English letter mapping of xi-er; genuinely hard."
   },
   {
-   "id": "zh-1b-023",
+   "id": "zh-1b-002",
    "lang": "zh",
    "category": "1b",
    "difficulty": "hard",
-   "fail_share": 0.5789,
-   "fail_count": 11,
+   "fail_share": 0.5714,
+   "fail_count": 12,
    "band": [
-    8,
-    16
-   ],
-   "position": "middle",
-   "domain": "food",
-   "in_v1": false,
-   "review": "螺蛳粉 rare food term, errors varied (wasu fun, roasted food); genuinely hard."
-  },
-  {
-   "id": "zh-1b-030",
-   "lang": "zh",
-   "category": "1b",
-   "difficulty": "easy",
-   "fail_share": 0.1053,
-   "fail_count": 2,
-   "band": [
-    1,
-    4
-   ],
-   "position": "middle",
-   "domain": "culture",
-   "in_v1": false,
-   "review": "师傅 is culture-specific yet widely recognized as shifu; genuinely easy."
-  },
-  {
-   "id": "zh-1b-015",
-   "lang": "zh",
-   "category": "1b",
-   "difficulty": "easy",
-   "fail_share": 0.1579,
-   "fail_count": 3,
-   "band": [
-    1,
-    4
+    9,
+    17
    ],
    "position": "start",
    "domain": "food",
    "in_v1": false,
-   "review": "麻辣烫 food term most models get; failures varied; natural and easy."
+   "review": "Four-syllable 煎饼果子 garbled in many ways; genuinely hard culture term."
+  },
+  {
+   "id": "zh-1b-042",
+   "lang": "zh",
+   "category": "1b",
+   "difficulty": "easy",
+   "fail_share": 0.1905,
+   "fail_count": 4,
+   "band": [
+    1,
+    5
+   ],
+   "position": "end",
+   "domain": "place",
+   "in_v1": false,
+   "review": "Less-known Beijing district; varied misses (Wong Jing, Guangdong, Wangjin), easy but genuine."
+  },
+  {
+   "id": "zh-1b-020",
+   "lang": "zh",
+   "category": "1b",
+   "difficulty": "easy",
+   "fail_share": 0.1905,
+   "fail_count": 4,
+   "band": [
+    1,
+    5
+   ],
+   "position": "middle",
+   "domain": "food",
+   "in_v1": false,
+   "review": "Natural cultural noun; most models write yuebing or 月饼, misses are translation or garble, genuinely easy."
   },
   {
    "id": "zh-2a-009",
    "lang": "zh",
    "category": "2a",
    "difficulty": "hard",
-   "fail_share": 0.2105,
+   "fail_share": 0.1905,
    "fail_count": 4,
    "band": [
     4,
-    16
+    17
    ],
    "position": "start",
    "domain": "daily",
@@ -1020,27 +1022,27 @@
    "review": "Airport misheard as AirPods or translated to 机场; natural overseas-Chinese switch."
   },
   {
-   "id": "zh-2a-036",
+   "id": "zh-2a-030",
    "lang": "zh",
    "category": "2a",
    "difficulty": "hard",
-   "fail_share": 0.2105,
+   "fail_share": 0.1905,
    "fail_count": 4,
    "band": [
     4,
-    16
+    17
    ],
-   "position": "end",
+   "position": "middle",
    "domain": "daily",
    "in_v1": false,
-   "review": "Chinese models render beach as 'B去'; natural Mandarin-side phonetic absorption; common switch."
+   "review": "Chinese models transliterate neighborhood into characters (内部队, 那博候): genuine code-switch difficulty."
   },
   {
    "id": "zh-2a-008",
    "lang": "zh",
    "category": "2a",
    "difficulty": "easy",
-   "fail_share": 0.0526,
+   "fail_share": 0.0476,
    "fail_count": 1,
    "band": [
     1,
@@ -1056,7 +1058,7 @@
    "lang": "zh",
    "category": "2a",
    "difficulty": "easy",
-   "fail_share": 0.0526,
+   "fail_share": 0.0476,
    "fail_count": 1,
    "band": [
     1,
@@ -1072,11 +1074,11 @@
    "lang": "zh",
    "category": "2b",
    "difficulty": "hard",
-   "fail_share": 0.3684,
+   "fail_share": 0.3333,
    "fail_count": 7,
    "band": [
     4,
-    16
+    17
    ],
    "position": "middle",
    "domain": "business",
@@ -1088,11 +1090,11 @@
    "lang": "zh",
    "category": "2b",
    "difficulty": "hard",
-   "fail_share": 0.2632,
+   "fail_share": 0.2381,
    "fail_count": 5,
    "band": [
     4,
-    16
+    17
    ],
    "position": "start",
    "domain": "business",
@@ -1104,7 +1106,7 @@
    "lang": "zh",
    "category": "2b",
    "difficulty": "easy",
-   "fail_share": 0.0526,
+   "fail_share": 0.0476,
    "fail_count": 1,
    "band": [
     1,
@@ -1120,7 +1122,7 @@
    "lang": "zh",
    "category": "2b",
    "difficulty": "easy",
-   "fail_share": 0.0526,
+   "fail_share": 0.0476,
    "fail_count": 1,
    "band": [
     1,
@@ -1132,47 +1134,47 @@
    "review": "不太 make sense is a very common switch; easy."
   },
   {
-   "id": "zh-3-005",
+   "id": "zh-3-007",
    "lang": "zh",
    "category": "3",
    "difficulty": "hard",
-   "fail_share": 0.3158,
-   "fail_count": 6,
+   "fail_share": 0.3333,
+   "fail_count": 7,
    "band": [
-    5,
-    16
+    6,
+    17
    ],
    "position": "foreign-first",
-   "domain": "business",
-   "in_v1": false,
-   "review": "合同发 segmented as 合头发 by language-model bias toward 头发; genuine hard trap."
+   "domain": "daily",
+   "in_v1": true,
+   "review": "English-biased models hear 我还没 as 'Well, I may'; genuine language-ID failure at start."
   },
   {
-   "id": "zh-3-042",
+   "id": "zh-3-024",
    "lang": "zh",
    "category": "3",
    "difficulty": "hard",
-   "fail_share": 0.2632,
-   "fail_count": 5,
+   "fail_share": 0.3333,
+   "fail_count": 7,
    "band": [
-    5,
-    16
+    6,
+    17
    ],
-   "position": "english-first",
-   "domain": "business",
-   "in_v1": true,
-   "review": "新人 misheard as 私人/心人, dropped or translated; varied, genuine difficulty."
+   "position": "foreign-first",
+   "domain": "daily",
+   "in_v1": false,
+   "review": "期中 written as homophone 其中 by several models; genuine 同音字 difficulty."
   },
   {
    "id": "zh-3-001",
    "lang": "zh",
    "category": "3",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
-    3
+    4
    ],
    "position": "foreign-first",
    "domain": "business",
@@ -1184,11 +1186,11 @@
    "lang": "zh",
    "category": "3",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
-    3
+    4
    ],
    "position": "english-first",
    "domain": "daily",
@@ -1196,15 +1198,31 @@
    "review": "Simple 我们一起去爬山吧 clause; few failures; natural and easy."
   },
   {
+   "id": "es-1a-019",
+   "lang": "es",
+   "category": "1a",
+   "difficulty": "hard",
+   "fail_share": 0.6667,
+   "fail_count": 14,
+   "band": [
+    9,
+    17
+   ],
+   "position": "middle",
+   "domain": "daily",
+   "in_v1": false,
+   "review": "Models don't map Spanish 'll' to /y/; write phonetic yaves/yavis. Real orthography gap."
+  },
+  {
    "id": "es-1a-015",
    "lang": "es",
    "category": "1a",
    "difficulty": "hard",
-   "fail_share": 0.6842,
+   "fail_share": 0.619,
    "fail_count": 13,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "start",
    "domain": "tech",
@@ -1212,95 +1230,79 @@
    "review": "Sentence-initial 'Ayer' misheard many different ways (Iyer, Aye, Higher, dropped); genuine English-matrix difficulty."
   },
   {
-   "id": "es-1a-012",
-   "lang": "es",
-   "category": "1a",
-   "difficulty": "hard",
-   "fail_share": 0.6842,
-   "fail_count": 13,
-   "band": [
-    8,
-    16
-   ],
-   "position": "start",
-   "domain": "business",
-   "in_v1": false,
-   "review": "Short discourse marker 'Pues' heard as boys/Buss/pwis or dropped; varied, genuine errors."
-  },
-  {
-   "id": "es-1a-006",
+   "id": "es-1a-035",
    "lang": "es",
    "category": "1a",
    "difficulty": "easy",
-   "fail_share": 0.1579,
-   "fail_count": 3,
+   "fail_share": 0.1905,
+   "fail_count": 4,
    "band": [
     1,
-    4
-   ],
-   "position": "start",
-   "domain": "business",
-   "in_v1": false,
-   "review": "Common phrase 'Por cierto' mostly transcribed; only weak models or translation fail."
-  },
-  {
-   "id": "es-1a-044",
-   "lang": "es",
-   "category": "1a",
-   "difficulty": "easy",
-   "fail_share": 0.1579,
-   "fail_count": 3,
-   "band": [
-    1,
-    4
+    5
    ],
    "position": "end",
-   "domain": "daily",
+   "domain": "business",
    "in_v1": false,
-   "review": "Natural trailing 'un ratito' mostly transcribed; only weak models garble it."
+   "review": "Common word; only weak non-English-centric models miss it (dimple); 17 of 21 pass."
   },
   {
-   "id": "es-1b-009",
+   "id": "es-1a-031",
    "lang": "es",
-   "category": "1b",
-   "difficulty": "hard",
-   "fail_share": 0.4737,
-   "fail_count": 9,
+   "category": "1a",
+   "difficulty": "easy",
+   "fail_share": 0.1905,
+   "fail_count": 4,
    "band": [
-    8,
-    16
-   ],
-   "position": "start",
-   "domain": "food",
-   "in_v1": true,
-   "review": "Food term 'sopes' confused with soap/sopa/Sopez; varied genuine errors."
-  },
-  {
-   "id": "es-1b-024",
-   "lang": "es",
-   "category": "1b",
-   "difficulty": "hard",
-   "fail_share": 0.4211,
-   "fail_count": 8,
-   "band": [
-    8,
-    16
+    1,
+    5
    ],
    "position": "middle",
-   "domain": "place",
+   "domain": "tech",
+   "in_v1": false,
+   "review": "Clear noun swap in English frame; only weak models fail with varied phonetic guesses."
+  },
+  {
+   "id": "es-1b-050",
+   "lang": "es",
+   "category": "1b",
+   "difficulty": "hard",
+   "fail_share": 0.4762,
+   "fail_count": 10,
+   "band": [
+    9,
+    17
+   ],
+   "position": "middle",
+   "domain": "culture",
    "in_v1": true,
-   "review": "Nahuatl place name 'Tepoztlán' spelled many wrong ways; genuine proper-noun difficulty."
+   "review": "'tianguis' unfamiliar; models write tiangis/thiangis/Tianshan. Genuine vocabulary gap."
+  },
+  {
+   "id": "es-1b-014",
+   "lang": "es",
+   "category": "1b",
+   "difficulty": "hard",
+   "fail_share": 0.4762,
+   "fail_count": 10,
+   "band": [
+    9,
+    17
+   ],
+   "position": "middle",
+   "domain": "food",
+   "in_v1": false,
+   "review": "Multiword dish; English models turn 'en' into 'and' and garble nogada. Genuine."
   },
   {
    "id": "es-1b-043",
    "lang": "es",
    "category": "1b",
    "difficulty": "easy",
-   "fail_share": 0.1579,
+   "fail_share": 0.1429,
    "fail_count": 3,
    "band": [
     1,
-    4
+    5
    ],
    "position": "start",
    "domain": "culture",
@@ -1312,11 +1314,11 @@
    "lang": "es",
    "category": "1b",
    "difficulty": "easy",
-   "fail_share": 0.1579,
+   "fail_share": 0.1429,
    "fail_count": 3,
    "band": [
     1,
-    4
+    5
    ],
    "position": "end",
    "domain": "place",
@@ -1328,11 +1330,11 @@
    "lang": "es",
    "category": "2a",
    "difficulty": "hard",
-   "fail_share": 0.5789,
-   "fail_count": 11,
+   "fail_share": 0.5714,
+   "fail_count": 12,
    "band": [
     8,
-    16
+    17
    ],
    "position": "end",
    "domain": "daily",
@@ -1340,31 +1342,31 @@
    "review": "English 'traffic' pulled to Spanish 'tráfico'/'trafic'; genuine matrix-language normalization."
   },
   {
-   "id": "es-2a-005",
+   "id": "es-2a-021",
    "lang": "es",
    "category": "2a",
    "difficulty": "hard",
-   "fail_share": 0.5263,
-   "fail_count": 10,
+   "fail_share": 0.5238,
+   "fail_count": 11,
    "band": [
     8,
-    16
+    17
    ],
-   "position": "start",
-   "domain": "business",
+   "position": "middle",
+   "domain": "daily",
    "in_v1": false,
-   "review": "Some models translate 'Obviously' to 'Obviamente' while others hear English; genuine translation failure."
+   "review": "'bank' translated to banco or spelled banc inside Spanish; genuine matrix pull."
   },
   {
    "id": "es-2a-002",
    "lang": "es",
    "category": "2a",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
-    4
+    5
    ],
    "position": "start",
    "domain": "business",
@@ -1376,11 +1378,11 @@
    "lang": "es",
    "category": "2a",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
-    4
+    5
    ],
    "position": "middle",
    "domain": "daily",
@@ -1388,31 +1390,15 @@
    "review": "'chairs' clear for most; one translation, one mishear."
   },
   {
-   "id": "es-2b-049",
-   "lang": "es",
-   "category": "2b",
-   "difficulty": "hard",
-   "fail_share": 0.6316,
-   "fail_count": 12,
-   "band": [
-    5,
-    16
-   ],
-   "position": "start",
-   "domain": "daily",
-   "in_v1": true,
-   "review": "Spanish-accented 'like a' merges into 'la ca'/'laca'; genuine integrated-loan difficulty."
-  },
-  {
    "id": "es-2b-037",
    "lang": "es",
    "category": "2b",
    "difficulty": "hard",
-   "fail_share": 0.3158,
+   "fail_share": 0.2857,
    "fail_count": 6,
    "band": [
     5,
-    16
+    17
    ],
    "position": "middle",
    "domain": "business",
@@ -1420,11 +1406,27 @@
    "review": "Hispanized verb 'forwardees' spelled many ways; genuine morphological-integration difficulty."
   },
   {
+   "id": "es-2b-009",
+   "lang": "es",
+   "category": "2b",
+   "difficulty": "hard",
+   "fail_share": 0.2857,
+   "fail_count": 6,
+   "band": [
+    5,
+    17
+   ],
+   "position": "start",
+   "domain": "business",
+   "in_v1": false,
+   "review": "Accented 'call' mapped to Spanish 'col'/'cola'; genuine matrix-LM pull."
+  },
+  {
    "id": "es-2b-021",
    "lang": "es",
    "category": "2b",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
@@ -1440,7 +1442,7 @@
    "lang": "es",
    "category": "2b",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
@@ -1452,43 +1454,43 @@
    "review": "'slides' common loan, mostly correct; weak models garble."
   },
   {
-   "id": "es-3-001",
+   "id": "es-3-020",
    "lang": "es",
    "category": "3",
    "difficulty": "hard",
-   "fail_share": 0.2105,
+   "fail_share": 0.1905,
    "fail_count": 4,
    "band": [
     4,
-    16
+    17
    ],
    "position": "foreign-first",
-   "domain": "business",
+   "domain": "daily",
    "in_v1": false,
-   "review": "Spanish clause before English one garbled or swapped by several models; genuine switch."
+   "review": "Genuine language-switch failures: one model drops the whole Spanish clause, others garble it; accept list allows acabo."
   },
   {
-   "id": "es-3-033",
+   "id": "es-3-049",
    "lang": "es",
    "category": "3",
    "difficulty": "hard",
-   "fail_share": 0.2105,
+   "fail_share": 0.1905,
    "fail_count": 4,
    "band": [
     4,
-    16
+    17
    ],
    "position": "english-first",
-   "domain": "daily",
+   "domain": "tech",
    "in_v1": false,
-   "review": "Spanish clause after English translated or garbled; genuine switch difficulty."
+   "review": "Long Spanish clause after English mangled (Gwensaco); genuine switch difficulty."
   },
   {
    "id": "es-3-026",
    "lang": "es",
    "category": "3",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
@@ -1504,7 +1506,7 @@
    "lang": "es",
    "category": "3",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
@@ -1520,11 +1522,11 @@
    "lang": "ja",
    "category": "1a",
    "difficulty": "hard",
-   "fail_share": 0.7895,
+   "fail_share": 0.7143,
    "fail_count": 15,
    "band": [
     11,
-    16
+    17
    ],
    "position": "start",
    "domain": "business",
@@ -1532,27 +1534,27 @@
    "review": "Word-final ん heard as 'yosang/yosong'; real Japanese nasal, genuinely hard for English-matrix ASR."
   },
   {
-   "id": "ja-1a-037",
+   "id": "ja-1a-015",
    "lang": "ja",
    "category": "1a",
    "difficulty": "hard",
-   "fail_share": 0.7895,
+   "fail_share": 0.7143,
    "fail_count": 15,
    "band": [
     11,
-    16
+    17
    ],
-   "position": "end",
+   "position": "start",
    "domain": "daily",
    "in_v1": false,
-   "review": "ginkō misheard as ginkgo/gym/gimcon; genuine English-bias mishearing of a common noun."
+   "review": "Short Japanese word in English frame; models anglicize to casa/cassa. Genuine romanization and recognition difficulty."
   },
   {
    "id": "ja-1a-008",
    "lang": "ja",
    "category": "1a",
    "difficulty": "easy",
-   "fail_share": 0.4737,
+   "fail_share": 0.4286,
    "fail_count": 9,
    "band": [
     6,
@@ -1568,7 +1570,7 @@
    "lang": "ja",
    "category": "1a",
    "difficulty": "easy",
-   "fail_share": 0.4737,
+   "fail_share": 0.4286,
    "fail_count": 9,
    "band": [
     6,
@@ -1580,15 +1582,31 @@
    "review": "zangyō near-misses (zangio, zonkyo) from weaker models; genuine moderate difficulty."
   },
   {
+   "id": "ja-1b-045",
+   "lang": "ja",
+   "category": "1b",
+   "difficulty": "hard",
+   "fail_share": 0.6667,
+   "fail_count": 14,
+   "band": [
+    9,
+    17
+   ],
+   "position": "middle",
+   "domain": "food",
+   "in_v1": false,
+   "review": "ekiben heard as ikiben/icky bend; genuine e/i confusion on a cultural term."
+  },
+  {
    "id": "ja-1b-006",
    "lang": "ja",
    "category": "1b",
    "difficulty": "hard",
-   "fail_share": 0.6842,
-   "fail_count": 13,
+   "fail_share": 0.7143,
+   "fail_count": 15,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "start",
    "domain": "place",
@@ -1596,31 +1614,15 @@
    "review": "Devoiced final u gives Sinjuk/Sinduk; genuine Japanese pronunciation trait."
   },
   {
-   "id": "ja-1b-043",
-   "lang": "ja",
-   "category": "1b",
-   "difficulty": "hard",
-   "fail_share": 0.6842,
-   "fail_count": 13,
-   "band": [
-    8,
-    16
-   ],
-   "position": "middle",
-   "domain": "culture",
-   "in_v1": false,
-   "review": "oseibo heard as osebo/osso buco; genuine long-vowel cultural term."
-  },
-  {
    "id": "ja-1b-016",
    "lang": "ja",
    "category": "1b",
    "difficulty": "easy",
-   "fail_share": 0.1579,
+   "fail_share": 0.1429,
    "fail_count": 3,
    "band": [
     1,
-    4
+    5
    ],
    "position": "start",
    "domain": "culture",
@@ -1632,11 +1634,11 @@
    "lang": "ja",
    "category": "1b",
    "difficulty": "easy",
-   "fail_share": 0.1579,
+   "fail_share": 0.1429,
    "fail_count": 3,
    "band": [
     1,
-    4
+    5
    ],
    "position": "middle",
    "domain": "food",
@@ -1648,11 +1650,11 @@
    "lang": "ja",
    "category": "2a",
    "difficulty": "hard",
-   "fail_share": 0.6842,
+   "fail_share": 0.619,
    "fail_count": 13,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
    "position": "middle",
    "domain": "business",
@@ -1660,63 +1662,63 @@
    "review": "Final t of complaint lost or split off as particle と; genuine consonant-cluster difficulty."
   },
   {
-   "id": "ja-2a-033",
+   "id": "ja-2a-046",
    "lang": "ja",
    "category": "2a",
    "difficulty": "hard",
-   "fail_share": 0.6842,
-   "fail_count": 13,
+   "fail_share": 0.4286,
+   "fail_count": 9,
    "band": [
-    8,
-    16
+    9,
+    17
    ],
-   "position": "middle",
-   "domain": "business",
+   "position": "end",
+   "domain": "tech",
    "in_v1": false,
-   "review": "awkward rendered as オーコワード/大コアード; genuinely hard English word inside Japanese."
+   "review": "Trailing English tag misheard as wild/weed/garbled katakana; varied genuine failures."
   },
   {
-   "id": "ja-2a-024",
+   "id": "ja-2a-012",
    "lang": "ja",
    "category": "2a",
    "difficulty": "easy",
-   "fail_share": 0.1053,
-   "fail_count": 2,
+   "fail_share": 0.1429,
+   "fail_count": 3,
    "band": [
     1,
-    4
-   ],
-   "position": "middle",
-   "domain": "daily",
-   "in_v1": false,
-   "review": "grandmother is a clear katakana loan; only weak models miss. Genuinely easy."
-  },
-  {
-   "id": "ja-2a-005",
-   "lang": "ja",
-   "category": "2a",
-   "difficulty": "easy",
-   "fail_share": 0.1053,
-   "fail_count": 2,
-   "band": [
-    1,
-    4
+    5
    ],
    "position": "start",
    "domain": "business",
    "in_v1": false,
-   "review": "Salary/サラリー is an established loan; only weak models miss. Genuinely easy."
+   "review": "Most models get レベニュー; failures are garbage or truncation. Fair easy item, non-trivial key."
+  },
+  {
+   "id": "ja-2a-032",
+   "lang": "ja",
+   "category": "2a",
+   "difficulty": "easy",
+   "fail_share": 0.1429,
+   "fail_count": 3,
+   "band": [
+    1,
+    5
+   ],
+   "position": "middle",
+   "domain": "daily",
+   "in_v1": false,
+   "review": "Mostly correct デンティスト; failures are garbled, truncated or translated. Fair easy item."
   },
   {
    "id": "ja-2b-035",
    "lang": "ja",
    "category": "2b",
    "difficulty": "hard",
-   "fail_share": 0.2632,
+   "fail_share": 0.2381,
    "fail_count": 5,
    "band": [
     4,
-    16
+    17
    ],
    "position": "end",
    "domain": "tech",
@@ -1728,11 +1730,11 @@
    "lang": "ja",
    "category": "2b",
    "difficulty": "hard",
-   "fail_share": 0.2105,
-   "fail_count": 4,
+   "fail_share": 0.2857,
+   "fail_count": 6,
    "band": [
     4,
-    16
+    17
    ],
    "position": "start",
    "domain": "business",
@@ -1744,7 +1746,7 @@
    "lang": "ja",
    "category": "2b",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
@@ -1760,7 +1762,7 @@
    "lang": "ja",
    "category": "2b",
    "difficulty": "easy",
-   "fail_share": 0.1053,
+   "fail_share": 0.0952,
    "fail_count": 2,
    "band": [
     1,
@@ -1776,11 +1778,11 @@
    "lang": "ja",
    "category": "3",
    "difficulty": "hard",
-   "fail_share": 0.4737,
+   "fail_share": 0.4286,
    "fail_count": 9,
    "band": [
     8,
-    16
+    17
    ],
    "position": "english-first",
    "domain": "business",
@@ -1788,52 +1790,52 @@
    "review": "返送 confused with homophone 変装, 印鑑 garbled; genuine clause-level switch difficulty."
   },
   {
-   "id": "ja-3-022",
+   "id": "ja-3-034",
    "lang": "ja",
    "category": "3",
    "difficulty": "hard",
-   "fail_share": 0.5263,
-   "fail_count": 10,
+   "fail_share": 0.4286,
+   "fail_count": 9,
    "band": [
     8,
-    16
-   ],
-   "position": "foreign-first",
-   "domain": "daily",
-   "in_v1": true,
-   "review": "Japanese-first clause garbled or dropped by many models; genuinely hard switch."
-  },
-  {
-   "id": "ja-3-037",
-   "lang": "ja",
-   "category": "3",
-   "difficulty": "easy",
-   "fail_share": 0.1579,
-   "fail_count": 3,
-   "band": [
-    1,
-    4
+    17
    ],
    "position": "english-first",
    "domain": "business",
    "in_v1": false,
-   "review": "Clean Japanese clause; only weak models fail (住んでます homophone). Genuinely easy."
+   "review": "English-first switch to Japanese clause; models drop, translate or garble it. Genuinely hard."
   },
   {
-   "id": "ja-3-004",
+   "id": "ja-3-011",
    "lang": "ja",
    "category": "3",
    "difficulty": "easy",
-   "fail_share": 0.1579,
+   "fail_share": 0.1429,
    "fail_count": 3,
    "band": [
     1,
-    4
+    5
    ],
    "position": "foreign-first",
-   "domain": "tech",
+   "domain": "business",
    "in_v1": false,
-   "review": "Clear Japanese-first clause; only weak models fail. Genuinely easy."
+   "review": "Japanese-first clause mostly transcribed correctly; failures are garbage, translation or romaji. Fair easy item."
+  },
+  {
+   "id": "ja-3-049",
+   "lang": "ja",
+   "category": "3",
+   "difficulty": "easy",
+   "fail_share": 0.1429,
+   "fail_count": 3,
+   "band": [
+    1,
+    5
+   ],
+   "position": "english-first",
+   "domain": "daily",
+   "in_v1": false,
+   "review": "Everyday words 昨日/寝てない; failures are translation or weak models."
   }
  ]
 }

@@ -3,6 +3,10 @@
   "verdict": "reject",
   "note": "'junta' is also an English word, so easiness comes from a trivial identical-spelling key."
  },
+ "es-1a-005": {
+  "verdict": "accept",
+  "note": "Natural sentence-initial Oigan; only weak models plus one near-miss (Oigane) fail."
+ },
  "es-1a-006": {
   "verdict": "accept",
   "note": "Common phrase 'Por cierto' mostly transcribed; only weak models or translation fail."
@@ -39,6 +43,18 @@
   "verdict": "reject",
   "note": "Accepts 'reunion', identical to the English word; passes are just English spelling, trivial key."
  },
+ "es-1a-024": {
+  "verdict": "accept",
+  "note": "Unaspirated Spanish /k/ heard as g or English words (confident/concerned); real accent effect a native speaker also makes."
+ },
+ "es-1a-026": {
+  "verdict": "accept",
+  "note": "Natural slang phrase; strong models pass, only weak models split it phonetically."
+ },
+ "es-1a-028": {
+  "verdict": "accept",
+  "note": "Simple noun switch; failures are varied phonetic attempts by weak models only."
+ },
  "es-1a-029": {
   "verdict": "accept",
   "note": "Near-cognate 'cliente' normalized to 'client' or misheard; genuine cognate pull."
@@ -46,6 +62,22 @@
  "es-1a-030": {
   "verdict": "accept",
   "note": "'firma' clearly pronounced and mostly transcribed; only weak models fail."
+ },
+ "es-1a-031": {
+  "verdict": "accept",
+  "note": "Clear noun swap in English frame; only weak models fail with varied phonetic guesses."
+ },
+ "es-1a-035": {
+  "verdict": "accept",
+  "note": "Common word; only weak non-English-centric models miss it (dimple); 17 of 21 pass."
+ },
+ "es-1a-036": {
+  "verdict": "accept",
+  "note": "Natural sentence-final switch; only weak models fail, each with a different guess."
+ },
+ "es-1a-039": {
+  "verdict": "accept",
+  "note": "Natural adjective switch; failures are scattered phonetic guesses from weak models only."
  },
  "es-1a-044": {
   "verdict": "accept",
@@ -98,6 +130,10 @@
  "es-1b-040": {
   "verdict": "accept",
   "note": "Well-known holiday name 'Día de Muertos' widely recognized; weak models drop it."
+ },
+ "es-1b-042": {
+  "verdict": "accept",
+  "note": "Spanish intervocalic d is soft [ð], misheard as v (posava); genuine phonetic difficulty, natural cultural term."
  },
  "es-1b-043": {
   "verdict": "accept",
@@ -191,6 +227,10 @@
   "verdict": "reject",
   "note": "Failures agree on an extra vowel (tárguete/targeto); likely TTS epenthesis, not genuine difficulty."
  },
+ "es-2b-027": {
+  "verdict": "reject",
+  "note": "TTS artifact: Spanish voice read ll as y, failing models agree on 'royback'; a bilingual would say rollback."
+ },
  "es-2b-028": {
   "verdict": "reject",
   "note": "Three failures agree on 'picho'; likely TTS added a vowel, not genuine difficulty."
@@ -235,6 +275,10 @@
   "verdict": "reject",
   "note": "One of four failures is 'supercansado', a valid RAE spelling; grading bug drops it below band."
  },
+ "es-3-020": {
+  "verdict": "accept",
+  "note": "Genuine language-switch failures: one model drops the whole Spanish clause, others garble it; accept list allows acabo."
+ },
  "es-3-021": {
   "verdict": "accept",
   "note": "'llueve' lost or translated by several models; genuine switch difficulty."
@@ -275,9 +319,25 @@
   "verdict": "accept",
   "note": "besok mostly caught; weaker models drop the glottal final k ('Beso')."
  },
+ "id-1a-004": {
+  "verdict": "accept",
+  "note": "Natural 'Tolong' opener; failures mix drops, translation to 'Please', phonetic misses; key fair."
+ },
  "id-1a-005": {
   "verdict": "accept",
   "note": "Unknown Indonesian word at sentence start; varied phonetic guesses (Samantha, Sibandar), not one TTS form."
+ },
+ "id-1a-012": {
+  "verdict": "accept",
+  "note": "Natural discourse marker; failures are drops or varied phonetic spellings, genuinely moderate-easy."
+ },
+ "id-1a-013": {
+  "verdict": "accept",
+  "note": "Natural 'Harusnya' opener; failures are varied phonetic spellings, not a shared TTS artifact."
+ },
+ "id-1a-015": {
+  "verdict": "accept",
+  "note": "Real Indonesian noun; failures are near-miss spellings (pelangan, palangan); natural, fairly easy."
  },
  "id-1a-016": {
   "verdict": "accept",
@@ -319,9 +379,21 @@
   "verdict": "accept",
   "note": "Very common mahal; only weak models miss the final l."
  },
+ "id-1a-045": {
+  "verdict": "accept",
+  "note": "Unaspirated Indonesian p heard as b ('bagi') plus word-boundary errors; genuine hard, natural office sentence."
+ },
  "id-1a-048": {
   "verdict": "accept",
   "note": "Common tag phrase jangan lupa; natural, mostly recognised."
+ },
+ "id-1a-049": {
+  "verdict": "accept",
+  "note": "Common slang 'aman' at sentence end; failures are varied phonetic misses (amon, amman), not one artifact."
+ },
+ "id-1b-004": {
+  "verdict": "accept",
+  "note": "Local dish name, not a cognate; failures are real phonetic garbles; grader ignores spaces consistently."
  },
  "id-1b-007": {
   "verdict": "accept",
@@ -415,6 +487,10 @@
   "verdict": "accept",
   "note": "Accent merges cheap/chip; genuine vowel-length confusion in Indonesian frame."
  },
+ "id-2a-015": {
+  "verdict": "reject",
+  "note": "Two failing models agree on 'latih', suggesting TTS read 'late' Indonesian-style; sits at band ceiling."
+ },
  "id-2a-016": {
   "verdict": "reject",
   "note": "'envelope' unnatural where natives say amplop; failures agree on 'on flop' form."
@@ -442,6 +518,10 @@
  "id-2b-006": {
   "verdict": "reject",
   "note": "Failures hinge on nge- merging with preceding 'tolong'; models got 'review' itself."
+ },
+ "id-2b-008": {
+  "verdict": "accept",
+  "note": "Failures respell budget as Malay-style 'bajetnya' or lose the language entirely; genuine code-switch miss."
  },
  "id-2b-009": {
   "verdict": "accept",
@@ -519,6 +599,10 @@
   "verdict": "accept",
   "note": "Everyday Indonesian words; only weak models and one 'Room' translation fail."
  },
+ "id-3-020": {
+  "verdict": "accept",
+  "note": "Very natural call phrase; two real Indonesian keys; failures are drops and 'Su araña', genuinely easy."
+ },
  "id-3-021": {
   "verdict": "accept",
   "note": "Common business words biaya/tinggi; easy for strong models."
@@ -555,9 +639,21 @@
   "verdict": "accept",
   "note": "gijiroku garbled or translated; moderate, genuine difficulty for a business noun."
  },
+ "ja-1a-009": {
+  "verdict": "accept",
+  "note": "Devoiced u yields mitsmori/mitsamori; varied genuine misses, moderate difficulty fits easy band."
+ },
  "ja-1a-011": {
   "verdict": "reject",
   "note": "Five models agree on 'tanky' for tenki; vowel likely mispronounced by TTS."
+ },
+ "ja-1a-014": {
+  "verdict": "reject",
+  "note": "Four failing models agree on 'uriaga' ending; likely TTS vowel artifact, not genuine difficulty."
+ },
+ "ja-1a-015": {
+  "verdict": "accept",
+  "note": "Short Japanese word in English frame; models anglicize to casa/cassa. Genuine romanization and recognition difficulty."
  },
  "ja-1a-017": {
   "verdict": "accept",
@@ -567,6 +663,10 @@
   "verdict": "accept",
   "note": "shimekiri heard as semekiri/simicity; genuine shi/si confusion, moderate."
  },
+ "ja-1a-021": {
+  "verdict": "reject",
+  "note": "Korean 출장 and trailing l/r (shootjol, shuchor) suggest Korean-ish TTS reading; artifact risk."
+ },
  "ja-1a-022": {
   "verdict": "accept",
   "note": "Long-vowel ryōshūsho garbled into English words; genuinely hard multi-mora noun."
@@ -574,6 +674,10 @@
  "ja-1a-023": {
   "verdict": "accept",
   "note": "zangyō near-misses (zangio, zonkyo) from weaker models; genuine moderate difficulty."
+ },
+ "ja-1a-030": {
+  "verdict": "reject",
+  "note": "Two models output Korean 발표/hapbyeo, hinting TTS accent; 'hapyo' failing is near-valid, key strict."
  },
  "ja-1a-031": {
   "verdict": "accept",
@@ -602,6 +706,10 @@
  "ja-1a-045": {
   "verdict": "accept",
   "note": "settei collapses to sette/settee or gets translated; genuine long-vowel difficulty."
+ },
+ "ja-1a-049": {
+  "verdict": "accept",
+  "note": "Models hear gym/gymnasium/gym show; English bias swallows jimusho. Genuinely hard, varied failures."
  },
  "ja-1b-001": {
   "verdict": "accept",
@@ -659,6 +767,10 @@
   "verdict": "reject",
   "note": "Failures Gai Shan/Gaishan match Mandarin gǎishàn; TTS read kanji in Chinese."
  },
+ "ja-2a-001": {
+  "verdict": "accept",
+  "note": "Common loanword usually transcribed アンブレラ; failures are drops or garbage. Fair easy item."
+ },
  "ja-2a-005": {
   "verdict": "accept",
   "note": "Salary/サラリー is an established loan; only weak models miss. Genuinely easy."
@@ -666,6 +778,14 @@
  "ja-2a-006": {
   "verdict": "accept",
   "note": "Contract/コントラクト is clear at sentence start; only weak models miss."
+ },
+ "ja-2a-010": {
+  "verdict": "reject",
+  "note": "Grading bug: common katakana イエスタデー missing from accept; most failers wrote it. Also 昨日 more natural."
+ },
+ "ja-2a-012": {
+  "verdict": "accept",
+  "note": "Most models get レベニュー; failures are garbage or truncation. Fair easy item, non-trivial key."
  },
  "ja-2a-014": {
   "verdict": "reject",
@@ -679,6 +799,10 @@
   "verdict": "reject",
   "note": "Promotion for job promotion is odd in Japanese (プロモーション means marketing); flagged naturalness."
  },
+ "ja-2a-020": {
+  "verdict": "accept",
+  "note": "Mostly correct エアポート; failures are garbage, truncation or translation to 空港. Fair easy item."
+ },
  "ja-2a-024": {
   "verdict": "accept",
   "note": "grandmother is a clear katakana loan; only weak models miss. Genuinely easy."
@@ -687,9 +811,17 @@
   "verdict": "accept",
   "note": "Final t of complaint lost or split off as particle と; genuine consonant-cluster difficulty."
  },
+ "ja-2a-030": {
+  "verdict": "accept",
+  "note": "Natural casual phrase; ランドリー mostly right, failures are garbage or truncation. Fair easy item."
+ },
  "ja-2a-031": {
   "verdict": "accept",
   "note": "shipment/シップメント is a common business loan; only weak models miss."
+ },
+ "ja-2a-032": {
+  "verdict": "accept",
+  "note": "Mostly correct デンティスト; failures are garbled, truncated or translated. Fair easy item."
  },
  "ja-2a-033": {
   "verdict": "accept",
@@ -699,6 +831,10 @@
   "verdict": "reject",
   "note": "Unnatural: bilinguals would say 山に行ってた, not 'mountain に'; flagged sentence."
  },
+ "ja-2a-035": {
+  "verdict": "reject",
+  "note": "Grading bug: standard katakana エグゾーステッド written by several failers is missing from accept_translit."
+ },
  "ja-2a-036": {
   "verdict": "accept",
   "note": "annoying truncated to アノイン/アノエン; genuine -ing loss in Japanese matrix."
@@ -707,9 +843,21 @@
   "verdict": "reject",
   "note": "Failures wrote タイヤード, a valid katakana for tired (cf. タイヤ); grading too strict."
  },
+ "ja-2a-040": {
+  "verdict": "accept",
+  "note": "Sentence-final English tag gets dropped by several models; genuine code-switch omission."
+ },
  "ja-2a-045": {
   "verdict": "accept",
   "note": "anyway is a very common code-switch filler; only weak models miss."
+ },
+ "ja-2a-046": {
+  "verdict": "accept",
+  "note": "Trailing English tag misheard as wild/weed/garbled katakana; varied genuine failures."
+ },
+ "ja-2a-047": {
+  "verdict": "reject",
+  "note": "Katakana ボーリング vs ボウリング (bowling) ambiguity makes grading arbitrary, not real ASR difficulty."
  },
  "ja-2a-050": {
   "verdict": "accept",
@@ -767,6 +915,10 @@
   "verdict": "reject",
   "note": "Many models hear 'ume' (梅) for ame; TTS likely mispronounced 雨."
  },
+ "ja-3-011": {
+  "verdict": "accept",
+  "note": "Japanese-first clause mostly transcribed correctly; failures are garbage, translation or romaji. Fair easy item."
+ },
  "ja-3-013": {
   "verdict": "accept",
   "note": "Common work phrases; only weak models fail. Genuinely easy."
@@ -783,9 +935,17 @@
   "verdict": "accept",
   "note": "Common 部長/見てない; failures are translation or weak models."
  },
+ "ja-3-029": {
+  "verdict": "accept",
+  "note": "Japanese clause after English gets translated, dropped or romanized wrongly; genuine difficulty, natural sentence."
+ },
  "ja-3-030": {
   "verdict": "accept",
   "note": "Common words 計算/やり直して; only weak models fail. Genuinely easy."
+ },
+ "ja-3-034": {
+  "verdict": "accept",
+  "note": "English-first switch to Japanese clause; models drop, translate or garble it. Genuinely hard."
  },
  "ja-3-035": {
   "verdict": "accept",
@@ -811,6 +971,10 @@
   "verdict": "accept",
   "note": "Everyday words 昨日/寝てない; failures are translation or weak models."
  },
+ "ko-1a-004": {
+  "verdict": "accept",
+  "note": "고객 translated to 'customer' or misheard Cogit/Kolek; bare noun after filler is natural bilingual speech."
+ },
  "ko-1a-006": {
   "verdict": "accept",
   "note": "Four-syllable Korean noun in English frame; models produce scattered phonetic guesses or drop it."
@@ -823,6 +987,14 @@
   "verdict": "reject",
   "note": "Several failures are near-correct romanizations (Yeongsujeong, yong sujeong, young sujung); grading strictness, not difficulty."
  },
+ "ko-1a-015": {
+  "verdict": "accept",
+  "note": "월급 dropped, translated (paycheck/salary) or misheard; varied genuine failures, key fine."
+ },
+ "ko-1a-016": {
+  "verdict": "accept",
+  "note": "Connected-speech 전화번호 heard as 'Tonabono' or translated to 'phone number'; genuine code-switch loss, key fine."
+ },
  "ko-1a-017": {
   "verdict": "accept",
   "note": "Only 4 fail; 'bagam' reflects natural Korean nasal denasalization, so a real speaker triggers it too."
@@ -830,6 +1002,14 @@
  "ko-1a-019": {
   "verdict": "accept",
   "note": "Short noun misheard as tarot, title, audio; diverse genuine errors."
+ },
+ "ko-1a-020": {
+  "verdict": "accept",
+  "note": "승인 collides with English 'sign-in'/'singing'; real near-homophone trap, romanized Seung-in correctly passes."
+ },
+ "ko-1a-025": {
+  "verdict": "accept",
+  "note": "직원 heard as Tiguan/Qiguan/Tsiguan; mostly wrong, only 'Chi Kwon' arguably valid, stays in band."
  },
  "ko-1a-029": {
   "verdict": "accept",
@@ -847,6 +1027,10 @@
   "verdict": "reject",
   "note": "Three failures share a 't' onset (Tomshim, Tomshin, tomition); suggests TTS pronounced ㅈ oddly."
  },
+ "ko-1a-036": {
+  "verdict": "accept",
+  "note": "지하철 misheard as theater/teatro/chia char; varied LM-biased misses, genuine difficulty."
+ },
  "ko-1a-037": {
   "verdict": "accept",
   "note": "Models swap in 'proposal', drop it, or garble; varied genuine failures at sentence end."
@@ -854,6 +1038,10 @@
  "ko-1a-038": {
   "verdict": "accept",
   "note": "Failures vary (tap zone, top down, tapzung); moderate genuine difficulty."
+ },
+ "ko-1a-040": {
+  "verdict": "accept",
+  "note": "여권 vowel ㅓ heard variously (yokgwan, yakuan, yukwon); varied phonetic misses, no shared TTS artifact."
  },
  "ko-1a-046": {
   "verdict": "accept",
@@ -863,9 +1051,21 @@
   "verdict": "accept",
   "note": "Varied mishearings (Kowloon, 9:00, Kyodong); h-weakening in 결혼 makes it genuinely tricky."
  },
+ "ko-1b-001": {
+  "verdict": "accept",
+  "note": "떡볶이 misheard as 'double key'/Dumplki; plausible English-ear confusions, accept list covers common spellings."
+ },
+ "ko-1b-007": {
+  "verdict": "accept",
+  "note": "미역국 heard as bi-/me look; b-hearing is natural Korean initial denasalization, not a TTS glitch."
+ },
  "ko-1b-009": {
   "verdict": "reject",
   "note": "Failing 'nengmyeon'/'Nengmyun' are common valid spellings (ㅐ/ㅔ merged); grading bug."
+ },
+ "ko-1b-011": {
+  "verdict": "accept",
+  "note": "Native 비빔밥 heard as 'peeping pop'/PB&B despite famous word; genuine native-pronunciation difficulty."
  },
  "ko-1b-013": {
   "verdict": "accept",
@@ -939,9 +1139,17 @@
   "verdict": "reject",
   "note": "Failures write 쉐어홀더스, the very common spelling of shareholders; accept list missing it."
  },
+ "ko-2a-016": {
+  "verdict": "accept",
+  "note": "English Grandma in Korean sentence mostly kept; few misses (그램마). 그랜드마 arguably valid but stays in band."
+ },
  "ko-2a-017": {
   "verdict": "reject",
   "note": "Failures are only 텍스 vs 택스, identical sounds in modern Korean; grading strictness."
+ },
+ "ko-2a-022": {
+  "verdict": "reject",
+  "note": "Accept list misses common Hangul spelling 컨클루션 written by two failing models; real fails drop below band."
  },
  "ko-2a-028": {
   "verdict": "reject",
@@ -1047,9 +1255,21 @@
   "verdict": "accept",
   "note": "Easy clause; one strong model drops 발표, otherwise clean."
  },
+ "ko-3-021": {
+  "verdict": "accept",
+  "note": "Models drop the whole Korean clause or romanize it; classic code-switch language-drop failure."
+ },
+ "ko-3-022": {
+  "verdict": "accept",
+  "note": "Sentence-initial Korean switch: empty output, translation, 연습 for 면접, clipped onset; genuine language-ID trouble."
+ },
  "ko-3-025": {
   "verdict": "accept",
   "note": "Simple Korean clause; only weak models fail."
+ },
+ "ko-3-026": {
+  "verdict": "accept",
+  "note": "Clear Korean clause after English; only translation and a Chinese-only model fail; genuinely easy."
  },
  "ko-3-027": {
   "verdict": "accept",
@@ -1062,6 +1282,10 @@
  "ko-3-031": {
   "verdict": "accept",
   "note": "Models drop or translate the Korean clause; real language-switch failure."
+ },
+ "ko-3-036": {
+  "verdict": "reject",
+  "note": "Two vendors agree on odd 부자자 for 투자자; likely TTS onset artifact, band depends on it."
  },
  "ko-3-037": {
   "verdict": "accept",
@@ -1095,6 +1319,14 @@
   "verdict": "accept",
   "note": "股票 mostly correct; failures varied or translated; easy and natural."
  },
+ "zh-1a-012": {
+  "verdict": "reject",
+  "note": "Four failing models agree on an inserted L (Balko, Balgau, Bulgar, Bll go): likely TTS mispronunciation of 报告."
+ },
+ "zh-1a-013": {
+  "verdict": "reject",
+  "note": "Trivially easy: passes just write the English word 'Mama', so the key tests nothing."
+ },
  "zh-1a-016": {
   "verdict": "accept",
   "note": "Short sentence-initial interjection 好累 often dropped or misheard; genuine and natural."
@@ -1103,6 +1335,10 @@
   "verdict": "accept",
   "note": "洗澡 heard as 'see Zoe/seezel' variously or translated; natural phrase, genuine difficulty."
  },
+ "zh-1a-028": {
+  "verdict": "accept",
+  "note": "Varied genuine misses (yuxuan, Yuswan, U Swan, U.S. wind); 预算 is a real mid-sentence noun switch."
+ },
  "zh-1a-030": {
   "verdict": "accept",
   "note": "老师 widely recognized; few failures, natural sentence."
@@ -1110,6 +1346,10 @@
  "zh-1a-031": {
   "verdict": "accept",
   "note": "Yinhang heard as Inhang/Ying Hung in varied ways; natural sentence, genuine phonetic difficulty."
+ },
+ "zh-1a-035": {
+  "verdict": "accept",
+  "note": "Natural 'let's go 吃饭'; models scatter (true fun, c'est fine, dropped), so difficulty is genuine."
  },
  "zh-1a-038": {
   "verdict": "accept",
@@ -1143,9 +1383,25 @@
   "verdict": "accept",
   "note": "Four-syllable 煎饼果子 garbled in many ways; genuinely hard culture term."
  },
+ "zh-1b-003": {
+  "verdict": "accept",
+  "note": "Varied misses (Hogwarts, Hogo, hogwall, translated 'hot pot'); still in band even if 'hoguo' were counted."
+ },
  "zh-1b-006": {
   "verdict": "reject",
   "note": "Easy only because Chengdu is a well-known proper noun everyone spells the same."
+ },
+ "zh-1b-008": {
+  "verdict": "reject",
+  "note": "Famous place name (Zhongguancun, China's tech hub) with a fixed romanization; easiness comes from the name."
+ },
+ "zh-1b-010": {
+  "verdict": "accept",
+  "note": "Natural use of 面子; models scatter (miens, mind, me answer, dropped) so hardness is genuine."
+ },
+ "zh-1b-011": {
+  "verdict": "accept",
+  "note": "Culture term guanxi; misses (Gucci, Gwen Xi, when she) are genuine, easy because pinyin is familiar."
  },
  "zh-1b-012": {
   "verdict": "accept",
@@ -1159,6 +1415,10 @@
   "verdict": "accept",
   "note": "包子/baozi common loanword, few failures; natural and easy."
  },
+ "zh-1b-020": {
+  "verdict": "accept",
+  "note": "Natural cultural noun; most models write yuebing or 月饼, misses are translation or garble, genuinely easy."
+ },
  "zh-1b-021": {
   "verdict": "accept",
   "note": "油条 misheard as hotel/yotel/sourdough in varied ways; genuinely hard."
@@ -1166,6 +1426,10 @@
  "zh-1b-023": {
   "verdict": "accept",
   "note": "螺蛳粉 rare food term, errors varied (wasu fun, roasted food); genuinely hard."
+ },
+ "zh-1b-026": {
+  "verdict": "accept",
+  "note": "Natural cultural term; misses are translations or garbled pinyin, most models write it correctly."
  },
  "zh-1b-027": {
   "verdict": "accept",
@@ -1183,6 +1447,10 @@
   "verdict": "reject",
   "note": "Four failing models hear 路 as 'bu/blue/bo'; consensus suggests TTS said it wrong."
  },
+ "zh-1b-042": {
+  "verdict": "accept",
+  "note": "Less-known Beijing district; varied misses (Wong Jing, Guangdong, Wangjin), easy but genuine."
+ },
  "zh-1b-043": {
   "verdict": "reject",
   "note": "Easy only because Pudong is a trivial proper noun; not representative."
@@ -1194,6 +1462,10 @@
  "zh-1b-046": {
   "verdict": "reject",
   "note": "Beijing/Shanghai are trivial proper nouns everyone writes the same."
+ },
+ "zh-1b-047": {
+  "verdict": "accept",
+  "note": "Natural food term; failures are genuine (两皮 homophone, lambi, liang pee), most models get it."
  },
  "zh-2a-008": {
   "verdict": "accept",
@@ -1211,6 +1483,10 @@
   "verdict": "accept",
   "note": "Grandma translated to 奶奶 or phonetic 哥马; natural; one 'Gramma' miss is borderline."
  },
+ "zh-2a-017": {
+  "verdict": "reject",
+  "note": "Bare 'Stocks' opening a Chinese sentence is unnatural; fails are weak (Stox, Starks, omnilingual garble)."
+ },
  "zh-2a-023": {
   "verdict": "accept",
   "note": "umbrella clearly pronounced English noun; nearly all models get it."
@@ -1222,6 +1498,10 @@
  "zh-2a-029": {
   "verdict": "reject",
   "note": "Plural 'chairs' with 几把 is unnatural; a bilingual would say chair or 椅子."
+ },
+ "zh-2a-030": {
+  "verdict": "accept",
+  "note": "Chinese models transliterate neighborhood into characters (内部队, 那博候): genuine code-switch difficulty."
  },
  "zh-2a-033": {
   "verdict": "reject",
@@ -1315,6 +1595,10 @@
   "verdict": "accept",
   "note": "English-biased models hear 我还没 as 'Well, I may'; genuine language-ID failure at start."
  },
+ "zh-3-008": {
+  "verdict": "accept",
+  "note": "Genuine: 古事 homophone, dropped 股市 or whole clause, phonetic garble; natural market-crash sentence."
+ },
  "zh-3-009": {
   "verdict": "accept",
   "note": "Common interview question clause; few failures; easy and natural."
@@ -1322,6 +1606,10 @@
  "zh-3-010": {
   "verdict": "accept",
   "note": "这个功能下周上线 natural release talk; easy for most models."
+ },
+ "zh-3-015": {
+  "verdict": "accept",
+  "note": "Genuine errors: 完点 homophone, 地球 for 地铁, and whole Chinese clause dropped by several models."
  },
  "zh-3-018": {
   "verdict": "accept",
@@ -1346,5 +1634,9 @@
  "zh-3-042": {
   "verdict": "accept",
   "note": "新人 misheard as 私人/心人, dropped or translated; varied, genuine difficulty."
+ },
+ "zh-3-048": {
+  "verdict": "accept",
+  "note": "Genuine homophone confusion (固执, 股值, 故值 for 估值) plus dropped clause; numerals already accepted."
  }
 }

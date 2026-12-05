@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 import json
+import math
 import random
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -18,18 +19,18 @@ PER_SLOT = 2
 FULL = 1250
 SEED = 20261205
 MIN_POOL = 6
-HARD_DEFAULT = (8, 16)
-EASY_DEFAULT = (1, 4)
-HARD_FLOOR = 4
-EASY_CEIL = 9
+HARD_SHARE = (0.40, 0.85)
+EASY_SHARE = (0.05, 0.25)
+HARD_FLOOR_SHARE = 0.15
+EASY_CEIL_SHARE = 0.45
 GAP = 2
 KEEP_RECORDED = {"ko-1a-001"}
 RULE = (
     "TTS audio, no language hint, the {n} models with all 1,250 tasks graded; fail count = models failing the "
-    "adjudicated grade (lenient where no adjudication). Bands are in fail counts out of {n}. Default HARD band "
-    "8-16 (42-84%, excluding 17+ which is mostly TTS or key artifacts) and EASY band 1-4 (5-21%, excluding 0). "
-    "When a band has fewer than 6 tasks in a language/category cell, HARD's lower bound drops (not below 4) and "
-    "EASY's upper bound rises (not above 9) until it has 6, keeping EASY's top at least 2 below HARD's bottom. "
+    "adjudicated grade (lenient where no adjudication). Bands are fail counts out of {n}. Default HARD band "
+    "40-85% of models (above that is mostly TTS or key artifacts) and EASY band at least 1 model up to 25% "
+    "(0 excluded). When a band has fewer than 6 tasks in a language/category cell, HARD's lower bound drops (not "
+    "below 15%) and EASY's upper bound rises (not above 45%) until it has 6, keeping EASY's top at least 2 below HARD's bottom. "
     "Where even that leaves EASY short (1a in ko and ja, where every task is hard), EASY starts at the cell's "
     "lowest fail count and widens upward to 6 tasks, and HARD starts 2 above it. "
     "Candidates are ranked by distance to the band median, then Wispr Flow coverage (human_subset_v1), then a "
@@ -64,13 +65,14 @@ def load():
     return models, by_id, tasks, v1_ids
 
 
-def bands(counts):
-    lo, hi = HARD_DEFAULT
-    while lo > HARD_FLOOR and sum(lo <= c <= hi for c in counts) < MIN_POOL:
+def bands(counts, n):
+    lo, hi = math.ceil(HARD_SHARE[0] * n), math.floor(HARD_SHARE[1] * n)
+    floor, ceil = math.ceil(HARD_FLOOR_SHARE * n), math.floor(EASY_CEIL_SHARE * n)
+    while lo > floor and sum(lo <= c <= hi for c in counts) < MIN_POOL:
         lo -= 1
-    elo, ehi = EASY_DEFAULT
+    elo, ehi = 1, math.floor(EASY_SHARE[1] * n)
     ehi = min(ehi, lo - GAP)
-    while ehi < min(EASY_CEIL, lo - GAP) and sum(elo <= c <= ehi for c in counts) < MIN_POOL:
+    while ehi < min(ceil, lo - GAP) and sum(elo <= c <= ehi for c in counts) < MIN_POOL:
         ehi += 1
     if sum(elo <= c <= ehi for c in counts) < MIN_POOL:
         elo = ehi = min(counts)
@@ -88,7 +90,7 @@ def slots(models, by_id, tasks, v1_ids):
             ids = sorted(i for i, t in tasks.items() if t["lang"] == lang and t["category"] == cat and i in by_id)
             fails = {i: sum(not passed(r) for r in by_id[i]) for i in ids}
             tie = {i: rng.random() for i in ids}
-            b = bands(list(fails.values()))
+            b = bands(list(fails.values()), len(models))
             for diff in ("hard", "easy"):
                 lo, hi = b[diff]
                 pool = [i for i in ids if lo <= fails[i] <= hi]
