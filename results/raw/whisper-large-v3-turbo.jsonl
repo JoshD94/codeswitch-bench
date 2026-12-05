@@ -1187,3 +1187,108 @@
 {"id": "ja-1b-045", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I picked up an ekibem for the train ride to Nagoya.", "seconds_audio": 2.96, "seconds_wall": 2.819, "error": null}
 {"id": "es-2a-045", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Llegué tarde a la junta porque había mucho tráfico.", "seconds_audio": 3.2, "seconds_wall": 2.914, "error": null}
 {"id": "ja-2a-045", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Well, there was a lot of things, but anyway...", "seconds_audio": 2.72, "seconds_wall": 2.833, "error": null}
+{"id": "es-2b-045", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "El timo de ventas está muy motivado este mes.", "seconds_audio": 3.12, "seconds_wall": 2.81, "error": null}
+{"id": "ja-2b-045", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "部長をCCに入れておいてください。", "seconds_audio": 2.56, "seconds_wall": 2.854, "error": null}
+{"id": "es-3-045", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Don't forget the team dinner. Ya reservé la mesa para doce.", "seconds_audio": 3.44, "seconds_wall": 2.879, "error": null}
+{"id": "ja-3-045", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The deadline is tight. 週末も働くことになりそう。", "seconds_audio": 4.32, "seconds_wall": 2.944, "error": null}
+{"id": "zh-3-045", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "谢谢你给我带来的下次请你吃饭", "seconds_audio": 2.96, "seconds_wall": 2.984, "error": null}
+{"id": "es-1a-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I'm working from home tomorrow because my kid is enfermo.", "seconds_audio": 3.76, "seconds_wall": 3.105, "error": null}
+{"id": "ja-1a-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Can you resend that email with the 天父?", "seconds_audio": 2.96, "seconds_wall": 2.707, "error": null}
+{"id": "ko-1a-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "After this launch, I really need a Hyuga.", "seconds_audio": 3.44, "seconds_wall": 3.04, "error": null}
+{"id": "es-1b-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "We're cutting the Rosca de Reyes in the break room at 4.", "seconds_audio": 3.04, "seconds_wall": 2.759, "error": null}
+{"id": "ja-1b-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The gilda place near the office is always packed.", "seconds_audio": 3.28, "seconds_wall": 3.597, "error": null}
+{"id": "es-2a-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Tráete una chamarra. La oficina está cold.", "seconds_audio": 2.88, "seconds_wall": 2.81, "error": null}
+{"id": "ja-2a-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "このアプリ、ログインするたびに落ちるの、ウィイルド。", "seconds_audio": 4.08, "seconds_wall": 3.181, "error": null}
+{"id": "es-2b-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Mándame el brief del proyecto para empezar.", "seconds_audio": 2.4, "seconds_wall": 4.101, "error": null}
+{"id": "ja-2b-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "明日のプレゼンテーション緊張する", "seconds_audio": 3.12, "seconds_wall": 2.843, "error": null}
+{"id": "es-3-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I'm leaving early today. Tengo cita con el dentista.", "seconds_audio": 3.44, "seconds_wall": 2.721, "error": null}
+{"id": "ja-3-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Please be on time tomorrow.取引先の偉い人が来るから。", "seconds_audio": 4.16, "seconds_wall": 2.762, "error": null}
+{"id": "zh-3-046", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The new hire starts Monday。你帮他开通一下账号。", "seconds_audio": 3.76, "seconds_wall": 2.689, "error": null}
+{"id": "es-1a-047", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Don't forget to bring the charger to the Oficina.", "seconds_audio": 2.56, "seconds_wall": 2.663, "error": null}
+{"id": "ja-1a-047", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Traffic is terrible today because of the 嬉", "seconds_audio": 3.12, "seconds_wall": 2.675, "error": null}
+{"id": "es-1b-047", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "My Colombian co-worker calls everyone Parse.", "seconds_audio": 3.12, "seconds_wall": 2.928, "error": null}
+{"id": "ja-1b-047", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Their新年会 is on the second Friday of January.", "seconds_audio": 3.28, "seconds_wall": 2.863, "error": null}
+{"id": "es-2a-047", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "El proveedor dice que el pedido llega next week.", "seconds_audio": 3.12, "seconds_wall": 2.7, "error": null}
+{"id": "ja-2a-047", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "週末ずっと雨で外に出られなかったボーリング", "seconds_audio": 4.4, "seconds_wall": 2.73, "error": null}
+{"id": "es-2b-047", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Ya hice el check-in en el hotel. Nos vemos abajo.", "seconds_audio": 2.96, "seconds_wall": 2.937, "error": null}
+{"id": "ja-2b-047", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "今はリソースが足りないんですよ。", "seconds_audio": 2.56, "seconds_wall": 2.84, "error": null}
+{"id": "es-3-047", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The vendor finally delivered, pero la mitad venía dañada.", "seconds_audio": 4.16, "seconds_wall": 2.669, "error": null}
+{"id": "ja-3-047", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I'm off next week.久しぶりに実家に帰るんだ。", "seconds_audio": 4.0, "seconds_wall": 2.863, "error": null}
+{"id": "zh-3-047", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I'll be late to stand up 我孩子今天发烧了", "seconds_audio": 3.52, "seconds_wall": 3.241, "error": null}
+{"id": "es-1a-048", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The vendor promised the shipment by the end of the mess.", "seconds_audio": 3.12, "seconds_wall": 3.559, "error": null}
+{"id": "ja-1a-048", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I still have to clean up my tea.", "seconds_audio": 2.32, "seconds_wall": 2.67, "error": null}
+{"id": "es-1b-048", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Monday is a Puente, so plan the release around it.", "seconds_audio": 3.52, "seconds_wall": 2.834, "error": null}
+{"id": "ja-1b-048", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "My whole body is handling the slides this time.", "seconds_audio": 2.96, "seconds_wall": 2.931, "error": null}
+{"id": "es-2a-048", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Ya cerramos el trato con el cliente. Thank God.", "seconds_audio": 3.68, "seconds_wall": 3.085, "error": null}
+{"id": "ja-2a-048", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "昨日の飲み会楽しかったけど今日はハングオーバー。", "seconds_audio": 3.921, "seconds_wall": 2.833, "error": null}
+{"id": "es-2b-048", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Necesito un break. Llevo tres horas en llamadas.", "seconds_audio": 3.6, "seconds_wall": 2.836, "error": null}
+{"id": "ja-2b-048", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "それは今回のスコープ外です。", "seconds_audio": 2.4, "seconds_wall": 2.631, "error": null}
+{"id": "es-3-048", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "We need more people on this. Todos ya están agotados.", "seconds_audio": 4.08, "seconds_wall": 2.686, "error": null}
+{"id": "ja-3-048", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The Meeting Rant Long. In the end, I didn't have any decision.", "seconds_audio": 4.48, "seconds_wall": 2.747, "error": null}
+{"id": "zh-3-048", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The startup just raised a series A,固执好像有十个亿。", "seconds_audio": 4.56, "seconds_wall": 2.694, "error": null}
+{"id": "es-1a-049", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Honestly, this quarter was a total disaster.", "seconds_audio": 3.36, "seconds_wall": 2.735, "error": null}
+{"id": "ja-1a-049", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Let's grab lunch near the new jimushou.", "seconds_audio": 2.16, "seconds_wall": 2.716, "error": null}
+{"id": "es-1b-049", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "HR says the Aguinaldo goes out next week.", "seconds_audio": 2.8, "seconds_wall": 3.279, "error": null}
+{"id": "ja-1b-049", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I'm craving skimming after this long meeting.", "seconds_audio": 3.28, "seconds_wall": 3.059, "error": null}
+{"id": "es-2a-049", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Esa propuesta nos va a salir muy expensive.", "seconds_audio": 3.2, "seconds_wall": 2.694, "error": null}
+{"id": "ja-2a-049", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "その数字、どう見てもサスピシャスだよね。", "seconds_audio": 3.52, "seconds_wall": 2.759, "error": null}
+{"id": "es-2b-049", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Le di la K a la publicación del cliente.", "seconds_audio": 2.56, "seconds_wall": 2.684, "error": null}
+{"id": "ja-2b-049", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "次のマイルストーンは3月末です。", "seconds_audio": 2.88, "seconds_wall": 2.809, "error": null}
+{"id": "es-3-049", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The app crashed during the pitch. ¡Qué vergüenza con el cliente nuevo!", "seconds_audio": 4.4, "seconds_wall": 2.826, "error": null}
+{"id": "ja-3-049", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I need more coffee.昨日ほとんど寝てないんだよね。", "seconds_audio": 4.32, "seconds_wall": 2.697, "error": null}
+{"id": "zh-3-049", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I finished the slides last night. You can see where to adjust.", "seconds_audio": 4.0, "seconds_wall": 2.693, "error": null}
+{"id": "es-1a-050", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "We'll go over the numbers together. Tranquilo.", "seconds_audio": 2.88, "seconds_wall": 2.638, "error": null}
+{"id": "ja-1a-050", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Who's in charge of the... Kaikei?", "seconds_audio": 2.08, "seconds_wall": 2.632, "error": null}
+{"id": "es-1b-050", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I'm going to the Tianguis to grab lunch.", "seconds_audio": 2.4, "seconds_wall": 2.686, "error": null}
+{"id": "ja-1b-050", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "My manager says, Gai Sheng is part of everyone's job.", "seconds_audio": 4.16, "seconds_wall": 2.876, "error": null}
+{"id": "es-2a-050", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "No me gusta cómo quedó el logo. Está ugly.", "seconds_audio": 3.36, "seconds_wall": 2.756, "error": null}
+{"id": "ja-2a-050", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "部長の説明、全然コンベンセングじゃなかった。", "seconds_audio": 3.76, "seconds_wall": 2.597, "error": null}
+{"id": "es-2b-050", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Mi laptop se volvió a congelar en plena junta.", "seconds_audio": 3.28, "seconds_wall": 2.66, "error": null}
+{"id": "ja-2b-050", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "休み明けにキャッチアップしましょう", "seconds_audio": 2.32, "seconds_wall": 2.831, "error": null}
+{"id": "es-3-050", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "My mom is visiting this weekend, así que voy a estar desconectada el sábado.", "seconds_audio": 5.04, "seconds_wall": 2.779, "error": null}
+{"id": "ja-3-050", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The proposal looks good.細かいところは後で直します。", "seconds_audio": 4.24, "seconds_wall": 2.902, "error": null}
+{"id": "zh-3-050", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Our team won the hackathon.獎金有五萬塊。", "seconds_audio": 3.921, "seconds_wall": 2.808, "error": null}
+{"id": "ko-1a-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "He starts at 3, so please don't be late.", "seconds_audio": 3.12, "seconds_wall": 2.205, "error": null}
+{"id": "ko-1b-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "Let's grab Dōkboki after work today.", "seconds_audio": 2.08, "seconds_wall": 1.053, "error": null}
+{"id": "ko-2a-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "엄브렐라 챙겼어? 밖에 비 엄청 와", "seconds_audio": 3.36, "seconds_wall": 1.09, "error": null}
+{"id": "ko-2b-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "내일 미팅 몇 시야? 나 오전에 병원 가야 돼.", "seconds_audio": 3.44, "seconds_wall": 1.15, "error": null}
+{"id": "ko-3-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "보고서 초안은 다 썼는데, I still need the numbers from finance.", "seconds_audio": 4.48, "seconds_wall": 1.32, "error": null}
+{"id": "ko-1a-002", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "There, I have to send the final report to the client.", "seconds_audio": 3.52, "seconds_wall": 1.569, "error": null}
+{"id": "ko-1b-002", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "I packed kimbap for the drive to the office retreat.", "seconds_audio": 3.04, "seconds_wall": 1.693, "error": null}
+{"id": "ko-2a-002", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "랜드로드가 다음 달부터 월세 또 올린대.", "seconds_audio": 3.6, "seconds_wall": 1.516, "error": null}
+{"id": "ko-2b-002", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "이 숫자들 오늘까지 한 번만 체크해 주세요.", "seconds_audio": 3.6, "seconds_wall": 1.56, "error": null}
+{"id": "ko-3-002", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "고객이 가격을 다시 물어봤어. So can you send the updated court?", "seconds_audio": 5.04, "seconds_wall": 1.533, "error": null}
+{"id": "ko-1a-003", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "Honestly, Don is the only thing they care about.", "seconds_audio": 3.6, "seconds_wall": 1.45, "error": null}
+{"id": "ko-1b-003", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "Nothing beats a bowl of sundubu-chigae on a cold day.", "seconds_audio": 3.28, "seconds_wall": 1.504, "error": null}
+{"id": "ko-2a-003", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "로이어한테 계약서 먼저 보내주세요. 검토 받게요.", "seconds_audio": 3.68, "seconds_wall": 1.463, "error": null}
+{"id": "ko-2b-003", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "어제 보낸 디자인 시안 컨펌 받았어요?", "seconds_audio": 2.72, "seconds_wall": 1.476, "error": null}
+{"id": "ko-3-003", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "내일 출장 가야 돼서 I wanna make the stand up.", "seconds_audio": 3.52, "seconds_wall": 1.602, "error": null}
+{"id": "ko-1a-004", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "Um, 고객 just called about the delayed shipment.", "seconds_audio": 3.28, "seconds_wall": 1.744, "error": null}
+{"id": "ko-1b-004", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "The client dinner is at a 삼겹살 place near the office.", "seconds_audio": 3.6, "seconds_wall": 1.521, "error": null}
+{"id": "ko-2a-004", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "커스터머 쪽에서 아직 답장이 하나도 없어요.", "seconds_audio": 3.6, "seconds_wall": 1.415, "error": null}
+{"id": "ko-2b-004", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "팀장님이 내일까지 기획안에 피드백 주실 거예요.", "seconds_audio": 3.76, "seconds_wall": 1.411, "error": null}
+{"id": "ko-3-004", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "점심 먹고 회의실로 와. We'll go over the deck together.", "seconds_audio": 3.84, "seconds_wall": 1.447, "error": null}
+{"id": "ko-1a-005", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "Keyakusa is still sitting on my desk unsigned.", "seconds_audio": 3.12, "seconds_wall": 1.484, "error": null}
+{"id": "ko-1b-005", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "We ordered Chimec to celebrate the launch.", "seconds_audio": 2.64, "seconds_wall": 1.517, "error": null}
+{"id": "ko-2a-005", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "웨어하우스의 재고 지금 얼마나 남았는지 알아요?", "seconds_audio": 3.921, "seconds_wall": 1.492, "error": null}
+{"id": "ko-2b-005", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "이번 데드라인은 진짜 너무 빡빡한 것 같아요", "seconds_audio": 3.76, "seconds_wall": 1.472, "error": null}
+{"id": "ko-3-005", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "이번 달 매출이 많이 떨어졌어. So, we need a new plan.", "seconds_audio": 4.48, "seconds_wall": 1.487, "error": null}
+{"id": "ko-1a-006", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "Wait, 비밀번호 for the shared drive changed again?", "seconds_audio": 3.76, "seconds_wall": 1.517, "error": null}
+{"id": "ko-1b-006", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "After that long flight, I just want Kinchitsuge.", "seconds_audio": 4.16, "seconds_wall": 1.484, "error": null}
+{"id": "ko-2a-006", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "아카운텐트가 세금 서류 다시 보내달래.", "seconds_audio": 3.12, "seconds_wall": 1.478, "error": null}
+{"id": "ko-2b-006", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "갑자기 비와서 오늘 저녁 약속 캔슬됐어.", "seconds_audio": 3.6, "seconds_wall": 1.566, "error": null}
+{"id": "ko-3-006", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "비밀번호를 까먹어서 I'm rocked out of my account.", "seconds_audio": 4.08, "seconds_wall": 1.467, "error": null}
+{"id": "ko-1a-007", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "Mayor, it must be somewhere in this office.", "seconds_audio": 2.96, "seconds_wall": 1.495, "error": null}
+{"id": "ko-1b-007", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "My mom always makes 미역국 on my birthday.", "seconds_audio": 2.88, "seconds_wall": 1.704, "error": null}
+{"id": "ko-2a-007", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "컨트랙트 조건이 좀 이상한 것 같아요", "seconds_audio": 3.12, "seconds_wall": 1.539, "error": null}
+{"id": "ko-2b-007", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "코드 리뷰 끝나면 바로 스테이징에 배포할게요.", "seconds_audio": 3.12, "seconds_wall": 1.536, "error": null}
+{"id": "ko-3-007", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "계약서에 서명했으니까 we can start on Monday.", "seconds_audio": 3.12, "seconds_wall": 1.446, "error": null}
+{"id": "ko-1a-008", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "Our 예산 got cut by 20% this quarter.", "seconds_audio": 3.44, "seconds_wall": 1.613, "error": null}
+{"id": "ko-1b-008", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "Can we get 짜상면 delivered to the office?", "seconds_audio": 2.8, "seconds_wall": 1.45, "error": null}
+{"id": "ko-2a-008", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "리시트 꼭 챙겨와요. 경비 처리해야 하니까.", "seconds_audio": 3.6, "seconds_wall": 1.557, "error": null}
+{"id": "ko-2b-008", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "발표 슬라이드 아직 몇 장 남았어 도와줄까", "seconds_audio": 3.28, "seconds_wall": 1.445, "error": null}
+{"id": "ko-3-008", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "엄마가 김치 보내주셨어. So come over for dinner.", "seconds_audio": 3.6, "seconds_wall": 1.594, "error": null}
+{"id": "ko-1a-009", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "The Yong Su Jung for the client dinner is in my bag.", "seconds_audio": 2.96, "seconds_wall": 1.463, "error": null}
+{"id": "ko-1b-009", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "In summer, the whole team goes out for naengmyeon.", "seconds_audio": 2.88, "seconds_wall": 1.554, "error": null}
+{"id": "ko-2a-009", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "샐러리 협상은 다음주 월요일에 하기로 했어요.", "seconds_audio": 3.28, "seconds_wall": 1.479, "error": null}
+{"id": "ko-2b-009", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "lang", "text": "회의록 업데이트에서 오늘 안에 팀에 공유해 주세요.", "seconds_audio": 3.44, "seconds_wall": 1.524, "error": null}
