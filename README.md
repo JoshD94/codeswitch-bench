@@ -4,7 +4,7 @@ Frontier AI Evals Hackathon at Cornell, Voice track (December 5, 2026).
 
 Speech-to-text models score about 98% word accuracy, but they still miss the one word that matters when a speaker switches language mid-sentence: "i wanna go 洗澡 now", "meeting-nya di-reschedule ya". This eval tests that on real speech.
 
-Results: [codeswitch-bench.vercel.app](https://codeswitch-bench.vercel.app) (source in [`web/`](web/README.md)).
+Results: [codeswitch-bench.vercel.app](https://codeswitch-bench.vercel.app), dev copy on Cloudflare Pages at [codeswitch-bench.pages.dev](https://codeswitch-bench.pages.dev) (source in [`web/`](web/README.md)).
 
 ## What it tests
 
@@ -48,7 +48,9 @@ Joshua Dirga, Enzo Hiu, Chimdi Ejiogu, Junghoon Kim
 
 ## Human voice recorder
 
-`recorder/` is a phone-friendly Vercel app (https://codeswitch-recorder.vercel.app) where speakers record the 50 human sentences per language (ids 001–010 of each category). Clips go to a private Vercel Blob store as `human/<lang>/<id>.<ext>` with a `<id>.json` sidecar holding the speaker name.
+`recorder/` is a phone-friendly Vercel app (https://codeswitch-recorder.vercel.app, dev copy at https://codeswitch-recorder.pages.dev) where speakers record the 50 human sentences per language (ids 001–010 of each category). Clips go to a private Vercel Blob store as `human/<lang>/<id>.<ext>` with a `<id>.json` sidecar holding the speaker name.
+
+`scripts/deploy-cloudflare [web|recorder|all]` builds and deploys both apps to the personal Cloudflare Pages projects `codeswitch-bench` and `codeswitch-recorder`. Pages Functions in `recorder/functions/api/` mirror `recorder/api/` and sign Vercel Blob client tokens with the same store (`BLOB_READ_WRITE_TOKEN` is a Pages secret); `web/functions/audio/` adds byte-range replies that iPhone Safari needs for audio.
 
 Pull everything (needs `BLOB_READ_WRITE_TOKEN` in `.env`, plus `ffmpeg` and `curl`):
 

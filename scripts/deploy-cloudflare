@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+root="$(cd "$(dirname "$0")/.." && pwd)"
+export CLOUDFLARE_ACCOUNT_ID="${CLOUDFLARE_ACCOUNT_ID:-b2cb6710df5c0f4a84741bf194dd364d}"
+export CLOUDFLARE_API_TOKEN="${CLOUDFLARE_API_TOKEN:-$(cat ~/.config/agent-setup/secrets/personal/cloudflare-api-token)}"
+what="${1:-all}"
+if [[ "$what" == all || "$what" == web ]]; then
+  (cd "$root/web" && npm run build && npx wrangler@4 pages deploy dist --project-name codeswitch-bench --branch main --commit-dirty=true)
+fi
+if [[ "$what" == all || "$what" == recorder ]]; then
+  (cd "$root/recorder" && npm run build && npx wrangler@4 pages deploy dist --project-name codeswitch-recorder --branch main --commit-dirty=true)
+fi

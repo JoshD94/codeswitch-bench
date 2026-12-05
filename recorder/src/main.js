@@ -1,6 +1,6 @@
 import { upload } from "@vercel/blob/client";
 
-const AI_AUDIO = "https://codeswitch-bench.vercel.app/audio/tts";
+const AI_AUDIO = "https://codeswitch-bench.pages.dev/audio/tts";
 const LANGS = [
   ["id", "Indonesian", "Bahasa Indonesia"],
   ["ko", "Korean", "한국어"],
