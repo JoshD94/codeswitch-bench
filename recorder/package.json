@@ -1,0 +1,17 @@
+{
+  "name": "codeswitch-recorder",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build-tasks": "node build-tasks.mjs",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}

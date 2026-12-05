@@ -26,3 +26,13 @@ Each clip passes or fails on its switched key phrase, checked by code against a 
 ## Team
 
 Joshua Dirga, Enzo Hiu, Chimdi Ejiogu, Junghoon Kim
+
+## Human voice recorder
+
+`recorder/` is a phone-friendly Vercel app (https://codeswitch-recorder.vercel.app) where speakers record the 50 human sentences per language (ids 001–010 of each category). Clips go to a private Vercel Blob store as `human/<lang>/<id>.<ext>` with a `<id>.json` sidecar holding the speaker name.
+
+Pull everything (needs `BLOB_READ_WRITE_TOKEN` in `.env`, plus `ffmpeg` and `curl`):
+
+    python3 scripts/pull_human.py
+
+Result: `audio/human/<lang>/<id>.wav` (16 kHz mono), `<id>.json` sidecars, originals in `audio/human/_raw/`.
