@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speech Model Landscape</title>
+<style>
+:root {
+  --ad-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Ubuntu, "Helvetica Neue", Arial, sans-serif;
+  --ad-text-small: 12px; --ad-text-body: 13px; --ad-text-title: 15px; --ad-text-heading: 19px; --ad-text-number: 24px;
+  --ad-control-h: 36px; --ad-row-h: 36px; --ad-pad: 16px; --ad-nest: 4px; --ad-gap: 8px;
+  --ad-ease: cubic-bezier(0.22, 1, 0.36, 1); --ad-dur: 220ms;
+  --ad-radius-control: 12px; --ad-radius-item: 8px; --ad-radius-card: 16px; --ad-radius-small: 4px;
+  --ad-page: #0c0c0c; --ad-surface: #161616; --ad-fill: #222222; --ad-fill-strong: #444444;
+  --ad-ink-muted: #b1b1b1; --ad-ink: #eeeeee; --ad-sel: #444444;
+  --ad-brand: #3c6fe0; --ad-brand-ink: #ffffff; --ad-brand-soft: #1d2638; --ad-brand-soft-ink: #b5cefe;
+  --ad-danger: #e8867c; --ad-success: #7cc59a;
+  --ad-shadow-card: 0 1px 2px rgba(0,0,0,.088), 0 2px 10px rgba(0,0,0,.077);
+  --ad-shadow-sel: 0 1px 2px rgba(0,0,0,.176), 0 2px 8px rgba(0,0,0,.132);
+}
+.light {
+  --ad-page: #fafafa; --ad-surface: #ffffff; --ad-fill: #f1f1f1; --ad-fill-strong: #d9d9d9;
+  --ad-ink-muted: #5d5d5d; --ad-ink: #181818; --ad-sel: #ffffff;
+  --ad-brand-soft: #f0f5ff; --ad-brand-soft-ink: #3462c7;
+  --ad-danger: #bb4337; --ad-success: #287a4b;
+  --ad-shadow-card: 0 1px 2px rgba(24,24,24,.04), 0 2px 10px rgba(24,24,24,.035);
+  --ad-shadow-sel: 0 1px 2px rgba(24,24,24,.08), 0 2px 8px rgba(24,24,24,.06);
+}
+@supports (corner-shape: squircle) {
+  :root { --ad-radius-control: 18px; --ad-radius-item: 14px; --ad-radius-card: 22px; --ad-radius-small: 6px; }
+  * { corner-shape: squircle; }
+}
+* { box-sizing: border-box; }
+html { background: var(--ad-page); }
+body {
+  margin: 0; background: var(--ad-page); color: var(--ad-ink); font-family: var(--ad-font);
+  font-size: var(--ad-text-body); line-height: 1.5; font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum", "ss01"; -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration-color: var(--ad-fill-strong); text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--ad-ink-muted); }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 24px 16px 64px; }
+.top { display: flex; align-items: center; gap: var(--ad-gap); flex-wrap: wrap; margin-bottom: 20px; }
+h1 { font-size: var(--ad-text-heading); font-weight: 600; margin: 0; flex: 1 1 auto; }
+h2 { font-size: var(--ad-text-title); font-weight: 600; margin: 0 0 12px; }
+h3 { font-size: var(--ad-text-body); font-weight: 600; margin: 0 0 6px; }
+p { margin: 0 0 10px; }
+.muted { color: var(--ad-ink-muted); }
+.icon-btn {
+  width: var(--ad-control-h); height: var(--ad-control-h); border: 0; border-radius: var(--ad-radius-control);
+  background: var(--ad-fill); color: var(--ad-ink); display: grid; place-items: center; cursor: pointer;
+  transition: background-color var(--ad-dur) var(--ad-ease), transform 150ms var(--ad-ease);
+}
+.icon-btn:hover, .icon-btn:focus-visible { background: var(--ad-fill-strong); outline: none; }
+.icon-btn:active { transform: scale(.97); }
+svg.f { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.seg {
+  position: relative; display: inline-flex; padding: var(--ad-nest); gap: 0; background: var(--ad-fill);
+  border-radius: var(--ad-radius-control); max-width: 100%; overflow-x: auto; scrollbar-width: none;
+}
+.seg::-webkit-scrollbar { display: none; }
+.seg .pill {
+  position: absolute; top: var(--ad-nest); bottom: var(--ad-nest); left: 0; width: 0;
+  background: var(--ad-sel); border-radius: calc(var(--ad-radius-control) - var(--ad-nest)); box-shadow: var(--ad-shadow-sel);
+  transition: transform var(--ad-dur) var(--ad-ease), width var(--ad-dur) var(--ad-ease);
+}
+.seg button {
+  position: relative; z-index: 1; height: calc(var(--ad-control-h) - 2 * var(--ad-nest)); padding: 0 14px; border: 0;
+  background: transparent; color: var(--ad-ink-muted); font: inherit; cursor: pointer; white-space: nowrap;
+  border-radius: calc(var(--ad-radius-control) - var(--ad-nest)); transition: color var(--ad-dur) var(--ad-ease);
+}
+.seg button[aria-selected="true"] { color: var(--ad-ink); }
+.seg button:hover { color: var(--ad-ink); }
+.seg button:focus-visible { outline: none; background: var(--ad-fill-strong); }
+.panel[hidden] { display: none; }
+.card { background: var(--ad-surface); border-radius: var(--ad-radius-card); box-shadow: var(--ad-shadow-card); padding: var(--ad-pad); }
+.stack { display: grid; gap: 16px; }
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.metric .n { font-size: var(--ad-text-number); font-weight: 600; line-height: 1.2; }
+.metric .l { color: var(--ad-ink-muted); }
+.tablewrap { overflow-x: auto; margin: 0 calc(-1 * var(--ad-pad)); padding: 0 var(--ad-nest); }
+table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 980px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px; }
+th { color: var(--ad-ink-muted); font-weight: 400; white-space: nowrap; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+tbody tr { transition: background-color 0ms; }
+tbody tr:hover td { background: var(--ad-fill); }
+tbody tr td:first-child { border-radius: var(--ad-radius-item) 0 0 var(--ad-radius-item); }
+tbody tr td:last-child { border-radius: 0 var(--ad-radius-item) var(--ad-radius-item) 0; }
+.name { font-weight: 500; white-space: nowrap; }
+.model { color: var(--ad-ink-muted); white-space: nowrap; }
+.st { display: inline-flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+.st i { width: 6px; height: 6px; border-radius: 50%; display: inline-block; transform: translateY(-1px); flex: none; }
+.st.yes i { background: var(--ad-success); }
+.st.part i { background: var(--ad-ink-muted); }
+.st.no i { background: var(--ad-danger); }
+.st.unk i { background: var(--ad-fill-strong); }
+.note { color: var(--ad-ink-muted); max-width: 360px; }
+.chip {
+  display: inline-block; padding: 0 8px; border-radius: var(--ad-radius-item); background: var(--ad-brand-soft);
+  color: var(--ad-brand-soft-ink); font-size: var(--ad-text-small); line-height: 20px; white-space: nowrap; margin-left: 6px;
+}
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; }
+.step { background: var(--ad-fill); border-radius: var(--ad-radius-item); padding: 12px; }
+.step .k { color: var(--ad-ink-muted); font-size: var(--ad-text-small); }
+ul.plain { margin: 0; padding-left: 18px; }
+ul.plain li { margin: 0 0 6px; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; background: var(--ad-fill); padding: 1px 5px; border-radius: var(--ad-radius-small); }
+.where td:first-child { white-space: nowrap; font-weight: 500; }
+@media (prefers-reduced-motion: reduce) { .seg .pill, .icon-btn { transition: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <h1>Speech model landscape</h1>
+    <button class="icon-btn" id="theme" aria-label="Switch theme" title="Switch theme">
+      <svg class="f" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </div>
+
+  <div class="seg" role="tablist" id="tabs" style="margin-bottom:16px">
+    <span class="pill" aria-hidden="true"></span>
+    <button role="tab" aria-selected="true" data-p="stt">Speech to text</button>
+    <button role="tab" aria-selected="false" data-p="tts">Text to speech</button>
+    <button role="tab" aria-selected="false" data-p="open">Open models</button>
+    <button role="tab" aria-selected="false" data-p="stack">Eval stack</button>
+  </div>
+
+  <section class="panel" id="p-stt">
+    <div class="stack">
+      <div class="metrics">
+        <div class="card metric"><div class="n">$0.04–0.96</div><div class="l">Per audio hour, batch</div></div>
+        <div class="card metric"><div class="n">8</div><div class="l">Vendors with documented code-switching</div></div>
+        <div class="card metric"><div class="n">≈ $2</div><div class="l">Our whole eval run, all APIs</div></div>
+      </div>
+      <div class="card">
+        <div class="tablewrap"><table id="t-stt"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="p-tts" hidden>
+    <div class="stack">
+      <div class="metrics">
+        <div class="card metric"><div class="n">2</div><div class="l">Vendors that document one voice across a language switch</div></div>
+        <div class="card metric"><div class="n">2</div><div class="l">Shut down: PlayHT, Hume Octave</div></div>
+        <div class="card metric"><div class="n">≈ $0.20</div><div class="l">To voice 40 sentences on ElevenLabs v4</div></div>
+      </div>
+      <div class="card">
+        <div class="tablewrap"><table id="t-tts"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="p-open" hidden>
+    <div class="stack">
+      <div class="card">
+        <div class="tablewrap"><table id="t-open"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="p-stack" hidden>
+    <div class="stack">
+      <div class="metrics">
+        <div class="card metric"><div class="n">≈ 11 min</div><div class="l">Audio: 40 clips × 8 s, human + TTS twin</div></div>
+        <div class="card metric"><div class="n">≈ 4 h</div><div class="l">Billed audio: 12 APIs × 2 hint modes</div></div>
+        <div class="card metric"><div class="n">≈ $1–2</div><div class="l">API cost, inside free credits</div></div>
+        <div class="card metric"><div class="n">CPU</div><div class="l">deli: i7-11850H, 16 threads, 30 GB</div></div>
+      </div>
+
+      <div class="card">
+        <h2>Short answer</h2>
+        <p>The commercial models only exist in the cloud, so for them you just upload short audio files over an API. Our audio is tiny (about 11 minutes), so cost and compute are not the bottleneck. Accuracy differences are the whole story.</p>
+        <p>Local models are a good extra column for the leaderboard. deli can run the small ones on CPU. Anything 7B and up goes on Modal (sponsor credits) for a GPU.</p>
+        <p class="muted">Audio and cost numbers are estimates from the planned clip count and list prices, not measured.</p>
+      </div>
+
+      <div class="card">
+        <h2>Pipeline</h2>
+        <div class="flow">
+          <div class="step"><div class="k">1 · Tasks</div><h3>tasks.jsonl + clips</h3><div class="muted">16 kHz mono WAV. Each task: reference text, language pair, key phrase with accepted spellings, source (human or TTS).</div></div>
+          <div class="step"><div class="k">2 · Synthetic twin</div><h3>Same sentences via TTS</h3><div class="muted">ElevenLabs v4 and Azure multilingual. Shows the gap between synthetic and real speech.</div></div>
+          <div class="step"><div class="k">3 · Runner</div><h3>One adapter per model</h3><div class="muted">About 20 lines each. Async, 4 requests at a time per vendor. Caches every raw response to disk, so reruns cost nothing.</div></div>
+          <div class="step"><div class="k">4 · Grader</div><h3>Pure code, no LLM</h3><div class="muted">Normalise, then key phrase pass or fail. Mixed error rate second: CER on Chinese characters, WER on Latin words.</div></div>
+          <div class="step"><div class="k">5 · Report</div><h3>results.csv → chart</h3><div class="muted">Pass rate per model with bootstrap intervals, split by human vs TTS and hint vs no hint.</div></div>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <h2>Where each part runs</h2>
+          <table class="where" style="min-width:0">
+            <tbody>
+              <tr><td>Laptop</td><td>Harness, all API calls, grading, report. Any laptop works.</td></tr>
+              <tr><td>deli</td><td>Small local models on CPU over SSH: Whisper large-v3-turbo (faster-whisper int8), SenseVoice Small, Fun-ASR-MLT-Nano, Qwen3-ASR 0.6B, Omnilingual CTC 300M.</td></tr>
+              <tr><td>Modal</td><td>GPU models: Whisper large-v3, Qwen3-ASR 1.7B, Qwen2.5-Omni 7B. One function per model, pay per second.</td></tr>
+              <tr><td>Skip</td><td>deli's MX450 has 2 GB and no driver. Too small to be worth setting up today.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card">
+          <h2>Suggested lineup</h2>
+          <ul class="plain">
+            <li><b>Sponsors:</b> ElevenLabs Scribe v3, OpenAI gpt-transcribe</li>
+            <li><b>Code-switching claims to test:</b> Gemini 3.5 Transcribe, Deepgram Nova-3 multi, AssemblyAI, Soniox v6, Speechmatics Melia, Azure MAI-Transcribe-2</li>
+            <li><b>Baseline:</b> Whisper large-v3-turbo on Groq, the same weights run locally</li>
+            <li><b>Local, Asian-language focus:</b> Qwen3-ASR, Fun-ASR-MLT-Nano (covers Indonesian), SenseVoice (Mandarin only)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <h2>Grader details that matter</h2>
+          <ul class="plain">
+            <li>Unicode NFKC, lowercase, strip punctuation</li>
+            <li>Collapse hyphens and spaces: di-reschedule = direschedule = di reschedule</li>
+            <li>Traditional → simplified Chinese with OpenCC before matching</li>
+            <li>Accept pinyin for Chinese key phrases via pypinyin, with tones stripped</li>
+            <li>Write accepted spellings before any model runs, and commit them first</li>
+            <li>Run every model with and without a language hint</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Tools</h2>
+          <ul class="plain">
+            <li><code>uv</code> for the Python env, one <code>pyproject.toml</code></li>
+            <li>Vendor SDKs or <code>httpx</code> + <code>asyncio</code></li>
+            <li><code>jiwer</code>, <code>opencc</code>, <code>pypinyin</code>, <code>pandas</code></li>
+            <li><code>ffmpeg</code> to convert phone recordings to 16 kHz mono WAV</li>
+            <li><code>faster-whisper</code>, <code>funasr</code>, <code>qwen-asr</code> for local models</li>
+            <li>First, check the template repo and hosted platform in the hackathon portal, and match its task format so judges can rerun it</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+const Y = ["yes", "Documented"], P = ["part", "Partial"], N = ["no", "No"], U = ["unk", "Unverified"];
+const st = s => `<span class="st ${s[0]}"><i aria-hidden="true"></i>${s[1]}</span>`;
+const src = u => u ? `<a href="https://${u}" target="_blank" rel="noopener">${u.split("/")[0]}</a>` : "";
+const sp = '<span class="chip">Sponsor</span>';
+
+const STT = [
+  ["ElevenLabs" + sp, "Scribe v3", "0.20", "0.22", "4.5 h batch + 2.5 h live", Y, "secondary_language_codes; Live multilang_mode for mid-sentence switches", "elevenlabs.io/pricing/api"],
+  ["OpenAI" + sp, "gpt-transcribe", "0.27", "1.02", "Hackathon credits", P, "Takes a languages list and returns detected languages. gpt-4o-transcribe and whisper-1 shut down Feb 26, 2027", "developers.openai.com/api/docs/pricing"],
+  ["Google Gemini", "gemini-3.5-transcribe", "≈0.30", "≈0.54", "AI Studio free tier", Y, "Docs say it handles switches within and between sentences, 85+ locales", "aistudio.google.com/docs/pricing"],
+  ["Deepgram", "Nova-3 multilingual", "0.31", "0.35", "$200, no card", Y, "language=multi follows mid-conversation switches, zh and id included", "deepgram.com/pricing"],
+  ["AssemblyAI", "STT-3.7", "0.21", "0.30", "$50", Y, "32 languages with language_detection; claims best code-switched WER (its own number)", "assemblyai.com/pricing"],
+  ["Soniox", "stt-async-v6", "0.10", "0.12", "Signup credits", Y, "Tags each token with its language; 60+ languages", "soniox.com/pricing"],
+  ["Speechmatics", "Melia 1", "0.24", "0.40", "$100, 12 months", Y, "Melia and Oak switch with no language set up front", "speechmatics.com/pricing"],
+  ["Microsoft Azure", "MAI-Transcribe-2", "0.10 promo", "1.00", "5 h/mo", Y, "Multilingual by default, 60 languages; Hinglish and Spanglish named", "azure.microsoft.com/pricing/details/cognitive-services/speech-services"],
+  ["Gladia", "Solaria-1", "€0.27", "€0.47", "€50, 1 year", Y, "code_switching: true, Solaria-1 only", "gladia.io/pricing"],
+  ["AWS Transcribe", "Standard", "0.36", "0.60", "60 min/mo, 12 months", P, "IdentifyMultipleLanguages with 2–5 candidates", "aws.amazon.com/transcribe/pricing"],
+  ["Google Cloud", "Chirp 3", "0.96", "0.96", "60 min/mo", P, "Auto language picks the dominant one; no code-switching claim", "cloud.google.com/speech-to-text/pricing"],
+  ["Mistral", "Voxtral Mini Transcribe 3", "0.21", "0.48", "Unverified", U, "Preview; context biasing", "mistral.ai/news/voxtral-3"],
+  ["Alibaba", "qwen3-asr-flash", "0.126", "—", "Unverified", U, "Mixed-language recognition listed, unclear scope", "alibabacloud.com/help/en/model-studio/qwen3-asr-flash"],
+  ["Groq", "Whisper large-v3-turbo", "0.04", "—", "Rate-limited free tier", N, "One language per 30 s window. Good baseline", "console.groq.com/docs/speech-to-text"],
+  ["Rev.ai", "Reverb", "0.30", "—", "5 h", U, "Not documented", "rev.ai/pricing"],
+  ["xAI", "Grok STT", "0.10", "0.20", "Unverified", U, "New, little documentation", "docs.x.ai/developers/pricing"],
+];
+const TTS = [
+  ["ElevenLabs" + sp, "eleven_v4", "$80", "10K chars/mo", P, "Docs say v4 stays consistent across language switches; mid-sentence not documented", "elevenlabs.io/pricing/api"],
+  ["Microsoft Azure", "Multilingual / Dragon HD", "$15–22", "0.5M chars/mo", Y, "Multilingual voices pick the language from the text; <lang> tag sets accent", "learn.microsoft.com/azure/ai-services/speech-service"],
+  ["Soniox", "tts-rt-v2", "$0.70 / hour", "Unverified", Y, "Mixed-language input spoken as one utterance in one voice", "soniox.com/text-to-speech/features/language-mixing"],
+  ["OpenAI" + sp, "gpt-4o-mini-tts", "≈$12 / 1M audio tokens", "Hackathon credits", U, "Likely works, not documented", "developers.openai.com/api/docs/pricing"],
+  ["Google Gemini", "3.8 Flash TTS", "≈$0.81 / hour", "Free tier", U, "Price doubles Jan 1, 2027", "aistudio.google.com/docs/pricing"],
+  ["Google Cloud", "Chirp 3 HD, Polyglot", "$16–30", "1M chars/mo", U, "Polyglot is the multilingual voice line", "cloud.google.com/text-to-speech/pricing"],
+  ["Cartesia", "Sonic 3.6", "$38–65", "20K credits", P, "Hinglish and Taglish only; one language per request otherwise", "cartesia.ai/pricing"],
+  ["AWS Polly", "Generative", "$30", "Unverified", P, "Each voice has one language; a few bilingual voices", "aws.amazon.com/polly/pricing"],
+  ["Deepgram", "Flux TTS / Aura-2", "$30–45", "$200 credit", P, "Aura-2: English–Spanish only", "deepgram.com/pricing"],
+  ["Inworld", "TTS-2", "$15–25", "≈70 min", U, "", "inworld.ai/pricing"],
+  ["Mistral", "Voxtral Mini TTS 3", "$13", "Unverified", U, "", "mistral.ai/news/voxtral-3"],
+  ["MiniMax", "speech-2.8-hd", "$60–100", "Unverified", U, "", "platform.minimax.io/docs/pricing/overview"],
+  ["Fish Audio", "s3-pro", "$15 / 1M bytes", "Free tier, fair use", U, "Billed per byte: Chinese costs about 3× per character", "docs.fish.audio"],
+  ["xAI", "Grok TTS", "$15", "Unverified", U, "", "docs.x.ai"],
+  ["PlayHT", "—", "—", "—", N, "Shut down Dec 31, 2025", ""],
+  ["Hume", "Octave", "—", "—", N, "Sunset Nov 13, 2026", ""],
+];
+const OPEN = [
+  ["Fun-ASR-MLT-Nano", "STT", "0.8B", "Apache-2.0", "Small", "deli CPU", Y, "31 languages incl. id, ms, tl; claims mixed recognition"],
+  ["Qwen3-ASR 0.6B / 1.7B", "STT", "0.9B / 2.4B", "Apache-2.0", "≈5 GB", "deli CPU / Modal", P, "52 languages incl. id; auto language ID; no code-switching claim"],
+  ["Whisper large-v3-turbo", "STT", "809M", "MIT", "≈6 GB", "deli CPU", N, "One language per 30 s window; tends to translate"],
+  ["Whisper large-v3", "STT", "1.55B", "Apache-2.0", "≈10 GB", "Modal", N, "Same weakness, covers zh, id, es"],
+  ["SenseVoice Small", "STT", "≈240M", "FunASR licence", "<2 GB", "deli CPU", P, "zh, yue, en, ja, ko; no id"],
+  ["Paraformer-zh", "STT", "≈220M", "Apache-2.0", "Small", "deli CPU", P, "zh-en focused, very fast"],
+  ["Omnilingual ASR", "STT", "0.3B–7.8B", "Apache-2.0", "2–17 GB", "deli / Modal", N, "1,600+ languages, one language per file"],
+  ["Qwen2.5-Omni-7B", "STT", "10.7B", "Qwen licence", "≈22 GB", "Modal", U, "Promptable audio LLM"],
+  ["Parakeet-TDT-0.6B-v3", "STT", "627M", "CC-BY-4.0", "2–4 GB", "—", N, "European languages only, no zh or id"],
+  ["Voxtral Mini / Small", "STT", "4.7B / 24B", "Apache-2.0", "10–55 GB", "—", N, "No zh or id in open releases"],
+  ["Qwen3-TTS", "TTS", "0.6B / 2B", "Apache-2.0", "2–6 GB", "Modal", P, "10 languages, no id; Auto language mode"],
+  ["CosyVoice3", "TTS", "0.5B", "Apache-2.0", "≈3 GB", "Modal", U, "Cross-lingual cloning, zh dialects"],
+  ["Chatterbox Multilingual", "TTS", "≈0.5B", "MIT", "≈3 GB", "Modal", U, "23 languages incl. ms, zh"],
+  ["F5-TTS", "TTS", "≈336M", "CC-BY-NC-4.0", "≈3 GB", "Modal", U, "zh+en trained"],
+  ["Kokoro-82M", "TTS", "82M", "Apache-2.0", "<1 GB", "deli CPU", N, "One language per voice"],
+];
+
+function render(id, head, rows, cell) {
+  const t = document.getElementById(id);
+  t.innerHTML = "<thead><tr>" + head.map(h => `<th${h[1] ? ' class="num"' : ""}>${h[0]}</th>`).join("") + "</tr></thead><tbody>" +
+    rows.map(r => "<tr>" + cell(r).map((c, i) => `<td${head[i][1] ? ' class="num"' : ""}${head[i][2] ? ` class="${head[i][2]}"` : ""}>${c}</td>`).join("") + "</tr>").join("") + "</tbody>";
+}
+render("t-stt",
+  [["Vendor", 0, "name"], ["Model", 0, "model"], ["Batch $/hr", 1], ["Live $/hr", 1], ["Free tier"], ["Code-switching"], ["Notes", 0, "note"], ["Source"]],
+  STT, r => [r[0], r[1], r[2], r[3], r[4], st(r[5]), r[6], src(r[7])]);
+render("t-tts",
+  [["Vendor", 0, "name"], ["Model", 0, "model"], ["Price per 1M chars", 1], ["Free tier"], ["Mixed language, one voice"], ["Notes", 0, "note"], ["Source"]],
+  TTS, r => [r[0], r[1], r[2], r[3], st(r[4]), r[5], src(r[6])]);
+render("t-open",
+  [["Model", 0, "name"], ["Type"], ["Params", 1], ["Licence"], ["VRAM", 1], ["Run on"], ["Code-switching"], ["Notes", 0, "note"]],
+  OPEN, r => [r[0], r[1], r[2], r[3], r[4], r[5], st(r[6]), r[7]]);
+
+const tabs = document.getElementById("tabs"), pill = tabs.querySelector(".pill");
+const btns = [...tabs.querySelectorAll("button")];
+function movePill(b) { pill.style.width = b.offsetWidth + "px"; pill.style.transform = `translateX(${b.offsetLeft}px)`; }
+function show(b) {
+  btns.forEach(x => x.setAttribute("aria-selected", x === b));
+  document.querySelectorAll(".panel").forEach(p => p.hidden = p.id !== "p-" + b.dataset.p);
+  movePill(b);
+  try { localStorage.setItem("landscape-tab", b.dataset.p); } catch (e) {}
+}
+btns.forEach(b => b.addEventListener("click", () => show(b)));
+tabs.addEventListener("keydown", e => {
+  const i = btns.indexOf(document.activeElement);
+  if (i < 0 || !["ArrowLeft", "ArrowRight"].includes(e.key)) return;
+  const n = btns[(i + (e.key === "ArrowRight" ? 1 : btns.length - 1)) % btns.length];
+  n.focus(); show(n);
+});
+let saved = null; try { saved = localStorage.getItem("landscape-tab"); } catch (e) {}
+pill.style.transition = "none";
+show(btns.find(b => b.dataset.p === saved) || btns[0]);
+requestAnimationFrame(() => requestAnimationFrame(() => pill.style.transition = ""));
+addEventListener("resize", () => movePill(btns.find(b => b.getAttribute("aria-selected") === "true")));
+document.getElementById("theme").addEventListener("click", () => {
+  document.documentElement.classList.toggle("light");
+  try { localStorage.setItem("landscape-theme", document.documentElement.classList.contains("light") ? "light" : "dark"); } catch (e) {}
+});
+try { if (localStorage.getItem("landscape-theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}
+</script>
+</body>
+</html>
