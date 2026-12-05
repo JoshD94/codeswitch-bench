@@ -103,6 +103,7 @@ def main():
     ap.add_argument("--root", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--hints", default="none")
+    ap.add_argument("--sources", default=",".join(SOURCES))
     ap.add_argument("--threads", type=int, default=8)
     ap.add_argument("--wait-until", type=float, default=0)
     ap.add_argument("--retry-errors", action="store_true")
@@ -113,6 +114,7 @@ def main():
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     hints = args.hints.split(",")
+    sources = args.sources.split(",")
     lang_order = tuple(x for x in args.lang_order.split(",") if x)
     tasks = sorted(load_tasks(root), key=lambda t: order_key(t, lang_order))
     run = load_mlx(args.model) if args.backend == "mlx" else load_local(args.model, args.threads)
@@ -123,7 +125,7 @@ def main():
         todo = []
         for hint in hints:
             for t in tasks:
-                for source in SOURCES:
+                for source in sources:
                     if (t["id"], source, hint) in done:
                         continue
                     p = find_audio(root, source, t)
@@ -142,8 +144,8 @@ def main():
             with open(out, "a", encoding="utf-8") as f:
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
             done.add((t["id"], source, hint))
-        tts_missing = sum(1 for hint in hints for t in tasks if (t["id"], "tts", hint) not in done)
-        print(f"{time.strftime('%H:%M:%S')} pass +{len(todo)} rows, tts missing {tts_missing}", flush=True)
+        tts_missing = sum(1 for hint in hints for t in tasks if (t["id"], sources[0], hint) not in done)
+        print(f"{time.strftime('%H:%M:%S')} pass +{len(todo)} rows, {sources[0]} missing {tts_missing}", flush=True)
         if tts_missing == 0 or time.time() > args.wait_until:
             break
         if not todo:
