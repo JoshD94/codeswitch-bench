@@ -13,7 +13,7 @@
  ],
  "source": "tts",
  "hint": "none",
- "grading": "strict",
+ "grading": "lenient",
  "items": [
   {
    "id": "id-1a-030",
@@ -112,19 +112,19 @@
    "tts_mean_mer": 0.2
   },
   {
-   "id": "id-1b-011",
+   "id": "id-1b-040",
    "lang": "id",
    "category": "1b",
    "pick": "hard",
    "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.1889
+   "tts_mean_mer": 0.1818
   },
   {
    "id": "id-1b-002",
    "lang": "id",
    "category": "1b",
    "pick": "control",
-   "tts_fail_share": 0.5556,
+   "tts_fail_share": 0.3333,
    "tts_mean_mer": 0.0556
   },
   {
@@ -136,12 +136,12 @@
    "tts_mean_mer": 0.1852
   },
   {
-   "id": "id-1b-029",
+   "id": "id-1b-028",
    "lang": "id",
    "category": "1b",
    "pick": "control",
    "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.0769
+   "tts_mean_mer": 0.1235
   },
   {
    "id": "id-2a-008",
@@ -416,14 +416,6 @@
    "tts_mean_mer": 0.2639
   },
   {
-   "id": "ko-1b-005",
-   "lang": "ko",
-   "category": "1b",
-   "pick": "hard",
-   "tts_fail_share": 0.7778,
-   "tts_mean_mer": 0.25
-  },
-  {
    "id": "ko-1b-031",
    "lang": "ko",
    "category": "1b",
@@ -440,20 +432,28 @@
    "tts_mean_mer": 0.1
   },
   {
-   "id": "ko-1b-011",
+   "id": "ko-1b-050",
    "lang": "ko",
    "category": "1b",
-   "pick": "control",
-   "tts_fail_share": 0.4444,
-   "tts_mean_mer": 0.2308
+   "pick": "hard",
+   "tts_fail_share": 0.6667,
+   "tts_mean_mer": 0.2469
   },
   {
-   "id": "ko-1b-041",
+   "id": "ko-1b-010",
    "lang": "ko",
    "category": "1b",
    "pick": "control",
-   "tts_fail_share": 0.0,
-   "tts_mean_mer": 0.1667
+   "tts_fail_share": 0.1111,
+   "tts_mean_mer": 0.202
+  },
+  {
+   "id": "ko-1b-040",
+   "lang": "ko",
+   "category": "1b",
+   "pick": "control",
+   "tts_fail_share": 0.2222,
+   "tts_mean_mer": 0.1481
   },
   {
    "id": "ko-1b-002",
@@ -464,132 +464,132 @@
    "tts_mean_mer": 0.1818
   },
   {
-   "id": "ko-2a-030",
+   "id": "ko-2a-032",
    "lang": "ko",
    "category": "2a",
    "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.3333
+   "tts_fail_share": 0.8889,
+   "tts_mean_mer": 0.381
   },
   {
-   "id": "ko-2a-002",
+   "id": "ko-2a-048",
    "lang": "ko",
    "category": "2a",
    "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.3248
+   "tts_fail_share": 0.8889,
+   "tts_mean_mer": 0.2735
   },
   {
-   "id": "ko-2a-044",
+   "id": "ko-2a-020",
    "lang": "ko",
    "category": "2a",
    "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.2941
+   "tts_fail_share": 0.8889,
+   "tts_mean_mer": 0.1765
   },
   {
-   "id": "ko-2a-014",
+   "id": "ko-2a-027",
    "lang": "ko",
    "category": "2a",
    "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.2143
+   "tts_fail_share": 0.8889,
+   "tts_mean_mer": 0.1242
   },
   {
-   "id": "ko-2a-040",
+   "id": "ko-2a-041",
    "lang": "ko",
    "category": "2a",
    "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.2143
+   "tts_fail_share": 0.6667,
+   "tts_mean_mer": 0.2564
   },
   {
    "id": "ko-2a-028",
    "lang": "ko",
    "category": "2a",
    "pick": "control",
-   "tts_fail_share": 1.0,
+   "tts_fail_share": 0.1111,
    "tts_mean_mer": 0.15
   },
   {
-   "id": "ko-2a-031",
+   "id": "ko-2a-030",
    "lang": "ko",
    "category": "2a",
    "pick": "control",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.1696
+   "tts_fail_share": 0.2222,
+   "tts_mean_mer": 0.3333
   },
   {
    "id": "ko-2a-029",
    "lang": "ko",
    "category": "2a",
    "pick": "control",
-   "tts_fail_share": 0.8889,
+   "tts_fail_share": 0.2222,
    "tts_mean_mer": 0.2889
   },
   {
-   "id": "ko-2b-040",
+   "id": "ko-2b-025",
    "lang": "ko",
    "category": "2b",
    "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.5802
-  },
-  {
-   "id": "ko-2b-015",
-   "lang": "ko",
-   "category": "2b",
-   "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.3838
-  },
-  {
-   "id": "ko-2b-029",
-   "lang": "ko",
-   "category": "2b",
-   "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.3636
+   "tts_fail_share": 0.4444,
+   "tts_mean_mer": 0.1624
   },
   {
    "id": "ko-2b-024",
    "lang": "ko",
    "category": "2b",
    "pick": "hard",
-   "tts_fail_share": 1.0,
+   "tts_fail_share": 0.2222,
    "tts_mean_mer": 0.3241
+  },
+  {
+   "id": "ko-2b-005",
+   "lang": "ko",
+   "category": "2b",
+   "pick": "hard",
+   "tts_fail_share": 0.1111,
+   "tts_mean_mer": 0.2667
+  },
+  {
+   "id": "ko-2b-031",
+   "lang": "ko",
+   "category": "2b",
+   "pick": "hard",
+   "tts_fail_share": 0.1111,
+   "tts_mean_mer": 0.1926
+  },
+  {
+   "id": "ko-2b-049",
+   "lang": "ko",
+   "category": "2b",
+   "pick": "hard",
+   "tts_fail_share": 0.1111,
+   "tts_mean_mer": 0.1704
+  },
+  {
+   "id": "ko-2b-023",
+   "lang": "ko",
+   "category": "2b",
+   "pick": "control",
+   "tts_fail_share": 0.1111,
+   "tts_mean_mer": 0.1389
+  },
+  {
+   "id": "ko-2b-016",
+   "lang": "ko",
+   "category": "2b",
+   "pick": "control",
+   "tts_fail_share": 0.0,
+   "tts_mean_mer": 0.25
   },
   {
    "id": "ko-2b-008",
    "lang": "ko",
    "category": "2b",
-   "pick": "hard",
-   "tts_fail_share": 1.0,
+   "pick": "control",
+   "tts_fail_share": 0.0,
    "tts_mean_mer": 0.2857
-  },
-  {
-   "id": "ko-2b-025",
-   "lang": "ko",
-   "category": "2b",
-   "pick": "control",
-   "tts_fail_share": 0.8889,
-   "tts_mean_mer": 0.1624
-  },
-  {
-   "id": "ko-2b-017",
-   "lang": "ko",
-   "category": "2b",
-   "pick": "control",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.0625
-  },
-  {
-   "id": "ko-2b-007",
-   "lang": "ko",
-   "category": "2b",
-   "pick": "control",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.1111
   },
   {
    "id": "ko-3-045",
@@ -1424,51 +1424,51 @@
    "tts_mean_mer": 0.2222
   },
   {
-   "id": "ja-2a-022",
+   "id": "ja-2a-025",
    "lang": "ja",
    "category": "2a",
    "pick": "hard",
    "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.75
+   "tts_mean_mer": 0.1538
+  },
+  {
+   "id": "ja-2a-007",
+   "lang": "ja",
+   "category": "2a",
+   "pick": "hard",
+   "tts_fail_share": 0.8889,
+   "tts_mean_mer": 0.2847
+  },
+  {
+   "id": "ja-2a-038",
+   "lang": "ja",
+   "category": "2a",
+   "pick": "hard",
+   "tts_fail_share": 0.7778,
+   "tts_mean_mer": 0.3519
   },
   {
    "id": "ja-2a-014",
    "lang": "ja",
    "category": "2a",
    "pick": "hard",
-   "tts_fail_share": 1.0,
+   "tts_fail_share": 0.6667,
    "tts_mean_mer": 0.7444
   },
   {
-   "id": "ja-2a-006",
+   "id": "ja-2a-029",
    "lang": "ja",
    "category": "2a",
    "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.7222
-  },
-  {
-   "id": "ja-2a-030",
-   "lang": "ja",
-   "category": "2a",
-   "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.7143
-  },
-  {
-   "id": "ja-2a-017",
-   "lang": "ja",
-   "category": "2a",
-   "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.5385
+   "tts_fail_share": 0.6667,
+   "tts_mean_mer": 0.4052
   },
   {
    "id": "ja-2a-050",
    "lang": "ja",
    "category": "2a",
    "pick": "control",
-   "tts_fail_share": 1.0,
+   "tts_fail_share": 0.5556,
    "tts_mean_mer": 0.5
   },
   {
@@ -1476,80 +1476,80 @@
    "lang": "ja",
    "category": "2a",
    "pick": "control",
-   "tts_fail_share": 1.0,
+   "tts_fail_share": 0.0,
    "tts_mean_mer": 0.4
   },
   {
-   "id": "ja-2a-028",
+   "id": "ja-2a-027",
    "lang": "ja",
    "category": "2a",
    "pick": "control",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.2906
+   "tts_fail_share": 0.0,
+   "tts_mean_mer": 0.4286
+  },
+  {
+   "id": "ja-2b-010",
+   "lang": "ja",
+   "category": "2b",
+   "pick": "hard",
+   "tts_fail_share": 0.8889,
+   "tts_mean_mer": 0.3194
+  },
+  {
+   "id": "ja-2b-043",
+   "lang": "ja",
+   "category": "2b",
+   "pick": "hard",
+   "tts_fail_share": 0.3333,
+   "tts_mean_mer": 0.0238
   },
   {
    "id": "ja-2b-046",
    "lang": "ja",
    "category": "2b",
    "pick": "hard",
-   "tts_fail_share": 1.0,
+   "tts_fail_share": 0.1111,
    "tts_mean_mer": 1.1111
-  },
-  {
-   "id": "ja-2b-039",
-   "lang": "ja",
-   "category": "2b",
-   "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 1.0
-  },
-  {
-   "id": "ja-2b-049",
-   "lang": "ja",
-   "category": "2b",
-   "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.8642
-  },
-  {
-   "id": "ja-2b-024",
-   "lang": "ja",
-   "category": "2b",
-   "pick": "hard",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.8
   },
   {
    "id": "ja-2b-002",
    "lang": "ja",
    "category": "2b",
    "pick": "hard",
-   "tts_fail_share": 1.0,
+   "tts_fail_share": 0.1111,
    "tts_mean_mer": 0.6556
+  },
+  {
+   "id": "ja-2b-022",
+   "lang": "ja",
+   "category": "2b",
+   "pick": "hard",
+   "tts_fail_share": 0.1111,
+   "tts_mean_mer": 0.4188
+  },
+  {
+   "id": "ja-2b-016",
+   "lang": "ja",
+   "category": "2b",
+   "pick": "control",
+   "tts_fail_share": 0.0,
+   "tts_mean_mer": 0.3846
   },
   {
    "id": "ja-2b-015",
    "lang": "ja",
    "category": "2b",
    "pick": "control",
-   "tts_fail_share": 1.0,
+   "tts_fail_share": 0.0,
    "tts_mean_mer": 0.3636
   },
   {
-   "id": "ja-2b-014",
+   "id": "ja-2b-031",
    "lang": "ja",
    "category": "2b",
    "pick": "control",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.4615
-  },
-  {
-   "id": "ja-2b-030",
-   "lang": "ja",
-   "category": "2b",
-   "pick": "control",
-   "tts_fail_share": 1.0,
-   "tts_mean_mer": 0.3737
+   "tts_fail_share": 0.0,
+   "tts_mean_mer": 0.4701
   },
   {
    "id": "ja-3-040",

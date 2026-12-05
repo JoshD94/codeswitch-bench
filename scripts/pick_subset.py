@@ -33,7 +33,7 @@ def main():
         r = json.loads(line)
         if r["source"] != "tts" or r["hint"] != "none" or r["model"] not in CLOSED:
             continue
-        fails[r["id"]].append(0 if r["pass_strict"] else 1)
+        fails[r["id"]].append(0 if r["pass_lenient"] else 1)
         if r.get("mer") is not None:
             mers[r["id"]].append(r["mer"])
 
@@ -62,7 +62,7 @@ def main():
                 for share, mer, tid in group:
                     picks.append({"id": tid, "lang": lang, "category": cat, "pick": pick, "tts_fail_share": round(share, 4), "tts_mean_mer": round(mer, 4)})
 
-    OUT.write_text(json.dumps({"seed": SEED, "models": sorted(CLOSED), "source": "tts", "hint": "none", "grading": "strict", "items": picks}, ensure_ascii=False, indent=1) + "\n")
+    OUT.write_text(json.dumps({"seed": SEED, "models": sorted(CLOSED), "source": "tts", "hint": "none", "grading": "lenient", "items": picks}, ensure_ascii=False, indent=1) + "\n")
 
     print(f"wrote {len(picks)} items to {OUT.relative_to(ROOT)}")
     print(f"{'lang':<5}{'hard':>5}{'ctrl':>5}{'hard fail':>11}{'ctrl fail':>11}")
