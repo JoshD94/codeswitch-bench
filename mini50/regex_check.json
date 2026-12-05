@@ -1,0 +1,12 @@
+{
+ "rows": 1112,
+ "agree_with_repo_grader_lenient": 1111,
+ "disagreements": [
+  {
+   "id": "ja-1a-001",
+   "model": "gemini-3.5-transcribe",
+   "repo_pass": true,
+   "transcript": "The资料 for tomorrow's client call isn't ready yet."
+  }
+ ]
+}

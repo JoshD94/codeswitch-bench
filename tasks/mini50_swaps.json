@@ -1,0 +1,14 @@
+{
+ "ja-1b-022": "20 of 21 models hear bo-rensho or bourenshou and Deepgram drops it; the TTS voice mispronounces 報連相 (ほうれんそう), and the item is flagged review",
+ "id-1a-036": "20 of 21 models write the same 'lapper'; the English-frame TTS voice reads lapar as an English word, so this tests the voice, not the model",
+ "zh-1a-020": "20 of 21 models hear 'fu qi' or 'food here'; the TTS voice swallows the middle syllable of 服务器",
+ "id-2a-017": "the key 'Key' is a one-syllable homophone of 'Ki' at the start of an Indonesian sentence; nothing in the audio tells a model which spelling is meant",
+ "es-2a-017": "the Spanish TTS voice reads 'Probably' as 'probable'; 20 of 21 models write probable/probablemente",
+ "ja-1b-046": "the English-frame TTS voice mangles 餃子 (models hear Gilda, guilds, gelato); a clean 'gyoza' is known to every model",
+ "ja-1a-019": "same TTS fault as 報連相: ほう read as 'bo' (Bokusho, bulk cool show)",
+ "ja-1b-031": "the TTS voice says 六本木 so that models hear Myeongbongi/Yopongi; a clean Roppongi is widely known",
+ "ja-1a-033": "20 of 21 models write kyoryo; the voice flattens the kyū vowel",
+ "es-1b-020": "in an English frame Monterrey and Monterey sound the same; 20 of 21 write the California spelling, so the key is unfair",
+ "id-2b-019": "disisiin is a faithful Indonesian spelling of the spoken cc; the key rejects it",
+ "es-2b-028": "the Spanish TTS voice adds a vowel to pitch (models write picho/pichón); 18 of 21 fail on the voice"
+}

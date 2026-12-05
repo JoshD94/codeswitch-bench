@@ -34,6 +34,15 @@ uv run python eval/grade.py                         # results/graded.jsonl + res
 - Hint `none` sends no language. Hint `lang` sends English plus the task language where the API takes a list (gpt-transcribe), otherwise the sentence's matrix language (English for 1a/1b, the task language for 2a/2b/3). Deepgram uses `language=multi` without a hint.
 - Grading normalizes both sides (NFKC, casefold, punctuation removed, hyphens and spaces collapsed, traditional to simplified Chinese) and passes a key when any `accept` form appears; lenient also counts `accept_translit`. A clip passes when all its keys pass. MER is CER over CJK, kana and hangul plus WER over Latin words. The summary gives pass rates with 95% bootstrap intervals by model, language, category, source and hint, plus mean MER and an approximate cost per model.
 
+## Mini-50 (Vals AI upload)
+
+A 50-clip version of the benchmark (2 per language and category) for the hosted Vals AI platform. Review page: [codeswitch-bench.pages.dev/review/mini50.html](https://codeswitch-bench.pages.dev/review/mini50.html).
+
+- `scripts/pick_mini.py` (seeded) compares four selection methods on held-out models and writes `tasks/mini50_selection.json` and [`results/mini_ablation.md`](results/mini_ablation.md). Hand-review swaps live in `tasks/mini50_swaps.json`.
+- `scripts/build_mini.py` writes `tasks/mini50.jsonl` (id, lang, category, audio path and URL, reference, keys with accept lists and a regex each) and `mini50/`: `audio/*.mp3` (ElevenLabs TTS), `vals_suite.json` (Vals SDK/CLI), `vals_import.zip` (web import), `regex_check.json`, and this page.
+- Grading: each key phrase is one Vals `regex` check: any accepted spelling, case-insensitive, tolerant of spaces, hyphens, punctuation and diacritics. A clip passes when all its checks pass. On past transcripts of these clips the regex checks agree with `eval/grade.py` (lenient) on 1,111 of 1,112 rows.
+- Upload (needs `VALS_API_KEY`): `cd mini50 && vals suite create -f vals_suite.json`, then `vals suite run -s <suite_id> --model <provider/model>`.
+
 ## Prior work
 
 - [CoSE-E](https://arxiv.org/abs/2609.35645) ([data](https://huggingface.co/datasets/ServiceNow-AI/asr_codeswitched)): enterprise code-switching, synthetic audio only

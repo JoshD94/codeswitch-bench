@@ -1,0 +1,946 @@
+{
+ "title": "CodeSwitch Bench Mini-50",
+ "description": "50 code-switched speech clips (5 languages x 5 categories x 2). The model transcribes the audio; each check passes when the switched key phrase appears in an accepted spelling. Translating the foreign word fails.",
+ "tests": [
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/id-1a-015.mp3"
+   ],
+   "right_answer": "Our pelanggan keep asking for a mobile app.",
+   "tags": [
+    "id",
+    "cat-1a",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])p[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])l[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/id-1a-035.mp3"
+   ],
+   "right_answer": "We'll finalize the contract with them lusa.",
+   "tags": [
+    "id",
+    "cat-1a",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])l[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/id-1b-004.mp3"
+   ],
+   "right_answer": "Let's order martabak manis for the team tonight.",
+   "tags": [
+    "id",
+    "cat-1b",
+    "food"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])m[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*m[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*s(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])m[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*k(?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/id-1b-023.mp3"
+   ],
+   "right_answer": "The conference this year is at Senayan again.",
+   "tags": [
+    "id",
+    "cat-1b",
+    "place"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])S[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/id-2a-014.mp3"
+   ],
+   "right_answer": "Teacher anakku minta ketemu hari Sabtu.",
+   "tags": [
+    "id",
+    "cat-2a",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])t[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])T[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/id-2a-034.mp3"
+   ],
+   "right_answer": "Gue ketemu klien itu di train pas berangkat kerja.",
+   "tags": [
+    "id",
+    "cat-2a",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])t[\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/id-2b-029.mp3"
+   ],
+   "right_answer": "Laporannya udah aku submit tadi pagi lewat sistem.",
+   "tags": [
+    "id",
+    "cat-2b",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*m[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*t(?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/id-2b-049.mp3"
+   ],
+   "right_answer": "Target sales kita bulan ini kayaknya nggak ke-cover.",
+   "tags": [
+    "id",
+    "cat-2b",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*v[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*v[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*v[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*v[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*v[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*v[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/id-3-011.mp3"
+   ],
+   "right_answer": "Laporan keuangannya belum selesai, but I'll send a draft tonight.",
+   "tags": [
+    "id",
+    "cat-3",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])l[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*p[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])L[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*p[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ]))"
+    },
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/id-3-050.mp3"
+   ],
+   "right_answer": "I already paid for the hotel, tinggal cari tiket pesawatnya.",
+   "tags": [
+    "id",
+    "cat-3",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])[cç][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ]))"
+    },
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])p[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])p[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])p[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ko-1a-036.mp3"
+   ],
+   "right_answer": "Sorry, I'm running late because of the 지하철.",
+   "tags": [
+    "ko",
+    "cat-1a",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*l(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*l(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])[cç][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*l(?![a-zA-ZÀ-ɏ])|지[\\s\\-_.,;:'’!?]*하[\\s\\-_.,;:'’!?]*철)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ko-1a-038.mp3"
+   ],
+   "right_answer": "The whole team is still waiting on your 답장.",
+   "tags": [
+    "ko",
+    "cat-1a",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])d[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*p[\\s\\-_.,;:'’!?]*j[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])t[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*p[\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])d[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*p[\\s\\-_.,;:'’!?]*j[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|답[\\s\\-_.,;:'’!?]*장)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ko-1b-001.mp3"
+   ],
+   "right_answer": "Let's grab 떡볶이 after work today.",
+   "tags": [
+    "ko",
+    "cat-1b",
+    "food"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])t[\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])t[\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])d[\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])d[\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])t[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*p[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|떡[\\s\\-_.,;:'’!?]*볶[\\s\\-_.,;:'’!?]*이)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ko-1b-020.mp3"
+   ],
+   "right_answer": "Our Seoul office is right by 광화문.",
+   "tags": [
+    "ko",
+    "cat-1b",
+    "place"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])G[\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*m[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])K[\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*m[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ])|광[\\s\\-_.,;:'’!?]*화[\\s\\-_.,;:'’!?]*문)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ko-2a-002.mp3"
+   ],
+   "right_answer": "Landlord가 다음 달부터 월세 또 올린대.",
+   "tags": [
+    "ko",
+    "cat-2a",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])l[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*d(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])L[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*d(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])l[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*d(?![a-zA-ZÀ-ɏ])|랜[\\s\\-_.,;:'’!?]*드[\\s\\-_.,;:'’!?]*로[\\s\\-_.,;:'’!?]*드)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ko-2a-024.mp3"
+   ],
+   "right_answer": "우리 집 주방에 있는 refrigerator가 또 고장 났어.",
+   "tags": [
+    "ko",
+    "cat-2a",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])r[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*f[\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ])|리[\\s\\-_.,;:'’!?]*프[\\s\\-_.,;:'’!?]*리[\\s\\-_.,;:'’!?]*저[\\s\\-_.,;:'’!?]*레[\\s\\-_.,;:'’!?]*이[\\s\\-_.,;:'’!?]*터)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ko-2b-045.mp3"
+   ],
+   "right_answer": "이번 디자인 작업은 그냥 outsourcing 주기로 했어요.",
+   "tags": [
+    "ko",
+    "cat-2b",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|아[\\s\\-_.,;:'’!?]*웃[\\s\\-_.,;:'’!?]*소[\\s\\-_.,;:'’!?]*싱)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ko-2b-050.mp3"
+   ],
+   "right_answer": "이번 달 매출 data 좀 뽑아 주세요.",
+   "tags": [
+    "ko",
+    "cat-2b",
+    "tech"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])d[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ])|데[\\s\\-_.,;:'’!?]*이[\\s\\-_.,;:'’!?]*터)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ko-3-015.mp3"
+   ],
+   "right_answer": "영수증 꼭 챙겨, otherwise finance won't reimburse it.",
+   "tags": [
+    "ko",
+    "cat-3",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])y[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*j[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])y[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*j[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|영[\\s\\-_.,;:'’!?]*수[\\s\\-_.,;:'’!?]*증)"
+    },
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])[cç][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[oòóôöōǒõ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])[cç][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[oòóôöōǒõ](?![a-zA-ZÀ-ɏ])|챙[\\s\\-_.,;:'’!?]*겨)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ko-3-042.mp3"
+   ],
+   "right_answer": "The numbers don't add up, 회계팀에 다시 물어봐야겠어.",
+   "tags": [
+    "ko",
+    "cat-3",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*m(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*m(?![a-zA-ZÀ-ɏ])|회[\\s\\-_.,;:'’!?]*계[\\s\\-_.,;:'’!?]*팀)"
+    },
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])m[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[oòóôöōǒõ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])m[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[oòóôöōǒõ](?![a-zA-ZÀ-ɏ])|물[\\s\\-_.,;:'’!?]*어[\\s\\-_.,;:'’!?]*봐[\\s\\-_.,;:'’!?]*야[\\s\\-_.,;:'’!?]*겠[\\s\\-_.,;:'’!?]*어)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/zh-1a-022.mp3"
+   ],
+   "right_answer": "I left my 钥匙 at the office again.",
+   "tags": [
+    "zh",
+    "cat-1a",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])y[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])y[\\s\\-_.,;:'’!?]*[àaáâäāǎã][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])y[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])y[\\s\\-_.,;:'’!?]*[àaáâäāǎã][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|钥[\\s\\-_.,;:'’!?]*匙|鑰[\\s\\-_.,;:'’!?]*匙)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/zh-1a-025.mp3"
+   ],
+   "right_answer": "I had to 排队 for forty minutes at the bank.",
+   "tags": [
+    "zh",
+    "cat-1a",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])p[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])p[\\s\\-_.,;:'’!?]*[áaàâäāǎã][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[ìiíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])p[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])p[\\s\\-_.,;:'’!?]*[áaàâäāǎã][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[ìiíîïīǐ](?![a-zA-ZÀ-ɏ])|排[\\s\\-_.,;:'’!?]*队|排[\\s\\-_.,;:'’!?]*隊)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/zh-1b-015.mp3"
+   ],
+   "right_answer": "I'm grabbing 麻辣烫 for lunch, want anything?",
+   "tags": [
+    "zh",
+    "cat-1b",
+    "food"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])m[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])m[\\s\\-_.,;:'’!?]*[áaàâäāǎã][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[àaáâäāǎã][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[àaáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])m[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])m[\\s\\-_.,;:'’!?]*[áaàâäāǎã][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[àaáâäāǎã][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[àaáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g(?![a-zA-ZÀ-ɏ])|麻[\\s\\-_.,;:'’!?]*辣[\\s\\-_.,;:'’!?]*烫|麻[\\s\\-_.,;:'’!?]*辣[\\s\\-_.,;:'’!?]*燙)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/zh-1b-034.mp3"
+   ],
+   "right_answer": "My 舅舅 runs a small factory in Dongguan.",
+   "tags": [
+    "zh",
+    "cat-1b",
+    "culture"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[ùuúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[ùuúûüūǔǖǘǚǜ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[ùuúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[ùuúûüūǔǖǘǚǜ](?![a-zA-ZÀ-ɏ])|舅[\\s\\-_.,;:'’!?]*舅)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/zh-2a-030.mp3"
+   ],
+   "right_answer": "这个 neighborhood 晚上挺安全的。",
+   "tags": [
+    "zh",
+    "cat-2a",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])[nñ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*d(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])[nñ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*d(?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/zh-2a-045.mp3"
+   ],
+   "right_answer": "我们的新办公室有一个 balcony。",
+   "tags": [
+    "zh",
+    "cat-2a",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])b[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*y(?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/zh-2b-027.mp3"
+   ],
+   "right_answer": "我们组新来了一个 intern。",
+   "tags": [
+    "zh",
+    "cat-2b",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])[iìíîïīǐ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/zh-2b-050.mp3"
+   ],
+   "right_answer": "这个 timeline 太紧了，能不能往后推？",
+   "tags": [
+    "zh",
+    "cat-2b",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])t[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*m[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*[eèéêëēě](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])t[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*m[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*[eèéêëēě](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/zh-3-006.mp3"
+   ],
+   "right_answer": "服务器又挂了, can someone restart it?",
+   "tags": [
+    "zh",
+    "cat-3",
+    "tech"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])f[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*q[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])f[\\s\\-_.,;:'’!?]*[úuùûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[ùuúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*q[\\s\\-_.,;:'’!?]*[ìiíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])f[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*q[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])f[\\s\\-_.,;:'’!?]*[úuùûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*w[\\s\\-_.,;:'’!?]*[ùuúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*q[\\s\\-_.,;:'’!?]*[ìiíîïīǐ](?![a-zA-ZÀ-ɏ])|服[\\s\\-_.,;:'’!?]*务[\\s\\-_.,;:'’!?]*器|服[\\s\\-_.,;:'’!?]*務[\\s\\-_.,;:'’!?]*器)"
+    },
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])g[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[eèéêëēě](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])g[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[àaáâäāǎã][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[eèéêëēě](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])g[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[eèéêëēě](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])g[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[àaáâäāǎã][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[eèéêëēě](?![a-zA-ZÀ-ɏ])|挂[\\s\\-_.,;:'’!?]*了|掛[\\s\\-_.,;:'’!?]*了)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/zh-3-038.mp3"
+   ],
+   "right_answer": "My mom keeps calling me, 她又问我什么时候结婚。",
+   "tags": [
+    "zh",
+    "cat-3",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*m[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[éeèêëēě][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*m[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[íiìîïīǐ][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*m[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[éeèêëēě][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*m[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[íiìîïīǐ][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ](?![a-zA-ZÀ-ɏ])|什[\\s\\-_.,;:'’!?]*么[\\s\\-_.,;:'’!?]*时[\\s\\-_.,;:'’!?]*候|什[\\s\\-_.,;:'’!?]*麼[\\s\\-_.,;:'’!?]*時[\\s\\-_.,;:'’!?]*候)"
+    },
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[éeèêëēě][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[ūuùúûüǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[éeèêëēě][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[ūuùúûüǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ])|结[\\s\\-_.,;:'’!?]*婚|結[\\s\\-_.,;:'’!?]*婚)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/es-1a-012.mp3"
+   ],
+   "right_answer": "Pues, I think we should push the launch to next week.",
+   "tags": [
+    "es",
+    "cat-1a",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])P[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s(?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/es-1a-043.mp3"
+   ],
+   "right_answer": "My laptop died in the middle of the presentation, qué vergüenza.",
+   "tags": [
+    "es",
+    "cat-1a",
+    "tech"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])q[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[éeèêëēě][\\s\\-_.,;:'’!?]*v[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[üuùúûūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*z[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])q[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*v[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*z[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/es-1b-012.mp3"
+   ],
+   "right_answer": "We ordered ajiaco for the whole team today.",
+   "tags": [
+    "es",
+    "cat-1b",
+    "food"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])[aàáâäāǎã][\\s\\-_.,;:'’!?]*j[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*[oòóôöōǒõ](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/es-1b-050.mp3"
+   ],
+   "right_answer": "I'm going to the tianguis to grab lunch.",
+   "tags": [
+    "es",
+    "cat-1b",
+    "culture"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])t[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*s(?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/es-2a-001.mp3"
+   ],
+   "right_answer": "Honestly, no creo que el cliente pague a tiempo.",
+   "tags": [
+    "es",
+    "cat-2a",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])H[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*y(?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/es-2a-012.mp3"
+   ],
+   "right_answer": "Hopefully nos aprueban el presupuesto el lunes.",
+   "tags": [
+    "es",
+    "cat-2a",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])H[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*p[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*f[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*y(?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/es-2b-017.mp3"
+   ],
+   "right_answer": "Necesitamos agendar el kickoff con el cliente.",
+   "tags": [
+    "es",
+    "cat-2b",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*f[\\s\\-_.,;:'’!?]*f(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*f[\\s\\-_.,;:'’!?]*f(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*f[\\s\\-_.,;:'’!?]*f(?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/es-2b-044.mp3"
+   ],
+   "right_answer": "Hay que hacer reschedule de la junta con finanzas.",
+   "tags": [
+    "es",
+    "cat-2b",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])r[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[eèéêëēě](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/es-3-046.mp3"
+   ],
+   "right_answer": "I'm leaving early today, me duele muchísimo la muela.",
+   "tags": [
+    "es",
+    "cat-3",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[eèéêëēě](?![a-zA-ZÀ-ɏ]))"
+    },
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])m[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*l[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/es-3-050.mp3"
+   ],
+   "right_answer": "My mom is visiting this weekend, así que voy a estar desconectada el sábado.",
+   "tags": [
+    "es",
+    "cat-3",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])d[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[cç][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ]))"
+    },
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*[áaàâäāǎã][\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[oòóôöōǒõ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[oòóôöōǒõ](?![a-zA-ZÀ-ɏ]))"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ja-1a-001.mp3"
+   ],
+   "right_answer": "The 資料 for tomorrow's client call isn't ready yet.",
+   "tags": [
+    "ja",
+    "cat-1a",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[ōoòóôöǒõ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[oòóôöōǒõ](?![a-zA-ZÀ-ɏ])|し[\\s\\-_.,;:'’!?]*り[\\s\\-_.,;:'’!?]*ょ[\\s\\-_.,;:'’!?]*う|資[\\s\\-_.,;:'’!?]*料)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ja-1a-022.mp3"
+   ],
+   "right_answer": "Please keep the 領収書 for the taxi ride.",
+   "tags": [
+    "ja",
+    "cat-1a",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])r[\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[ōoòóôöǒõ][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[ūuùúûüǔǖǘǚǜ][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])r[\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ](?![a-zA-ZÀ-ɏ])|り[\\s\\-_.,;:'’!?]*ょ[\\s\\-_.,;:'’!?]*う[\\s\\-_.,;:'’!?]*し[\\s\\-_.,;:'’!?]*ゅ[\\s\\-_.,;:'’!?]*う[\\s\\-_.,;:'’!?]*し[\\s\\-_.,;:'’!?]*ょ|領[\\s\\-_.,;:'’!?]*収[\\s\\-_.,;:'’!?]*書)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ja-1b-005.mp3"
+   ],
+   "right_answer": "The client dinner is in 渋谷 at seven.",
+   "tags": [
+    "ja",
+    "cat-1b",
+    "place"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])S[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[aàáâäāǎã](?![a-zA-ZÀ-ɏ])|し[\\s\\-_.,;:'’!?]*ぶ[\\s\\-_.,;:'’!?]*や|渋[\\s\\-_.,;:'’!?]*谷)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ja-1b-041.mp3"
+   ],
+   "right_answer": "Learning proper 敬語 is the hardest part of my new job.",
+   "tags": [
+    "ja",
+    "cat-1b",
+    "culture"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*[oòóôöōǒõ](?![a-zA-ZÀ-ɏ])|け[\\s\\-_.,;:'’!?]*い[\\s\\-_.,;:'’!?]*ご|敬[\\s\\-_.,;:'’!?]*語)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ja-2a-015.mp3"
+   ],
+   "right_answer": "Neighbor の工事がうるさくて集中できない。",
+   "tags": [
+    "ja",
+    "cat-2a",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])[nñ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])[Nnñ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])[nñ][\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*g[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*b[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*r(?![a-zA-ZÀ-ɏ])|ネ[\\s\\-_.,;:'’!?]*イ[\\s\\-_.,;:'’!?]*バ[\\s\\-_.,;:'’!?]*ー)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ja-2a-018.mp3"
+   ],
+   "right_answer": "昨日 hospital に行ってきたから、今日はゆっくりする。",
+   "tags": [
+    "ja",
+    "cat-2a",
+    "daily"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])h[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*s[\\s\\-_.,;:'’!?]*p[\\s\\-_.,;:'’!?]*[iìíîïīǐ][\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*l(?![a-zA-ZÀ-ɏ])|ホ[\\s\\-_.,;:'’!?]*ス[\\s\\-_.,;:'’!?]*ピ[\\s\\-_.,;:'’!?]*タ[\\s\\-_.,;:'’!?]*ル)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ja-2b-030.mp3"
+   ],
+   "right_answer": "毎朝十時に sync しましょう。",
+   "tags": [
+    "ja",
+    "cat-2b",
+    "tech"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*y[\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*[cç](?![a-zA-ZÀ-ɏ])|シ[\\s\\-_.,;:'’!?]*ン[\\s\\-_.,;:'’!?]*ク)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ja-2b-031.mp3"
+   ],
+   "right_answer": "Standup、今日は五分で終わらせよう。",
+   "tags": [
+    "ja",
+    "cat-2b",
+    "tech"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*p(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*p(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])S[\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*p(?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*t[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*p(?![a-zA-ZÀ-ɏ])|ス[\\s\\-_.,;:'’!?]*タ[\\s\\-_.,;:'’!?]*ン[\\s\\-_.,;:'’!?]*ド[\\s\\-_.,;:'’!?]*ア[\\s\\-_.,;:'’!?]*ッ[\\s\\-_.,;:'’!?]*プ)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ja-3-033.mp3"
+   ],
+   "right_answer": "Before you sign anything, 条件をしっかり読んでね。",
+   "tags": [
+    "ja",
+    "cat-3",
+    "business"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)(じ[\\s\\-_.,;:'’!?]*ょ[\\s\\-_.,;:'’!?]*う[\\s\\-_.,;:'’!?]*け[\\s\\-_.,;:'’!?]*ん|(?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[ōoòóôöǒõ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])j[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*k[\\s\\-_.,;:'’!?]*[eèéêëēě][\\s\\-_.,;:'’!?]*[nñ](?![a-zA-ZÀ-ɏ])|条[\\s\\-_.,;:'’!?]*件)"
+    },
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])y[\\s\\-_.,;:'’!?]*[oòóôöōǒõ][\\s\\-_.,;:'’!?]*[nñ][\\s\\-_.,;:'’!?]*d[\\s\\-_.,;:'’!?]*[eèéêëēě](?![a-zA-ZÀ-ɏ])|読[\\s\\-_.,;:'’!?]*ん[\\s\\-_.,;:'’!?]*で|よ[\\s\\-_.,;:'’!?]*ん[\\s\\-_.,;:'’!?]*で)"
+    }
+   ]
+  },
+  {
+   "input_under_test": "Transcribe the attached audio clip exactly as spoken. The speaker mixes English with another language. Write every word in the language and script it was spoken in: do not translate any word, and do not add anything else. Reply with the transcript only.",
+   "files_under_test": [
+    "audio/ja-3-035.mp3"
+   ],
+   "right_answer": "My laptop is acting up, 修理に出さないとダメかも。",
+   "tags": [
+    "ja",
+    "cat-3",
+    "tech"
+   ],
+   "checks": [
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[ūuùúûüǔǖǘǚǜ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|(?<![a-zA-ZÀ-ɏ])s[\\s\\-_.,;:'’!?]*h[\\s\\-_.,;:'’!?]*[uùúûüūǔǖǘǚǜ][\\s\\-_.,;:'’!?]*r[\\s\\-_.,;:'’!?]*[iìíîïīǐ](?![a-zA-ZÀ-ɏ])|し[\\s\\-_.,;:'’!?]*ゅ[\\s\\-_.,;:'’!?]*う[\\s\\-_.,;:'’!?]*り|修[\\s\\-_.,;:'’!?]*理)"
+    },
+    {
+     "operator": "regex",
+     "criteria": "(?i)((?<![a-zA-ZÀ-ɏ])d[\\s\\-_.,;:'’!?]*[aàáâäāǎã][\\s\\-_.,;:'’!?]*m[\\s\\-_.,;:'’!?]*[eèéêëēě](?![a-zA-ZÀ-ɏ])|ダ[\\s\\-_.,;:'’!?]*メ|だ[\\s\\-_.,;:'’!?]*め|駄[\\s\\-_.,;:'’!?]*目)"
+    }
+   ]
+  }
+ ]
+}
