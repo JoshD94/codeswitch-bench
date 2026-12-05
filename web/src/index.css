@@ -31,6 +31,14 @@
   --color-success-soft: var(--ad-success-soft);
   --color-scroll: var(--ad-scroll);
   --color-overlay: var(--ad-overlay);
+  --color-line: var(--cs-line);
+  --color-closed: var(--cs-closed);
+  --color-open: var(--cs-open);
+  --color-s1: var(--cs-s1);
+  --color-s2: var(--cs-s2);
+  --color-s3: var(--cs-s3);
+  --color-s4: var(--cs-s4);
+  --color-s5: var(--cs-s5);
   --color-chart-1: var(--ad-chart-1);
   --color-chart-2: var(--ad-chart-2);
   --color-chart-3: var(--ad-chart-3);
@@ -94,12 +102,12 @@
 
 
 :root {
-  --ad-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Ubuntu, "Helvetica Neue", Arial, sans-serif;
+  --ad-font: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --ad-text-small: 12px;
   --ad-text-body: 13px;
   --ad-text-title: 15px;
-  --ad-text-heading: 19px;
-  --ad-text-number: 24px;
+  --ad-text-heading: 20px;
+  --ad-text-number: 26px;
   --ad-control-h: 36px;
   --ad-item-h: 32px;
   --ad-row-h: 36px;
@@ -109,7 +117,7 @@
   --ad-bubble-x-sm: 8px;
   --ad-nest: 4px;
   --ad-gap: 8px;
-  --ad-corner: squircle;
+  --ad-corner: round;
   --ad-ease: cubic-bezier(0.22, 1, 0.36, 1);
   --ad-ease-page: cubic-bezier(0.32, 0.72, 0, 1);
   --ad-dur: 220ms;
@@ -122,42 +130,42 @@
   --ad-brand-7: #3462c7;
   --ad-brand-8: #23499e;
   --ad-brand-9: #163374;
-  --ad-radius-control: 12px;
-  --ad-radius-item: 8px;
-  --ad-radius-card: 16px;
-  --ad-radius-sheet: 28px;
-  --ad-radius-small: 4px;
-  --ad-page: #0c0c0c;
-  --ad-surface: #161616;
-  --ad-fill: #222222;
-  --ad-fill-strong: #444444;
-  --ad-ink-muted: #b1b1b1;
-  --ad-ink: #eeeeee;
-  --ad-raised: #0c0c0c;
-  --ad-track: #222222;
-  --ad-sel: #444444;
+  --ad-radius-control: 8px;
+  --ad-radius-item: 6px;
+  --ad-radius-card: 10px;
+  --ad-radius-sheet: 14px;
+  --ad-radius-small: 3px;
+  --ad-page: #000000;
+  --ad-surface: #000000;
+  --ad-fill: #121212;
+  --ad-fill-strong: #232323;
+  --ad-ink-muted: #8b8b8b;
+  --ad-ink: #f2f2f2;
+  --ad-raised: #0b0b0b;
+  --ad-track: #121212;
+  --ad-sel: #262626;
   --ad-on: #eeeeee;
   --ad-on-ink: #161616;
-  --ad-tip: #0c0c0c;
-  --ad-tip-ink: #eeeeee;
-  --ad-pop: #0c0c0c;
-  --ad-scroll: #444444;
+  --ad-tip: #0b0b0b;
+  --ad-tip-ink: #f2f2f2;
+  --ad-pop: #0b0b0b;
+  --ad-scroll: #2a2a2a;
   --ad-switch-on: #b1b1b1;
   --ad-thumb: #ffffff;
   --ad-switch-thumb: #ffffff;
-  --ad-brand: #3c6fe0;
-  --ad-brand-hover: #2e5fcf;
-  --ad-brand-ink: #ffffff;
-  --ad-brand-soft: #1d2638;
-  --ad-brand-soft-ink: #b5cefe;
+  --ad-brand: #ff8a5c;
+  --ad-brand-hover: #ff7a47;
+  --ad-brand-ink: #000000;
+  --ad-brand-soft: #2a1a12;
+  --ad-brand-soft-ink: #ffb592;
   --ad-danger: #e8867c;
   --ad-danger-soft: #33201e;
   --ad-success: #7cc59a;
   --ad-success-soft: #1c2a21;
   --ad-overlay: rgba(0, 0, 0, 0.5);
-  --ad-chart-1: #487cee;
-  --ad-chart-2: #6e9bf9;
-  --ad-chart-3: #99bafc;
+  --ad-chart-1: #ededed;
+  --ad-chart-2: #ededed;
+  --ad-chart-3: #ff8a5c;
   --ad-chart-4: #c1d5fb;
   --ad-chart-5: #3462c7;
   --ad-series-1: #598dfa;
@@ -172,20 +180,28 @@
   --ad-side-ink: #eeeeee;
   --ad-side-muted: #b1b1b1;
   --ad-side-scroll: #444444;
-  --ad-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.088), 0 2px 10px rgba(0, 0, 0, 0.077);
+  --ad-shadow-card: none;
   --ad-shadow-sel: 0 1px 2px rgba(0, 0, 0, 0.176), 0 2px 8px rgba(0, 0, 0, 0.132);
-  --ad-shadow-raised: 0 2px 6px rgba(0, 0, 0, 0.132), 0 10px 28px rgba(0, 0, 0, 0.22);
-  --ad-shadow-dialog: 0 6px 14px rgba(0, 0, 0, 0.176), 0 28px 60px rgba(0, 0, 0, 0.396);
+  --ad-shadow-raised: 0 0 0 1px #262626, 0 12px 32px rgba(0,0,0,0.6);
+  --ad-shadow-dialog: 0 0 0 1px #262626, 0 28px 60px rgba(0,0,0,0.7);
   --ad-shadow-thumb: 0 0 2px rgba(0, 0, 0, 0.45);
+  --cs-line: #1c1c1c;
+  --cs-closed: #e6e6e6;
+  --cs-open: #ff8a5c;
+  --cs-s1: #e6e6e6;
+  --cs-s2: #ff8a5c;
+  --cs-s3: #6cb8f5;
+  --cs-s4: #a6d96a;
+  --cs-s5: #c99bf2;
 }
 
 .light {
-  --ad-page: #fafafa;
+  --ad-page: #ffffff;
   --ad-surface: #ffffff;
-  --ad-fill: #f1f1f1;
-  --ad-fill-strong: #d9d9d9;
-  --ad-ink-muted: #5d5d5d;
-  --ad-ink: #181818;
+  --ad-fill: #f4f4f4;
+  --ad-fill-strong: #e4e4e4;
+  --ad-ink-muted: #6b6b6b;
+  --ad-ink: #111111;
   --ad-raised: #ffffff;
   --ad-track: #f1f1f1;
   --ad-sel: #ffffff;
@@ -198,19 +214,19 @@
   --ad-switch-on: #181818;
   --ad-thumb: #ffffff;
   --ad-switch-thumb: #ffffff;
-  --ad-brand: #3c6fe0;
-  --ad-brand-hover: #2e5fcf;
+  --ad-brand: #e4602b;
+  --ad-brand-hover: #d0521f;
   --ad-brand-ink: #ffffff;
-  --ad-brand-soft: #f0f5ff;
-  --ad-brand-soft-ink: #3462c7;
+  --ad-brand-soft: #fdeee7;
+  --ad-brand-soft-ink: #b84517;
   --ad-danger: #bb4337;
   --ad-danger-soft: #fbeeec;
   --ad-success: #287a4b;
   --ad-success-soft: #eaf5ee;
   --ad-overlay: rgba(24, 24, 24, 0.28);
-  --ad-chart-1: #487cee;
-  --ad-chart-2: #6e9bf9;
-  --ad-chart-3: #99bafc;
+  --ad-chart-1: #1a1a1a;
+  --ad-chart-2: #1a1a1a;
+  --ad-chart-3: #e4602b;
   --ad-chart-4: #3462c7;
   --ad-chart-5: #c1d5fb;
   --ad-series-1: #396cdd;
@@ -225,22 +241,21 @@
   --ad-side-ink: #eeeeee;
   --ad-side-muted: #b1b1b1;
   --ad-side-scroll: #444444;
-  --ad-shadow-card: 0 1px 2px rgba(24, 24, 24, 0.04), 0 2px 10px rgba(24, 24, 24, 0.035);
+  --ad-shadow-card: none;
   --ad-shadow-sel: 0 1px 2px rgba(24, 24, 24, 0.08), 0 2px 8px rgba(24, 24, 24, 0.06);
-  --ad-shadow-raised: 0 2px 6px rgba(24, 24, 24, 0.06), 0 10px 28px rgba(24, 24, 24, 0.1);
-  --ad-shadow-dialog: 0 6px 14px rgba(24, 24, 24, 0.08), 0 28px 60px rgba(24, 24, 24, 0.18);
+  --ad-shadow-raised: 0 0 0 1px #e6e6e6, 0 12px 32px rgba(0,0,0,0.08);
+  --ad-shadow-dialog: 0 0 0 1px #e6e6e6, 0 28px 60px rgba(0,0,0,0.14);
   --ad-shadow-thumb: 0 0 1px rgba(24, 24, 24, 0.22), 0 0 3px rgba(24, 24, 24, 0.1);
+  --cs-line: #ececec;
+  --cs-closed: #1f1f1f;
+  --cs-open: #e4602b;
+  --cs-s1: #1f1f1f;
+  --cs-s2: #e4602b;
+  --cs-s3: #2b86d6;
+  --cs-s4: #4c9a1c;
+  --cs-s5: #8b4fd1;
 }
 
-@supports (corner-shape: squircle) {
-  :root {
-    --ad-radius-control: 18px;
-    --ad-radius-item: 14px;
-    --ad-radius-card: 22px;
-    --ad-radius-sheet: 34px;
-    --ad-radius-small: 6px;
-  }
-}
 
 *, ::before, ::after {
   corner-shape: var(--ad-corner);

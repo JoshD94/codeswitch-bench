@@ -1,6 +1,6 @@
 # CodeSwitch Bench site
 
-Static results site: leaderboard, human vs TTS gap, language × category heatmap, model pages, examples browser and method. Vite + React + TypeScript, styled with Alora Design (design.alorawork.com). Deployed on Vercel (project `codeswitch-bench`, root directory `web`).
+Static results site: leaderboard, human vs TTS gap, language × category heatmap, model pages, examples browser and method. Vite + React + TypeScript with its own black-and-white style (DM Sans, one orange accent for open weights). Deployed on Vercel (project `codeswitch-bench`, root directory `web`).
 
 ## Commands
 
@@ -53,6 +53,7 @@ One JSON object. Rates are computed in the browser from counts, so the runner on
 | `strict` | integer | Clips whose transcript contains every key in an `accept` form |
 | `lenient` | integer | Clips passing with `accept` or `accept_translit` forms (≥ `strict`) |
 | `mer` | number | Mean mixed error rate over the `n` clips, 0–1 |
+| `adjudicated` | integer, optional | Clips passing after adjudication; when any cell has it, the Adjudicated scoring option appears (cells without it fall back to `lenient`) |
 
 `Example`
 
@@ -64,4 +65,6 @@ One JSON object. Rates are computed in the browser from counts, so the runner on
 
 `Run`: `{ model, voice, hint, transcript, strict, lenient }`, with `strict` and `lenient` as booleans.
 
-Shown numbers: pass rate is `sum(strict or lenient) / sum(n)` over the cells the filter selects; MER is the `n`-weighted mean; TTS gain is TTS pass rate minus human pass rate in points.
+Filters live in the query string, so a filtered view can be shared: `weights=open|closed`, `lang=ko,ja`, `cat=1a,3`, `voice=human|tts`, `hint=on|both` (default no hint), `score=lenient|adjudicated`, `compare=voice|lang|category|hint`. An omitted key means everything.
+
+Shown numbers: pass rate is `sum(strict or lenient) / sum(n)` over the cells the filter selects, with a Wilson 95% interval; MER is the `n`-weighted mean; TTS gain is TTS pass rate minus human pass rate in points.

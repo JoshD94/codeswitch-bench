@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { useNavigate, useParams } from 'react-router-dom'
+import { useLocation, useNavigate, useParams } from 'react-router-dom'
 import { ArrowLeft, Search as SearchIcon } from 'react-feather'
 import { Button } from '@/components/ui/button'
 import { Card, CardHeader, MetricCard } from '@/components/ui/card'
@@ -7,18 +7,20 @@ import { EmptyState } from '@/components/ui/empty-state'
 import { Segmented } from '@/components/ui/segmented'
 import { useMediaQuery } from '@/lib/ad-hooks'
 import { useStore } from '@/app/store'
-import { CATEGORY_SHORT, money, pct, pts, rank, score } from '@/app/results'
-import { AccessTag, Dumbbell, FilterMenu, VoiceLegend, type DumbbellRow, TileRow } from '@/app/ui'
+import { FiltersButton } from '@/app/filters'
+import { CATEGORY_SHORT, money, pct, pts, rank, score, writeFilters } from '@/app/results'
+import { AccessTag, Dumbbell, VoiceLegend, type DumbbellRow, TileRow } from '@/app/ui'
 import { ModelHeatmap } from './HeatmapPage'
 
 export function ModelPage() {
   const { id } = useParams()
-  const { data, filters, setFilters } = useStore()
+  const { data, filters } = useStore()
+  const location = useLocation()
   const navigate = useNavigate()
   const phone = useMediaQuery('(max-width: 767.98px)')
   const [by, setBy] = React.useState<'lang' | 'cat'>('lang')
   const model = data?.models.find((m) => m.id === id)
-  const ranked = React.useMemo(() => (data ? rank(data, filters) : []), [data, filters])
+  const ranked = React.useMemo(() => (data ? rank(data, { ...filters, access: [] }) : []), [data, filters])
   const me = ranked.find((r) => r.model.id === id)
   const rows = React.useCallback(
     (kind: 'lang' | 'cat'): DumbbellRow[] => {
@@ -38,7 +40,7 @@ export function ModelPage() {
   if (data && !model) return <EmptyState icon={SearchIcon} title="No model with that name" className="py-24" />
   const loading = !data
   const back = (
-    <Button variant="ghost" icon aria-label="Back to leaderboard" onClick={() => navigate('/')}>
+    <Button variant="ghost" icon aria-label="Back to leaderboard" onClick={() => navigate({ pathname: '/', search: location.search })}>
       <ArrowLeft />
     </Button>
   )
@@ -49,7 +51,7 @@ export function ModelPage() {
         <h1 className="min-w-0 truncate text-heading font-semibold text-ink">{model?.name ?? ' '}</h1>
         {model ? <AccessTag access={model.access} /> : null}
         <div className="ml-auto">
-          <FilterMenu data={data} />
+          <FiltersButton />
         </div>
       </div>
       <TileRow>
@@ -68,8 +70,7 @@ export function ModelPage() {
             filters={filters}
             model={id}
             onCell={(lang, cat) => {
-              setFilters({ ...filters, langs: [lang], cats: [cat] })
-              navigate('/examples')
+              navigate({ pathname: '/examples', search: writeFilters({ ...filters, langs: [lang], cats: [cat] }).toString() })
             }}
           />
         </div>

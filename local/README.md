@@ -43,3 +43,21 @@ Nine FLEURS test clips (3 zh, 3 id, 3 en, 7 to 14 s each), one at a time. RTF is
 - faster-whisper reads audio through librosa here, because the newest PyAV rejects an argument faster-whisper passes.
 - Omnilingual needed `torchaudio==2.8.0` and `numpy>=2` in its venv to import.
 - Timings are single-run on a throttling laptop (n=1 per clip), so treat them as rough.
+
+## Benchmark runs (2026-12-05)
+
+`bench_run.py` runs one model over `tasks/*.jsonl` and `audio/<source>/<lang>/<id>.mp3` and appends rows to `results/raw/<model>.jsonl` (`id, model, source, hint, text, seconds_audio, seconds_wall, error`). It skips rows already present, so a rerun resumes. `--hints none,lang` adds the matrix-language hint (`en` for 1a/1b, the task language otherwise). `--backend mlx` runs Whisper on Apple silicon through mlx-whisper.
+
+`modal_app.py` runs the same loop with inference on a Modal L4 GPU: `modal run local/modal_app.py --model qwen3-asr-1.7b --root . --out results/raw/qwen3-asr-1.7b.jsonl` (Modal tokens from `.env`). It serves `qwen3-asr-*`, `whisper-large-v3`, `fun-asr-mlt-nano`, `sensevoice-small` and `paraformer-zh`.
+
+| Model | Host | Hints |
+|---|---|---|
+| whisper-large-v3-turbo | Mac M4, mlx-whisper fp16 | none, lang |
+| whisper-large-v3 | Modal L4, faster-whisper fp16 | none, lang |
+| qwen3-asr-0.6b, qwen3-asr-1.7b | Modal L4, fp32 | none |
+| fun-asr-mlt-nano | Modal L4 | none |
+| sensevoice-small, paraformer-zh, omnilingual-ctc-300m | deli CPU | none |
+
+`seconds_wall` is per-clip inference time on that host, so it compares models only within one host.
+
+Qwen3-ASR output differs between GPU and CPU: on 587 clips run on both, 413 transcripts were identical (fp32 on both). bf16 on GPU was no closer (325 of 482), so the GPU fp32 run is the one kept.
