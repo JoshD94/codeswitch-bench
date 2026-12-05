@@ -252,7 +252,7 @@ class Runner:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--models", nargs="+", default=ALL_MODELS)
-    ap.add_argument("--sources", nargs="+", default=["tts"], choices=["tts", "human"])
+    ap.add_argument("--sources", nargs="+", default=["tts"], choices=["tts", "tts-openai", "human"])
     ap.add_argument("--hints", nargs="+", default=["none", "lang"], choices=["none", "lang"])
     ap.add_argument("--langs", nargs="+")
     ap.add_argument("--ids", nargs="+")
