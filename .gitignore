@@ -10,4 +10,3 @@ results/tmp/
 audio/human/
 .vercel
 .env*
-web/public/audio/
