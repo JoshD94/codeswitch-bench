@@ -4,7 +4,7 @@ Frontier AI Evals Hackathon at Cornell, Voice track, 5 December 2026.
 Joshua Dirga, Enzo Hiu, Chimdi Ejiogu, Junghoon Kim.
 Site: [codeswitch-bench.pages.dev](https://codeswitch-bench.pages.dev) · Recorder: [codeswitch-recorder.pages.dev](https://codeswitch-recorder.pages.dev)
 
-Numbers below come from `results/summary.json`, `results/findings.md`, `results/agreement.json` and `results/mini_ablation.md` on `main` at the time of writing (snapshot: commit dfecf75, 2026-12-05 16:58 -0500).
+Numbers below come from `results/summary.json`, `results/findings.md`, `results/agreement.json` and `results/mini_ablation.md` on `main` at the time of writing (snapshot: commit 81b45eb, 2026-12-05 16:59 -0500).
 
 ## Problem
 
@@ -18,7 +18,7 @@ Prior work: [CoSE-E](https://arxiv.org/abs/2609.35645) (enterprise code-switchin
 - one 5-category design across five language pairs, separating random switches (1a, 2a) from natural borrowing (1b, 2b) and clause switches (3);
 - Indonesian affixed loanwords (`di-follow up`, `meeting-nya`);
 - a labelled failure type for every miss;
-- 23 current systems on the same clips, including open models and a consumer dictation app.
+- 22 current systems on the same clips, including open models and a consumer dictation app.
 
 ## Task design and review
 
@@ -51,7 +51,7 @@ Hard and easy were picked from ElevenLabs-voice results (fail-count bands over 2
 ## Models and how they were run
 
 - Vercel AI Gateway: gpt-transcribe, gpt-4o-transcribe, Gemini 3.5 Transcribe, AssemblyAI 3.7, MAI-Transcribe-2, Voxtral Mini Transcribe 3, Grok STT (`eval/run_api.py`).
-- Direct APIs: ElevenLabs Scribe v3, Deepgram Nova-3, Soniox, Speechmatics Melia-1, Gladia Solaria-1, Google Chirp 3, Whisper large-v3-turbo on Groq (`eval/run_api.py`, `eval/adapters_extra.py`).
+- Direct APIs: ElevenLabs Scribe v3, Deepgram Nova-3, Soniox, Speechmatics Melia-1, Gladia Solaria-1, Google Chirp 3 (`eval/run_api.py`, `eval/adapters_extra.py`).
 - Open models on a Modal L4 GPU or locally: Whisper large-v3 and large-v3-turbo, Qwen3-ASR 0.6B and 1.7B, Fun-ASR-MLT-Nano, Paraformer-zh, SenseVoice Small, Omnilingual CTC 300M (`local/`).
 - Wispr Flow, a consumer dictation app, on subsets: audio played into it through a virtual microphone.
 
@@ -84,19 +84,18 @@ No language hint. Strict pass rate with 95% CI; "adj." is the adjudicated pass r
 | 8 | Voxtral Mini Transcribe 3 | 64.6 (62.0–67.4) | 78.3 | 48.6 (45.8–51.4) | 57.7 | 0.21 |
 | 9 | Google Chirp 3 | 62.9 (60.2–65.5) | 75.8 | 47.3 (44.8–50.3) | 57.9 | — |
 | 10 | Whisper large-v3-turbo (open) | 62.0 (59.4–64.9) | 74.8 | — | — | — |
-| 11 | Whisper large-v3-turbo on Groq | 61.9 (59.3–64.8) | 75.0 | 33.8 (29.6–38.2) (n=477) | 44.9 | — |
-| 12 | Gladia Solaria-1 | 61.5 (59.0–64.3) | 74.6 | 41.9 (39.2–44.6) | 49.1 | — |
-| 13 | AssemblyAI 3.7 | 61.4 (59.0–64.1) | 74.3 | 48.1 (45.4–51.0) | 57.2 | 0.21 |
-| 14 | Grok STT | 60.3 (57.5–63.1) | 72.9 | 46.2 (43.5–49.1) | 54.6 | 0.10 |
-| 15 | Speechmatics Melia-1 | 58.0 (55.4–60.6) | 71.2 | 40.9 (38.2–43.7) | 47.7 | — |
-| 16 | Qwen3-ASR 1.7B (open) | 54.8 (52.2–57.5) | 66.0 | — | — | — |
-| 17 | Fun-ASR-MLT-Nano (open) | 51.8 (49.1–54.5) | 63.0 | — | — | — |
-| 18 | Deepgram Nova-3 | 51.7 (49.0–54.6) | 63.3 | 35.9 (33.4–38.6) | 42.2 | 0.33 |
-| 19 | Qwen3-ASR 0.6B (open) | 48.4 (45.6–51.1) | 58.2 | — | — | — |
-| 20 | Wispr Flow | 42.2 (37.4–47.0) (n=398) | 62.6 | 41.5 (35.0–48.5) (n=200) | 48.0 | — |
-| 21 | Paraformer-zh (open) | 28.0 (25.5–30.5) | 28.6 | — | — | — |
-| 22 | SenseVoice Small (open) | 27.3 (24.8–29.7) | 38.0 | — | — | — |
-| 23 | Omnilingual CTC 300M (open) | 17.9 (15.9–20.1) | 23.4 | — | — | — |
+| 11 | Gladia Solaria-1 | 61.5 (59.0–64.3) | 74.6 | 41.9 (39.2–44.6) | 49.1 | — |
+| 12 | AssemblyAI 3.7 | 61.4 (59.0–64.1) | 74.3 | 48.1 (45.4–51.0) | 57.2 | 0.21 |
+| 13 | Grok STT | 60.3 (57.5–63.1) | 72.9 | 46.2 (43.5–49.1) | 54.6 | 0.10 |
+| 14 | Speechmatics Melia-1 | 58.0 (55.4–60.6) | 71.2 | 40.9 (38.2–43.7) | 47.7 | — |
+| 15 | Qwen3-ASR 1.7B (open) | 54.8 (52.2–57.5) | 66.0 | — | — | — |
+| 16 | Fun-ASR-MLT-Nano (open) | 51.8 (49.1–54.5) | 63.0 | — | — | — |
+| 17 | Deepgram Nova-3 | 51.7 (49.0–54.6) | 63.3 | 35.9 (33.4–38.6) | 42.2 | 0.33 |
+| 18 | Qwen3-ASR 0.6B (open) | 48.4 (45.6–51.1) | 58.2 | — | — | — |
+| 19 | Wispr Flow | 42.2 (37.4–47.0) (n=398) | 62.6 | 41.5 (35.0–48.5) (n=200) | 48.0 | — |
+| 20 | Paraformer-zh (open) | 28.0 (25.5–30.5) | 28.6 | — | — | — |
+| 21 | SenseVoice Small (open) | 27.3 (24.8–29.7) | 38.0 | — | — | — |
+| 22 | Omnilingual CTC 300M (open) | 17.9 (15.9–20.1) | 23.4 | — | — | — |
 
 The top four are within each other's intervals on the ElevenLabs voice. Rows marked with n cover a subset (Wispr Flow's ElevenLabs-voice clips skew hard), so compare them only on shared clips. On the OpenAI voice the 12 APIs with paired coverage in `results/findings.md` drop by 17 to 25 adjudicated points and the order barely moves (Kendall τ 0.85, 95% CI 0.70–0.91). ElevenLabs Scribe shows no home advantage on ElevenLabs audio: its drop differs from the other models' by −0.5 pts (95% CI −2.4 to +1.4).
 
@@ -142,7 +141,7 @@ Key position (start, middle, end) makes no measurable difference (start minus en
 - Most graded audio is synthetic. Human audio is one speaker per language, 61 of 100 sentences graded, and the speakers could hear the AI voice first.
 - Some all-fail tasks reflect TTS pronunciation faults; they remain in the full score.
 - The language hint differs by API (see above), so hint effects are per model and not strictly comparable.
-- Groq, Soniox and Wispr Flow have partial coverage on some sources. Open-model transcripts on the OpenAI voice are in `results/raw/` but not yet graded in this snapshot.
+- Soniox and Wispr Flow have partial coverage on some sources. A Groq adapter (Whisper large-v3-turbo on Groq, in `eval/adapters_extra.py`) exists but was not run to completion because of rate limits; it is excluded, and the same model runs self-hosted. Open-model transcripts on the OpenAI voice are in `results/raw/` but not yet graded in this snapshot.
 - The adjudicator is an LLM with code guardrails; human agreement is not measured.
 - Spanish is the easiest language and separates models least.
 
