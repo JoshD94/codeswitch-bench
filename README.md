@@ -2,7 +2,7 @@
 
 Speech-to-text models score about 98% word accuracy, but they still miss the one word that matters when a speaker switches language mid-sentence: "i wanna go 洗澡 now", "meeting-nya di-reschedule ya". CodeSwitch Bench checks that word. It has 1,250 sentences across five language pairs with English (Indonesian, Korean, Mandarin, Spanish, Japanese) and five switch types, two synthetic voices plus human recordings, and grades 22 speech-to-text systems on whether each switched key phrase comes out right.
 
-- Results site: [codeswitchbench.pages.dev](https://codeswitchbench.pages.dev)
+- Results site: [codeswitch-bench.pages.dev](https://codeswitch-bench.pages.dev)
 - Recorder for human clips: [codeswitch-recorder.pages.dev](https://codeswitch-recorder.pages.dev)
 - Report: [docs/REPORT.md](docs/REPORT.md)
 - Related work map: [docs/landscape.html](docs/landscape.html)
