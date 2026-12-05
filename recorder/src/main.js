@@ -58,10 +58,14 @@ function setMsg(text, kind = "") {
   if (s) { s.textContent = text; s.className = "status " + kind; }
 }
 
-function loadLocalDone() {
-  try { return new Set(JSON.parse(store.get(`done:${lang}`, "[]"))); } catch { return new Set(); }
+function slug(s) {
+  return s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "anon";
 }
-function saveLocalDone() { store.set(`done:${lang}`, JSON.stringify([...done])); }
+
+function loadLocalDone() {
+  try { return new Set(JSON.parse(store.get(`done:${lang}:${slug(speaker)}`, "[]"))); } catch { return new Set(); }
+}
+function saveLocalDone() { store.set(`done:${lang}:${slug(speaker)}`, JSON.stringify([...done])); }
 
 async function chooseLang(l) {
   lang = l;
@@ -72,7 +76,7 @@ async function chooseLang(l) {
   idx = 0;
   setMsg("");
   try {
-    const r = await fetch(`/api/done?lang=${l}`);
+    const r = await fetch(`/api/done?lang=${l}&speaker=${encodeURIComponent(slug(speaker))}`);
     if (r.ok) for (const id of (await r.json()).done) done.add(id);
     saveLocalDone();
   } catch {}
@@ -116,7 +120,7 @@ function renderName() {
 function renderLangs() {
   app.replaceChildren(
     el("div", { class: "row" }, el("h1", { class: "grow" }, "Pick a language"), el("button", { class: "small", onclick: () => { speaker = ""; store.set("speaker", ""); render(); } }, speaker)),
-    el("p", { class: "muted" }, "50 short sentences each. Read them naturally, English parts too."),
+    el("p", { class: "muted" }, "40 short sentences each. Read them naturally, English parts too."),
     el("div", { class: "langs" }, LANGS.map(([c, en, nat]) => el("button", { "data-lang": c, onclick: () => chooseLang(c) }, nat, el("small", {}, en)))),
   );
 }
@@ -240,7 +244,7 @@ async function save() {
   render();
   setMsg("Uploading…");
   try {
-    const base = `human/${lang}/${t.id}`;
+    const base = `human/${lang}/${slug(speaker)}/${t.id}`;
     await upload(`${base}.${clip.ext}`, clip.blob, { access: "private", handleUploadUrl: "/api/upload", contentType: clip.type });
     const side = new Blob([JSON.stringify({ id: t.id, lang, speaker, ext: clip.ext, type: clip.type, bytes: clip.blob.size, recorded_at: new Date().toISOString() })], { type: "application/json" });
     await upload(`${base}.json`, side, { access: "private", handleUploadUrl: "/api/upload", contentType: "application/json" });
@@ -251,7 +255,7 @@ async function save() {
     state = "idle";
     const next = tasks[lang].findIndex((x, i) => i > idx && !done.has(x.id));
     const any = next !== -1 ? next : tasks[lang].findIndex((x) => !done.has(x.id));
-    if (any === -1) { idx = Math.min(idx + 1, tasks[lang].length - 1); setMsg("All 50 done. Thank you!", "ok"); }
+    if (any === -1) { idx = Math.min(idx + 1, tasks[lang].length - 1); setMsg(`All ${tasks[lang].length} done. Thank you!`, "ok"); }
     else { idx = any; setMsg("Saved ✓", "ok"); }
     render();
   } catch (e) {

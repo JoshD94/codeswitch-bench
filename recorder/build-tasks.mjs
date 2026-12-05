@@ -1,15 +1,36 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const langs = ["id", "ko", "zh", "es", "ja"];
+const subset = JSON.parse(readFileSync("../tasks/human_subset.json", "utf8")).items;
+
+function rng(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
 const out = {};
-for (const lang of langs) {
+langs.forEach((lang, li) => {
+  const want = new Set(subset.filter((s) => s.lang === lang).map((s) => s.id));
   const rows = readFileSync(`../tasks/${lang}.jsonl`, "utf8")
     .split("\n")
     .filter(Boolean)
-    .map((l) => JSON.parse(l));
-  out[lang] = rows
-    .filter((r) => Number(r.id.split("-").pop()) <= 10)
+    .map((l) => JSON.parse(l))
+    .filter((r) => want.has(r.id))
+    .sort((a, b) => a.id.localeCompare(b.id))
     .map((r) => ({ id: r.id, text: r.text, keys: r.keys.map((k) => k.text) }));
-}
+  if (rows.length !== want.size) throw new Error(`${lang}: ${rows.length} of ${want.size} found`);
+  const rand = rng(20261205 + li);
+  for (let i = rows.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [rows[i], rows[j]] = [rows[j], rows[i]];
+  }
+  out[lang] = rows;
+});
 writeFileSync("public/tasks.json", JSON.stringify(out));
 console.log(Object.entries(out).map(([k, v]) => `${k}:${v.length}`).join(" "));

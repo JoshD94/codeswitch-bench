@@ -65,19 +65,20 @@ def main():
     raw = out / "_raw"
     ok = skipped = 0
     for b in list_blobs(token):
-        m = re.fullmatch(r"human/(\w+)/([\w-]+)\.(\w+)", b["pathname"])
+        m = re.fullmatch(r"human/(\w+)/([a-z0-9-]+)/([\w-]+)\.(\w+)", b["pathname"])
         if not m:
             continue
-        lang, task_id, ext = m.groups()
+        lang, speaker, task_id, ext = m.groups()
+        name = f"{task_id}__{speaker}"
         if ext == "json":
-            meta = out / lang / f"{task_id}.json"
+            meta = out / lang / f"{name}.json"
             meta.parent.mkdir(parents=True, exist_ok=True)
             meta.write_bytes(request(b["url"], token))
             continue
         if ext not in AUDIO_EXT:
             continue
-        wav = out / lang / f"{task_id}.wav"
-        src = raw / lang / f"{task_id}.{ext}"
+        wav = out / lang / f"{name}.wav"
+        src = raw / lang / f"{name}.{ext}"
         if wav.exists() and src.exists() and src.stat().st_size == b["size"]:
             skipped += 1
             continue
