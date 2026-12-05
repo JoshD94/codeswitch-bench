@@ -81,6 +81,8 @@ uv run python eval/grade.py               # regrades every transcript, prints th
 
 `eval/grade.py` writes `results/graded.jsonl` (one row per clip, model, audio source and hint) and `results/summary.json`, and prints strict, lenient, adjudicated accuracy and mixed error rate per model. Strict and lenient grading are deterministic code; adjudicated passes are read from the committed `results/adjudicated.jsonl`.
 
+**How models are accessed.** API models go through the [Vercel AI Gateway](https://vercel.com/ai-gateway) where it offers them: OpenAI gpt-4o-transcribe and gpt-transcribe, Gemini 3.5 Transcribe, AssemblyAI, Azure MAI-Transcribe-2, Mistral Voxtral and xAI Grok STT (one key, `AI_GATEWAY_API_KEY`). Models the gateway doesn't offer are called through each provider's public API: ElevenLabs, Deepgram, Soniox, Speechmatics, Gladia, Google Chirp, Groq and Wispr Flow. Open-weight models (Whisper, Qwen3-ASR, Fun-ASR, Paraformer, SenseVoice, Omnilingual) are downloaded from their public releases and run on Modal GPUs or locally (`open-models/`).
+
 **Re-running models from audio** needs provider keys in `.env` (names in `.env.example`). Runs resume by skipping finished rows, and `--max-cost` caps spending.
 
 ```bash
