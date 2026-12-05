@@ -1,0 +1,1067 @@
+{
+ "generatedAt": "2026-12-05T21:54:54Z",
+ "panel": 21,
+ "rows": 66592,
+ "human_ids": 61,
+ "overall": {
+  "mean": 0.6834,
+  "lo": 0.667,
+  "hi": 0.6984,
+  "n": 1250
+ },
+ "findings": [
+  {
+   "id": "direction",
+   "chart_idea": "Dot plot per language: 1a and 2a pass rates side by side with 95% CI whiskers.",
+   "title": "A foreign word inside an English sentence is the hardest switch",
+   "claim": "Across 21 models, a foreign word in an English sentence (1a) is transcribed correctly 41% of the time, against 76% for an English word in a foreign sentence (2a), a gap of 35 pts (95% CI 30–39). The gap holds in 5 of 5 languages; it is largest in Japanese (48 pts) and smallest in Spanish (12 pts).",
+   "stat": {
+    "value": "−35",
+    "unit": "pts",
+    "label": "1a minus 2a",
+    "lo": "−39",
+    "hi": "−30"
+   },
+   "n": "250 + 250 sentences × 21 models, ElevenLabs voice, no hint",
+   "significant": true,
+   "exploratory": false,
+   "chart": {
+    "kind": "dots",
+    "series": [
+     {
+      "key": "a",
+      "label": "Foreign word, English frame (1a)"
+     },
+     {
+      "key": "b",
+      "label": "English word, foreign frame (2a)"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Indonesian",
+      "values": {
+       "a": {
+        "v": 0.3981,
+        "lo": 0.319,
+        "hi": 0.479
+       },
+       "b": {
+        "v": 0.7752,
+        "lo": 0.7076,
+        "hi": 0.8352
+       }
+      }
+     },
+     {
+      "label": "Korean",
+      "values": {
+       "a": {
+        "v": 0.2895,
+        "lo": 0.2286,
+        "hi": 0.3495
+       },
+       "b": {
+        "v": 0.6362,
+        "lo": 0.5638,
+        "hi": 0.7057
+       }
+      }
+     },
+     {
+      "label": "Mandarin",
+      "values": {
+       "a": {
+        "v": 0.4905,
+        "lo": 0.4295,
+        "hi": 0.5571
+       },
+       "b": {
+        "v": 0.901,
+        "lo": 0.8762,
+        "hi": 0.919
+       }
+      }
+     },
+     {
+      "label": "Spanish",
+      "values": {
+       "a": {
+        "v": 0.6781,
+        "lo": 0.6143,
+        "hi": 0.741
+       },
+       "b": {
+        "v": 0.799,
+        "lo": 0.7267,
+        "hi": 0.8657
+       }
+      }
+     },
+     {
+      "label": "Japanese",
+      "values": {
+       "a": {
+        "v": 0.2181,
+        "lo": 0.1667,
+        "hi": 0.279
+       },
+       "b": {
+        "v": 0.6943,
+        "lo": 0.619,
+        "hi": 0.7629
+       }
+      }
+     }
+    ]
+   },
+   "example": {
+    "id": "ko-1a-001",
+    "model": "gpt-4o-transcribe",
+    "source": "tts",
+    "hint": "none",
+    "ref": "회의 starts at three, so please don't be late.",
+    "text": "Praise starts at three, so please don't be late.",
+    "keys": [
+     "회의"
+    ],
+    "label": "phonetic"
+   }
+  },
+  {
+   "id": "phonetic",
+   "chart_idea": "Horizontal bar of failure-label shares with CI whiskers; optional per-language small multiples.",
+   "title": "Models write the sound of the word in English, they rarely translate it",
+   "claim": "Of 8,311 failed keys, 78% (95% CI 76%–80%) are phonetic: the model spells English words that sound like the foreign word. Translation into English is only 6% and dropping the word 7%. In clause switches, dropping rises to 42% of Korean failures.",
+   "stat": {
+    "value": "78%",
+    "unit": "",
+    "label": "of failures are phonetic",
+    "lo": "76%",
+    "hi": "80%"
+   },
+   "n": "8,311 failed keys over 1214 sentences",
+   "significant": true,
+   "exploratory": false,
+   "chart": {
+    "kind": "dots",
+    "series": [
+     {
+      "key": "a",
+      "label": "Share of failures"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Phonetic",
+      "values": {
+       "a": {
+        "v": 0.7779,
+        "lo": 0.7616,
+        "hi": 0.7952
+       }
+      }
+     },
+     {
+      "label": "Dropped",
+      "values": {
+       "a": {
+        "v": 0.0714,
+        "lo": 0.0641,
+        "hi": 0.0791
+       }
+      }
+     },
+     {
+      "label": "Translated",
+      "values": {
+       "a": {
+        "v": 0.0561,
+        "lo": 0.0464,
+        "hi": 0.0664
+       }
+      }
+     },
+     {
+      "label": "Other",
+      "values": {
+       "a": {
+        "v": 0.0438,
+        "lo": 0.0381,
+        "hi": 0.0503
+       }
+      }
+     },
+     {
+      "label": "Wrong word",
+      "values": {
+       "a": {
+        "v": 0.0375,
+        "lo": 0.0309,
+        "hi": 0.0445
+       }
+      }
+     },
+     {
+      "label": "Partial",
+      "values": {
+       "a": {
+        "v": 0.0134,
+        "lo": 0.0095,
+        "hi": 0.0177
+       }
+      }
+     }
+    ]
+   },
+   "example": {
+    "id": "ja-1a-003",
+    "model": "gpt-4o-transcribe",
+    "source": "tts",
+    "hint": "none",
+    "ref": "The 予算 for Q3 got cut again.",
+    "text": "The yozan for Q3 got cut again.",
+    "keys": [
+     "予算"
+    ],
+    "label": "phonetic"
+   }
+  },
+  {
+   "id": "human",
+   "chart_idea": "Dumbbell per model: human vs ElevenLabs vs OpenAI voice on the same sentences, split easy/hard.",
+   "title": "Real voices fail far more often than the ElevenLabs voice",
+   "claim": "On the 61 recorded sentences, 13 API models pass 42% of human clips and 81% of ElevenLabs clips of the same sentences: +39 pts (95% CI +29 to +48). The gap holds on the easy picks (+45 pts, n=30) as well as the hard picks (+33 pts, n=30), so it is not regression to the mean from choosing hard items. The OpenAI voice sits closer to human speech (+13 pts (95% CI +2 to +25)).",
+   "stat": {
+    "value": "+39",
+    "unit": "pts",
+    "label": "ElevenLabs minus human",
+    "lo": "+29",
+    "hi": "+48"
+   },
+   "n": "61 sentences × 13 models, one speaker per language, no hint",
+   "significant": true,
+   "exploratory": false,
+   "chart": {
+    "kind": "diff",
+    "rows": [
+     {
+      "label": "ElevenLabs, easy (30)",
+      "v": 0.4538,
+      "lo": 0.3179,
+      "hi": 0.5872,
+      "note": null
+     },
+     {
+      "label": "ElevenLabs, hard (30)",
+      "v": 0.3308,
+      "lo": 0.2128,
+      "hi": 0.4564,
+      "note": null
+     },
+     {
+      "label": "OpenAI, easy (30)",
+      "v": 0.1722,
+      "lo": 0.0028,
+      "hi": 0.3611,
+      "note": null
+     },
+     {
+      "label": "OpenAI, hard (30)",
+      "v": 0.0944,
+      "lo": -0.0611,
+      "hi": 0.2528,
+      "note": null
+     }
+    ],
+    "axis": "TTS minus human, pts"
+   },
+   "example": {
+    "id": "es-1b-014",
+    "model": "gpt-4o-transcribe",
+    "source": "human",
+    "hint": "none",
+    "ref": "We should cater chiles en nogada for the client dinner.",
+    "text": "We should give the students en nogada on the client dinner.",
+    "keys": [
+     "chiles en nogada"
+    ],
+    "label": "partial"
+   }
+  },
+  {
+   "id": "voice",
+   "chart_idea": "Difference bars per model (ElevenLabs minus OpenAI voice) with CIs, all right of zero.",
+   "title": "The OpenAI voice is harder for every model, and the ranking barely moves",
+   "claim": "The same 1,250 sentences read by OpenAI's voice score 21 pts (95% CI 19–23) lower than ElevenLabs' voice. All 12 models drop, by 17 to 25 pts, and the model order stays close (Kendall τ 0.85, 95% CI 0.70–0.91). ElevenLabs Scribe gets no home advantage on ElevenLabs audio: its drop differs from the other models' by −0.5 pts (95% CI −2.4 to +1.4). OpenAI's own models gain none on the OpenAI voice either (−2.5 pts (95% CI −4.2 to −0.7)).",
+   "stat": {
+    "value": "+21",
+    "unit": "pts",
+    "label": "ElevenLabs minus OpenAI voice",
+    "lo": "+19",
+    "hi": "+23"
+   },
+   "n": "1,250 sentences × 12 models, paired",
+   "significant": true,
+   "exploratory": false,
+   "chart": {
+    "kind": "diff",
+    "rows": [
+     {
+      "label": "Gladia Solaria-1",
+      "v": 0.2544,
+      "lo": 0.224,
+      "hi": 0.2856,
+      "note": null
+     },
+     {
+      "label": "OpenAI gpt-4o-transcribe",
+      "v": 0.2504,
+      "lo": 0.224,
+      "hi": 0.2784,
+      "note": null
+     },
+     {
+      "label": "Speechmatics Melia-1",
+      "v": 0.2352,
+      "lo": 0.2048,
+      "hi": 0.2632,
+      "note": null
+     },
+     {
+      "label": "Deepgram Nova-3",
+      "v": 0.2104,
+      "lo": 0.1824,
+      "hi": 0.2376,
+      "note": null
+     },
+     {
+      "label": "OpenAI gpt-transcribe",
+      "v": 0.2088,
+      "lo": 0.1808,
+      "hi": 0.2352,
+      "note": null
+     },
+     {
+      "label": "Gemini 3.5 Transcribe",
+      "v": 0.2064,
+      "lo": 0.1808,
+      "hi": 0.2312,
+      "note": null
+     },
+     {
+      "label": "Mistral Voxtral Mini Transcribe",
+      "v": 0.2064,
+      "lo": 0.1792,
+      "hi": 0.2336,
+      "note": null
+     },
+     {
+      "label": "ElevenLabs Scribe v3",
+      "v": 0.204,
+      "lo": 0.1784,
+      "hi": 0.2288,
+      "note": null
+     },
+     {
+      "label": "Azure MAI-Transcribe-2",
+      "v": 0.1968,
+      "lo": 0.1712,
+      "hi": 0.2224,
+      "note": null
+     },
+     {
+      "label": "xAI Grok STT",
+      "v": 0.1824,
+      "lo": 0.1568,
+      "hi": 0.2096,
+      "note": null
+     },
+     {
+      "label": "Google Chirp 3",
+      "v": 0.1793,
+      "lo": 0.1537,
+      "hi": 0.2026,
+      "note": null
+     },
+     {
+      "label": "AssemblyAI Universal 3.7",
+      "v": 0.1712,
+      "lo": 0.1448,
+      "hi": 0.1984,
+      "note": null
+     }
+    ],
+    "axis": "ElevenLabs voice minus OpenAI voice, pts"
+   },
+   "example": null
+  },
+  {
+   "id": "script",
+   "chart_idea": "Paired dots per language: strict vs adjudicated pass rate; only ja/ko move.",
+   "title": "In Japanese and Korean, most English-word misses are the word written in katakana or hangul",
+   "claim": "For English words in Japanese sentences, strict grading passes 10%; counting katakana spellings like アンブレラ raises it to 79%. Korean goes from 9% to 75%. In Mandarin, Spanish and Indonesian the grading level moves scores by under 2 pts, so spelling convention is a Japanese and Korean question.",
+   "stat": {
+    "value": "+69",
+    "unit": "pts",
+    "label": "Japanese 2a+2b, native script counted",
+    "lo": null,
+    "hi": null
+   },
+   "n": "2,100 Japanese and 2,100 Korean model×sentence rows (2a, 2b)",
+   "significant": true,
+   "exploratory": false,
+   "chart": {
+    "kind": "dots",
+    "series": [
+     {
+      "key": "a",
+      "label": "Strict (Latin only)"
+     },
+     {
+      "key": "b",
+      "label": "Adjudicated"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Indonesian",
+      "values": {
+       "a": {
+        "v": 0.6341,
+        "lo": null,
+        "hi": null
+       },
+       "b": {
+        "v": 0.6472,
+        "lo": null,
+        "hi": null
+       }
+      }
+     },
+     {
+      "label": "Korean",
+      "values": {
+       "a": {
+        "v": 0.3634,
+        "lo": null,
+        "hi": null
+       },
+       "b": {
+        "v": 0.6341,
+        "lo": null,
+        "hi": null
+       }
+      }
+     },
+     {
+      "label": "Mandarin",
+      "values": {
+       "a": {
+        "v": 0.7514,
+        "lo": null,
+        "hi": null
+       },
+       "b": {
+        "v": 0.7531,
+        "lo": null,
+        "hi": null
+       }
+      }
+     },
+     {
+      "label": "Spanish",
+      "values": {
+       "a": {
+        "v": 0.788,
+        "lo": null,
+        "hi": null
+       },
+       "b": {
+        "v": 0.7916,
+        "lo": null,
+        "hi": null
+       }
+      }
+     },
+     {
+      "label": "Japanese",
+      "values": {
+       "a": {
+        "v": 0.312,
+        "lo": null,
+        "hi": null
+       },
+       "b": {
+        "v": 0.5909,
+        "lo": null,
+        "hi": null
+       }
+      }
+     }
+    ]
+   },
+   "example": {
+    "id": "ja-2a-001",
+    "model": "gpt-4o-transcribe",
+    "source": "tts",
+    "hint": "none",
+    "ref": "Umbrella 持ってくるの忘れちゃった。",
+    "text": "アンブレラ持ってくるの忘れちゃった。",
+    "keys": [
+     "Umbrella"
+    ],
+    "label": null
+   }
+  },
+  {
+   "id": "untranslatable",
+   "chart_idea": "Difference bars per language (1b minus 1a) with CIs.",
+   "title": "Untranslatable words survive better than ordinary ones",
+   "claim": "Dishes, places and cultural terms with no English equivalent (1b) pass 57% against 41% for ordinary foreign words with a common translation (1a): +15 pts (95% CI +10 to +20). The CI clears zero in 5 of 5 languages; Korean shows the largest gap (+25 pts). Names like 三里屯 still fail phonetically.",
+   "stat": {
+    "value": "+15",
+    "unit": "pts",
+    "label": "1b minus 1a",
+    "lo": "+10",
+    "hi": "+20"
+   },
+   "n": "250 + 250 sentences × 21 models",
+   "significant": true,
+   "exploratory": false,
+   "chart": {
+    "kind": "diff",
+    "rows": [
+     {
+      "label": "Indonesian",
+      "v": 0.12,
+      "lo": 0.0076,
+      "hi": 0.2314,
+      "note": null
+     },
+     {
+      "label": "Korean",
+      "v": 0.2543,
+      "lo": 0.1686,
+      "hi": 0.3352,
+      "note": null
+     },
+     {
+      "label": "Mandarin",
+      "v": 0.1048,
+      "lo": 0.001,
+      "hi": 0.2057,
+      "note": null
+     },
+     {
+      "label": "Spanish",
+      "v": 0.0886,
+      "lo": 0.0038,
+      "hi": 0.1686,
+      "note": null
+     },
+     {
+      "label": "Japanese",
+      "v": 0.1876,
+      "lo": 0.081,
+      "hi": 0.2914,
+      "note": null
+     },
+     {
+      "label": "All",
+      "v": 0.151,
+      "lo": 0.1002,
+      "hi": 0.1987,
+      "note": null
+     }
+    ],
+    "axis": "1b minus 1a, pts"
+   },
+   "example": {
+    "id": "zh-1b-039",
+    "model": "gpt-4o-transcribe",
+    "source": "tts",
+    "hint": "none",
+    "ref": "Let's grab drinks in 三里屯 after the client dinner.",
+    "text": "Let's grab drinks in Sannytown after the client dinner.",
+    "keys": [
+     "三里屯"
+    ],
+    "label": "phonetic"
+   }
+  },
+  {
+   "id": "loanword",
+   "chart_idea": "Difference bars per language (2b minus 2a) with CIs; ko/ja clear zero.",
+   "title": "Borrowed business English is easier than random English, in Korean and Japanese",
+   "claim": "Loanwords such as meeting, deadline or KPI (2b) pass 85% against 76% for English words a speaker would not usually borrow (2a): +9 pts (95% CI +6 to +13). The gain comes from Korean (+24 pts) and Japanese (+19 pts); Indonesian, Mandarin, Spanish show no clear difference. Indonesian affixed forms (di-brief, meeting-nya) score 73% against 84% for bare words, a gap inside the noise (n=10 bare).",
+   "stat": {
+    "value": "+9",
+    "unit": "pts",
+    "label": "2b minus 2a",
+    "lo": "+6",
+    "hi": "+13"
+   },
+   "n": "250 + 250 sentences × 21 models",
+   "significant": true,
+   "exploratory": false,
+   "chart": {
+    "kind": "diff",
+    "rows": [
+     {
+      "label": "Indonesian",
+      "v": -0.0257,
+      "lo": -0.1105,
+      "hi": 0.0619,
+      "note": null
+     },
+     {
+      "label": "Korean",
+      "v": 0.2362,
+      "lo": 0.159,
+      "hi": 0.3162,
+      "note": null
+     },
+     {
+      "label": "Mandarin",
+      "v": 0.0076,
+      "lo": -0.0324,
+      "hi": 0.0448,
+      "note": null
+     },
+     {
+      "label": "Spanish",
+      "v": 0.0448,
+      "lo": -0.0429,
+      "hi": 0.14,
+      "note": null
+     },
+     {
+      "label": "Japanese",
+      "v": 0.1933,
+      "lo": 0.1095,
+      "hi": 0.2752,
+      "note": null
+     }
+    ],
+    "axis": "2b minus 2a, pts"
+   },
+   "example": {
+    "id": "id-2b-034",
+    "model": "qwen3-asr-1.7b",
+    "source": "tts",
+    "hint": "none",
+    "ref": "Gue di-brief dulu sama manajer sebelum ketemu klien.",
+    "text": "Gedi brief dulu sama manajer sebelum ketemu klien.",
+    "keys": [
+     "di-brief"
+    ],
+    "label": null
+   }
+  },
+  {
+   "id": "hint",
+   "chart_idea": "Difference bars per category (hint minus no hint) with CIs; clause switch stands out.",
+   "title": "A language hint mostly helps clause switches and a few models",
+   "claim": "Sending the language with the audio changes the overall pass rate by +1.5 pts (95% CI +1.1 to +1.8) across 15 models. Clause switches gain +6.0 pts (95% CI +5.0 to +6.9); single-word categories move by under 1 pt. The hint for 1a and 1b names English only, and it neither helps nor hurts the foreign word on average. A few models react strongly: Google Chirp 3 gains +14 pts on English-frame sentences and AssemblyAI +9 pts on foreign-frame sentences.",
+   "stat": {
+    "value": "+6.0",
+    "unit": "pts",
+    "label": "Clause switch, hint minus none",
+    "lo": "+5.0",
+    "hi": "+6.9"
+   },
+   "n": "1,250 sentences × 15 models, paired",
+   "significant": true,
+   "exploratory": false,
+   "chart": {
+    "kind": "diff",
+    "rows": [
+     {
+      "label": "1a · English frame, foreign word",
+      "v": 0.0056,
+      "lo": -0.0016,
+      "hi": 0.0128,
+      "note": null
+     },
+     {
+      "label": "1b · English frame, untranslatable word",
+      "v": 0.008,
+      "lo": 0.0019,
+      "hi": 0.0133,
+      "note": null
+     },
+     {
+      "label": "2a · Foreign frame, English word",
+      "v": -0.0048,
+      "lo": -0.0112,
+      "hi": 0.0016,
+      "note": null
+     },
+     {
+      "label": "2b · Foreign frame, English loanword",
+      "v": 0.0037,
+      "lo": -0.0008,
+      "hi": 0.008,
+      "note": null
+     },
+     {
+      "label": "3 · Clause switch",
+      "v": 0.0597,
+      "lo": 0.0504,
+      "hi": 0.0691,
+      "note": null
+     }
+    ],
+    "axis": "Hint minus no hint, pts"
+   },
+   "example": {
+    "id": "es-1a-029",
+    "model": "gpt-4o-transcribe",
+    "source": "tts",
+    "hint": "lang",
+    "ref": "I told the cliente we'd have a draft by Monday.",
+    "text": "I told the client we'd have a draft by Monday.",
+    "keys": [
+     "cliente"
+    ],
+    "label": "translated"
+   }
+  },
+  {
+   "id": "open",
+   "chart_idea": "Price (x, log $/h) vs pass rate (y) scatter, open models at x=0 or a separate strip, CI whiskers.",
+   "title": "The best open model trails the best closed API by 7 points",
+   "claim": "ElevenLabs Scribe v3 passes 86% and the best open model, Whisper large-v3, 78%: +7.3 pts (95% CI +5.3 to +9.3). In Mandarin the gap closes (Paraformer 2 pts behind, CI crosses zero). Price and accuracy are unrelated across the 13 priced APIs (Spearman ρ -0.15, exploratory): Azure MAI-Transcribe-2 costs $0.10 per hour and is within CI of first, while the most expensive, Google Chirp 3 at $0.96, places mid-table.",
+   "stat": {
+    "value": "+7.3",
+    "unit": "pts",
+    "label": "Best closed minus best open",
+    "lo": "+5.3",
+    "hi": "+9.3"
+   },
+   "n": "1,250 sentences, 21 models",
+   "significant": true,
+   "exploratory": false,
+   "chart": {
+    "kind": "dots",
+    "series": [
+     {
+      "key": "closed",
+      "label": "Closed API"
+     },
+     {
+      "key": "open",
+      "label": "Open weights"
+     }
+    ],
+    "rows": [
+     {
+      "label": "ElevenLabs Scribe v3 · $0.22/h",
+      "values": {
+       "closed": {
+        "v": 0.8568,
+        "lo": 0.8376,
+        "hi": 0.8752
+       }
+      }
+     },
+     {
+      "label": "Azure MAI-Transcribe-2 · $0.10/h",
+      "values": {
+       "closed": {
+        "v": 0.8528,
+        "lo": 0.8336,
+        "hi": 0.872
+       }
+      }
+     },
+     {
+      "label": "OpenAI gpt-4o-transcribe · $0.25/h",
+      "values": {
+       "closed": {
+        "v": 0.8488,
+        "lo": 0.8312,
+        "hi": 0.868
+       }
+      }
+     },
+     {
+      "label": "Gemini 3.5 Transcribe · $0.34/h",
+      "values": {
+       "closed": {
+        "v": 0.8328,
+        "lo": 0.812,
+        "hi": 0.8552
+       }
+      }
+     },
+     {
+      "label": "OpenAI gpt-transcribe · $0.31/h",
+      "values": {
+       "closed": {
+        "v": 0.804,
+        "lo": 0.7808,
+        "hi": 0.8264
+       }
+      }
+     },
+     {
+      "label": "Whisper large-v3",
+      "values": {
+       "open": {
+        "v": 0.784,
+        "lo": 0.7592,
+        "hi": 0.804
+       }
+      }
+     },
+     {
+      "label": "Mistral Voxtral Mini Transcribe · $0.18/h",
+      "values": {
+       "closed": {
+        "v": 0.7832,
+        "lo": 0.7608,
+        "hi": 0.8064
+       }
+      }
+     },
+     {
+      "label": "Google Chirp 3 · $0.96/h",
+      "values": {
+       "closed": {
+        "v": 0.7576,
+        "lo": 0.7352,
+        "hi": 0.78
+       }
+      }
+     },
+     {
+      "label": "Whisper large-v3-turbo (Groq API) · $0.12/h",
+      "values": {
+       "closed": {
+        "v": 0.7496,
+        "lo": 0.7224,
+        "hi": 0.7728
+       }
+      }
+     },
+     {
+      "label": "Whisper large-v3-turbo",
+      "values": {
+       "open": {
+        "v": 0.748,
+        "lo": 0.7256,
+        "hi": 0.7744
+       }
+      }
+     },
+     {
+      "label": "Gladia Solaria-1 · $0.32/h",
+      "values": {
+       "closed": {
+        "v": 0.7456,
+        "lo": 0.7232,
+        "hi": 0.7704
+       }
+      }
+     },
+     {
+      "label": "AssemblyAI Universal 3.7 · $0.24/h",
+      "values": {
+       "closed": {
+        "v": 0.7432,
+        "lo": 0.7192,
+        "hi": 0.7656
+       }
+      }
+     }
+    ]
+   },
+   "example": null
+  },
+  {
+   "id": "wispr",
+   "chart_idea": "Difference bars: Wispr Flow minus each API on the same clips.",
+   "title": "Wispr Flow lands mid-table on the clips it was run on",
+   "claim": "On 598 shared clips, Wispr Flow passes 58%. 4 APIs beat it with a CI clear of zero, led by Azure MAI-Transcribe-2 (69%, −12 pts for Wispr). It falls from 63% on the ElevenLabs voice to 48% on the OpenAI voice, the same direction as every API.",
+   "stat": {
+    "value": "58%",
+    "unit": "",
+    "label": "Wispr Flow pass rate",
+    "lo": null,
+    "hi": null
+   },
+   "n": "598 clips (ElevenLabs + OpenAI voices), paired with each API",
+   "significant": true,
+   "exploratory": false,
+   "chart": {
+    "kind": "diff",
+    "rows": [
+     {
+      "label": "Azure MAI-Transcribe-2",
+      "v": -0.1171,
+      "lo": -0.1522,
+      "hi": -0.0836,
+      "note": null
+     },
+     {
+      "label": "ElevenLabs Scribe v3",
+      "v": -0.102,
+      "lo": -0.1338,
+      "hi": -0.0702,
+      "note": null
+     },
+     {
+      "label": "Gemini 3.5 Transcribe",
+      "v": -0.0836,
+      "lo": -0.1221,
+      "hi": -0.0468,
+      "note": null
+     },
+     {
+      "label": "OpenAI gpt-4o-transcribe",
+      "v": -0.0819,
+      "lo": -0.1187,
+      "hi": -0.0435,
+      "note": null
+     },
+     {
+      "label": "AssemblyAI Universal 3.7",
+      "v": -0.0234,
+      "lo": -0.0602,
+      "hi": 0.0151,
+      "note": null
+     },
+     {
+      "label": "Whisper large-v3-turbo (Groq API)",
+      "v": 0.0085,
+      "lo": -0.034,
+      "hi": 0.0488,
+      "note": null
+     },
+     {
+      "label": "OpenAI gpt-transcribe",
+      "v": -0.01,
+      "lo": -0.0435,
+      "hi": 0.0251,
+      "note": null
+     },
+     {
+      "label": "Mistral Voxtral Mini Transcribe",
+      "v": -0.0067,
+      "lo": -0.0401,
+      "hi": 0.0268,
+      "note": null
+     },
+     {
+      "label": "Google Chirp 3",
+      "v": 0.0084,
+      "lo": -0.0268,
+      "hi": 0.0402,
+      "note": null
+     },
+     {
+      "label": "Gladia Solaria-1",
+      "v": 0.0184,
+      "lo": -0.0184,
+      "hi": 0.0552,
+      "note": null
+     },
+     {
+      "label": "xAI Grok STT",
+      "v": 0.0585,
+      "lo": 0.0268,
+      "hi": 0.0903,
+      "note": null
+     },
+     {
+      "label": "Speechmatics Melia-1",
+      "v": 0.0585,
+      "lo": 0.0201,
+      "hi": 0.097,
+      "note": null
+     },
+     {
+      "label": "Deepgram Nova-3",
+      "v": 0.1622,
+      "lo": 0.1271,
+      "hi": 0.2007,
+      "note": null
+     }
+    ],
+    "axis": "Wispr Flow minus API, pts"
+   },
+   "example": {
+    "id": "es-1a-001",
+    "model": "wispr-flow",
+    "source": "tts",
+    "hint": "none",
+    "ref": "Oye, did you see the email from the client?",
+    "text": "Oi! Did you see the email from the client?",
+    "keys": [
+     "Oye"
+    ],
+    "label": "phonetic"
+   }
+  },
+  {
+   "id": "position",
+   "chart_idea": "Three dots (start/middle/end) with overlapping CIs.",
+   "title": "Where the switched word sits makes no measurable difference",
+   "claim": "Keys at the start pass 66%, in the middle 70% and at the end 67% (1a, 2a, 2b). Start versus end: −0.8 pts (95% CI −6.1 to +4.6). Clause order in switches is also within noise (−2.8 pts (95% CI −6.0 to +0.3), foreign-first minus English-first).",
+   "stat": {
+    "value": "−0.8",
+    "unit": "pts",
+    "label": "Start minus end",
+    "lo": "−6.1",
+    "hi": "+4.6"
+   },
+   "n": "289 / 252 / 209 sentences × 21 models",
+   "significant": false,
+   "exploratory": true,
+   "chart": {
+    "kind": "dots",
+    "series": [
+     {
+      "key": "a",
+      "label": "Pass rate"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Start",
+      "values": {
+       "a": {
+        "v": 0.6634,
+        "lo": 0.6278,
+        "hi": 0.696
+       }
+      }
+     },
+     {
+      "label": "Middle",
+      "values": {
+       "a": {
+        "v": 0.695,
+        "lo": 0.6565,
+        "hi": 0.7322
+       }
+      }
+     },
+     {
+      "label": "End",
+      "values": {
+       "a": {
+        "v": 0.671,
+        "lo": 0.6286,
+        "hi": 0.7122
+       }
+      }
+     }
+    ]
+   },
+   "example": null
+  }
+ ]
+}
