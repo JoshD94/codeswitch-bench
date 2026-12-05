@@ -1,6 +1,6 @@
 import * as React from 'react'
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
-import { AlertTriangle, BarChart2, BookOpen, Grid, List, MessageSquare, Mic } from 'react-feather'
+import { BarChart2, FileText, Grid, List } from 'react-feather'
 import { cn } from '@/lib/ad'
 import { useMediaQuery } from '@/lib/ad-hooks'
 import { ThemeSwitch, type ThemeChoice } from '@/components/ui/theme-switch'
@@ -11,12 +11,9 @@ import { useStore } from './store'
 
 const NAV = [
   { to: '/', label: 'Leaderboard', short: 'Ranking', icon: BarChart2 },
-  { to: '/human-vs-tts', label: 'Human vs TTS', short: 'Voices', icon: Mic },
   { to: '/heatmap', label: 'Heatmap', short: 'Heatmap', icon: Grid },
-  { to: '/examples', label: 'Examples', short: 'Examples', icon: MessageSquare },
-  { to: '/hard-cases', label: 'Hard cases', short: 'Hard', icon: AlertTriangle },
   { to: '/explorer', label: 'Explorer', short: 'Explore', icon: List },
-  { to: '/method', label: 'Method', short: 'Method', icon: BookOpen },
+  { to: '/paper', label: 'Paper', short: 'Paper', icon: FileText },
 ]
 
 function readTheme(): 'light' | 'dark' {

@@ -8,6 +8,8 @@ import { CATEGORY_SHORT, CAT_IDS, DEFAULT_VOICES, LANG_IDS, LANG_SHORT, VOICE_ID
 import { ModelBars, type BarDatum, type BarSeries } from '@/app/ModelBars'
 import { FilterPanel, FiltersButton, filterSummary } from '@/app/filters'
 import { AccessTag, TextTabs } from '@/app/ui'
+import { About } from '@/app/About'
+import { ExplainerVideo } from '@/app/ExplainerVideo'
 
 const PALETTE = ['var(--cs-s1)', 'var(--cs-s2)', 'var(--cs-s3)', 'var(--cs-s4)', 'var(--cs-s5)']
 
@@ -110,6 +112,7 @@ export function Leaderboard() {
             <Stat label="All models" value={total ? `${total.n.toLocaleString()} graded rows` : ''} figure={total ? pct(total.rate) : ''} loading={loading} />
           </div>
         </div>
+        <ExplainerVideo />
         <section className="grid grid-cols-[minmax(0,1fr)] gap-4 border-t border-line pt-5">
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
             <div className="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-2">
@@ -196,6 +199,7 @@ export function Leaderboard() {
             <p className="text-[12px] text-ink-muted">Models with a coverage note ran on fewer clips than the full 1,250, so they are listed after the ranked models and not given a rank.</p>
           ) : null}
         </section>
+        <About />
       </div>
       {wide ? (
         <aside className="border-l border-line">

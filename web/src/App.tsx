@@ -12,6 +12,7 @@ import { Examples } from '@/pages/Examples'
 import { Method } from '@/pages/Method'
 import { HardCases } from '@/pages/HardCases'
 import { Explorer } from '@/pages/Explorer'
+import { Paper } from '@/pages/Paper'
 
 export default function App() {
   return (
@@ -28,6 +29,7 @@ export default function App() {
               <Route path="hard-cases" element={<HardCases />} />
               <Route path="explorer" element={<Explorer />} />
               <Route path="method" element={<Method />} />
+              <Route path="paper" element={<Paper />} />
               <Route path="*" element={<EmptyState icon={SearchIcon} title="Page not found" className="py-24" />} />
             </Route>
           </Routes>
