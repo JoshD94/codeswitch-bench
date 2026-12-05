@@ -778,3 +778,473 @@
 {"id": "id-1a-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Their gudang is full, so shipping will be late.", "seconds_audio": 3.28, "seconds_wall": 0.772, "error": null}
 {"id": "zh-1a-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Just put the 文件 in the shared drive.", "seconds_audio": 2.48, "seconds_wall": 0.556, "error": null}
 {"id": "ko-1a-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We should hire another kebabza for the back end.", "seconds_audio": 2.88, "seconds_wall": 0.682, "error": null}
+{"id": "es-1b-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm flying from Ciudad de México to Bogotá on Monday.", "seconds_audio": 3.76, "seconds_wall": 0.781, "error": null}
+{"id": "id-1b-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The client's headquarters moved to Koenigin last month.", "seconds_audio": 3.2, "seconds_wall": 0.761, "error": null}
+{"id": "ja-1b-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Their new office is right by Biao San Dao.", "seconds_audio": 2.96, "seconds_wall": 0.638, "error": null}
+{"id": "ko-1b-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "There's a lot of tone on this team. Honestly.", "seconds_audio": 3.28, "seconds_wall": 0.696, "error": null}
+{"id": "zh-1b-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My headmaster referred me for the internship at Tencent.", "seconds_audio": 3.2, "seconds_wall": 0.65, "error": null}
+{"id": "es-2a-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "La sala de juntas está freezing. Sube la calefacción.", "seconds_audio": 3.921, "seconds_wall": 0.889, "error": null}
+{"id": "ja-2a-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "明日はデンティストに行くから午後休みます。", "seconds_audio": 3.12, "seconds_wall": 0.691, "error": null}
+{"id": "id-2a-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Aku udah bilang ke klien kalau harganya nggak bisa lower lagi.", "seconds_audio": 4.08, "seconds_wall": 1.059, "error": null}
+{"id": "ko-2a-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "요즘 우리 회사 아스모스피어가 많이 안 좋아요.", "seconds_audio": 4.0, "seconds_wall": 0.909, "error": null}
+{"id": "zh-2a-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "我在kitchen做饭呢，等会儿回你。", "seconds_audio": 2.8, "seconds_wall": 0.714, "error": null}
+{"id": "es-2b-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Hay que hacer un benchmark de la competencia.", "seconds_audio": 2.64, "seconds_wall": 0.603, "error": null}
+{"id": "id-2b-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Tolong dirimain lagi timnya soal laporan mingguan.", "seconds_audio": 3.36, "seconds_wall": 0.893, "error": null}
+{"id": "zh-2b-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "你先把代码merge进去吧。", "seconds_audio": 2.24, "seconds_wall": 0.507, "error": null}
+{"id": "ja-2b-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "今回のスプリントタスク詰め込みすぎ。", "seconds_audio": 3.36, "seconds_wall": 0.694, "error": null}
+{"id": "ko-2b-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "오늘 오후에 인터뷰가 두 개 있어요.", "seconds_audio": 2.88, "seconds_wall": 0.799, "error": null}
+{"id": "es-3-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The invoice is overdue. Hay que llamarles otra vez.", "seconds_audio": 3.52, "seconds_wall": 0.737, "error": null}
+{"id": "ja-3-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I can't make it tonight. 明日の朝なら大丈夫です。", "seconds_audio": 3.921, "seconds_wall": 0.857, "error": null}
+{"id": "id-3-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Saya bercakap dengan vendor. Mereka minta wang muka dulu.", "seconds_audio": 3.6, "seconds_wall": 1.017, "error": null}
+{"id": "zh-3-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The demo went really well. 投资人都很满意。", "seconds_audio": 4.08, "seconds_wall": 0.697, "error": null}
+{"id": "ko-3-032", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "더 인보이스 오버드류. 거래처에 다시 연락해 볼게요.", "seconds_audio": 4.4, "seconds_wall": 1.17, "error": null}
+{"id": "id-1a-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The new design looks rappy and very professional.", "seconds_audio": 3.36, "seconds_wall": 0.605, "error": null}
+{"id": "es-1a-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Don't worry. I'll send you the file, Ahorita.", "seconds_audio": 2.72, "seconds_wall": 0.802, "error": null}
+{"id": "ja-1a-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We should talk about your curio at the review.", "seconds_audio": 2.56, "seconds_wall": 0.653, "error": null}
+{"id": "zh-1a-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We should hire another programmer for the back end.", "seconds_audio": 2.8, "seconds_wall": 0.601, "error": null}
+{"id": "ko-1a-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm so tired. All this yagan is killing me.", "seconds_audio": 3.84, "seconds_wall": 0.739, "error": null}
+{"id": "es-1b-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Our Colombian devs are mostly in Cali and Barranquilla.", "seconds_audio": 3.36, "seconds_wall": 0.761, "error": null}
+{"id": "id-1b-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "In March, we're planning a team retreat to Punchak.", "seconds_audio": 2.88, "seconds_wall": 0.776, "error": null}
+{"id": "ja-1b-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm staying in Namba for the Osaka trip.", "seconds_audio": 2.8, "seconds_wall": 0.652, "error": null}
+{"id": "ko-1b-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I can't skip the heshik tonight. My boss is going.", "seconds_audio": 3.28, "seconds_wall": 0.853, "error": null}
+{"id": "zh-1b-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The aye at the cafeteria always gives me extra rice.", "seconds_audio": 3.921, "seconds_wall": 0.688, "error": null}
+{"id": "es-2a-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Ese cliente es muy difícil de convencer.", "seconds_audio": 3.12, "seconds_wall": 0.603, "error": null}
+{"id": "id-2a-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Dokumen aslinya disimpan di cupboard ruang HRD.", "seconds_audio": 4.0, "seconds_wall": 0.828, "error": null}
+{"id": "ja-2a-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "あの会議本当に大コワードだったね。", "seconds_audio": 3.12, "seconds_wall": 0.679, "error": null}
+{"id": "zh-2a-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "请把 door 关上，我们在开会。", "seconds_audio": 2.56, "seconds_wall": 0.561, "error": null}
+{"id": "es-2b-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "El layout de la página no convence al cliente.", "seconds_audio": 3.12, "seconds_wall": 0.641, "error": null}
+{"id": "ko-2a-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "고객사에서 지금 공식 어플로지를 요구하고 있어요. 어떻게 하죠?", "seconds_audio": 4.48, "seconds_wall": 1.015, "error": null}
+{"id": "ja-2b-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "それはバックログに入れておいて。", "seconds_audio": 2.24, "seconds_wall": 0.517, "error": null}
+{"id": "id-2b-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Datanya di backup tiap malam ke server cadangan.", "seconds_audio": 2.96, "seconds_wall": 0.73, "error": null}
+{"id": "zh-2b-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "今晚十点，deploy，大家先别走。", "seconds_audio": 2.72, "seconds_wall": 0.652, "error": null}
+{"id": "es-3-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Estoy trabajando desde casa hoy porque mi carro no prende.", "seconds_audio": 3.28, "seconds_wall": 0.766, "error": null}
+{"id": "ko-2b-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "다음 주 신입 온보딩 자료 미리 준비해 주세요.", "seconds_audio": 3.44, "seconds_wall": 0.958, "error": null}
+{"id": "id-3-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The meeting ran really long, makanya aku belum sempat sarapan.", "seconds_audio": 4.72, "seconds_wall": 0.84, "error": null}
+{"id": "ja-3-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Before you sign anything,条件をしっかり読んでね。", "seconds_audio": 3.76, "seconds_wall": 0.643, "error": null}
+{"id": "zh-3-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "If you're free this weekend, 我们一起去爬山吧。", "seconds_audio": 3.12, "seconds_wall": 0.815, "error": null}
+{"id": "ko-3-033", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Don't worry about it. 내가 부장님한테 말해볼게.", "seconds_audio": 3.36, "seconds_wall": 0.889, "error": null}
+{"id": "es-1a-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Let me know when the whole deck is lista.", "seconds_audio": 2.48, "seconds_wall": 0.679, "error": null}
+{"id": "id-1a-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Make sure the Anka in column C match the receipts.", "seconds_audio": 3.84, "seconds_wall": 0.687, "error": null}
+{"id": "ja-1a-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I can't find my yinggong anywhere today.", "seconds_audio": 2.8, "seconds_wall": 0.701, "error": null}
+{"id": "ko-1a-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Let's take a short yushik after this section.", "seconds_audio": 2.88, "seconds_wall": 0.689, "error": null}
+{"id": "zh-1a-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Guess what? My房租 went up again.", "seconds_audio": 3.76, "seconds_wall": 0.647, "error": null}
+{"id": "es-1b-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We had such a long sobremesa that I missed my next call.", "seconds_audio": 4.0, "seconds_wall": 0.805, "error": null}
+{"id": "id-1b-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Glodok is still the cheapest place to buy office electronics.", "seconds_audio": 3.921, "seconds_wall": 0.759, "error": null}
+{"id": "ja-1b-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We're flying into Boato for the Fukuoka client.", "seconds_audio": 3.04, "seconds_wall": 0.732, "error": null}
+{"id": "ko-1b-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My zombie helped me fix the deployment script.", "seconds_audio": 3.04, "seconds_wall": 0.624, "error": null}
+{"id": "zh-1b-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My舅舅 runs a small factory in Dongguan.", "seconds_audio": 3.04, "seconds_wall": 0.666, "error": null}
+{"id": "es-2a-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Mañana es el birthday de Lucía. Compremos pastel.", "seconds_audio": 3.2, "seconds_wall": 0.82, "error": null}
+{"id": "id-2a-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "G ketemu klien itu di train pas berangkat kerja.", "seconds_audio": 3.2, "seconds_wall": 0.812, "error": null}
+{"id": "zh-2a-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "我们的 accountant 下周休假。", "seconds_audio": 2.4, "seconds_wall": 0.45, "error": null}
+{"id": "ja-2a-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "週末は満店に行ってた。", "seconds_audio": 2.32, "seconds_wall": 0.639, "error": null}
+{"id": "es-2b-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Vamos a hacer un webinar para los clientes nuevos.", "seconds_audio": 2.96, "seconds_wall": 0.648, "error": null}
+{"id": "ko-2a-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "새 시스템 쓰는 인스트럭션스 어디서 볼 수 있어요?", "seconds_audio": 3.68, "seconds_wall": 1.057, "error": null}
+{"id": "zh-2b-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Dashboard每天早上自动更新。", "seconds_audio": 3.04, "seconds_wall": 0.436, "error": null}
+{"id": "ja-2b-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "その件、チケットを切っておきますね。", "seconds_audio": 2.56, "seconds_wall": 0.762, "error": null}
+{"id": "id-2b-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Gedi brief dulu sama manajer sebelum ketemu klien.", "seconds_audio": 3.44, "seconds_wall": 0.87, "error": null}
+{"id": "ko-2b-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "그 아이디어로 브레인스토밍 한번 해봐요.", "seconds_audio": 2.64, "seconds_wall": 0.93, "error": null}
+{"id": "ja-3-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The new hire seems great. すごく真面目だし。", "seconds_audio": 3.921, "seconds_wall": 0.697, "error": null}
+{"id": "es-3-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The new hire starts Monday. Ya le preparé la computadora.", "seconds_audio": 3.68, "seconds_wall": 0.773, "error": null}
+{"id": "id-3-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Our new hire starts Monday. Tolong siapin meja sama laptopnya.", "seconds_audio": 4.24, "seconds_wall": 0.95, "error": null}
+{"id": "ko-3-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My laptop just died. Charging. Can you lend me your charger?", "seconds_audio": 4.08, "seconds_wall": 0.775, "error": null}
+{"id": "zh-3-034", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I can't find the file. You put it in which folder?", "seconds_audio": 3.6, "seconds_wall": 0.788, "error": null}
+{"id": "es-1a-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I think we should ask the client for more tiempo.", "seconds_audio": 2.8, "seconds_wall": 0.656, "error": null}
+{"id": "ja-1a-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Let's just order bango hung for the team.", "seconds_audio": 2.4, "seconds_wall": 0.634, "error": null}
+{"id": "id-1a-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We'll finalize the contract with them, Lusa.", "seconds_audio": 2.48, "seconds_wall": 0.67, "error": null}
+{"id": "ko-1a-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Let's talk about it over lunch.", "seconds_audio": 2.4, "seconds_wall": 0.521, "error": null}
+{"id": "zh-1a-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm so hungry. Let's go, Shervin.", "seconds_audio": 3.52, "seconds_wall": 0.725, "error": null}
+{"id": "es-1b-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm taking Friday off for my niece's quinceañera.", "seconds_audio": 2.88, "seconds_wall": 0.756, "error": null}
+{"id": "id-1b-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Our designer works remotely from Ubud most of the year.", "seconds_audio": 3.12, "seconds_wall": 0.704, "error": null}
+{"id": "ja-1b-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Should we stay in Pinacawa or Marunouchi for the conference?", "seconds_audio": 3.84, "seconds_wall": 0.856, "error": null}
+{"id": "ko-1b-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Ask Opa if he can pick us up from the airport.", "seconds_audio": 2.88, "seconds_wall": 0.731, "error": null}
+{"id": "zh-1b-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My belgue just got a return offer from Bike Dance.", "seconds_audio": 3.28, "seconds_wall": 0.68, "error": null}
+{"id": "es-2a-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Ya mandé la factura. Todo está fine.", "seconds_audio": 2.32, "seconds_wall": 0.637, "error": null}
+{"id": "id-2a-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Tolong kirim revisinya sebelum hari Kamis morning.", "seconds_audio": 2.88, "seconds_wall": 0.778, "error": null}
+{"id": "zh-2a-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "他每天早上骑 bicycle 上班。", "seconds_audio": 2.72, "seconds_wall": 0.55, "error": null}
+{"id": "ja-2a-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "3日連続で残業して、もうexhausted。", "seconds_audio": 3.68, "seconds_wall": 0.765, "error": null}
+{"id": "ko-2a-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "이번 달 전기세 진짜 왜 이렇게 Expensive 해?", "seconds_audio": 3.76, "seconds_wall": 0.835, "error": null}
+{"id": "es-2b-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Mañana tenemos el review trimestral con dirección.", "seconds_audio": 2.96, "seconds_wall": 0.617, "error": null}
+{"id": "id-2b-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Presentasinya udah diprepar dari minggu lalu.", "seconds_audio": 2.72, "seconds_wall": 0.779, "error": null}
+{"id": "ja-2b-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "テスト通ったらマージしちゃっていいよ。", "seconds_audio": 2.4, "seconds_wall": 0.69, "error": null}
+{"id": "zh-2b-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "我们下周要 launch 新功能。", "seconds_audio": 2.32, "seconds_wall": 0.51, "error": null}
+{"id": "ko-2b-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "이번 달 리포트는 누가 쓰기로 했어요?", "seconds_audio": 2.56, "seconds_wall": 1.009, "error": null}
+{"id": "ja-3-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My laptop is acting up.修理に出さないとダメかも。", "seconds_audio": 4.24, "seconds_wall": 0.76, "error": null}
+{"id": "es-3-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We missed the deadline, pero el licenciado fue muy comprensivo.", "seconds_audio": 4.32, "seconds_wall": 0.9, "error": null}
+{"id": "id-3-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I can't find the receipt. Kayatnya ketinggalan di mobil.", "seconds_audio": 3.84, "seconds_wall": 0.93, "error": null}
+{"id": "ko-3-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm heading out now. 다들 오늘 수고 많았어요.", "seconds_audio": 3.36, "seconds_wall": 0.804, "error": null}
+{"id": "zh-3-035", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The market opened higher,但是下午又跌回去了。", "seconds_audio": 3.921, "seconds_wall": 0.739, "error": null}
+{"id": "ja-1a-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The whole team is waiting on your henji.", "seconds_audio": 2.8, "seconds_wall": 0.591, "error": null}
+{"id": "es-1a-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We finally closed the deal. So, felicidades!", "seconds_audio": 3.6, "seconds_wall": 0.76, "error": null}
+{"id": "id-1a-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Let's wrap up the meeting. I'm already lapper.", "seconds_audio": 3.04, "seconds_wall": 0.766, "error": null}
+{"id": "zh-1a-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The client meeting got moved to星期五.", "seconds_audio": 2.88, "seconds_wall": 0.554, "error": null}
+{"id": "ko-1a-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Sorry, I'm running late because of the theater.", "seconds_audio": 3.28, "seconds_wall": 0.647, "error": null}
+{"id": "id-1b-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The shipment is stuck at Tanjung Priok again.", "seconds_audio": 2.88, "seconds_wall": 0.687, "error": null}
+{"id": "es-1b-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My compadre is helping me set up the new office.", "seconds_audio": 2.88, "seconds_wall": 0.737, "error": null}
+{"id": "ko-1b-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My onye at work covered my shift.", "seconds_audio": 2.48, "seconds_wall": 0.568, "error": null}
+{"id": "ja-1b-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm commuting from Yokohama to Akihabara every day now.", "seconds_audio": 3.84, "seconds_wall": 0.844, "error": null}
+{"id": "zh-1b-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We're opening a second office in Shenzhen next spring.", "seconds_audio": 3.12, "seconds_wall": 0.688, "error": null}
+{"id": "es-2a-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "El cliente no contesta y ya estoy muy worried.", "seconds_audio": 3.76, "seconds_wall": 0.655, "error": null}
+{"id": "ja-2a-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "そのクライアント本当にあの縁。", "seconds_audio": 3.12, "seconds_wall": 0.588, "error": null}
+{"id": "id-2a-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Aku nggak bisa ikut rapat. Anakku lagi sakit di hospital.", "seconds_audio": 4.0, "seconds_wall": 1.039, "error": null}
+{"id": "zh-2a-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "天气这么好，我们周末去 beach 吧。", "seconds_audio": 2.8, "seconds_wall": 0.668, "error": null}
+{"id": "ko-2a-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "점심 먹고 나니까 갑자기 너무 슬리피해.", "seconds_audio": 3.52, "seconds_wall": 0.947, "error": null}
+{"id": "es-2b-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "El equipo de marketing lanza la campaña el lunes.", "seconds_audio": 3.36, "seconds_wall": 0.672, "error": null}
+{"id": "id-2b-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Bisa kita breakdown biayanya per bulan?", "seconds_audio": 2.48, "seconds_wall": 0.648, "error": null}
+{"id": "ja-2b-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "金曜の夜にデプロイするのはやめよう。", "seconds_audio": 2.8, "seconds_wall": 0.754, "error": null}
+{"id": "zh-2b-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "这个需求很 urgent，今天要做完。", "seconds_audio": 3.12, "seconds_wall": 0.553, "error": null}
+{"id": "ko-2b-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "제가 오늘 이메일로 정리해서 다 보낼게요.", "seconds_audio": 3.2, "seconds_wall": 0.857, "error": null}
+{"id": "es-3-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Mi flight got cancelado, así que me quedo en Bogotá otra noche.", "seconds_audio": 4.24, "seconds_wall": 0.95, "error": null}
+{"id": "ja-3-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The flight got delayed. 到着は夜10時くらいになります。", "seconds_audio": 4.64, "seconds_wall": 0.842, "error": null}
+{"id": "id-3-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The server is down again. Koba, telepon tim IT dulu.", "seconds_audio": 4.0, "seconds_wall": 0.927, "error": null}
+{"id": "ko-3-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The demo went great. 투자자들이 엄청 좋아했어.", "seconds_audio": 4.32, "seconds_wall": 0.951, "error": null}
+{"id": "zh-3-036", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Let's wrap this up. I'm six o'clock.", "seconds_audio": 2.96, "seconds_wall": 0.702, "error": null}
+{"id": "es-1a-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I can't make the call. I'm stuck in traffic.", "seconds_audio": 3.04, "seconds_wall": 0.71, "error": null}
+{"id": "id-1a-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Sorry, the shipment is going to be trampled.", "seconds_audio": 2.96, "seconds_wall": 0.697, "error": null}
+{"id": "ko-1a-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The client wants everything in one proposal.", "seconds_audio": 2.88, "seconds_wall": 0.524, "error": null}
+{"id": "ja-1a-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I need to stop by the gimkong.", "seconds_audio": 2.08, "seconds_wall": 0.609, "error": null}
+{"id": "zh-1a-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Don't forget to bring your护照.", "seconds_audio": 2.0, "seconds_wall": 0.509, "error": null}
+{"id": "es-1b-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I was coding until the madrugada to fix that bug.", "seconds_audio": 3.12, "seconds_wall": 0.768, "error": null}
+{"id": "ja-1b-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The team trip is to Osaka this year.", "seconds_audio": 2.48, "seconds_wall": 0.585, "error": null}
+{"id": "id-1b-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Half of our sales team lives in Tangerang Selatan or Depok.", "seconds_audio": 3.84, "seconds_wall": 0.862, "error": null}
+{"id": "ko-1b-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "As the manager, I always order food for the team.", "seconds_audio": 3.28, "seconds_wall": 0.677, "error": null}
+{"id": "zh-1b-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The investor meeting is in Hangzhou, near Alibaba's campus.", "seconds_audio": 3.921, "seconds_wall": 0.78, "error": null}
+{"id": "ja-2a-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "このラーメンめっちゃデリシャス。", "seconds_audio": 2.72, "seconds_wall": 0.676, "error": null}
+{"id": "es-2a-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Hoy salgo temprano. Tengo cita con el doctor y estoy tired.", "seconds_audio": 4.72, "seconds_wall": 0.939, "error": null}
+{"id": "id-2a-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Kontraknya sudah ditandatangani, tinggal dikirim ke lawyer.", "seconds_audio": 3.44, "seconds_wall": 0.902, "error": null}
+{"id": "zh-2a-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "报销单上还需要你的signature。", "seconds_audio": 2.64, "seconds_wall": 0.478, "error": null}
+{"id": "es-2b-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Necesito que me forwardees el correo del cliente.", "seconds_audio": 3.12, "seconds_wall": 0.726, "error": null}
+{"id": "ko-2a-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "그 계획은 솔직히 좀 데인저러스해 보여요.", "seconds_audio": 3.921, "seconds_wall": 1.138, "error": null}
+{"id": "id-2b-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Sistemnya lagi maintenance, jadi nggak bisa login dulu.", "seconds_audio": 3.52, "seconds_wall": 0.859, "error": null}
+{"id": "ja-2b-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "本番でまたバグが出たみたい。", "seconds_audio": 2.64, "seconds_wall": 0.598, "error": null}
+{"id": "zh-2b-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "你明天能帮我cover一下吗？", "seconds_audio": 2.32, "seconds_wall": 0.556, "error": null}
+{"id": "id-3-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "If the budget gets approved, kita bisa nambah dua orang lagi.", "seconds_audio": 3.76, "seconds_wall": 0.757, "error": null}
+{"id": "ko-2b-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "이번 분기 타겟을 너무 높게 잡았어요.", "seconds_audio": 3.2, "seconds_wall": 0.917, "error": null}
+{"id": "es-3-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The numbers look good, pero todavía falta la aprobación de finanzas.", "seconds_audio": 4.48, "seconds_wall": 0.904, "error": null}
+{"id": "ja-3-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Don't worry about the invoice.支払いはもう済んでます。", "seconds_audio": 3.68, "seconds_wall": 0.856, "error": null}
+{"id": "zh-3-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I already pushed the fix. You重新部署一下试试。", "seconds_audio": 3.84, "seconds_wall": 0.69, "error": null}
+{"id": "ko-3-037", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "If the build fails again, 개발팀에 바로 알려주세요.", "seconds_audio": 4.16, "seconds_wall": 0.772, "error": null}
+{"id": "es-1a-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Everyone stayed late fixing that bug, Kippena.", "seconds_audio": 3.76, "seconds_wall": 0.683, "error": null}
+{"id": "ja-1a-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Can someone double check the numbers?", "seconds_audio": 2.4, "seconds_wall": 0.481, "error": null}
+{"id": "zh-1a-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Honestly, our team needs a bigger办公室.", "seconds_audio": 3.2, "seconds_wall": 0.563, "error": null}
+{"id": "id-1a-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'll send you the revised quote, Nancy.", "seconds_audio": 2.16, "seconds_wall": 0.634, "error": null}
+{"id": "ko-1a-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The whole team is still waiting on your tapzang.", "seconds_audio": 2.88, "seconds_wall": 0.681, "error": null}
+{"id": "es-1b-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Doña Carmen from accounting approved the invoice.", "seconds_audio": 3.2, "seconds_wall": 0.562, "error": null}
+{"id": "ko-1b-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Our Prudential wants the deck by tomorrow morning.", "seconds_audio": 3.04, "seconds_wall": 0.629, "error": null}
+{"id": "id-1b-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My mom can't make it this Sunday. She has a reason.", "seconds_audio": 3.36, "seconds_wall": 0.783, "error": null}
+{"id": "ja-1b-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Zaporiyen winter is beautiful, but freezing.", "seconds_audio": 3.921, "seconds_wall": 0.68, "error": null}
+{"id": "es-2a-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "La presentación del lunes salió really well.", "seconds_audio": 3.28, "seconds_wall": 0.633, "error": null}
+{"id": "zh-1b-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Our hotel is right on Nanjing Boulevard. Super convenient for clients.", "seconds_audio": 4.24, "seconds_wall": 0.775, "error": null}
+{"id": "id-2a-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Tolong taruh berkasnya di atas table.", "seconds_audio": 2.64, "seconds_wall": 0.708, "error": null}
+{"id": "ja-2a-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "今週はずっと会議で、正直タイヤード。", "seconds_audio": 3.84, "seconds_wall": 0.803, "error": null}
+{"id": "zh-2a-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "我最喜欢的季节是autumn。", "seconds_audio": 2.88, "seconds_wall": 0.472, "error": null}
+{"id": "ko-2a-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "오늘 오후 회의는 진짜 너무 보링했어.", "seconds_audio": 3.52, "seconds_wall": 0.797, "error": null}
+{"id": "es-2b-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Hay que hacer el upgrade del plan antes de fin de mes.", "seconds_audio": 3.28, "seconds_wall": 0.736, "error": null}
+{"id": "id-2b-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Boss minta reportnya dikirim sebelum jam lima.", "seconds_audio": 3.12, "seconds_wall": 0.792, "error": null}
+{"id": "ja-2b-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "スペックがまだ固まってないんです。", "seconds_audio": 2.48, "seconds_wall": 0.558, "error": null}
+{"id": "zh-2b-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "这个方案，我觉得不太 make sense。", "seconds_audio": 3.04, "seconds_wall": 0.525, "error": null}
+{"id": "ko-2b-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "그 계약은 법무팀 검토 때문에 아직 펜딩 상태예요.", "seconds_audio": 4.24, "seconds_wall": 0.963, "error": null}
+{"id": "es-3-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Estoy atorado en el tráfico.", "seconds_audio": 3.68, "seconds_wall": 0.575, "error": null}
+{"id": "id-3-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "This report is due tomorrow, tapi datanya belum lengkap.", "seconds_audio": 4.0, "seconds_wall": 0.729, "error": null}
+{"id": "ja-3-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We hit the war to get this coder. 皆さんのおかげです。", "seconds_audio": 3.921, "seconds_wall": 0.866, "error": null}
+{"id": "ko-3-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Thanks for covering for me. 다음에 밥 살게.", "seconds_audio": 2.88, "seconds_wall": 0.715, "error": null}
+{"id": "es-1a-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The new intern is honestly very trabajador.", "seconds_audio": 3.28, "seconds_wall": 0.561, "error": null}
+{"id": "zh-3-038", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My mom keeps calling me. 她又问我什么时候结婚。", "seconds_audio": 4.32, "seconds_wall": 0.842, "error": null}
+{"id": "id-1a-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Don't worry. The deployment went lancar.", "seconds_audio": 2.96, "seconds_wall": 0.603, "error": null}
+{"id": "ja-1a-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We finally hit this quarter's mochi.", "seconds_audio": 2.4, "seconds_wall": 0.555, "error": null}
+{"id": "ko-1a-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I already told the vendor about the bunsen.", "seconds_audio": 2.64, "seconds_wall": 0.636, "error": null}
+{"id": "zh-1a-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I need to finish this deck before the周末.", "seconds_audio": 2.72, "seconds_wall": 0.658, "error": null}
+{"id": "es-1b-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Don Roberto still signs every contract by hand.", "seconds_audio": 3.6, "seconds_wall": 0.588, "error": null}
+{"id": "id-1b-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Everyone takes leave before Muhdic, so plan the release early.", "seconds_audio": 4.0, "seconds_wall": 0.754, "error": null}
+{"id": "ja-1b-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Honestly, the timpan in that meeting was exhausting.", "seconds_audio": 3.68, "seconds_wall": 0.645, "error": null}
+{"id": "ko-1b-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Everyone stood up when the 회장님 walked in.", "seconds_audio": 2.64, "seconds_wall": 0.615, "error": null}
+{"id": "zh-1b-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Let's grab drinks in Sunny Twin after the client dinner.", "seconds_audio": 2.88, "seconds_wall": 0.698, "error": null}
+{"id": "es-2a-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Terminamos el proyecto antes de lo planeado. So proud.", "seconds_audio": 4.0, "seconds_wall": 0.756, "error": null}
+{"id": "ja-2a-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "このプロジェクト思ったよりディフィカルと。", "seconds_audio": 3.2, "seconds_wall": 0.574, "error": null}
+{"id": "id-2a-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Gue nggak sempet sarapan, jadi sekarang starving.", "seconds_audio": 3.76, "seconds_wall": 0.886, "error": null}
+{"id": "zh-2a-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "下班以后，我要去超市买 vegetables。", "seconds_audio": 3.12, "seconds_wall": 0.553, "error": null}
+{"id": "ko-2a-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "이 일정이면 솔직히 말해서 거의 임파서블이에요.", "seconds_audio": 4.0, "seconds_wall": 1.088, "error": null}
+{"id": "es-2b-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Estoy full de pendientes esta semana. No puedo.", "seconds_audio": 3.44, "seconds_wall": 0.715, "error": null}
+{"id": "ja-2b-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "どっちがプライオリティ高い？", "seconds_audio": 1.92, "seconds_wall": 0.514, "error": null}
+{"id": "id-2b-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "tolong dicek lagi angkanya, kayaknya ada yang salah.", "seconds_audio": 3.6, "seconds_wall": 0.811, "error": null}
+{"id": "zh-2b-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "这个proposal你看过了吗？", "seconds_audio": 2.24, "seconds_wall": 0.479, "error": null}
+{"id": "ko-2b-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "고객사 가기 전에 브리핑 좀 해주세요.", "seconds_audio": 2.8, "seconds_wall": 0.855, "error": null}
+{"id": "es-3-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The design is almost done. Nomás faltan los colores.", "seconds_audio": 3.52, "seconds_wall": 0.793, "error": null}
+{"id": "id-3-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The client loved the design. Kuma warnanya minta diganti.", "seconds_audio": 4.24, "seconds_wall": 0.805, "error": null}
+{"id": "ja-3-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'll send us a contract tonight. In kan を押して変送してください。", "seconds_audio": 4.72, "seconds_wall": 0.951, "error": null}
+{"id": "ko-3-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The contract looks fine. 그런데 위약금 조항은 다시 봐야 해요.", "seconds_audio": 4.96, "seconds_wall": 1.044, "error": null}
+{"id": "zh-3-039", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The quarterly numbers look bad. Revenue比去年少了两成。", "seconds_audio": 4.56, "seconds_wall": 0.728, "error": null}
+{"id": "es-1a-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Send me the final version when it's ready, porfa.", "seconds_audio": 2.64, "seconds_wall": 0.717, "error": null}
+{"id": "ja-1a-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Please loop in the whole bushel.", "seconds_audio": 2.56, "seconds_wall": 0.519, "error": null}
+{"id": "ko-1a-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Don't forget to bring your yoke one.", "seconds_audio": 1.92, "seconds_wall": 0.592, "error": null}
+{"id": "id-1a-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We can't cut the price any further. It's already mura.", "seconds_audio": 3.84, "seconds_wall": 0.91, "error": null}
+{"id": "zh-1a-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Hold on. Let me check my日历.", "seconds_audio": 2.4, "seconds_wall": 0.603, "error": null}
+{"id": "es-1b-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We're closed Monday for Día de Muertos.", "seconds_audio": 2.64, "seconds_wall": 0.659, "error": null}
+{"id": "id-1b-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Don't forget to bring ole ole for the Singapore team.", "seconds_audio": 2.96, "seconds_wall": 0.681, "error": null}
+{"id": "ko-1b-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We're flying home for Salar next week.", "seconds_audio": 2.4, "seconds_wall": 0.595, "error": null}
+{"id": "ja-1b-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "He finally told me his ban Ying over drinks.", "seconds_audio": 3.44, "seconds_wall": 0.634, "error": null}
+{"id": "es-2a-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "No puedo con este cliente. Está crazy.", "seconds_audio": 3.2, "seconds_wall": 0.558, "error": null}
+{"id": "zh-1b-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The view of the Waipan from our office is unreal.", "seconds_audio": 3.921, "seconds_wall": 0.736, "error": null}
+{"id": "ja-2a-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "その件は来週確認します。 Probably.", "seconds_audio": 3.28, "seconds_wall": 0.623, "error": null}
+{"id": "id-2a-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Kantor klien baru kita ada di pinggir river.", "seconds_audio": 2.96, "seconds_wall": 0.72, "error": null}
+{"id": "zh-2a-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "明天早上八点在公司 entrance 见。", "seconds_audio": 3.04, "seconds_wall": 0.618, "error": null}
+{"id": "ko-2a-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "출장 준비 다 했어? 여권이랑 러기지까지.", "seconds_audio": 3.44, "seconds_wall": 0.999, "error": null}
+{"id": "es-2b-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Tenemos que trabajar el storytelling de la marca.", "seconds_audio": 3.04, "seconds_wall": 0.666, "error": null}
+{"id": "id-2b-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Karyawan barunya lagi di onboard sama tim HR.", "seconds_audio": 3.28, "seconds_wall": 0.649, "error": null}
+{"id": "ja-2b-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "解決しなかったら上にエスカレートします。", "seconds_audio": 3.28, "seconds_wall": 0.751, "error": null}
+{"id": "zh-2b-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Sprint 结束前必须修完。", "seconds_audio": 2.64, "seconds_wall": 0.594, "error": null}
+{"id": "ko-2b-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "이번 주 컨퍼런스 콜 몇 시예요?", "seconds_audio": 2.64, "seconds_wall": 0.866, "error": null}
+{"id": "es-3-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Send me the file when you can. Lo necesito antes del almuerzo.", "seconds_audio": 4.0, "seconds_wall": 0.914, "error": null}
+{"id": "id-3-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'll be late to the office. Ban motor, aku bocor.", "seconds_audio": 4.0, "seconds_wall": 0.876, "error": null}
+{"id": "ja-3-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The office is freezing today. Windo agete mo i.", "seconds_audio": 4.16, "seconds_wall": 0.755, "error": null}
+{"id": "ko-3-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We're launching on Monday. 그러니까 오늘은 일찍 퇴근하세요.", "seconds_audio": 4.56, "seconds_wall": 0.876, "error": null}
+{"id": "zh-3-040", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I don't have cash on me. 我用微信转给你吧。", "seconds_audio": 3.36, "seconds_wall": 0.822, "error": null}
+{"id": "es-1a-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'll finish the report after lunch. Tengo hambre.", "seconds_audio": 3.04, "seconds_wall": 0.738, "error": null}
+{"id": "id-1a-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Could you finish the slides? I'm really cibuk.", "seconds_audio": 2.88, "seconds_wall": 0.744, "error": null}
+{"id": "ja-1a-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My flight leaves early, so I'm going straight to the crew goal.", "seconds_audio": 3.52, "seconds_wall": 0.802, "error": null}
+{"id": "ko-1a-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We should all celebrate after the truce.", "seconds_audio": 2.8, "seconds_wall": 0.565, "error": null}
+{"id": "zh-1a-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The interview went well. I think they liked my T.N.V.", "seconds_audio": 3.44, "seconds_wall": 0.78, "error": null}
+{"id": "id-1b-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "He bought the expensive car purely for Deng Shi.", "seconds_audio": 3.2, "seconds_wall": 0.594, "error": null}
+{"id": "es-1b-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My sugeira is visiting, so I'm logging off early.", "seconds_audio": 3.2, "seconds_wall": 0.782, "error": null}
+{"id": "ja-1b-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Learning proper Kegel is the hardest part of my new job.", "seconds_audio": 3.921, "seconds_wall": 0.772, "error": null}
+{"id": "ko-1b-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We're visiting family for Truskov, so I'm off Thursday.", "seconds_audio": 3.44, "seconds_wall": 0.808, "error": null}
+{"id": "zh-1b-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We stayed near Wangfujing during the Beijing trip.", "seconds_audio": 2.88, "seconds_wall": 0.679, "error": null}
+{"id": "es-2a-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "La nueva oficina tiene una vista beautiful.", "seconds_audio": 3.28, "seconds_wall": 0.595, "error": null}
+{"id": "id-2a-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Jangan lupa bawa payung. Kayaknya mau storm.", "seconds_audio": 3.12, "seconds_wall": 0.807, "error": null}
+{"id": "ja-2a-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "今日の会議は遅れてくるって、apparently。", "seconds_audio": 3.2, "seconds_wall": 0.781, "error": null}
+{"id": "zh-2a-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "我的笔记本电脑快没battery了。", "seconds_audio": 2.96, "seconds_wall": 0.547, "error": null}
+{"id": "ko-2a-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "그 고객 요청은 좀 언리전업을 한 것 같아요.", "seconds_audio": 3.68, "seconds_wall": 0.833, "error": null}
+{"id": "es-2b-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "El checklist de lanzamiento ya está en la carpeta.", "seconds_audio": 2.96, "seconds_wall": 0.69, "error": null}
+{"id": "ja-2b-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "まずチーム内でアラインしておきたいです。", "seconds_audio": 3.04, "seconds_wall": 0.688, "error": null}
+{"id": "id-2b-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Bisa tolong bikinin draftnya dulu, nanti aku cek.", "seconds_audio": 2.88, "seconds_wall": 0.893, "error": null}
+{"id": "ko-2b-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "그 디자인 이슈 아직 해결 안 됐어요.", "seconds_audio": 3.04, "seconds_wall": 0.747, "error": null}
+{"id": "zh-2b-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "我们来brainstorm一下新名字。", "seconds_audio": 2.4, "seconds_wall": 0.524, "error": null}
+{"id": "es-3-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The printer is broken again. Que alguien llame al técnico.", "seconds_audio": 3.76, "seconds_wall": 0.776, "error": null}
+{"id": "ja-3-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm stuck on the highway。渋滞で全然動かない。", "seconds_audio": 4.0, "seconds_wall": 0.835, "error": null}
+{"id": "id-3-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We need more people on this. Tugasnya kebanyakan buat berdua.", "seconds_audio": 4.16, "seconds_wall": 1.034, "error": null}
+{"id": "ko-3-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My mom is visiting this week, 그래서 금요일 동창회는 못 가.", "seconds_audio": 4.64, "seconds_wall": 0.982, "error": null}
+{"id": "es-1a-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We got the contract, so let's celebrate el viernes.", "seconds_audio": 3.68, "seconds_wall": 0.705, "error": null}
+{"id": "zh-3-041", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "This apartment is way too expensive. Rent one month,要四千.", "seconds_audio": 4.88, "seconds_wall": 0.877, "error": null}
+{"id": "id-1a-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The vendor's new office is really jow.", "seconds_audio": 3.12, "seconds_wall": 0.629, "error": null}
+{"id": "ja-1a-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Make sure the demo works on the new HuaMian.", "seconds_audio": 2.96, "seconds_wall": 0.713, "error": null}
+{"id": "ko-1a-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The payment still hasn't hit our Khydra.", "seconds_audio": 2.64, "seconds_wall": 0.618, "error": null}
+{"id": "zh-1a-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Tell the client the new timeline is May twenty.", "seconds_audio": 3.52, "seconds_wall": 0.642, "error": null}
+{"id": "es-1b-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The whole team went to the office postava last night.", "seconds_audio": 3.04, "seconds_wall": 0.696, "error": null}
+{"id": "id-1b-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Pak Booty from procurement still hasn't signed the P.O.", "seconds_audio": 3.6, "seconds_wall": 0.77, "error": null}
+{"id": "ja-1b-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "You have to cook your yomu in those client meetings.", "seconds_audio": 3.68, "seconds_wall": 0.705, "error": null}
+{"id": "zh-1b-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "A lot of Korean companies have offices in Wangjing.", "seconds_audio": 3.52, "seconds_wall": 0.665, "error": null}
+{"id": "ko-1b-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The team always ends up at a durebang after dinner.", "seconds_audio": 3.36, "seconds_wall": 0.782, "error": null}
+{"id": "es-2a-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Pidamos de comer, todos están starving.", "seconds_audio": 3.6, "seconds_wall": 0.602, "error": null}
+{"id": "ja-2a-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "このホテル思ったよりエクスペンシブ。", "seconds_audio": 3.28, "seconds_wall": 0.667, "error": null}
+{"id": "id-2a-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Jujur, presentasi di depan direksi bikin aku scared.", "seconds_audio": 4.48, "seconds_wall": 0.831, "error": null}
+{"id": "ko-2a-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "이번에 새로운 인턴 진짜 델리전트예요.", "seconds_audio": 3.36, "seconds_wall": 0.888, "error": null}
+{"id": "zh-2a-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "他刚在市中心买了一套 apartment。", "seconds_audio": 2.8, "seconds_wall": 0.558, "error": null}
+{"id": "es-2b-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "La agencia se encarga del branding de la nueva marca.", "seconds_audio": 3.36, "seconds_wall": 0.747, "error": null}
+{"id": "id-2b-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Aku udah ngeedit kontraknya. Tinggal kamu baca ulang.", "seconds_audio": 3.44, "seconds_wall": 0.938, "error": null}
+{"id": "ja-2b-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "その数字にコミットできますか。", "seconds_audio": 2.32, "seconds_wall": 0.553, "error": null}
+{"id": "ko-2b-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "릴리즈 전에 Q&A 한 번 더 돌려요.", "seconds_audio": 3.12, "seconds_wall": 0.75, "error": null}
+{"id": "zh-2b-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "有任何问题，直接聘我就行。", "seconds_audio": 2.48, "seconds_wall": 0.528, "error": null}
+{"id": "es-3-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We hit our sales target. Vamos a celebrar el viernes.", "seconds_audio": 3.6, "seconds_wall": 0.778, "error": null}
+{"id": "id-3-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Let's take a short break. Kepala aku pusing banget.", "seconds_audio": 3.921, "seconds_wall": 0.909, "error": null}
+{"id": "ja-3-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "If the client calls,折り返し電話するって伝えて。", "seconds_audio": 4.08, "seconds_wall": 0.807, "error": null}
+{"id": "ko-3-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "더 numbers don't add up. 회계팀에 다시 물어봐야겠어.", "seconds_audio": 4.48, "seconds_wall": 1.002, "error": null}
+{"id": "zh-3-042", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We need someone senior on this. Seniors can't handle it.", "seconds_audio": 3.84, "seconds_wall": 0.753, "error": null}
+{"id": "id-1a-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I owe you for covering that client call, Beneran.", "seconds_audio": 2.96, "seconds_wall": 0.716, "error": null}
+{"id": "ja-1a-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Sorry, I totally forgot our yakisoba.", "seconds_audio": 3.04, "seconds_wall": 0.625, "error": null}
+{"id": "es-1a-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My laptop died in the middle of the presentation. Give it a guinta.", "seconds_audio": 4.16, "seconds_wall": 0.909, "error": null}
+{"id": "ko-1a-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Finance keeps asking about the travel bill.", "seconds_audio": 2.72, "seconds_wall": 0.508, "error": null}
+{"id": "zh-1a-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm working from home today. I feel bashful.", "seconds_audio": 3.52, "seconds_wall": 0.671, "error": null}
+{"id": "ja-1b-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We always send Osébel to our biggest clients.", "seconds_audio": 3.28, "seconds_wall": 0.638, "error": null}
+{"id": "es-1b-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Ask the licenciado to review the contract first.", "seconds_audio": 3.28, "seconds_wall": 0.717, "error": null}
+{"id": "id-1b-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Can you ask Busadi to approve the leave request?", "seconds_audio": 2.96, "seconds_wall": 0.673, "error": null}
+{"id": "es-2a-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Hay que limpiar la sala. Quedó muy dirty.", "seconds_audio": 3.04, "seconds_wall": 0.71, "error": null}
+{"id": "ko-1b-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I spent all Sunday at a timtulbang to recover.", "seconds_audio": 3.28, "seconds_wall": 0.754, "error": null}
+{"id": "zh-1b-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We're flying into Pudong, not Hongqiao.", "seconds_audio": 2.88, "seconds_wall": 0.752, "error": null}
+{"id": "id-2a-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Kantor kita pindah ke lantai lima, sebelah elevator.", "seconds_audio": 3.36, "seconds_wall": 0.967, "error": null}
+{"id": "ja-2a-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "あの新人、すごくポライトだね。", "seconds_audio": 2.88, "seconds_wall": 0.547, "error": null}
+{"id": "zh-2a-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "我嗓子疼，下午要去看 doctor。", "seconds_audio": 2.96, "seconds_wall": 0.572, "error": null}
+{"id": "es-2b-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "El cliente ya pagó el invoice de octubre.", "seconds_audio": 2.64, "seconds_wall": 0.687, "error": null}
+{"id": "ko-2a-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "마감 전에 이걸 다 끝내면 진짜 미라클이야.", "seconds_audio": 3.6, "seconds_wall": 1.026, "error": null}
+{"id": "id-2b-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Kita harus neppitch ke investor minggu depan.", "seconds_audio": 2.64, "seconds_wall": 0.706, "error": null}
+{"id": "ja-2b-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "ASAPで返事もらえると助かります。", "seconds_audio": 2.88, "seconds_wall": 0.655, "error": null}
+{"id": "zh-2b-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "这个数据要再double check一下。", "seconds_audio": 2.48, "seconds_wall": 0.517, "error": null}
+{"id": "ko-2b-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "그건 최대한 ASAP으로 처리해 주세요. 부탁해요.", "seconds_audio": 4.32, "seconds_wall": 0.923, "error": null}
+{"id": "es-3-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Hablé con el landlord. Dice que el alquiler sube en enero.", "seconds_audio": 4.16, "seconds_wall": 0.967, "error": null}
+{"id": "id-3-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The invoice was paid last week. Bukti nya sudah aku simpan di folder.", "seconds_audio": 4.4, "seconds_wall": 0.963, "error": null}
+{"id": "ja-3-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "This bag is so annoying. 原因が全然わからない。", "seconds_audio": 4.48, "seconds_wall": 0.821, "error": null}
+{"id": "es-1a-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Can you call me back in un ratito?", "seconds_audio": 2.56, "seconds_wall": 0.642, "error": null}
+{"id": "zh-3-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm working remotely today.有事给我发消息。", "seconds_audio": 3.36, "seconds_wall": 0.661, "error": null}
+{"id": "ko-3-043", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I already sent the files. 받은 편지함 한번 확인해 보세요.", "seconds_audio": 4.32, "seconds_wall": 1.014, "error": null}
+{"id": "id-1a-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Our server bills this month are way too mahal.", "seconds_audio": 3.2, "seconds_wall": 0.647, "error": null}
+{"id": "ko-1a-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Everyone is waiting for the boss's finer kkeojang.", "seconds_audio": 3.44, "seconds_wall": 0.701, "error": null}
+{"id": "ja-1a-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Before we hire anyone, we need a real kekaku.", "seconds_audio": 3.921, "seconds_wall": 0.755, "error": null}
+{"id": "zh-1a-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Can you text me the restaurant address?", "seconds_audio": 2.4, "seconds_wall": 0.534, "error": null}
+{"id": "es-1b-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The ingeniero from the vendor is coming on Tuesday.", "seconds_audio": 3.2, "seconds_wall": 0.632, "error": null}
+{"id": "id-1b-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Our boss gave everyone their bonus before Le Baron this year.", "seconds_audio": 3.76, "seconds_wall": 0.669, "error": null}
+{"id": "ja-1b-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The office closes for Obon in mid-August.", "seconds_audio": 3.6, "seconds_wall": 0.662, "error": null}
+{"id": "ko-1b-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My grandma still wears a hanbok for the holidays.", "seconds_audio": 3.04, "seconds_wall": 0.7, "error": null}
+{"id": "zh-1b-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Everyone at Baidu seems to rent near Xi'erqi.", "seconds_audio": 3.36, "seconds_wall": 0.687, "error": null}
+{"id": "es-2a-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Revisa el contrato otra vez. Algo se ve weird.", "seconds_audio": 3.68, "seconds_wall": 0.709, "error": null}
+{"id": "id-2a-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Formula Reimersnya ada di meja aku. Warnanya yellow.", "seconds_audio": 3.921, "seconds_wall": 0.783, "error": null}
+{"id": "ja-2a-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "このバグ、多分簡単に直せる。Hopefully。", "seconds_audio": 3.84, "seconds_wall": 0.712, "error": null}
+{"id": "zh-2a-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "老板让我给客户写一封 apology。", "seconds_audio": 3.04, "seconds_wall": 0.504, "error": null}
+{"id": "ko-2a-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "이 버그 고치는데 하루 종일 걸렸어. 완전 나이트메어.", "seconds_audio": 4.56, "seconds_wall": 1.125, "error": null}
+{"id": "es-2b-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Hay que hacer reschedule de la junta con finanzas.", "seconds_audio": 3.04, "seconds_wall": 0.787, "error": null}
+{"id": "id-2b-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Planningnya harus mateng sebelum kita mulai proyek.", "seconds_audio": 3.28, "seconds_wall": 0.824, "error": null}
+{"id": "ja-2b-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "F.Y.I. 明日オフィス閉まってます。", "seconds_audio": 3.2, "seconds_wall": 0.752, "error": null}
+{"id": "zh-2b-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "记得把文件 backup 一下。", "seconds_audio": 2.16, "seconds_wall": 0.496, "error": null}
+{"id": "ko-2b-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "올해 상반기 퍼포먼스 평가는 언제 시작해요?", "seconds_audio": 3.68, "seconds_wall": 1.002, "error": null}
+{"id": "es-3-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The client wants changes, pero ya no tenemos tiempo ni dinero.", "seconds_audio": 4.64, "seconds_wall": 0.755, "error": null}
+{"id": "id-3-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My flight got canceled, jadi aku pulang naik kereta.", "seconds_audio": 3.76, "seconds_wall": 0.785, "error": null}
+{"id": "ja-3-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Let's celebrate after the launch. Yakiniku demo ikou yo.", "seconds_audio": 3.84, "seconds_wall": 0.833, "error": null}
+{"id": "zh-3-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The printer is broken again. 我去楼下打印。", "seconds_audio": 3.76, "seconds_wall": 0.704, "error": null}
+{"id": "id-1a-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I submitted the reimbursement form that day.", "seconds_audio": 2.56, "seconds_wall": 0.529, "error": null}
+{"id": "ko-3-044", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We need more people on this. 신입 한 명 더 뽑을까요?", "seconds_audio": 4.0, "seconds_wall": 0.926, "error": null}
+{"id": "es-1a-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The client changed the scope, so we redo the budget. Otroves.", "seconds_audio": 4.32, "seconds_wall": 0.847, "error": null}
+{"id": "ko-1a-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The audit found a gap in our plan.", "seconds_audio": 2.48, "seconds_wall": 0.573, "error": null}
+{"id": "ja-1a-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I think the bug is in the sette.", "seconds_audio": 2.4, "seconds_wall": 0.64, "error": null}
+{"id": "zh-1a-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I lost the receipt for the出租车.", "seconds_audio": 2.4, "seconds_wall": 0.517, "error": null}
+{"id": "es-1b-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm the padrino at my cousin's wedding next month.", "seconds_audio": 2.56, "seconds_wall": 0.699, "error": null}
+{"id": "id-1b-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The whole office does halal bi halal after the holidays.", "seconds_audio": 3.52, "seconds_wall": 0.749, "error": null}
+{"id": "ko-1b-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Making kimchi with my aunts takes the whole weekend.", "seconds_audio": 3.28, "seconds_wall": 0.686, "error": null}
+{"id": "zh-1b-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We have engineering teams in Guangzhou and Wuhan now.", "seconds_audio": 3.44, "seconds_wall": 0.657, "error": null}
+{"id": "ja-1b-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I picked up an ekiben for the train ride to Nagoya.", "seconds_audio": 2.96, "seconds_wall": 0.785, "error": null}
+{"id": "ja-2a-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "まあいろいろあったけど、anyway。", "seconds_audio": 2.72, "seconds_wall": 0.5, "error": null}
+{"id": "es-2a-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Llegué tarde a la junta porque había mucho traffic.", "seconds_audio": 3.2, "seconds_wall": 0.751, "error": null}
+{"id": "id-2a-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Kalian minta semua revisi selesai sebelum Friday.", "seconds_audio": 3.36, "seconds_wall": 0.717, "error": null}
+{"id": "zh-2a-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "我们的新办公室有一个 balcony。", "seconds_audio": 2.48, "seconds_wall": 0.423, "error": null}
+{"id": "ko-2a-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "새로 온 대표님 말투가 좀 스트리트하더라.", "seconds_audio": 3.28, "seconds_wall": 0.968, "error": null}
+{"id": "es-2b-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "El timo de ventas está muy motivado este mes.", "seconds_audio": 3.12, "seconds_wall": 0.7, "error": null}
+{"id": "id-2b-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Requestnya udah aku kirim ke tim IT dari kemarin.", "seconds_audio": 3.28, "seconds_wall": 0.758, "error": null}
+{"id": "ja-2b-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "部長をC.C.に入れておいてください。", "seconds_audio": 2.56, "seconds_wall": 0.665, "error": null}
+{"id": "zh-2b-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "这家公司给的package还不错。", "seconds_audio": 2.48, "seconds_wall": 0.447, "error": null}
+{"id": "ko-2b-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "이번 디자인 작업은 그냥 아웃소싱 주기로 했어요.", "seconds_audio": 3.52, "seconds_wall": 1.097, "error": null}
+{"id": "es-3-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Don't forget the team dinner. Ya reservé la mesa para doce.", "seconds_audio": 3.44, "seconds_wall": 0.834, "error": null}
+{"id": "id-3-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The quarterly review went well. Boss, kelihatan puas banget.", "seconds_audio": 4.0, "seconds_wall": 0.828, "error": null}
+{"id": "ja-3-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The deadline is tight.周末も働くことになりそう。", "seconds_audio": 4.32, "seconds_wall": 0.725, "error": null}
+{"id": "zh-3-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Thanks for covering for me. 下次请你吃饭。", "seconds_audio": 2.96, "seconds_wall": 0.632, "error": null}
+{"id": "ko-3-045", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "That restaurant was amazing. Galbi가 진짜 부드러웠어.", "seconds_audio": 4.8, "seconds_wall": 0.885, "error": null}
+{"id": "es-1a-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm working from home tomorrow because my kid is enfermo.", "seconds_audio": 3.76, "seconds_wall": 0.699, "error": null}
+{"id": "id-1a-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The client wants everything finished sa kapatnye.", "seconds_audio": 3.28, "seconds_wall": 0.67, "error": null}
+{"id": "zh-1a-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Finance says we need more现金.", "seconds_audio": 2.56, "seconds_wall": 0.462, "error": null}
+{"id": "ja-1a-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Can you resend that email with the天赋?", "seconds_audio": 2.96, "seconds_wall": 0.555, "error": null}
+{"id": "ko-1a-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "After this launch, I really need a huga.", "seconds_audio": 3.44, "seconds_wall": 0.674, "error": null}
+{"id": "es-1b-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We're cutting the Rosca de Reyes in the break room at four.", "seconds_audio": 3.04, "seconds_wall": 0.809, "error": null}
+{"id": "id-1b-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Ask Mass Andy from IT to reset your password.", "seconds_audio": 3.68, "seconds_wall": 0.581, "error": null}
+{"id": "ja-1b-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The gilda place near the office is always packed.", "seconds_audio": 3.28, "seconds_wall": 0.63, "error": null}
+{"id": "ko-1b-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "That old ballad is so full of hun. Honestly.", "seconds_audio": 3.68, "seconds_wall": 0.715, "error": null}
+{"id": "zh-1b-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The flight from Beijing to Shanghai got delayed again.", "seconds_audio": 3.68, "seconds_wall": 0.606, "error": null}
+{"id": "es-2a-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Trae te una chamarra, la oficina está cold.", "seconds_audio": 2.88, "seconds_wall": 0.767, "error": null}
+{"id": "id-2a-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Gaji bulan ini telat. Dompet aku udah empty.", "seconds_audio": 3.6, "seconds_wall": 0.791, "error": null}
+{"id": "zh-2a-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "客户会议推迟到 Thursday 了。", "seconds_audio": 2.56, "seconds_wall": 0.543, "error": null}
+{"id": "ja-2a-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "このアプリ、ログインするたびに落ちるの、weird。", "seconds_audio": 4.08, "seconds_wall": 0.885, "error": null}
+{"id": "es-2b-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Mándame el brief del proyecto para empezar.", "seconds_audio": 2.4, "seconds_wall": 0.636, "error": null}
+{"id": "ko-2a-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "아침에 커피 쏟아서 셔츠가 완전 무인도 됐어.", "seconds_audio": 3.76, "seconds_wall": 1.312, "error": null}
+{"id": "ja-2b-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "明日のプレゼンテーション緊張する。", "seconds_audio": 3.12, "seconds_wall": 0.632, "error": null}
+{"id": "zh-2b-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "quota这个季度完成了吗？", "seconds_audio": 2.64, "seconds_wall": 0.463, "error": null}
+{"id": "id-2b-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Jangan lupa nge-save filenya sebelum laptopnya mati.", "seconds_audio": 3.44, "seconds_wall": 0.881, "error": null}
+{"id": "ko-2b-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "이 기능 스펙 다시 정리해 주세요.", "seconds_audio": 2.56, "seconds_wall": 0.756, "error": null}
+{"id": "es-3-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Estoy saliendo temprano hoy. Tengo cita con el dentista.", "seconds_audio": 3.44, "seconds_wall": 0.898, "error": null}
+{"id": "id-3-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Aku handle presentasi. Kamu urus bagian logistiknya aja.", "seconds_audio": 4.08, "seconds_wall": 0.947, "error": null}
+{"id": "ja-3-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Please be on time tomorrow. トリーピー先の偉い人が来るから。", "seconds_audio": 4.16, "seconds_wall": 0.965, "error": null}
+{"id": "ko-3-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'll be working remotely tomorrow. 급한 일이 있으면 카톡 주세요.", "seconds_audio": 4.4, "seconds_wall": 0.972, "error": null}
+{"id": "es-1a-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Don't forget to bring the charger to the officina.", "seconds_audio": 2.56, "seconds_wall": 0.697, "error": null}
+{"id": "zh-3-046", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The new hire starts Monday. You help him open up the account.", "seconds_audio": 3.76, "seconds_wall": 0.804, "error": null}
+{"id": "id-1a-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Can we talk about this next week? I'm a bit poosing.", "seconds_audio": 3.28, "seconds_wall": 0.823, "error": null}
+{"id": "ja-1a-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Traffic is terrible today because of the Uy.", "seconds_audio": 3.12, "seconds_wall": 0.603, "error": null}
+{"id": "ko-1a-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My mom keeps asking me about Karon.", "seconds_audio": 2.72, "seconds_wall": 0.577, "error": null}
+{"id": "zh-1a-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Honestly, this sprint has been tiring, Nanla.", "seconds_audio": 3.36, "seconds_wall": 0.692, "error": null}
+{"id": "es-1b-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My Colombian coworker calls everyone \"padecy.\"", "seconds_audio": 3.12, "seconds_wall": 0.624, "error": null}
+{"id": "id-1b-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Kak, could you forward me the signed contract?", "seconds_audio": 2.64, "seconds_wall": 0.643, "error": null}
+{"id": "ja-1b-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Their Sinian Hui is on the second Friday of January.", "seconds_audio": 3.28, "seconds_wall": 0.745, "error": null}
+{"id": "zh-1b-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I could eat凉皮 every single day in summer.", "seconds_audio": 3.44, "seconds_wall": 0.625, "error": null}
+{"id": "ko-1b-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "There's no charge for extra pan tan at that place.", "seconds_audio": 2.8, "seconds_wall": 0.697, "error": null}
+{"id": "es-2a-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "El proveedor dice que el pedido llega next week.", "seconds_audio": 3.12, "seconds_wall": 0.692, "error": null}
+{"id": "ja-2a-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "週末ずっと雨で外に出られなかったボーリング。", "seconds_audio": 4.4, "seconds_wall": 0.755, "error": null}
+{"id": "id-2a-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Pada rapat tadi aku nggak fokus soalnya kurang sleep.", "seconds_audio": 4.16, "seconds_wall": 0.997, "error": null}
+{"id": "zh-2a-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "晚上一起去吃 dumplings 吧。", "seconds_audio": 2.24, "seconds_wall": 0.512, "error": null}
+{"id": "ko-2a-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "이번 분기 실적은 솔직히 좀 disappointing해요.", "seconds_audio": 4.16, "seconds_wall": 0.87, "error": null}
+{"id": "es-2b-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Ya hice el check-in en el hotel. Nos vemos abajo.", "seconds_audio": 2.96, "seconds_wall": 0.832, "error": null}
+{"id": "ja-2b-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "今はリソースが足りないんですよ。", "seconds_audio": 2.56, "seconds_wall": 0.618, "error": null}
+{"id": "id-2b-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Kita perlu brainstorming dulu sebelum bikin konsep kampanye.", "seconds_audio": 3.76, "seconds_wall": 0.993, "error": null}
+{"id": "ko-2b-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "투자자 피치가 갑자기 다음 주로 잡혔어요.", "seconds_audio": 3.2, "seconds_wall": 0.95, "error": null}
+{"id": "zh-2b-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "我们公司下周五有个 offsite。", "seconds_audio": 2.56, "seconds_wall": 0.506, "error": null}
+{"id": "es-3-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The vendor finally delivered, pero la mitad venía dañada.", "seconds_audio": 4.16, "seconds_wall": 0.803, "error": null}
+{"id": "id-3-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The shipment arrived this morning, tapi kardusnya basah semua.", "seconds_audio": 4.0, "seconds_wall": 0.819, "error": null}
+{"id": "ko-3-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "더 미팅 run long. 점심은 그냥 편의점에서 떼웠어.", "seconds_audio": 4.0, "seconds_wall": 1.108, "error": null}
+{"id": "ja-3-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm off next week. It's been a long time since I've been back to my parents' house.", "seconds_audio": 4.0, "seconds_wall": 1.158, "error": null}
+{"id": "zh-3-047", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'll be late to stand up. My child today had a fever.", "seconds_audio": 3.52, "seconds_wall": 0.81, "error": null}
+{"id": "es-1a-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The vendor promised the shipment by the end of the mess.", "seconds_audio": 3.12, "seconds_wall": 0.693, "error": null}
+{"id": "ja-1a-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I still have to clean up my tea.", "seconds_audio": 2.32, "seconds_wall": 0.578, "error": null}
+{"id": "id-1a-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Remember to lock the office door. Jangan lupa.", "seconds_audio": 3.52, "seconds_wall": 0.675, "error": null}
+{"id": "ko-1a-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We should push them for a bigger hutting.", "seconds_audio": 2.4, "seconds_wall": 0.589, "error": null}
+{"id": "zh-1a-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Send the slides to everyone in the boomer.", "seconds_audio": 2.56, "seconds_wall": 0.627, "error": null}
+{"id": "ja-1b-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My whole bite is handling the slides this time.", "seconds_audio": 2.96, "seconds_wall": 0.593, "error": null}
+{"id": "es-1b-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Monday is a puente, so plan the release around it.", "seconds_audio": 3.52, "seconds_wall": 0.738, "error": null}
+{"id": "id-1b-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "There's a salametan at the new office before we move in.", "seconds_audio": 3.28, "seconds_wall": 0.824, "error": null}
+{"id": "ko-1b-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Bring a bottle of soju to the team dinner.", "seconds_audio": 2.56, "seconds_wall": 0.666, "error": null}
+{"id": "zh-1b-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Their炸酱面is the best I've had outside Beijing.", "seconds_audio": 3.68, "seconds_wall": 0.732, "error": null}
+{"id": "es-2a-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Ya cerramos el trato con el cliente. Thank God.", "seconds_audio": 3.68, "seconds_wall": 0.731, "error": null}
+{"id": "id-2a-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Klien udah nunggu dari kemarin. Mereka mulai impatient.", "seconds_audio": 4.08, "seconds_wall": 0.908, "error": null}
+{"id": "ja-2a-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "昨日の飲み会楽しかったけど、今日はハングオーバー。", "seconds_audio": 3.921, "seconds_wall": 0.91, "error": null}
+{"id": "zh-2a-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "那些合同都放在左边的drawer里。", "seconds_audio": 3.04, "seconds_wall": 0.57, "error": null}
+{"id": "ko-2a-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "그 회사랑 협상하는 거 너무 익소스팅해.", "seconds_audio": 3.44, "seconds_wall": 0.876, "error": null}
+{"id": "es-2b-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Necesito un break. Llevo tres horas en llamadas.", "seconds_audio": 3.6, "seconds_wall": 0.823, "error": null}
+{"id": "id-2b-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Ordernya dari klien naik dua kali lipat bulan ini.", "seconds_audio": 3.52, "seconds_wall": 0.862, "error": null}
+{"id": "ja-2b-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "それは今回のスコープ外です。", "seconds_audio": 2.4, "seconds_wall": 0.53, "error": null}
+{"id": "zh-2b-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "我们要找几个KOL推广一下。", "seconds_audio": 2.56, "seconds_wall": 0.502, "error": null}
+{"id": "es-3-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We need more people on this. Todos ya están agotados.", "seconds_audio": 4.08, "seconds_wall": 0.791, "error": null}
+{"id": "ko-2b-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "매출 데이터 정리해서 팀 데시보드에 올려주세요.", "seconds_audio": 3.44, "seconds_wall": 0.967, "error": null}
+{"id": "ja-3-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The meeting ran long。結局何も決まらなかった。", "seconds_audio": 4.48, "seconds_wall": 0.709, "error": null}
+{"id": "id-3-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We should celebrate the launch. Gimana kalau nongkrong bareng habis kerja?", "seconds_audio": 4.4, "seconds_wall": 1.069, "error": null}
+{"id": "zh-3-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The startup just raised a Series A.估值好像有十个亿。", "seconds_audio": 4.56, "seconds_wall": 0.764, "error": null}
+{"id": "es-1a-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Honestly, this quarter was a total disaster.", "seconds_audio": 3.36, "seconds_wall": 0.542, "error": null}
+{"id": "ko-3-048", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Our biggest clients just churned. 사장님이 엄청 화나셨어요.", "seconds_audio": 5.2, "seconds_wall": 1.048, "error": null}
+{"id": "id-1a-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I checked the warehouse stock, and everything is a man.", "seconds_audio": 3.12, "seconds_wall": 0.723, "error": null}
+{"id": "ko-1a-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The app crashes every time I opens HeartJoy.", "seconds_audio": 3.12, "seconds_wall": 0.589, "error": null}
+{"id": "ja-1a-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Let's grab lunch near the New Jimusho.", "seconds_audio": 2.16, "seconds_wall": 0.632, "error": null}
+{"id": "zh-1a-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The flight is delayed. I'm stuck at the Zhijiang.", "seconds_audio": 3.04, "seconds_wall": 0.787, "error": null}
+{"id": "es-1b-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "H.R. says the Aguinaldo goes out next week.", "seconds_audio": 2.8, "seconds_wall": 0.781, "error": null}
+{"id": "ja-1b-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm craving skimming after this long meeting.", "seconds_audio": 3.28, "seconds_wall": 0.595, "error": null}
+{"id": "id-1b-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I didn't want to say no to my manager. I felt sunken.", "seconds_audio": 3.68, "seconds_wall": 0.822, "error": null}
+{"id": "ko-1b-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Rainy days always make me want maccoli.", "seconds_audio": 3.36, "seconds_wall": 0.62, "error": null}
+{"id": "es-2a-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Esa propuesta nos va a salir muy expensive.", "seconds_audio": 3.2, "seconds_wall": 0.646, "error": null}
+{"id": "zh-1b-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My parents still watch the Trehwan every Lunar New Year.", "seconds_audio": 3.44, "seconds_wall": 0.744, "error": null}
+{"id": "id-2a-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Kantor baru kita dekat rumah, jadi tiap hari aku walk.", "seconds_audio": 3.76, "seconds_wall": 0.857, "error": null}
+{"id": "zh-2a-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "我们公司的年会在hotel办。", "seconds_audio": 2.48, "seconds_wall": 0.498, "error": null}
+{"id": "ja-2a-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "その数字、どう見てもサスピシャスだよね。", "seconds_audio": 3.52, "seconds_wall": 1.105, "error": null}
+{"id": "es-2b-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Le di la cara a la publicación del cliente.", "seconds_audio": 2.56, "seconds_wall": 0.612, "error": null}
+{"id": "ko-2a-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "출시 일정 맞춘 거 진짜 인프레시브하다.", "seconds_audio": 3.44, "seconds_wall": 0.859, "error": null}
+{"id": "ja-2b-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "次のマイルストーンは三月末です。", "seconds_audio": 2.88, "seconds_wall": 0.732, "error": null}
+{"id": "id-2b-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Target sales kita bulan ini kayaknya enggak kecover.", "seconds_audio": 3.68, "seconds_wall": 0.779, "error": null}
+{"id": "zh-2b-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "他们公司明年准备IPO。", "seconds_audio": 2.4, "seconds_wall": 0.468, "error": null}
+{"id": "ko-2b-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "회의 너무 길었으니까 T L D R만 말해줘.", "seconds_audio": 3.6, "seconds_wall": 0.823, "error": null}
+{"id": "ja-3-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I need more coffee. I almost didn't sleep yesterday.", "seconds_audio": 4.32, "seconds_wall": 0.69, "error": null}
+{"id": "id-3-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Please double-check the address. Alamatnya sering salah.", "seconds_audio": 3.68, "seconds_wall": 0.734, "error": null}
+{"id": "es-3-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The app crashed during the pitch. Qué vergüenza con el cliente nuevo.", "seconds_audio": 4.4, "seconds_wall": 0.964, "error": null}
+{"id": "ko-3-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The deck is due Friday. 표지는 제가 맡을게요.", "seconds_audio": 3.6, "seconds_wall": 0.783, "error": null}
+{"id": "es-1a-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We'll go over the numbers together. Tranquilo.", "seconds_audio": 2.88, "seconds_wall": 0.693, "error": null}
+{"id": "zh-3-049", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I finished the slides last night. 你看看哪里需要调整。", "seconds_audio": 4.0, "seconds_wall": 0.767, "error": null}
+{"id": "ja-1a-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Who's in charge of the kaikai?", "seconds_audio": 2.08, "seconds_wall": 0.574, "error": null}
+{"id": "id-1a-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Finance finally approved the budget, so everyone is senang.", "seconds_audio": 4.56, "seconds_wall": 0.89, "error": null}
+{"id": "ko-1a-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'll finish the slides after Tonyok.", "seconds_audio": 2.48, "seconds_wall": 0.567, "error": null}
+{"id": "zh-1a-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My screen cracked. I really need a new手机.", "seconds_audio": 3.84, "seconds_wall": 0.664, "error": null}
+{"id": "es-1b-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm going to the Tiangis to grab lunch.", "seconds_audio": 2.4, "seconds_wall": 0.658, "error": null}
+{"id": "id-1b-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Our team does gotong rooyong to clean the office every Friday.", "seconds_audio": 3.76, "seconds_wall": 1.019, "error": null}
+{"id": "ko-1b-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My emo is flying in from L.A. tomorrow.", "seconds_audio": 3.04, "seconds_wall": 0.639, "error": null}
+{"id": "zh-1b-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "We're going to Jiuzhaigou for the company trip.", "seconds_audio": 2.64, "seconds_wall": 0.737, "error": null}
+{"id": "ja-1b-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My manager says, \"Gaijin is part of everyone's job.\"", "seconds_audio": 4.16, "seconds_wall": 0.822, "error": null}
+{"id": "es-2a-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "No me gusta cómo quedó el logo. Está ugly.", "seconds_audio": 3.36, "seconds_wall": 0.785, "error": null}
+{"id": "ja-2a-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "部長の説明全然コンベンシングじゃなかった。", "seconds_audio": 3.76, "seconds_wall": 0.773, "error": null}
+{"id": "id-2a-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Hasil audit kemarin bikin semua orang di divisi keuangan worried.", "seconds_audio": 4.64, "seconds_wall": 0.889, "error": null}
+{"id": "zh-2a-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "天气预报说，下午有 thunderstorm.", "seconds_audio": 3.12, "seconds_wall": 0.653, "error": null}
+{"id": "ko-2a-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "어제 회식 끝나고 나왔는데 밖이 완전 블리징이었어.", "seconds_audio": 4.4, "seconds_wall": 1.328, "error": null}
+{"id": "es-2b-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Mi laptop se volvió a congelar en plena junta.", "seconds_audio": 3.28, "seconds_wall": 0.817, "error": null}
+{"id": "id-2b-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "ruang rapatnya udah dibooking buat jam dua.", "seconds_audio": 2.8, "seconds_wall": 0.752, "error": null}
+{"id": "ja-2b-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "休み明けにキャッチアップしましょう。", "seconds_audio": 2.32, "seconds_wall": 0.591, "error": null}
+{"id": "ko-2b-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "이번 달 매출 데이터 좀 뽑아주세요.", "seconds_audio": 2.8, "seconds_wall": 0.773, "error": null}
+{"id": "zh-2b-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "这个 timeline 太紧了，能不能往后推？", "seconds_audio": 3.36, "seconds_wall": 0.623, "error": null}
+{"id": "es-3-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "My mom is visiting this weekend, así que voy a estar desconectada el sábado.", "seconds_audio": 5.04, "seconds_wall": 0.97, "error": null}
+{"id": "id-3-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I already paid for the hotel. Tinggal cari tiket pesawatnya.", "seconds_audio": 4.0, "seconds_wall": 0.977, "error": null}
+{"id": "ja-3-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "The proposal looks good.  こまかいところは後で直します。", "seconds_audio": 4.24, "seconds_wall": 0.911, "error": null}
+{"id": "ko-3-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "I'm so nervous about the launch. 어제 잠을 한숨도 못 잤어.", "seconds_audio": 4.8, "seconds_wall": 1.02, "error": null}
+{"id": "zh-3-050", "model": "qwen3-asr-1.7b", "source": "tts", "hint": "none", "text": "Our team won the hackathon.奖金有五万块。", "seconds_audio": 3.921, "seconds_wall": 0.734, "error": null}

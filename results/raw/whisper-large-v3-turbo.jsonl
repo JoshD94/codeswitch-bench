@@ -511,3 +511,50 @@
 {"id": "ko-1b-029", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The new office is near Yeoiduo, by the river.", "seconds_audio": 3.12, "seconds_wall": 2.582, "error": null}
 {"id": "zh-1b-029", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Turns out, my new manager is a lao xiang from my hometown.", "seconds_audio": 3.44, "seconds_wall": 2.59, "error": null}
 {"id": "id-2a-029", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Gae nemu kucing di parking lot kantor tadi pagi.", "seconds_audio": 2.88, "seconds_wall": 2.622, "error": null}
+{"id": "ko-2a-029", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "이번 주말에 마트 가서 그로서리즈 좀 사와야 돼.", "seconds_audio": 3.52, "seconds_wall": 2.612, "error": null}
+{"id": "zh-2a-029", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "会议室的chairs不够了,再搬几吧。", "seconds_audio": 2.96, "seconds_wall": 2.659, "error": null}
+{"id": "id-2b-029", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Laporannya udah aku submit tadi pagi lewat sistem.", "seconds_audio": 3.2, "seconds_wall": 2.6, "error": null}
+{"id": "ko-2b-029", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "이번 프로젝트 끝나면 휴가 갈 거야.", "seconds_audio": 2.64, "seconds_wall": 2.551, "error": null}
+{"id": "zh-2b-029", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "这个项目的ROI不太好算", "seconds_audio": 3.04, "seconds_wall": 2.556, "error": null}
+{"id": "id-3-029", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "We can sign the contract today. Asal diskonnya nggak berubah.", "seconds_audio": 3.68, "seconds_wall": 2.596, "error": null}
+{"id": "ko-3-029", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Can you review my PR? 오늘 안에 배포해야 돼서.", "seconds_audio": 3.68, "seconds_wall": 2.559, "error": null}
+{"id": "id-1a-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The office Wi-Fi is Lumet again this afternoon.", "seconds_audio": 3.52, "seconds_wall": 2.58, "error": null}
+{"id": "ko-1a-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Please double check the 주소 on the invoice.", "seconds_audio": 2.8, "seconds_wall": 2.526, "error": null}
+{"id": "zh-1a-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I think the law she already graded our midterms.", "seconds_audio": 3.44, "seconds_wall": 2.559, "error": null}
+{"id": "id-1b-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Our Surabaya branch closes its books a day earlier.", "seconds_audio": 3.6, "seconds_wall": 2.564, "error": null}
+{"id": "ko-1b-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Let's go hiking at Bukhansan on Saturday.", "seconds_audio": 2.8, "seconds_wall": 2.573, "error": null}
+{"id": "zh-1b-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Can you ask the Shifu to drop us at the north gate?", "seconds_audio": 3.44, "seconds_wall": 2.562, "error": null}
+{"id": "id-2a-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Pak Hadi lagi sik, jadi rapatnya diundur.", "seconds_audio": 3.36, "seconds_wall": 2.537, "error": null}
+{"id": "ko-2a-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "솔직히 그 사람 비헤비어가 좀 이상하지 않아?", "seconds_audio": 3.921, "seconds_wall": 2.541, "error": null}
+{"id": "zh-2a-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "这个内部晚上挺安全的。", "seconds_audio": 2.72, "seconds_wall": 2.538, "error": null}
+{"id": "id-2b-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Klien minta revisi lagi. Tolong di-adjust harganya.", "seconds_audio": 3.6, "seconds_wall": 2.881, "error": null}
+{"id": "ko-2b-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "이 문서 열어보니까 포맷이 다 깨졌어요", "seconds_audio": 3.28, "seconds_wall": 3.223, "error": null}
+{"id": "zh-2b-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Bug太多了,这版先别发。", "seconds_audio": 2.96, "seconds_wall": 2.649, "error": null}
+{"id": "id-3-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Send me the file when you can. Aku belum butuh sekarang.", "seconds_audio": 3.6, "seconds_wall": 2.889, "error": null}
+{"id": "ko-3-030", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "We closed the deal. 오늘 저녁은 내가 쏠게.", "seconds_audio": 3.36, "seconds_wall": 2.656, "error": null}
+{"id": "id-1a-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I'm still waiting for the laporan from the regional team.", "seconds_audio": 2.88, "seconds_wall": 2.713, "error": null}
+{"id": "ko-1a-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "My manager said, our metro dropped last month.", "seconds_audio": 3.36, "seconds_wall": 2.675, "error": null}
+{"id": "zh-1a-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Somebody from the yin hang called about my wire transfer.", "seconds_audio": 3.28, "seconds_wall": 2.666, "error": null}
+{"id": "id-1b-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I take the MRT from Lubac Bulus every morning.", "seconds_audio": 3.28, "seconds_wall": 2.599, "error": null}
+{"id": "ko-1b-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "You really need some lunch in client meetings.", "seconds_audio": 3.28, "seconds_wall": 2.669, "error": null}
+{"id": "zh-1b-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Our LaoZong wants a demo before the board meeting.", "seconds_audio": 2.72, "seconds_wall": 2.659, "error": null}
+{"id": "id-2a-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Tim kita butuh lebih banyak people buat proyek ini.", "seconds_audio": 3.04, "seconds_wall": 2.752, "error": null}
+{"id": "ko-2a-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "죄송해요. 저 지금 트래픽에 갇혀서 좀 늦을 것 같아요.", "seconds_audio": 4.48, "seconds_wall": 2.834, "error": null}
+{"id": "zh-2a-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "这家restaurant周末要排队吗?", "seconds_audio": 2.64, "seconds_wall": 2.655, "error": null}
+{"id": "id-2b-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Aku lagi BWFH hari ini, jadi rapatnya online aja.", "seconds_audio": 4.16, "seconds_wall": 2.615, "error": null}
+{"id": "ko-2b-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "다음주 워크숍 장소는 아직 안 정해졌어요?", "seconds_audio": 3.2, "seconds_wall": 2.686, "error": null}
+{"id": "zh-2b-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "我晚上要debug一下这个接口。", "seconds_audio": 2.48, "seconds_wall": 2.792, "error": null}
+{"id": "id-3-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The deadline is Friday. Jadi semua harus beres hari Kamis.", "seconds_audio": 4.24, "seconds_wall": 2.651, "error": null}
+{"id": "ko-3-031", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I'm stuck in traffic. First, start a meeting.", "seconds_audio": 3.52, "seconds_wall": 2.666, "error": null}
+{"id": "id-1a-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Their gudang is full, so shipping will be late.", "seconds_audio": 3.28, "seconds_wall": 2.633, "error": null}
+{"id": "ko-1a-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "We should hire another 개발자 for the back end.", "seconds_audio": 2.88, "seconds_wall": 2.867, "error": null}
+{"id": "zh-1a-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Just put the Wenjian in the shared drive.", "seconds_audio": 2.48, "seconds_wall": 2.601, "error": null}
+{"id": "id-1b-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The client's headquarters moved to Kooningen last month.", "seconds_audio": 3.2, "seconds_wall": 2.537, "error": null}
+{"id": "ko-1b-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "There's a lot of tongue on this team, honestly.", "seconds_audio": 3.28, "seconds_wall": 2.704, "error": null}
+{"id": "zh-1b-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "My学长 referred me for the internship at Tencent.", "seconds_audio": 3.2, "seconds_wall": 2.556, "error": null}
+{"id": "id-2a-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Aku udah bilang ke klien kalau harganya nggak bisa lower lagi.", "seconds_audio": 4.08, "seconds_wall": 2.57, "error": null}
+{"id": "ko-2a-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "요즘 우리 회사 아스모스피어가 많이 안좋아요", "seconds_audio": 4.0, "seconds_wall": 2.572, "error": null}
+{"id": "zh-2a-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "我在kitchen做饭呢等会回你", "seconds_audio": 2.8, "seconds_wall": 2.573, "error": null}
+{"id": "id-2b-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Tolong di-remain lagi timnya soal laporan mingguan.", "seconds_audio": 3.36, "seconds_wall": 2.574, "error": null}
+{"id": "ko-2b-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "오늘 오후에 인터뷰가 두 개 있어요.", "seconds_audio": 2.88, "seconds_wall": 2.582, "error": null}
+{"id": "zh-2b-032", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "你先把代码merge进去吧。", "seconds_audio": 2.24, "seconds_wall": 2.69, "error": null}

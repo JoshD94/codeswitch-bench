@@ -1,0 +1,19 @@
+{"id": "es-1a-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "oy did you see the emal from the client", "seconds_audio": 2.8, "seconds_wall": 1.456, "error": null}
+{"id": "id-1a-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "bersok we need to send the final invoice to the client", "seconds_audio": 3.2, "seconds_wall": 1.712, "error": null}
+{"id": "ja-1a-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the sudo for to-morrow's client call isn't ready yet", "seconds_audio": 3.28, "seconds_wall": 1.77, "error": null}
+{"id": "ko-1a-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "cray starts at three so please don't be late", "seconds_audio": 3.12, "seconds_wall": 1.675, "error": null}
+{"id": "zh-1a-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "lelban wants the slides by friday morning", "seconds_audio": 2.48, "seconds_wall": 1.353, "error": null}
+{"id": "es-1b-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "لت رب يلكيل بيفور ي كلين متن", "seconds_audio": 2.48, "seconds_wall": 1.339, "error": null}
+{"id": "id-1b-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'm craving nusy uddup for breakfast before the client meeting", "seconds_audio": 3.44, "seconds_wall": 1.84, "error": null}
+{"id": "ja-1b-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i just grabbed an only giddy for lunch at my desk", "seconds_audio": 2.88, "seconds_wall": 1.592, "error": null}
+{"id": "ko-1b-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "لet's grab dont b et after work tday", "seconds_audio": 2.08, "seconds_wall": 1.165, "error": null}
+{"id": "zh-1b-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "soulombou from that spot in flushing hit different", "seconds_audio": 3.84, "seconds_wall": 2.064, "error": null}
+{"id": "es-2a-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "honestly no creo que el cliente pague a tiempo", "seconds_audio": 3.36, "seconds_wall": 1.824, "error": null}
+{"id": "id-2a-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "yesterday aku lembur sampai jam sepuluh maalam", "seconds_audio": 3.28, "seconds_wall": 1.775, "error": null}
+{"id": "ja-2a-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "安んぶれら持って来るのを忘れちゃった", "seconds_audio": 2.4, "seconds_wall": 1.338, "error": null}
+{"id": "ko-2a-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "我们不了枪就烧怕给屁我们冲啊", "seconds_audio": 3.36, "seconds_wall": 1.804, "error": null}
+{"id": "zh-2a-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "tm我们要去见客户", "seconds_audio": 2.4, "seconds_wall": 1.318, "error": null}
+{"id": "es-2b-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "tenemos metting con el cliente a las diez", "seconds_audio": 2.64, "seconds_wall": 1.434, "error": null}
+{"id": "id-2b-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "tolong di faloup lagi ya ke kelayan yang kemarin", "seconds_audio": 2.88, "seconds_wall": 1.546, "error": null}
+{"id": "ja-2b-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "明日のミ ティングって何じから", "seconds_audio": 2.48, "seconds_wall": 1.354, "error": null}
+{"id": "ko-2b-001", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "네일 밑 ⁇  몇시요 나 오전에 병원가야 돼", "seconds_audio": 3.44, "seconds_wall": 1.818, "error": null}
