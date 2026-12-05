@@ -6,7 +6,7 @@ import { useMediaQuery } from '@/lib/ad-hooks'
 import { useStore } from '@/app/store'
 import { CATEGORY_SHORT, CAT_IDS, DEFAULT_VOICES, LANG_IDS, LANG_SHORT, VOICE_IDS, VOICE_LABEL, expectedClips, money, pct, rank, score, voiceCoverage, type Compare, type Scope, type Voice } from '@/app/results'
 import { ModelBars, type BarDatum, type BarSeries } from '@/app/ModelBars'
-import { FilterPanel, FiltersButton, filterSummary } from '@/app/filters'
+import { FilterPanel, FiltersButton } from '@/app/filters'
 import { AccessTag, TextTabs } from '@/app/ui'
 import { About } from '@/app/About'
 
@@ -79,10 +79,7 @@ export function Leaderboard() {
       })),
     [],
   )
-  const best = ranked.find((r) => r.rank > 0)
-  const bestOpen = ranked.find((r) => r.rank > 0 && r.model.access === 'open')
   const hasPartial = ranked.some((r) => r.rank === 0)
-  const total = data ? score(data.cells, filters) : null
   const open = (id: string) => navigate({ pathname: `/models/${id}`, search })
   const scoringLabel = filters.scoring === 'strict' ? 'strict' : filters.scoring === 'lenient' ? 'lenient' : 'adjudicated'
   const shownVoices: Voice[] = filters.compare === 'voice' ? ((series ?? []).map((s) => s.key) as Voice[]) : filters.voices.length ? filters.voices : VOICE_IDS
@@ -95,23 +92,8 @@ export function Leaderboard() {
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] lg:min-h-[calc(100dvh-56px)] min-[1100px]:grid-cols-[minmax(0,1fr)_300px]">
       <div className="grid min-w-0 grid-cols-[minmax(0,1fr)] content-start gap-6 py-6 min-[1100px]:pr-8">
-        <div className="grid grid-cols-[minmax(0,1fr)] gap-3">
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div className="grid gap-1">
-              <h1 className="text-[22px] font-medium leading-tight tracking-[-0.01em] text-ink md:text-[26px]">Key-phrase accuracy</h1>
-              <p className="max-w-[720px] text-[13px] text-ink-muted">
-                Share of code-switched clips where the transcript keeps every key phrase in an accepted spelling ({scoringLabel} scoring). Whiskers show the 95% interval.
-              </p>
-            </div>
-            {wide ? null : <FiltersButton />}
-          </div>
-          <div className="flex flex-wrap gap-x-8 gap-y-2 text-[12.5px]">
-            <Stat label="Top model" value={best ? `${best.model.name}` : ''} figure={best ? pct(best.score.rate) : ''} loading={loading} />
-            <Stat label="Top open model" value={bestOpen ? bestOpen.model.name : '—'} figure={bestOpen ? pct(bestOpen.score.rate) : ''} loading={loading} />
-            <Stat label="All models" value={total ? `${total.n.toLocaleString()} graded rows` : ''} figure={total ? pct(total.rate) : ''} loading={loading} />
-          </div>
-        </div>
-        <section className="grid grid-cols-[minmax(0,1fr)] gap-4 border-t border-line pt-5">
+        {wide ? null : <div className="flex justify-end"><FiltersButton /></div>}
+        <section className="grid grid-cols-[minmax(0,1fr)] gap-4">
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
             <div className="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-2">
               <span className="text-[12px] text-ink-muted">Compare by</span>
@@ -122,7 +104,6 @@ export function Leaderboard() {
               {missing.length ? <span className="text-[12px] text-ink-muted">No rows yet: {missing.map((m) => m.label).join(', ')}</span> : null}
             </div>
           </div>
-          <p className="text-[12px] text-ink-muted">{data ? filterSummary(filters.compare === 'voice' ? { ...filters, voices: shownVoices } : filters, (id) => data.languages.find((l) => l.id === id)?.name ?? id) : ' '}</p>
           {oa && oa.partial ? (
             <p className="text-[12px] text-ink-muted">
               OpenAI voice still running: {oa.clips.toLocaleString()} of {oa.full.toLocaleString()} no-hint clips graded so far, {oa.done} of {oa.models} models on it complete. Hover a bar for its row count.
@@ -206,22 +187,6 @@ export function Leaderboard() {
           </div>
         </aside>
       ) : null}
-    </div>
-  )
-}
-
-function Stat({ label, value, figure, loading }: { label: string; value: string; figure: string; loading: boolean }) {
-  return (
-    <div className="grid gap-0.5">
-      <span className="text-[11.5px] text-ink-muted">{label}</span>
-      {loading ? (
-        <Skeleton className="h-4 w-40" />
-      ) : (
-        <span className="text-ink">
-          <span className="mr-2 font-medium tabular-nums">{figure}</span>
-          <span className="text-ink-muted">{value}</span>
-        </span>
-      )}
     </div>
   )
 }
