@@ -381,7 +381,8 @@ async function save() {
 }
 
 fetch("/tasks.json").then((r) => r.json()).then((j) => {
-  tasks = j;
+  const only = (new URLSearchParams(location.search).get("ids") || "").split(",").filter(Boolean);
+  tasks = only.length ? Object.fromEntries(Object.entries(j).map(([k, v]) => [k, v.filter((t) => only.includes(t.id))])) : j;
   if (speaker && lang && tasks[lang]) { chooseLang(lang); } else render();
 });
 render();
