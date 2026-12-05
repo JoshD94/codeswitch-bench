@@ -2494,3 +2494,4 @@
 {"id": "ja-3-049", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "I need more coffee. 昨日ほとんど寝てないんだよね。", "seconds_audio": 4.389, "seconds_wall": 1.049, "error": null}
 {"id": "ja-3-024", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "lang", "text": "昼ご飯まだなら、want to two gravelly run downstairs?", "seconds_audio": 3.997, "seconds_wall": 1.225, "error": null}
 {"id": "ja-2a-033", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "あの会議、本当にオークワードだったね。", "seconds_audio": 3.187, "seconds_wall": 1.205, "error": null}
+{"id": "zh-3-015", "model": "gemini-3.5-transcribe", "source": "tts", "hint": "none", "text": "地铁晚点了，I'll be there in 10 minutes.", "seconds_audio": 3.03, "seconds_wall": 1.548, "error": null}
