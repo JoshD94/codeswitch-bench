@@ -36,3 +36,5 @@ audio { width: 100%; }
 
 .ai{margin-top:12px}
 .ai audio{width:100%;height:36px}
+.warn{border:1px solid var(--ad-danger);gap:8px}
+@media (max-width:420px){.sentence{font-size:24px}.card{padding:18px 16px}main{gap:12px}}

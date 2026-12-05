@@ -9,7 +9,12 @@ const LANGS = [
   ["ja", "Japanese", "日本語"],
 ];
 const CATS = { "1a": "English + one foreign word", "1b": "English + foreign place or name", "2a": "Foreign sentence + one English word", "2b": "Foreign sentence + English name", "3": "Mixed sentence" };
-const MIMES = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg;codecs=opus"];
+const UA = navigator.userAgent;
+const APPLE_WEBKIT = /iPad|iPhone|iPod/.test(UA) || (/Safari\//.test(UA) && !/Chrome|Chromium|Edg|OPR|Android|Firefox/.test(UA)) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
+const IN_APP = /FBAN|FBAV|FB_IAB|Instagram|Line\/|Snapchat|TikTok|musical_ly|LinkedInApp|Twitter|GSA\/|Messenger|WhatsApp|KAKAOTALK|NAVER|WeChat|MicroMessenger/i.test(UA);
+const MIMES = APPLE_WEBKIT
+  ? ["audio/mp4;codecs=mp4a.40.2", "audio/mp4", "audio/webm;codecs=opus", "audio/webm"]
+  : ["audio/webm;codecs=opus", "audio/webm", "audio/ogg;codecs=opus", "audio/mp4"];
 
 const app = document.getElementById("app");
 const store = {
@@ -29,6 +34,7 @@ let clip = null;
 let state = "idle";
 let message = { text: "", kind: "" };
 let busy = false;
+let blocked = false;
 
 function el(tag, props = {}, ...kids) {
   const e = document.createElement(tag);
@@ -47,10 +53,52 @@ function pickMime() {
   return MIMES.find((m) => MediaRecorder.isTypeSupported(m)) || "";
 }
 
+function normType(type) {
+  const t = (type || "").toLowerCase();
+  if (/mp4|m4a|aac|quicktime/.test(t)) return "audio/mp4";
+  if (t.includes("ogg")) return "audio/ogg";
+  if (t.includes("webm")) return "audio/webm";
+  return APPLE_WEBKIT ? "audio/mp4" : "audio/webm";
+}
+
 function extFor(type) {
   if (type.includes("mp4")) return "mp4";
   if (type.includes("ogg")) return "ogg";
   return "webm";
+}
+
+function canRecord() {
+  return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && typeof MediaRecorder !== "undefined");
+}
+
+function streamLive() {
+  return !!stream && stream.getAudioTracks().some((t) => t.readyState === "live");
+}
+
+function pauseAi() {
+  document.querySelectorAll("audio").forEach((a) => { try { a.pause(); } catch {} });
+}
+
+async function copyLink(btn) {
+  const url = location.href;
+  let ok = false;
+  try { await navigator.clipboard.writeText(url); ok = true; } catch {}
+  if (!ok) {
+    const i = el("input", { value: url, readonly: "" });
+    document.body.append(i);
+    i.select();
+    try { ok = document.execCommand("copy"); } catch {}
+    i.remove();
+  }
+  btn.textContent = ok ? "Link copied ✓" : url;
+}
+
+function openElsewhere() {
+  const b = el("button", { class: "primary", onclick: (e) => copyLink(e.currentTarget) }, "Copy link");
+  return el("div", { class: "card warn", id: "open-elsewhere" },
+    el("b", {}, "Open this page in Safari or Chrome to record"),
+    el("p", { class: "muted", style: "margin:0" }, IN_APP ? "This app's built-in browser can't use the microphone. Tap ⋯ or the share icon and choose Open in Safari/Chrome, or copy the link and paste it there." : "This browser can't use the microphone here. Copy the link and open it in Safari (iPhone) or Chrome (Android)."),
+    b);
 }
 
 function setMsg(text, kind = "") {
@@ -140,6 +188,7 @@ function renderRecord() {
   }, String(i + 1))));
 
   const actions = el("div", { class: "actions" });
+  if (blocked || !canRecord()) actions.append(el("div", { style: "grid-column:1/-1" }, openElsewhere()));
   if (state === "idle") {
     actions.append(
       el("button", { class: "rec full", id: "rec", onclick: startRec }, isDone ? "● Re-record" : "● Record"),
@@ -184,6 +233,12 @@ function releaseStream() {
   if (stream) { stream.getTracks().forEach((t) => t.stop()); stream = null; }
 }
 
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "hidden") return;
+  if (recorder && recorder.state !== "inactive") { recorder.stop(); return; }
+  releaseStream();
+});
+
 function leave() {
   releaseStream();
   lang = "";
@@ -205,27 +260,57 @@ function go(i) {
 
 async function startRec() {
   setMsg("");
+  pauseAi();
+  if (!canRecord()) { blocked = true; render(); setMsg("This browser can't record audio.", "err"); return; }
   try {
-    if (!stream || !stream.active) {
+    if (!streamLive()) {
+      releaseStream();
       stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: true } });
     }
     const mime = pickMime();
-    recorder = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
+    let rec;
+    try { rec = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream); }
+    catch { rec = new MediaRecorder(stream); }
+    recorder = rec;
     chunks = [];
-    recorder.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
-    recorder.onstop = () => {
-      const type = (recorder.mimeType || mime || "audio/webm").split(";")[0];
+    const started = Date.now();
+    rec.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
+    rec.onstop = () => {
+      const raw = (chunks[0] && chunks[0].type) || rec.mimeType || mime;
+      const type = normType(raw);
       const blob = new Blob(chunks, { type });
+      chunks = [];
+      releaseStream();
+      if (blob.size < 1000) {
+        clip = null;
+        state = "idle";
+        render();
+        setMsg(Date.now() - started < 800 ? "Too short. Tap Record, read the sentence, then tap Stop." : "Nothing was recorded. Tap Record and try again. If it keeps happening, reload the page.", "err");
+        return;
+      }
       clip = { blob, type, ext: extFor(type), url: URL.createObjectURL(blob) };
       state = "review";
+      message = { text: document.visibilityState === "hidden" ? "Recording stopped when you left the page. Listen back, then save or re-record." : "Listen back, then save or re-record.", kind: "" };
       render();
+      const pb = document.getElementById("playback");
+      if (pb) { try { pb.load(); } catch {} }
     };
-    recorder.start();
+    rec.onerror = () => { setMsg("Recording error. Tap Record again.", "err"); };
+    rec.start(1000);
+    blocked = false;
     state = "recording";
     render();
     setMsg("Recording… read the sentence, then tap Stop.", "");
   } catch (e) {
-    setMsg("Microphone blocked: " + (e.message || e), "err");
+    releaseStream();
+    state = "idle";
+    const name = e && e.name;
+    if (IN_APP || name === "NotFoundError" || name === "TypeError") blocked = true;
+    render();
+    if (name === "NotAllowedError" || name === "SecurityError") setMsg(IN_APP ? "Microphone blocked in this app's browser." : APPLE_WEBKIT ? "Microphone blocked. Safari: tap aA in the address bar → Website Settings → Microphone → Allow. Chrome/Brave: open the iPhone Settings app → Chrome (or Brave) → turn Microphone on. Then reload and tap Record. Safari works best." : "Microphone blocked. Tap the lock icon in the address bar → Permissions → Microphone → Allow, then tap Record.", "err");
+    else if (name === "NotFoundError") setMsg("No microphone found.", "err");
+    else if (name === "NotReadableError") setMsg("The microphone is busy in another app (call, voice memo). Close it, then tap Record.", "err");
+    else setMsg("Could not start recording: " + (e.message || e), "err");
   }
 }
 
