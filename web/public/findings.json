@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T21:57:08Z",
+ "generatedAt": "2026-12-05T21:57:50Z",
  "panel": 21,
  "rows": 66620,
  "human_ids": 61,
@@ -901,14 +901,14 @@
      {
       "label": "Azure MAI-Transcribe-2",
       "v": -0.1196,
-      "lo": -0.1545,
+      "lo": -0.1561,
       "hi": -0.088,
       "note": null
      },
      {
       "label": "ElevenLabs Scribe v3",
       "v": -0.1013,
-      "lo": -0.1329,
+      "lo": -0.1346,
       "hi": -0.0698,
       "note": null
      },
@@ -916,69 +916,69 @@
       "label": "Gemini 3.5 Transcribe",
       "v": -0.0847,
       "lo": -0.1213,
-      "hi": -0.0482,
+      "hi": -0.0449,
       "note": null
      },
      {
       "label": "OpenAI gpt-4o-transcribe",
       "v": -0.0847,
       "lo": -0.1213,
-      "hi": -0.0482,
+      "hi": -0.0465,
       "note": null
      },
      {
       "label": "AssemblyAI Universal 3.7",
       "v": -0.0233,
-      "lo": -0.0581,
-      "hi": 0.015,
+      "lo": -0.0615,
+      "hi": 0.0116,
       "note": null
      },
      {
       "label": "Whisper large-v3-turbo (Groq API)",
       "v": 0.0126,
-      "lo": -0.0273,
-      "hi": 0.0525,
+      "lo": -0.0336,
+      "hi": 0.0567,
       "note": null
      },
      {
       "label": "OpenAI gpt-transcribe",
       "v": -0.01,
-      "lo": -0.0465,
-      "hi": 0.0282,
+      "lo": -0.0482,
+      "hi": 0.0216,
       "note": null
      },
      {
       "label": "Mistral Voxtral Mini Transcribe",
       "v": -0.0083,
-      "lo": -0.0449,
+      "lo": -0.0415,
       "hi": 0.0249,
       "note": null
      },
      {
       "label": "Google Chirp 3",
       "v": 0.0083,
-      "lo": -0.025,
-      "hi": 0.0416,
+      "lo": -0.0233,
+      "hi": 0.0399,
       "note": null
      },
      {
       "label": "Gladia Solaria-1",
       "v": 0.0166,
-      "lo": -0.0216,
-      "hi": 0.0532,
+      "lo": -0.0183,
+      "hi": 0.0548,
       "note": null
      },
      {
       "label": "xAI Grok STT",
       "v": 0.0581,
       "lo": 0.0249,
-      "hi": 0.093,
+      "hi": 0.0914,
       "note": null
      },
      {
       "label": "Speechmatics Melia-1",
       "v": 0.0581,
-      "lo": 0.0199,
+      "lo": 0.0216,
       "hi": 0.0947,
       "note": null
      },
@@ -986,7 +986,7 @@
       "label": "Deepgram Nova-3",
       "v": 0.1628,
       "lo": 0.1279,
-      "hi": 0.1977,
+      "hi": 0.196,
       "note": null
      }
     ],
