@@ -1,0 +1,16 @@
+{"id": "es-1a-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "Did you see the email from the client?", "seconds_audio": 2.8, "seconds_wall": 1.45, "error": null}
+{"id": "id-1a-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "Besok, we need to send the final invoice to the client.", "seconds_audio": 3.2, "seconds_wall": 1.72, "error": null}
+{"id": "ja-1a-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "The studio for tomorrow's client call isn't ready yet.", "seconds_audio": 3.28, "seconds_wall": 1.547, "error": null}
+{"id": "ko-1a-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "Cray starts at three, so please don't be late.", "seconds_audio": 3.12, "seconds_wall": 1.642, "error": null}
+{"id": "zh-1a-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "Loban wants the slides by Friday morning.", "seconds_audio": 2.48, "seconds_wall": 1.373, "error": null}
+{"id": "es-1b-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "Let's grab chilaquiles before the client meeting.", "seconds_audio": 2.48, "seconds_wall": 1.663, "error": null}
+{"id": "id-1b-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "I'm craving nasi uduk for breakfast before the client meeting.", "seconds_audio": 3.44, "seconds_wall": 1.895, "error": null}
+{"id": "ja-1b-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "I just grabbed an onigiri for lunch at my desk.", "seconds_audio": 2.88, "seconds_wall": 1.762, "error": null}
+{"id": "ko-1b-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "Let's grab double key after work today.", "seconds_audio": 2.08, "seconds_wall": 1.483, "error": null}
+{"id": "zh-1b-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "Solomon ball from that spot in flushing hit different.", "seconds_audio": 3.84, "seconds_wall": 1.743, "error": null}
+{"id": "es-2a-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "Honestly, no creo que el cliente pague a tiempo.", "seconds_audio": 3.36, "seconds_wall": 1.848, "error": null}
+{"id": "id-2a-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "Yesterday aku lembur sampai jam sepuluh malam.", "seconds_audio": 3.28, "seconds_wall": 2.053, "error": null}
+{"id": "ja-2a-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "アンブレラを持ってくるのを忘れちゃった。", "seconds_audio": 2.4, "seconds_wall": 1.682, "error": null}
+{"id": "ko-2a-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "언브렐라, 챙겼어? 밖에 비 엄청 와.", "seconds_audio": 3.36, "seconds_wall": 2.614, "error": null}
+{"id": "zh-2a-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "Tomorrow，我们要去见客户。", "seconds_audio": 2.4, "seconds_wall": 1.342, "error": null}
+{"id": "es-2b-001", "model": "qwen3-asr-0.6b", "source": "tts", "hint": "none", "text": "Tenemos meeting con el cliente a las diez.", "seconds_audio": 2.64, "seconds_wall": 1.601, "error": null}

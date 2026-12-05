@@ -1,0 +1,8 @@
+{"id": "es-1a-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Oh yeah. Did you see the email from the client?", "seconds_audio": 2.8, "seconds_wall": 3.36, "error": null}
+{"id": "id-1a-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Besok, we need to send the final invoice to the client.", "seconds_audio": 3.2, "seconds_wall": 2.044, "error": null}
+{"id": "ja-1a-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "The suryao for tomorrow's client call isn't ready yet.", "seconds_audio": 3.28, "seconds_wall": 2.015, "error": null}
+{"id": "ko-1a-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "He starts at 3, so please don't be late.", "seconds_audio": 3.12, "seconds_wall": 2.005, "error": null}
+{"id": "zh-1a-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Laobain wants the slides by Friday morning.", "seconds_audio": 2.48, "seconds_wall": 1.999, "error": null}
+{"id": "es-1b-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "Let's grab Chilaquiles before the client meeting.", "seconds_audio": 2.48, "seconds_wall": 2.006, "error": null}
+{"id": "id-1b-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I'm craving Nasi Udduk for breakfast before the client meeting.", "seconds_audio": 3.44, "seconds_wall": 2.02, "error": null}
+{"id": "ja-1b-001", "model": "whisper-large-v3-turbo", "source": "tts", "hint": "none", "text": "I just grabbed an onigiri for lunch at my desk.", "seconds_audio": 2.88, "seconds_wall": 2.015, "error": null}
