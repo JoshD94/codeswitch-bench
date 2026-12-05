@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button'
 import { Card, CardHeader, MetricCard } from '@/components/ui/card'
 import { Table, TBody, TD, TH, THead, TRow } from '@/components/ui/table'
 import { Skeleton } from '@/components/ui/skeleton'
+import { Pill } from '@/components/ui/status'
 import { useMediaQuery } from '@/lib/ad-hooks'
 import { useStore } from '@/app/store'
 import { CATEGORY_SHORT, money, pct, pts, rank, score } from '@/app/results'
@@ -31,6 +32,7 @@ export function Leaderboard() {
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-gap">
       <PageHeader title="Leaderboard">
+        {data && filters.voice === 'tts' && !Number.isFinite(gap) ? <Pill>TTS voice · human recordings pending</Pill> : null}
         <FilterMenu data={data} />
       </PageHeader>
       <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-gap xl:grid-cols-[auto_minmax(0,1fr)]">
@@ -57,7 +59,10 @@ export function Leaderboard() {
                   r ? (
                     <TRow key={r.model.id} onActivate={() => navigate(`/models/${r.model.id}`)}>
                       <TD align="right" className="text-ink-muted">{r.rank}</TD>
-                      <TD maxWidth={phone ? 128 : 200}>{r.model.name}</TD>
+                      <TD maxWidth={phone ? 128 : 260}>
+                        {r.model.name}
+                        {r.model.rows && r.model.rows < 2400 ? <span className="ml-1.5 text-small text-ink-muted">{r.model.rows.toLocaleString()} rows</span> : null}
+                      </TD>
                       {phone ? null : (
                         <TD>
                           <AccessTag access={r.model.access} />
