@@ -110,7 +110,6 @@ function DetailView({
   hint,
   setHint,
   src,
-  setSrc,
   score,
 }: {
   task: Task
@@ -118,7 +117,6 @@ function DetailView({
   hint: Hint
   setHint: (h: Hint) => void
   src: Src
-  setSrc: (s: Src) => void
   score: Score
 }) {
   const chunk = useChunk(task.lang)
@@ -155,7 +153,6 @@ function DetailView({
         <span className="text-body tabular-nums text-ink-muted">
           {n ? `${pass} of ${n} models pass · ${score === 'strict' ? 'strict' : 'adjudicated'}` : `No ${SRC_LABEL[src]} transcripts yet`}
         </span>
-        <Segmented aria-label="Voice" value={src} onValueChange={setSrc} options={SRC_OPTIONS} />
         <Segmented
           aria-label="Language hint"
           value={hint}
@@ -368,7 +365,7 @@ export function Explorer() {
   const modelOptions = [{ value: 'all', label: 'Any model' }, ...(index?.models.map((m) => ({ value: m.id, label: m.name })) ?? [])]
   const resultOptions = RESULT_OPTIONS.map((o) => ({ ...o, disabled: (o.value === 'pass' || o.value === 'fail') && model < 0 }))
 
-  const detail = current && index ? <DetailView key={current.id} task={current} index={index} hint={hint} setHint={(h) => put({ hint: h === 'lang' ? 'on' : null })} src={src} setSrc={setSrc} score={score} /> : null
+  const detail = current && index ? <DetailView key={`${current.id}-${src}`} task={current} index={index} hint={hint} setHint={(h) => put({ hint: h === 'lang' ? 'on' : null })} src={src} score={score} /> : null
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-gap">

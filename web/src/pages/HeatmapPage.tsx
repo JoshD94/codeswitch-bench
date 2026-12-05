@@ -214,7 +214,9 @@ export function HeatmapPage() {
     onMouseLeave: () => {
       if (!touchRef.current) setTip(null)
     },
-    onFocus: (e: React.FocusEvent<HTMLElement>) => setTip({ row, col, rect: e.currentTarget.getBoundingClientRect(), touch: touchRef.current }),
+    onFocus: (e: React.FocusEvent<HTMLElement>) => {
+      if (!touchRef.current) setTip({ row, col, rect: e.currentTarget.getBoundingClientRect(), touch: false })
+    },
     onBlur: () => {
       if (!touchRef.current) setTip(null)
     },
