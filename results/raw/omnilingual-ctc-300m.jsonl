@@ -907,3 +907,344 @@
 {"id": "id-1b-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "half of our sails team lives in tangrang salatan or depok", "seconds_audio": 3.84, "seconds_wall": 1.057, "error": null}
 {"id": "ja-1b-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the team trip is to osaka this year", "seconds_audio": 2.48, "seconds_wall": 0.71, "error": null}
 {"id": "ko-1b-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "as the mangne i always order food for the team", "seconds_audio": 3.28, "seconds_wall": 0.909, "error": null}
+{"id": "zh-1b-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the investor meeting is in hungjol near olibaba's campus", "seconds_audio": 3.921, "seconds_wall": 1.063, "error": null}
+{"id": "es-2a-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "hoy salgo temprano tengo cita con el doctor y estoy tired", "seconds_audio": 4.72, "seconds_wall": 1.292, "error": null}
+{"id": "id-2a-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "kontraknya udah ditanda tangani tinggal dikirim keloyer", "seconds_audio": 3.44, "seconds_wall": 0.969, "error": null}
+{"id": "ja-2a-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "このラメめっちゃでりシャす", "seconds_audio": 2.72, "seconds_wall": 0.757, "error": null}
+{"id": "ko-2a-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "그 계획은 설직히 좀 데인즈로세보여요", "seconds_audio": 3.921, "seconds_wall": 1.061, "error": null}
+{"id": "zh-2a-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "抱消单上还需要你的信g那t", "seconds_audio": 2.64, "seconds_wall": 0.771, "error": null}
+{"id": "es-2b-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "necesito que me forbuardées el correo del cliente", "seconds_audio": 3.12, "seconds_wall": 0.87, "error": null}
+{"id": "id-2b-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "systemnya lagi maintenans jadi nggak bisa login dulu", "seconds_audio": 3.52, "seconds_wall": 0.975, "error": null}
+{"id": "ja-2b-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "本晩でまたバグが出たみたい", "seconds_audio": 2.64, "seconds_wall": 0.739, "error": null}
+{"id": "ko-2b-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "이번 둥기 타게을 너무 높게잡았어요", "seconds_audio": 3.2, "seconds_wall": 0.873, "error": null}
+{"id": "zh-2b-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "你明天能帮我cov儿一下吗", "seconds_audio": 2.32, "seconds_wall": 0.664, "error": null}
+{"id": "es-3-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the numbers le good pero todavia falta la aprobación de finanzas", "seconds_audio": 4.48, "seconds_wall": 1.197, "error": null}
+{"id": "id-3-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "if the budget gets approved kita bisa numbah dua orang lagi", "seconds_audio": 3.76, "seconds_wall": 1.023, "error": null}
+{"id": "ja-3-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "don't worry about the invoice shは mosnでます", "seconds_audio": 3.68, "seconds_wall": 1.026, "error": null}
+{"id": "ko-3-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "if the build fails again gebby time paru ayojusal", "seconds_audio": 4.16, "seconds_wall": 1.118, "error": null}
+{"id": "zh-3-037", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "扑是hfix你重新不属一下事试", "seconds_audio": 3.84, "seconds_wall": 1.037, "error": null}
+{"id": "es-1a-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "everyone stayed late fixing that bug ket benna", "seconds_audio": 3.76, "seconds_wall": 1.024, "error": null}
+{"id": "id-1a-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'll send you the revised quote nanti", "seconds_audio": 2.16, "seconds_wall": 0.634, "error": null}
+{"id": "ja-1a-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "can some one double check the shootse", "seconds_audio": 2.4, "seconds_wall": 0.676, "error": null}
+{"id": "ko-1a-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the whole tem is still waiting on your tapzung", "seconds_audio": 2.88, "seconds_wall": 0.801, "error": null}
+{"id": "zh-1a-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "honestly our team needs a bigger bangonshe", "seconds_audio": 3.2, "seconds_wall": 0.895, "error": null}
+{"id": "es-1b-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "donyacarmen from accounting approved the invoice", "seconds_audio": 3.2, "seconds_wall": 0.876, "error": null}
+{"id": "id-1b-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my mam can't make it this sunday she has a reson", "seconds_audio": 3.36, "seconds_wall": 0.913, "error": null}
+{"id": "ja-1b-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "zapuroin winter is beautiful but freezing", "seconds_audio": 3.921, "seconds_wall": 1.075, "error": null}
+{"id": "ko-1b-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "our prudongnam ants the deck by tomorrow morning", "seconds_audio": 3.04, "seconds_wall": 0.83, "error": null}
+{"id": "zh-1b-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "our hotel is right on lanzingu super convenient for clients", "seconds_audio": 4.24, "seconds_wall": 1.134, "error": null}
+{"id": "es-2a-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "la presentación del lunes salió really well", "seconds_audio": 3.28, "seconds_wall": 0.888, "error": null}
+{"id": "id-2a-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "tolong taruh berkasnya di atas table", "seconds_audio": 2.64, "seconds_wall": 0.733, "error": null}
+{"id": "ja-2a-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "今秋はずっと会議で 正直大イヤド", "seconds_audio": 3.84, "seconds_wall": 1.05, "error": null}
+{"id": "ko-2a-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "오늘 오후 회이은 진짜 너무 보링했성", "seconds_audio": 3.52, "seconds_wall": 0.962, "error": null}
+{"id": "zh-2a-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "我最喜欢的季节是utm", "seconds_audio": 2.88, "seconds_wall": 0.837, "error": null}
+{"id": "es-2b-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "hay que hacer el opgrade del plan antes de fin de mes", "seconds_audio": 3.28, "seconds_wall": 0.901, "error": null}
+{"id": "id-2b-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "bos minta riportnya dikirim sebelum jam lima", "seconds_audio": 3.12, "seconds_wall": 0.849, "error": null}
+{"id": "ja-2b-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "スペックはまだ固まってないんです", "seconds_audio": 2.48, "seconds_wall": 0.712, "error": null}
+{"id": "ko-2b-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "그 계약은 버무팀 검토 때문에 아직 팬딩 상태해요", "seconds_audio": 4.24, "seconds_wall": 1.159, "error": null}
+{"id": "zh-2b-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "这个方案我觉得不太妹个散s", "seconds_audio": 3.04, "seconds_wall": 0.831, "error": null}
+{"id": "es-3-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'll be late to stand up estoy atorado en el tráfico", "seconds_audio": 3.68, "seconds_wall": 0.993, "error": null}
+{"id": "id-3-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "this report is due tomorrow tapi datannya blom lengkap", "seconds_audio": 4.0, "seconds_wall": 1.073, "error": null}
+{"id": "ja-3-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we hit the war to get this coter minasa no gagedes", "seconds_audio": 3.921, "seconds_wall": 1.05, "error": null}
+{"id": "ko-3-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "thanks for covering for me palme papseke", "seconds_audio": 2.88, "seconds_wall": 0.809, "error": null}
+{"id": "zh-3-038", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "妈妈kepscoi妹他又问我什么时候结婚", "seconds_audio": 4.32, "seconds_wall": 1.168, "error": null}
+{"id": "es-1a-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the new intern is honestly very trabahalor", "seconds_audio": 3.28, "seconds_wall": 0.889, "error": null}
+{"id": "id-1a-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "don't worry the deployment went landcar", "seconds_audio": 2.96, "seconds_wall": 0.823, "error": null}
+{"id": "ja-1a-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we finally hit this quarter's mocul", "seconds_audio": 2.4, "seconds_wall": 0.691, "error": null}
+{"id": "ko-1a-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i already told the vender about the blunge", "seconds_audio": 2.64, "seconds_wall": 0.733, "error": null}
+{"id": "zh-1a-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i need to finish this deck before the tromo", "seconds_audio": 2.72, "seconds_wall": 0.77, "error": null}
+{"id": "es-1b-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "don roberto still signs every contract by hand", "seconds_audio": 3.6, "seconds_wall": 0.997, "error": null}
+{"id": "id-1b-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "everyone takes leave before muddick so plan the release early", "seconds_audio": 4.0, "seconds_wall": 1.072, "error": null}
+{"id": "ja-1b-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "audestly the tim pinon that meeting was exhausting", "seconds_audio": 3.68, "seconds_wall": 0.993, "error": null}
+{"id": "ko-1b-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "everyone stood up when the hedgangim walked in", "seconds_audio": 2.64, "seconds_wall": 0.773, "error": null}
+{"id": "zh-1b-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "let's grab drinks in sundy twin after the client dinner", "seconds_audio": 2.88, "seconds_wall": 0.827, "error": null}
+{"id": "es-2a-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "terminamos el proyecto antes de lo planeado so proud", "seconds_audio": 4.0, "seconds_wall": 1.082, "error": null}
+{"id": "id-2a-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "gele ngak sempet sarapan jadi sekarang starving", "seconds_audio": 3.76, "seconds_wall": 1.054, "error": null}
+{"id": "ja-2a-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "このプロジェクト 思ったよりディフィカルと", "seconds_audio": 3.2, "seconds_wall": 0.903, "error": null}
+{"id": "ko-2a-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "이 일정이면 솔치히 말에서 거의 인파서브리에요", "seconds_audio": 4.0, "seconds_wall": 1.083, "error": null}
+{"id": "zh-2a-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "下班以后我要去超市买vegtabls", "seconds_audio": 3.12, "seconds_wall": 0.888, "error": null}
+{"id": "es-2b-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "estoy ful dependientes esta semana no puedo", "seconds_audio": 3.44, "seconds_wall": 0.945, "error": null}
+{"id": "id-2b-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "tolong dicek lagi angkanya kayanya ada yang sal lah", "seconds_audio": 3.6, "seconds_wall": 0.984, "error": null}
+{"id": "ja-2b-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "どっちがプライオリティ高い", "seconds_audio": 1.92, "seconds_wall": 0.584, "error": null}
+{"id": "ko-2b-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "고객사 가기전에 브리핑 좀해주세요", "seconds_audio": 2.8, "seconds_wall": 0.781, "error": null}
+{"id": "zh-2b-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "这个普rpos你看过了吗", "seconds_audio": 2.24, "seconds_wall": 0.666, "error": null}
+{"id": "es-3-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the design is almost done no más faltan los colores", "seconds_audio": 3.52, "seconds_wall": 0.99, "error": null}
+{"id": "id-3-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the client loved the design kuma warnanya minta diganti", "seconds_audio": 4.24, "seconds_wall": 1.141, "error": null}
+{"id": "ja-3-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "アイルセンダザ コンtrct とな イ間を押して返送して下ださい", "seconds_audio": 4.72, "seconds_wall": 1.275, "error": null}
+{"id": "ko-3-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "더 contract loks f이ne 그런데 위학금 조항은 다시봐야 해요", "seconds_audio": 4.96, "seconds_wall": 1.363, "error": null}
+{"id": "zh-3-039", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the quarterly numbers look bad 英收o be去年 少了两城", "seconds_audio": 4.56, "seconds_wall": 1.224, "error": null}
+{"id": "es-1a-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "send me the final version when it's ready borfa", "seconds_audio": 2.64, "seconds_wall": 0.757, "error": null}
+{"id": "id-1a-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we can't cut the price any further it's already mura", "seconds_audio": 3.84, "seconds_wall": 1.043, "error": null}
+{"id": "ja-1a-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "please loopin the whole bushow", "seconds_audio": 2.56, "seconds_wall": 0.738, "error": null}
+{"id": "ko-1a-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "don't forget to bring your yoكon", "seconds_audio": 1.92, "seconds_wall": 0.593, "error": null}
+{"id": "zh-1a-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "hdอน ลtม่cekไมy日力", "seconds_audio": 2.4, "seconds_wall": 0.68, "error": null}
+{"id": "es-1b-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "were closed manday for dia de muertos", "seconds_audio": 2.64, "seconds_wall": 0.751, "error": null}
+{"id": "id-1b-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "don't forget to bring ole ole for the singapor team", "seconds_audio": 2.96, "seconds_wall": 0.818, "error": null}
+{"id": "ja-1b-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "he finally told me his bunying overdrinks", "seconds_audio": 3.44, "seconds_wall": 0.943, "error": null}
+{"id": "ko-1b-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "w're flying home for sharlar next week", "seconds_audio": 2.4, "seconds_wall": 0.706, "error": null}
+{"id": "zh-1b-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the veal of the wipe han from our office is unreal", "seconds_audio": 3.921, "seconds_wall": 1.063, "error": null}
+{"id": "es-2a-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "no puedo con este cliente está cracy", "seconds_audio": 3.2, "seconds_wall": 0.896, "error": null}
+{"id": "id-2a-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "canter cliyen barukipa ada dipinggir river", "seconds_audio": 2.96, "seconds_wall": 0.818, "error": null}
+{"id": "ja-2a-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "その県は来週確認します ばブ", "seconds_audio": 3.28, "seconds_wall": 0.897, "error": null}
+{"id": "ko-2a-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "출장준비 다했어 여권이랑 럭기지까지", "seconds_audio": 3.44, "seconds_wall": 0.971, "error": null}
+{"id": "zh-2a-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "明天早上八点在公司tr스件", "seconds_audio": 3.04, "seconds_wall": 0.838, "error": null}
+{"id": "es-2b-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "tenemos que trabajar el storytelling de la marca", "seconds_audio": 3.04, "seconds_wall": 0.877, "error": null}
+{"id": "id-2b-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "karyawan barunya lagi di onboard samatim hr", "seconds_audio": 3.28, "seconds_wall": 0.898, "error": null}
+{"id": "ja-2b-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "解決しなかったら上にエスカレ トします", "seconds_audio": 3.28, "seconds_wall": 0.922, "error": null}
+{"id": "ko-2b-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "이번주 컨fr스콜 몇 시해요", "seconds_audio": 2.64, "seconds_wall": 0.739, "error": null}
+{"id": "zh-2b-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "斯结束前必须修完", "seconds_audio": 2.64, "seconds_wall": 0.74, "error": null}
+{"id": "es-3-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "sendme the file when you can lo necesito antes del almuerzo", "seconds_audio": 4.0, "seconds_wall": 1.114, "error": null}
+{"id": "id-3-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'll be late to the office banmotor aku bocor", "seconds_audio": 4.0, "seconds_wall": 1.295, "error": null}
+{"id": "ja-3-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the office is freezing today wendo agethemwi", "seconds_audio": 4.16, "seconds_wall": 1.131, "error": null}
+{"id": "ko-3-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we'r luci언 먼데 그러니까 오늘은 일직해다하세요", "seconds_audio": 4.56, "seconds_wall": 1.223, "error": null}
+{"id": "zh-3-040", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i dont have cash onme 我用 微a信转给你吧", "seconds_audio": 3.36, "seconds_wall": 0.92, "error": null}
+{"id": "es-1a-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'll finish the report after lunch then go ambry", "seconds_audio": 3.04, "seconds_wall": 0.837, "error": null}
+{"id": "id-1a-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "could you finish the slides i'm really see book", "seconds_audio": 2.88, "seconds_wall": 0.799, "error": null}
+{"id": "ja-1a-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my flight leaves early so i'm going straight to the croocol", "seconds_audio": 3.52, "seconds_wall": 0.962, "error": null}
+{"id": "ko-1a-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we should all celebrate after the trucy", "seconds_audio": 2.8, "seconds_wall": 0.782, "error": null}
+{"id": "zh-1a-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the interview went well i think they liked my tinvy", "seconds_audio": 3.44, "seconds_wall": 0.99, "error": null}
+{"id": "es-1b-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my swegdai is visiting so i'm logging off early", "seconds_audio": 3.2, "seconds_wall": 0.89, "error": null}
+{"id": "id-1b-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "ke bought the expensive car purely for tunctie", "seconds_audio": 3.2, "seconds_wall": 0.905, "error": null}
+{"id": "ja-1b-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "learning proper cago is the hardest part of my new job", "seconds_audio": 3.921, "seconds_wall": 1.063, "error": null}
+{"id": "ko-1b-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we're visiting family for trishok so i'm off thursday", "seconds_audio": 3.44, "seconds_wall": 0.945, "error": null}
+{"id": "zh-1b-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we stayed near wong footing during the baging trip", "seconds_audio": 2.88, "seconds_wall": 0.821, "error": null}
+{"id": "es-2a-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "la nueva oficina tiene una vista bieautiful", "seconds_audio": 3.28, "seconds_wall": 0.897, "error": null}
+{"id": "id-2a-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "jangan dupa bawa payong kaya nya mau storm", "seconds_audio": 3.12, "seconds_wall": 0.857, "error": null}
+{"id": "ja-2a-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "今日の会議はおれてくるって", "seconds_audio": 3.2, "seconds_wall": 0.876, "error": null}
+{"id": "ko-2a-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "그 고객요청은 좀 언리전업을 한 것 같아요", "seconds_audio": 3.68, "seconds_wall": 1.001, "error": null}
+{"id": "zh-2a-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "我的笔基本电脑快没巴特里了", "seconds_audio": 2.96, "seconds_wall": 0.818, "error": null}
+{"id": "es-2b-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "el checliste de lanzamiento ya está en la carpeta", "seconds_audio": 2.96, "seconds_wall": 0.835, "error": null}
+{"id": "id-2b-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "bisa tolong bikinin drafnya dulu nanti aku cek", "seconds_audio": 2.88, "seconds_wall": 0.819, "error": null}
+{"id": "ja-2b-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "まずチ ム内で洗いんしておきたいです", "seconds_audio": 3.04, "seconds_wall": 0.837, "error": null}
+{"id": "ko-2b-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "그 디자인이슈 아직 해결 안 됐어요", "seconds_audio": 3.04, "seconds_wall": 0.837, "error": null}
+{"id": "zh-2b-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "我们来brnst尔m一下新名字", "seconds_audio": 2.4, "seconds_wall": 0.684, "error": null}
+{"id": "es-3-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the printer is broken again que alguien llame al tecnico", "seconds_audio": 3.76, "seconds_wall": 1.066, "error": null}
+{"id": "id-3-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we need more people on this tugasnya kebanyakan buat berdua", "seconds_audio": 4.16, "seconds_wall": 1.124, "error": null}
+{"id": "ja-3-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "im stack on the highway j大的 z我可内", "seconds_audio": 4.0, "seconds_wall": 1.083, "error": null}
+{"id": "ko-3-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my 마a is busiting this week 그래서 금요의 동창에는 못가", "seconds_audio": 4.64, "seconds_wall": 1.242, "error": null}
+{"id": "zh-3-041", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "this apartment is way to expensive房租一个月要四千", "seconds_audio": 4.88, "seconds_wall": 1.317, "error": null}
+{"id": "es-1a-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we got the contract so let's celebrate elviernes", "seconds_audio": 3.68, "seconds_wall": 1.019, "error": null}
+{"id": "id-1a-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the ventor's new office is really jow", "seconds_audio": 3.12, "seconds_wall": 0.859, "error": null}
+{"id": "ja-1a-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "make sure the demo works on the new juamin", "seconds_audio": 2.96, "seconds_wall": 0.818, "error": null}
+{"id": "ko-1a-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the payment still hasn't hiter kijra", "seconds_audio": 2.64, "seconds_wall": 0.739, "error": null}
+{"id": "zh-1a-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "tell the client the new time line is may wend te", "seconds_audio": 3.52, "seconds_wall": 0.994, "error": null}
+{"id": "es-1b-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the whole team went to the office posava last night", "seconds_audio": 3.04, "seconds_wall": 0.865, "error": null}
+{"id": "id-1b-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "pock boody from procurement still hasn't signed the po", "seconds_audio": 3.6, "seconds_wall": 0.975, "error": null}
+{"id": "ja-1b-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "you have to kog yor yongu in those client meetings", "seconds_audio": 3.68, "seconds_wall": 0.996, "error": null}
+{"id": "ko-1b-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the team always ends up at a durebang after dinner", "seconds_audio": 3.36, "seconds_wall": 0.911, "error": null}
+{"id": "zh-1b-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "a lot of korean companies have offices in wanting", "seconds_audio": 3.52, "seconds_wall": 0.955, "error": null}
+{"id": "es-2a-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "pidamos de comer todos estan starving", "seconds_audio": 3.6, "seconds_wall": 0.976, "error": null}
+{"id": "id-2a-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "jujur presentasi di depan direksi bikin aku scared", "seconds_audio": 4.48, "seconds_wall": 1.2, "error": null}
+{"id": "ja-2a-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "このホテる 思ったよりエクペンスv", "seconds_audio": 3.28, "seconds_wall": 0.892, "error": null}
+{"id": "ko-2a-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "이번에 세로운 인턴 진짜 딜리전태요", "seconds_audio": 3.36, "seconds_wall": 0.909, "error": null}
+{"id": "zh-2a-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "他刚在市中心买了一套aprtment", "seconds_audio": 2.8, "seconds_wall": 0.806, "error": null}
+{"id": "es-2b-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "la agencia se encarga del branding de la nueva marca", "seconds_audio": 3.36, "seconds_wall": 0.946, "error": null}
+{"id": "id-2b-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "aku udah ngedit kontraknya tinggal kamu baca ulang", "seconds_audio": 3.44, "seconds_wall": 0.957, "error": null}
+{"id": "ja-2b-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "その数人にコミットできますか", "seconds_audio": 2.32, "seconds_wall": 0.752, "error": null}
+{"id": "ko-2b-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "릴리즈 전에  ⁇ 에네이 한번 더 돌려요", "seconds_audio": 3.12, "seconds_wall": 0.861, "error": null}
+{"id": "zh-2b-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "有任何问题直接聘我就行", "seconds_audio": 2.48, "seconds_wall": 0.722, "error": null}
+{"id": "es-3-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "wihear our sale starget vamos a celebrar el viernes", "seconds_audio": 3.6, "seconds_wall": 0.994, "error": null}
+{"id": "id-3-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "let's take a shortbreak kepala aku pusing banget", "seconds_audio": 3.921, "seconds_wall": 1.063, "error": null}
+{"id": "ja-3-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "thクライ cls 折り返し電話するて伝えて", "seconds_audio": 4.08, "seconds_wall": 1.113, "error": null}
+{"id": "ko-3-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "더 nubers do 아d 앞 회계팀에 다시 물어봐야겠어", "seconds_audio": 4.48, "seconds_wall": 1.195, "error": null}
+{"id": "zh-3-042", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "weneed someese女ronthis 心人搞不定", "seconds_audio": 3.84, "seconds_wall": 1.038, "error": null}
+{"id": "es-1a-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my laptop died in the middle of the presentation kivergwintha", "seconds_audio": 4.16, "seconds_wall": 1.115, "error": null}
+{"id": "id-1a-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i owe you for covering that clint call beneran", "seconds_audio": 2.96, "seconds_wall": 0.81, "error": null}
+{"id": "ja-1a-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "sorry i totally forgot our yockso good", "seconds_audio": 3.04, "seconds_wall": 0.854, "error": null}
+{"id": "ko-1a-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "finance keeps asking about the travel bule", "seconds_audio": 2.72, "seconds_wall": 0.783, "error": null}
+{"id": "zh-1a-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'm working from home today i feel busufu", "seconds_audio": 3.52, "seconds_wall": 0.956, "error": null}
+{"id": "es-1b-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "ask the licentiello to review the contract first", "seconds_audio": 3.28, "seconds_wall": 0.891, "error": null}
+{"id": "id-1b-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "can you ask busadi to approve the leave request", "seconds_audio": 2.96, "seconds_wall": 0.811, "error": null}
+{"id": "ja-1b-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "وي الوا سند ب ت ا بست لي", "seconds_audio": 3.28, "seconds_wall": 0.894, "error": null}
+{"id": "ko-1b-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i spent all sunday at a timdelbung to recover", "seconds_audio": 3.28, "seconds_wall": 0.893, "error": null}
+{"id": "zh-1b-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "wereflyinit普东n红桥", "seconds_audio": 2.88, "seconds_wall": 0.794, "error": null}
+{"id": "es-2a-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "hay que limpiar la sala quedó muy dirty", "seconds_audio": 3.04, "seconds_wall": 0.832, "error": null}
+{"id": "id-2a-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "kantor kita pindah ke lantai lima sebelah elovator", "seconds_audio": 3.36, "seconds_wall": 0.913, "error": null}
+{"id": "ja-2a-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "あの信人すごくポライトだね", "seconds_audio": 2.88, "seconds_wall": 0.792, "error": null}
+{"id": "ko-2a-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "마감전에 이걸 다 끝내면 진짜 미라크리야", "seconds_audio": 3.6, "seconds_wall": 0.974, "error": null}
+{"id": "zh-2a-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "我嗓子疼下午要去看", "seconds_audio": 2.96, "seconds_wall": 0.825, "error": null}
+{"id": "es-2b-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "el cliente ya pagó el invois de octubre", "seconds_audio": 2.64, "seconds_wall": 0.735, "error": null}
+{"id": "id-2b-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "kita harus nepich keinvestor minggo depan", "seconds_audio": 2.64, "seconds_wall": 0.732, "error": null}
+{"id": "ja-2b-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "エエs エピで返事もらえると助かります", "seconds_audio": 2.88, "seconds_wall": 0.79, "error": null}
+{"id": "ko-2b-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "그거는 최대한 asp로 처리해주세요 부탁해요", "seconds_audio": 4.32, "seconds_wall": 1.166, "error": null}
+{"id": "zh-2b-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "这个数据要在德包 ⁇ k一下", "seconds_audio": 2.48, "seconds_wall": 0.693, "error": null}
+{"id": "es-3-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i talk to the landlord dice que el alquiler sube en enero", "seconds_audio": 4.16, "seconds_wall": 1.125, "error": null}
+{"id": "id-3-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the invoice was paid last week buktinya udah aku simpan difalder", "seconds_audio": 4.4, "seconds_wall": 1.189, "error": null}
+{"id": "ja-3-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "this bag is so honowing gein ga zinzen wakaronai", "seconds_audio": 4.48, "seconds_wall": 1.196, "error": null}
+{"id": "ko-3-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i already sent the files padem kanjam hambon haginebushe", "seconds_audio": 4.32, "seconds_wall": 1.157, "error": null}
+{"id": "zh-3-043", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'm working remotely today you are sir gi well fash ous yeu", "seconds_audio": 3.36, "seconds_wall": 0.911, "error": null}
+{"id": "es-1a-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "كن يu كامي باكين ونرتيته", "seconds_audio": 2.56, "seconds_wall": 0.712, "error": null}
+{"id": "id-1a-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "our server bills this month are way to mahal", "seconds_audio": 3.2, "seconds_wall": 0.871, "error": null}
+{"id": "ja-1a-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "before we hire anyone we need a real cakako", "seconds_audio": 3.921, "seconds_wall": 1.053, "error": null}
+{"id": "ko-1a-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "everyone is waiting for the bosses finer cortjon", "seconds_audio": 3.44, "seconds_wall": 0.938, "error": null}
+{"id": "zh-1a-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "can you text me the restaurant dije", "seconds_audio": 2.4, "seconds_wall": 0.676, "error": null}
+{"id": "es-1b-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the inhenieto from the vender is coming on tuesday", "seconds_audio": 3.2, "seconds_wall": 0.876, "error": null}
+{"id": "id-1b-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "our boss gave every one their bonas before lebaron this year", "seconds_audio": 3.76, "seconds_wall": 1.024, "error": null}
+{"id": "ja-1b-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the office closes for obon in midaugust", "seconds_audio": 3.6, "seconds_wall": 0.977, "error": null}
+{"id": "ko-1b-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my grandma still wears a henbook for the holidays", "seconds_audio": 3.04, "seconds_wall": 0.834, "error": null}
+{"id": "zh-1b-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "everyone at bydu seems to rent near crt", "seconds_audio": 3.36, "seconds_wall": 0.949, "error": null}
+{"id": "es-2a-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "revisa el contrato otra vez algo se ve weird", "seconds_audio": 3.68, "seconds_wall": 1.003, "error": null}
+{"id": "id-2a-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "formuly raimbersnya ada dimeja aku warnanya yelow", "seconds_audio": 3.921, "seconds_wall": 1.062, "error": null}
+{"id": "ja-2a-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "この場グた分ん簡単に直せる he服l", "seconds_audio": 3.84, "seconds_wall": 1.053, "error": null}
+{"id": "ko-2a-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "이 버으고치는데 하루 종일 걸렸어 완전 나이트메", "seconds_audio": 4.56, "seconds_wall": 1.222, "error": null}
+{"id": "zh-2a-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "老板让我给客户写一封apolg", "seconds_audio": 3.04, "seconds_wall": 0.839, "error": null}
+{"id": "es-2b-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "hay que hacer risqedel de la junta con finanzas", "seconds_audio": 3.04, "seconds_wall": 0.837, "error": null}
+{"id": "id-2b-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "planingnya harus mateng sebelum kita mulai proyek", "seconds_audio": 3.28, "seconds_wall": 0.898, "error": null}
+{"id": "ja-2b-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "エフわやい あしたオフィスしまってます", "seconds_audio": 3.2, "seconds_wall": 0.901, "error": null}
+{"id": "ko-2b-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "올해 상반기 퍼프먼스 평가는 언제시작해요", "seconds_audio": 3.68, "seconds_wall": 1.057, "error": null}
+{"id": "zh-2b-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "记得宝文件白克比下", "seconds_audio": 2.16, "seconds_wall": 0.646, "error": null}
+{"id": "es-3-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the client ontes changes pero ya no tenemos tiempo ni dinero", "seconds_audio": 4.64, "seconds_wall": 1.266, "error": null}
+{"id": "id-3-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my flit gort cancelled jadi aku pulang naikreta", "seconds_audio": 3.76, "seconds_wall": 1.024, "error": null}
+{"id": "ja-3-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "let's celebrate after the launch yakini ko tem oi goyo", "seconds_audio": 3.84, "seconds_wall": 1.043, "error": null}
+{"id": "ko-3-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we need more people on this 신ni 한명 더 뽑을까요", "seconds_audio": 4.0, "seconds_wall": 1.105, "error": null}
+{"id": "zh-3-044", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the printer is broken again 我去楼下打印", "seconds_audio": 3.76, "seconds_wall": 1.028, "error": null}
+{"id": "es-1a-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the client changed the scope so we re do the budget altdois", "seconds_audio": 4.32, "seconds_wall": 1.162, "error": null}
+{"id": "id-1a-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i submitted the reimbursement form tadipagi", "seconds_audio": 2.56, "seconds_wall": 0.726, "error": null}
+{"id": "ja-1a-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i think the bug is in the set tat", "seconds_audio": 2.4, "seconds_wall": 0.684, "error": null}
+{"id": "ko-1a-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the oudit found a gap in our poin", "seconds_audio": 2.48, "seconds_wall": 0.701, "error": null}
+{"id": "zh-1a-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i lost the receipt for the trudute", "seconds_audio": 2.4, "seconds_wall": 0.68, "error": null}
+{"id": "es-1b-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'm the pothery know at my cousin's wedding next month", "seconds_audio": 2.56, "seconds_wall": 0.747, "error": null}
+{"id": "id-1b-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the whole office does حلال be حلال after the holidays", "seconds_audio": 3.52, "seconds_wall": 0.978, "error": null}
+{"id": "ja-1b-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i picked up an ekibem for the train ride to nagya", "seconds_audio": 2.96, "seconds_wall": 0.835, "error": null}
+{"id": "ko-1b-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "making kimjang with my ants takes the whole week end", "seconds_audio": 3.28, "seconds_wall": 0.897, "error": null}
+{"id": "zh-1b-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we have engineering teams in guantro and uhana", "seconds_audio": 3.44, "seconds_wall": 0.965, "error": null}
+{"id": "es-2a-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "llegué tarde a la junta porque había mucho trafic", "seconds_audio": 3.2, "seconds_wall": 0.889, "error": null}
+{"id": "id-2a-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "kelian minta semua revisi selesai sebelum friday", "seconds_audio": 3.36, "seconds_wall": 0.916, "error": null}
+{"id": "ja-2a-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "まあ いろいろあったけど 兄位", "seconds_audio": 2.72, "seconds_wall": 0.788, "error": null}
+{"id": "ko-2a-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "새로운 대편님 말투가 좀 스트리트하더라", "seconds_audio": 3.28, "seconds_wall": 0.914, "error": null}
+{"id": "zh-2a-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "我们的新办公室有一个balk你", "seconds_audio": 2.48, "seconds_wall": 0.722, "error": null}
+{"id": "es-2b-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "el timo de ventas está muy motivado este mes", "seconds_audio": 3.12, "seconds_wall": 0.858, "error": null}
+{"id": "id-2b-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "requestnya udah aku kirim ketim itle dari kemarin", "seconds_audio": 3.28, "seconds_wall": 0.922, "error": null}
+{"id": "ja-2b-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "不長をシ シ に入れておいて下さい", "seconds_audio": 2.56, "seconds_wall": 0.744, "error": null}
+{"id": "ko-2b-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "이번 디자인작업은 그냥 아웃소싱주기로 했어요", "seconds_audio": 3.52, "seconds_wall": 0.962, "error": null}
+{"id": "zh-2b-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "这家公司给的pcke还不错", "seconds_audio": 2.48, "seconds_wall": 0.735, "error": null}
+{"id": "es-3-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "don't forget the team dinner ya reservé la mesa para doce", "seconds_audio": 3.44, "seconds_wall": 0.945, "error": null}
+{"id": "id-3-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the quarterly review went well buskaly hatan puasbanget", "seconds_audio": 4.0, "seconds_wall": 1.101, "error": null}
+{"id": "ja-3-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "tdetline is tit 週末も働く事になりそう", "seconds_audio": 4.32, "seconds_wall": 1.17, "error": null}
+{"id": "ko-3-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "that lestr وas aمaزن kب가 ct 不d어 s", "seconds_audio": 4.8, "seconds_wall": 1.294, "error": null}
+{"id": "zh-3-045", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "thkscoveringform下次请你吃饭", "seconds_audio": 2.96, "seconds_wall": 0.819, "error": null}
+{"id": "es-1a-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'm working from home tomorrow because my kid is anfermo", "seconds_audio": 3.76, "seconds_wall": 1.039, "error": null}
+{"id": "id-1a-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the client ants everything finished sakapatna", "seconds_audio": 3.28, "seconds_wall": 0.925, "error": null}
+{"id": "ja-1a-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "can you resent that email with the piemfu", "seconds_audio": 2.96, "seconds_wall": 0.819, "error": null}
+{"id": "ko-1a-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "after this launch i really need a huga", "seconds_audio": 3.44, "seconds_wall": 0.966, "error": null}
+{"id": "zh-1a-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "finance says we need more senting", "seconds_audio": 2.56, "seconds_wall": 0.719, "error": null}
+{"id": "es-1b-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "were cutting the rosca dhe relles in the breakroom at four", "seconds_audio": 3.04, "seconds_wall": 0.879, "error": null}
+{"id": "id-1b-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "ask mass andy from it to reset your passward", "seconds_audio": 3.68, "seconds_wall": 1.018, "error": null}
+{"id": "ja-1b-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the guilds a place near the office is always packed", "seconds_audio": 3.28, "seconds_wall": 0.908, "error": null}
+{"id": "ko-1b-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "that old ballad is so full of hun honestly", "seconds_audio": 3.68, "seconds_wall": 1.042, "error": null}
+{"id": "zh-1b-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the flight from bazing to shanhai got delayed again", "seconds_audio": 3.68, "seconds_wall": 1.012, "error": null}
+{"id": "es-2a-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "traite una chamarra la oficina está cold", "seconds_audio": 2.88, "seconds_wall": 0.805, "error": null}
+{"id": "id-2a-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "gaji bulan ini telat dompet aku udah emr t", "seconds_audio": 3.6, "seconds_wall": 0.982, "error": null}
+{"id": "ja-2a-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "このアプり ロglンするたびに落ちるの ウ", "seconds_audio": 4.08, "seconds_wall": 1.101, "error": null}
+{"id": "ko-2a-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "아침에 커피쏟다서 셔치가 완전 무인드됐어", "seconds_audio": 3.76, "seconds_wall": 1.04, "error": null}
+{"id": "zh-2a-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "客户会议推迟到ts的了", "seconds_audio": 2.56, "seconds_wall": 0.717, "error": null}
+{"id": "es-2b-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "mándame el brif del proyecto para empezar", "seconds_audio": 2.4, "seconds_wall": 0.699, "error": null}
+{"id": "id-2b-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "jangan lupa ngesaifilenya sebelum leptopnya mati", "seconds_audio": 3.44, "seconds_wall": 0.961, "error": null}
+{"id": "ja-2b-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "明し日のプレゼンテション 緊張する", "seconds_audio": 3.12, "seconds_wall": 0.887, "error": null}
+{"id": "ko-2b-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "이 기능스 ⁇  다시 정리해주세요", "seconds_audio": 2.56, "seconds_wall": 0.719, "error": null}
+{"id": "zh-2b-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "哭着这个嫉度完成了吗", "seconds_audio": 2.64, "seconds_wall": 0.738, "error": null}
+{"id": "es-3-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'm leaving early today tengosita con eldentista", "seconds_audio": 3.44, "seconds_wall": 0.959, "error": null}
+{"id": "id-3-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "all handle the presentation kamu urus bagian logistiknya aja", "seconds_audio": 4.08, "seconds_wall": 1.12, "error": null}
+{"id": "ja-3-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "プleastimetoもoro 取引先の偉来い人が来るから", "seconds_audio": 4.16, "seconds_wall": 1.122, "error": null}
+{"id": "ko-3-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'll be working remotely tomorrow cupane de simionn catoktusao", "seconds_audio": 4.4, "seconds_wall": 1.19, "error": null}
+{"id": "zh-3-046", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "thenewhirstartsmd你帮他开通一下账号", "seconds_audio": 3.76, "seconds_wall": 1.023, "error": null}
+{"id": "es-1a-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "dنt فorgت ت بrنg h cارgeر ت  وفيسينا", "seconds_audio": 2.56, "seconds_wall": 0.718, "error": null}
+{"id": "id-1a-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "can we talk about this next week i'm a bit poosing", "seconds_audio": 3.28, "seconds_wall": 0.92, "error": null}
+{"id": "ja-1a-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "traffic is terrible today because of the ui", "seconds_audio": 3.12, "seconds_wall": 0.862, "error": null}
+{"id": "ko-1a-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my mam keeps asking me about koron", "seconds_audio": 2.72, "seconds_wall": 0.76, "error": null}
+{"id": "zh-1a-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "honestly this sprint has been ti nonle", "seconds_audio": 3.36, "seconds_wall": 0.917, "error": null}
+{"id": "es-1b-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my columbian coworker calls everyone badise", "seconds_audio": 3.12, "seconds_wall": 0.863, "error": null}
+{"id": "id-1b-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "cack could you forward me the signed contract", "seconds_audio": 2.64, "seconds_wall": 0.739, "error": null}
+{"id": "ja-1b-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "their sinnue is on the second friday of جanuary", "seconds_audio": 3.28, "seconds_wall": 0.896, "error": null}
+{"id": "ko-1b-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "there's no charge for extra panton at that place", "seconds_audio": 2.8, "seconds_wall": 0.779, "error": null}
+{"id": "zh-1b-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i كould eat ln pe every single day in sumمer", "seconds_audio": 3.44, "seconds_wall": 0.966, "error": null}
+{"id": "es-2a-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "el provedor dice que el pedido llega next week", "seconds_audio": 3.12, "seconds_wall": 0.886, "error": null}
+{"id": "id-2a-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "parapat tadi aku enggak fokus soalnya kurang slip", "seconds_audio": 4.16, "seconds_wall": 1.137, "error": null}
+{"id": "ja-2a-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "週末ずっと雨で外に出られなかったボ リング", "seconds_audio": 4.4, "seconds_wall": 1.198, "error": null}
+{"id": "ko-2a-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "이번 분기실적은 설직히 좀 뉴스 f인 ⁇ 이에요", "seconds_audio": 4.16, "seconds_wall": 1.122, "error": null}
+{"id": "zh-2a-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "完上一起去吃东li吧", "seconds_audio": 2.24, "seconds_wall": 0.64, "error": null}
+{"id": "es-2b-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "ya hize el chekin en el hotel nos vemos abajo", "seconds_audio": 2.96, "seconds_wall": 0.835, "error": null}
+{"id": "id-2b-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "kita perlu brangstorming dulu sebelum bikin konsept kampanya", "seconds_audio": 3.76, "seconds_wall": 1.023, "error": null}
+{"id": "ja-2b-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "今は理装 スが足りないんですよ", "seconds_audio": 2.56, "seconds_wall": 0.753, "error": null}
+{"id": "ko-2b-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "투자자 피츠가 갑자이 당음주로 잡혔어요", "seconds_audio": 3.2, "seconds_wall": 0.9, "error": null}
+{"id": "zh-2b-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "我们公司下周五有个奥fsde", "seconds_audio": 2.56, "seconds_wall": 0.772, "error": null}
+{"id": "es-3-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the vendor finally delivered pero la mitad venia dañada", "seconds_audio": 4.16, "seconds_wall": 1.121, "error": null}
+{"id": "id-3-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the shipman arrived this morning tapi kardusnya bahasah semua", "seconds_audio": 4.0, "seconds_wall": 1.106, "error": null}
+{"id": "ja-3-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "ネ  ひしぶりに 実家に帰るんだ", "seconds_audio": 4.0, "seconds_wall": 1.113, "error": null}
+{"id": "ko-3-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "더 미링g 란u lo 점심은 그냥 편의점에서 때웠어", "seconds_audio": 4.0, "seconds_wall": 1.099, "error": null}
+{"id": "zh-3-047", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'll be late to stand up wa hiz dinham fashawla", "seconds_audio": 3.52, "seconds_wall": 0.971, "error": null}
+{"id": "es-1a-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the vendor promised the shipment by the end of the mess", "seconds_audio": 3.12, "seconds_wall": 0.86, "error": null}
+{"id": "id-1a-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "remember to lock the office door jan lupa", "seconds_audio": 3.52, "seconds_wall": 0.962, "error": null}
+{"id": "ja-1a-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i still have to clean up my zee", "seconds_audio": 2.32, "seconds_wall": 0.671, "error": null}
+{"id": "ko-1a-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we should push them for a bigger hudin", "seconds_audio": 2.4, "seconds_wall": 0.683, "error": null}
+{"id": "zh-1a-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "send the slides to everyone in the booman", "seconds_audio": 2.56, "seconds_wall": 0.72, "error": null}
+{"id": "es-1b-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "monday is a pointe so plannd the release around it", "seconds_audio": 3.52, "seconds_wall": 0.962, "error": null}
+{"id": "id-1b-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "there's a celemetan at the new office before we move in", "seconds_audio": 3.28, "seconds_wall": 0.901, "error": null}
+{"id": "ja-1b-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my wholebit is handling the slides this time", "seconds_audio": 2.96, "seconds_wall": 0.818, "error": null}
+{"id": "ko-1b-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "bring a bottle of soldirw to the tean dinner", "seconds_audio": 2.56, "seconds_wall": 0.72, "error": null}
+{"id": "zh-1b-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "their jad young men is the best i've had outside bajing", "seconds_audio": 3.68, "seconds_wall": 1.002, "error": null}
+{"id": "es-2a-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "ya cerramos el trato con el cliente thank god", "seconds_audio": 3.68, "seconds_wall": 1.006, "error": null}
+{"id": "id-2a-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "klaen udah nunggu dari kemarin mereka mulai impatient", "seconds_audio": 4.08, "seconds_wall": 1.119, "error": null}
+{"id": "ja-2a-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "昨日ののみか楽しかったけど 今日はハングoヴ", "seconds_audio": 3.921, "seconds_wall": 1.061, "error": null}
+{"id": "ko-2a-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "그 회사랑 협상하는거 너무 익소스 ⁇ 에", "seconds_audio": 3.44, "seconds_wall": 0.947, "error": null}
+{"id": "zh-2a-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "那些合同都放在左边的d儿里", "seconds_audio": 3.04, "seconds_wall": 0.861, "error": null}
+{"id": "es-2b-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "necesito un brec llevó tres horas en llamadas", "seconds_audio": 3.6, "seconds_wall": 0.997, "error": null}
+{"id": "id-2b-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "ordernya dari kelayen naik dua kali lipat bulan ini", "seconds_audio": 3.52, "seconds_wall": 0.963, "error": null}
+{"id": "ja-2b-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "それは今回のスコ プ外です", "seconds_audio": 2.4, "seconds_wall": 0.681, "error": null}
+{"id": "ko-2b-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "매출데이터 정리에서 팀 대시보드의 올려주세요", "seconds_audio": 3.44, "seconds_wall": 0.971, "error": null}
+{"id": "zh-2b-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "我们要找几个kol推广一下", "seconds_audio": 2.56, "seconds_wall": 0.719, "error": null}
+{"id": "es-3-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we need more people ondes todos ya están agotados", "seconds_audio": 4.08, "seconds_wall": 1.104, "error": null}
+{"id": "id-3-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we should celebrate the launch gimana kalau nong krong bareng habis kerja", "seconds_audio": 4.4, "seconds_wall": 1.188, "error": null}
+{"id": "ja-3-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "zミറiン rnt lng 結局 何もきまらなかった", "seconds_audio": 4.48, "seconds_wall": 1.202, "error": null}
+{"id": "ko-3-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i were biggest clients just turnald sadan nimi omtonwanashser", "seconds_audio": 5.2, "seconds_wall": 1.404, "error": null}
+{"id": "zh-3-048", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "thestartupjstraisedaseriesa故值好像有十个意", "seconds_audio": 4.56, "seconds_wall": 1.227, "error": null}
+{"id": "es-1a-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "honestly this quarter was a total disastre", "seconds_audio": 3.36, "seconds_wall": 0.977, "error": null}
+{"id": "id-1a-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i checked the warehouse stock and everything is amon", "seconds_audio": 3.12, "seconds_wall": 0.858, "error": null}
+{"id": "ja-1a-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "let's grab lunch near the new dيmشho", "seconds_audio": 2.16, "seconds_wall": 0.649, "error": null}
+{"id": "ko-1a-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the ap crashes every time i opens herchon", "seconds_audio": 3.12, "seconds_wall": 0.897, "error": null}
+{"id": "zh-1a-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the flight is delayed i'm stuck at the teach hom", "seconds_audio": 3.04, "seconds_wall": 0.854, "error": null}
+{"id": "es-1b-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "hr says the agrinaldo goes out next week", "seconds_audio": 2.8, "seconds_wall": 0.815, "error": null}
+{"id": "id-1b-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i didn't want to saing noe of my manager i felt sunkun", "seconds_audio": 3.68, "seconds_wall": 1.018, "error": null}
+{"id": "ja-1b-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'm craving skiمin after this لong meeting", "seconds_audio": 3.28, "seconds_wall": 0.898, "error": null}
+{"id": "ko-1b-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "rainy days always make me want macully", "seconds_audio": 3.36, "seconds_wall": 0.917, "error": null}
+{"id": "zh-1b-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my parent still watchd the tru on every lunar new year", "seconds_audio": 3.44, "seconds_wall": 0.943, "error": null}
+{"id": "es-2a-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "esa propuesta nos va a salir muy expensive", "seconds_audio": 3.2, "seconds_wall": 0.879, "error": null}
+{"id": "id-2a-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "kantor baru kita deket rumah jadi tiap hari aku wak", "seconds_audio": 3.76, "seconds_wall": 1.026, "error": null}
+{"id": "ja-2a-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "その数字どう見てもサスピシャスだよね", "seconds_audio": 3.52, "seconds_wall": 0.965, "error": null}
+{"id": "ko-2a-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "출시일 ⁇  맞춘거 진짜 임플시워하다", "seconds_audio": 3.44, "seconds_wall": 0.951, "error": null}
+{"id": "zh-2a-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "我们公司的年会在后跳板", "seconds_audio": 2.48, "seconds_wall": 0.702, "error": null}
+{"id": "es-2b-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "le di laca la publicación del cliente", "seconds_audio": 2.56, "seconds_wall": 0.751, "error": null}
+{"id": "id-2b-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "target sals kita bulan ini kayaknya nggak kekafer", "seconds_audio": 3.68, "seconds_wall": 1.006, "error": null}
+{"id": "ja-2b-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "次のマイルスト ンは三月末です", "seconds_audio": 2.88, "seconds_wall": 0.799, "error": null}
+{"id": "ko-2b-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "왜의 너무 길렇으니까 tld 알만 말해줘", "seconds_audio": 3.6, "seconds_wall": 0.982, "error": null}
+{"id": "zh-2b-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "他们公司明年准备ipo", "seconds_audio": 2.4, "seconds_wall": 0.698, "error": null}
+{"id": "es-3-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the ap crash during the pitch kareta gwinsagonotienthen we", "seconds_audio": 4.4, "seconds_wall": 1.186, "error": null}
+{"id": "id-3-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "please double check the address alahmatnya saring salah", "seconds_audio": 3.68, "seconds_wall": 1.002, "error": null}
+{"id": "ja-3-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "نも好ヒ 昨のほとんど寝てないんでよね", "seconds_audio": 4.32, "seconds_wall": 1.17, "error": null}
+{"id": "ko-3-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "the deck is due friday pujinan take a my tikgale", "seconds_audio": 3.6, "seconds_wall": 0.985, "error": null}
+{"id": "zh-3-049", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i finish the slides last night 你e 看an看an n里 s要 togil", "seconds_audio": 4.0, "seconds_wall": 1.083, "error": null}
+{"id": "es-1a-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we'll go over the numbers together tranqilo", "seconds_audio": 2.88, "seconds_wall": 0.797, "error": null}
+{"id": "id-1a-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "finance finally approved the budget so everyone is snong", "seconds_audio": 4.56, "seconds_wall": 1.222, "error": null}
+{"id": "ja-1a-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "whos in charge of the kaike", "seconds_audio": 2.08, "seconds_wall": 0.61, "error": null}
+{"id": "ko-1a-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'll finish the slides after tonyok", "seconds_audio": 2.48, "seconds_wall": 0.7, "error": null}
+{"id": "zh-1a-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my screen cracked i really need a new shoads you", "seconds_audio": 3.84, "seconds_wall": 1.069, "error": null}
+{"id": "es-1b-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i'm going to that tanges to grab lunch", "seconds_audio": 2.4, "seconds_wall": 0.71, "error": null}
+{"id": "id-1b-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "ar team daes gotong royong to clean the office every friday", "seconds_audio": 3.76, "seconds_wall": 1.039, "error": null}
+{"id": "ja-1b-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my manager says geysan is part of every one's job", "seconds_audio": 4.16, "seconds_wall": 1.121, "error": null}
+{"id": "ko-1b-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my emo is flying in from ellat tomorrow", "seconds_audio": 3.04, "seconds_wall": 0.843, "error": null}
+{"id": "zh-1b-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "we're going to gioje go for the company trip", "seconds_audio": 2.64, "seconds_wall": 0.74, "error": null}
+{"id": "es-2a-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "no me gusta cómo quedó el logo está ugly", "seconds_audio": 3.36, "seconds_wall": 0.937, "error": null}
+{"id": "id-2a-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "hasil audit kemarin bikin semua orang di difisi keuangan worrid", "seconds_audio": 4.64, "seconds_wall": 1.266, "error": null}
+{"id": "ja-2a-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "無 ⁇ の説め 前然コ벤센자なかっ다", "seconds_audio": 3.76, "seconds_wall": 1.02, "error": null}
+{"id": "ko-2a-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "어제 하실끝다고 나왔는데 밖이 완전 프레징이였어", "seconds_audio": 4.4, "seconds_wall": 1.198, "error": null}
+{"id": "zh-2a-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "天气预报说下午有分dst", "seconds_audio": 3.12, "seconds_wall": 0.889, "error": null}
+{"id": "es-2b-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "milaptop se volvió a congelar en plena junta", "seconds_audio": 3.28, "seconds_wall": 0.895, "error": null}
+{"id": "id-2b-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "ruang rapatnya udah dibuking buat jam dua", "seconds_audio": 2.8, "seconds_wall": 0.799, "error": null}
+{"id": "ja-2b-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "休み明けにキャっち合っとしましょう", "seconds_audio": 2.32, "seconds_wall": 0.66, "error": null}
+{"id": "ko-2b-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "이번딸 매출데이터 좀 뽑봐주세요", "seconds_audio": 2.8, "seconds_wall": 0.81, "error": null}
+{"id": "zh-2b-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "这个胎太景了能不能往后推", "seconds_audio": 3.36, "seconds_wall": 0.917, "error": null}
+{"id": "es-3-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "my man is visiting this weekend así que voy a estar desconectada el sábado", "seconds_audio": 5.04, "seconds_wall": 1.364, "error": null}
+{"id": "id-3-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "i already paid for the hotel tinggal chari tiket pesawatnya", "seconds_audio": 4.0, "seconds_wall": 1.076, "error": null}
+{"id": "ja-3-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "ざプポsl六すご 小まかいところは後で直します", "seconds_audio": 4.24, "seconds_wall": 1.156, "error": null}
+{"id": "ko-3-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "iam so nervous about the lanch 我在常们hs都不这s", "seconds_audio": 4.8, "seconds_wall": 1.281, "error": null}
+{"id": "zh-3-050", "model": "omnilingual-ctc-300m", "source": "tts", "hint": "none", "text": "tmonthehktn奖金有五万快", "seconds_audio": 3.921, "seconds_wall": 1.082, "error": null}
