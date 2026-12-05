@@ -18,7 +18,7 @@ const store = {
 
 let tasks = null;
 let speaker = store.get("speaker", "");
-let lang = store.get("lang", "");
+let lang = new URLSearchParams(location.search).get("lang") || store.get("lang", "");
 let idx = 0;
 let done = new Set();
 let stream = null;
