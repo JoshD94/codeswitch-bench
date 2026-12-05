@@ -12,7 +12,6 @@
   "gpt-4o-transcribe",
   "gpt-transcribe",
   "grok-stt",
-  "groq-whisper-large-v3-turbo",
   "mai-transcribe-2",
   "omnilingual-ctc-300m",
   "paraformer-zh",
@@ -209,519 +208,235 @@
  },
  "items": [
   {
-   "id": "ko-1a-038",
+   "id": "ko-3-022",
    "lang": "ko",
-   "category": "1a",
-   "pass_rate": 0.619,
-   "irt_a": 3.955,
-   "irt_b": 0.167,
+   "category": "3",
+   "pass_rate": 0.65,
+   "irt_a": 3.997,
+   "irt_b": 0.014,
    "fail_labels": {
-    "phonetic": 8
-   }
-  },
-  {
-   "id": "id-1a-015",
-   "lang": "id",
-   "category": "1a",
-   "pass_rate": 0.7143,
-   "irt_a": 1.582,
-   "irt_b": -0.69,
-   "fail_labels": {
-    "phonetic": 6
-   }
-  },
-  {
-   "id": "zh-2a-030",
-   "lang": "zh",
-   "category": "2a",
-   "pass_rate": 0.8095,
-   "irt_a": 0.587,
-   "irt_b": -2.386,
-   "fail_labels": {
-    "phonetic": 4
-   }
-  },
-  {
-   "id": "ko-1a-036",
-   "lang": "ko",
-   "category": "1a",
-   "pass_rate": 0.3333,
-   "irt_a": 2.572,
-   "irt_b": 0.852,
-   "fail_labels": {
-    "phonetic": 11,
     "other": 2,
-    "dropped": 1
-   }
-  },
-  {
-   "id": "ko-3-042",
-   "lang": "ko",
-   "category": "3",
-   "pass_rate": 0.9524,
-   "irt_a": 1.754,
-   "irt_b": -2.847,
-   "fail_labels": {
-    "dropped": 1
-   }
-  },
-  {
-   "id": "es-2b-017",
-   "lang": "es",
-   "category": "2b",
-   "pass_rate": 0.8571,
-   "irt_a": 1.306,
-   "irt_b": -1.867,
-   "fail_labels": {
-    "phonetic": 2,
-    "partial": 1
-   }
-  },
-  {
-   "id": "ko-3-015",
-   "lang": "ko",
-   "category": "3",
-   "pass_rate": 0.619,
-   "irt_a": 0.891,
-   "irt_b": -0.547,
-   "fail_labels": {
     "wrong_word": 1,
-    "partial": 4,
-    "phonetic": 3
-   }
-  },
-  {
-   "id": "zh-1b-034",
-   "lang": "zh",
-   "category": "1b",
-   "pass_rate": 0.6667,
-   "irt_a": 0.6,
-   "irt_b": -1.143,
-   "fail_labels": {
-    "phonetic": 7
-   }
-  },
-  {
-   "id": "id-2a-034",
-   "lang": "id",
-   "category": "2a",
-   "pass_rate": 0.7143,
-   "irt_a": 0.485,
-   "irt_b": -1.743,
-   "fail_labels": {
-    "phonetic": 5,
-    "translated": 1
-   }
-  },
-  {
-   "id": "ja-3-033",
-   "lang": "ja",
-   "category": "3",
-   "pass_rate": 0.8095,
-   "irt_a": 1.453,
-   "irt_b": -1.384,
-   "fail_labels": {
-    "phonetic": 3,
-    "translated": 1
-   }
-  },
-  {
-   "id": "ko-1b-001",
-   "lang": "ko",
-   "category": "1b",
-   "pass_rate": 0.4762,
-   "irt_a": 2.602,
-   "irt_b": 0.451,
-   "fail_labels": {
-    "phonetic": 10,
-    "translated": 1
-   }
-  },
-  {
-   "id": "ko-2a-002",
-   "lang": "ko",
-   "category": "2a",
-   "pass_rate": 0.8571,
-   "irt_a": 0.686,
-   "irt_b": -2.595,
-   "fail_labels": {
-    "phonetic": 2,
-    "other": 1
-   }
-  },
-  {
-   "id": "zh-1b-015",
-   "lang": "zh",
-   "category": "1b",
-   "pass_rate": 0.8571,
-   "irt_a": 1.024,
-   "irt_b": -2.082,
-   "fail_labels": {
-    "other": 1,
-    "phonetic": 2
-   }
-  },
-  {
-   "id": "id-2a-014",
-   "lang": "id",
-   "category": "2a",
-   "pass_rate": 0.7619,
-   "irt_a": 1.538,
-   "irt_b": -0.995,
-   "fail_labels": {
-    "phonetic": 4,
-    "other": 1
-   }
-  },
-  {
-   "id": "ja-1a-022",
-   "lang": "ja",
-   "category": "1a",
-   "pass_rate": 0.1905,
-   "irt_a": 1.744,
-   "irt_b": 1.424,
-   "fail_labels": {
-    "phonetic": 16,
-    "translated": 1
-   }
-  },
-  {
-   "id": "id-2b-029",
-   "lang": "id",
-   "category": "2b",
-   "pass_rate": 0.9048,
-   "irt_a": 0.947,
-   "irt_b": -2.677,
-   "fail_labels": {
-    "phonetic": 2
-   }
-  },
-  {
-   "id": "id-1b-004",
-   "lang": "id",
-   "category": "1b",
-   "pass_rate": 0.8571,
-   "irt_a": 1.286,
-   "irt_b": -1.878,
-   "fail_labels": {
-    "phonetic": 3
-   }
-  },
-  {
-   "id": "ja-2b-030",
-   "lang": "ja",
-   "category": "2b",
-   "pass_rate": 0.8095,
-   "irt_a": 1.453,
-   "irt_b": -1.384,
-   "fail_labels": {
-    "wrong_word": 1,
-    "phonetic": 2,
-    "dropped": 1
-   }
-  },
-  {
-   "id": "id-1b-023",
-   "lang": "id",
-   "category": "1b",
-   "pass_rate": 0.2381,
-   "irt_a": 0.687,
-   "irt_b": 1.683,
-   "fail_labels": {
-    "phonetic": 16
-   }
-  },
-  {
-   "id": "ja-2b-031",
-   "lang": "ja",
-   "category": "2b",
-   "pass_rate": 0.8571,
-   "irt_a": 0.79,
-   "irt_b": -2.395,
-   "fail_labels": {
-    "phonetic": 3
-   }
-  },
-  {
-   "id": "id-1a-035",
-   "lang": "id",
-   "category": "1a",
-   "pass_rate": 0.8571,
-   "irt_a": 0.849,
-   "irt_b": -2.283,
-   "fail_labels": {
-    "phonetic": 3
-   }
-  },
-  {
-   "id": "ja-1b-041",
-   "lang": "ja",
-   "category": "1b",
-   "pass_rate": 0.1429,
-   "irt_a": 1.196,
-   "irt_b": 1.889,
-   "fail_labels": {
-    "phonetic": 18
-   }
-  },
-  {
-   "id": "ja-2a-015",
-   "lang": "ja",
-   "category": "2a",
-   "pass_rate": 0.9048,
-   "irt_a": 0.797,
-   "irt_b": -2.897,
-   "fail_labels": {
-    "translated": 1,
-    "phonetic": 1
-   }
-  },
-  {
-   "id": "id-3-011",
-   "lang": "id",
-   "category": "3",
-   "pass_rate": 0.8095,
-   "irt_a": 0.793,
-   "irt_b": -1.937,
-   "fail_labels": {
-    "phonetic": 3,
-    "dropped": 1
-   }
-  },
-  {
-   "id": "ko-1b-020",
-   "lang": "ko",
-   "category": "1b",
-   "pass_rate": 0.6667,
-   "irt_a": 2.934,
-   "irt_b": -0.151,
-   "fail_labels": {
-    "phonetic": 7
-   }
-  },
-  {
-   "id": "zh-1a-022",
-   "lang": "zh",
-   "category": "1a",
-   "pass_rate": 0.5714,
-   "irt_a": 0.99,
-   "irt_b": -0.214,
-   "fail_labels": {
-    "phonetic": 6,
-    "translated": 2,
-    "partial": 1
-   }
-  },
-  {
-   "id": "ja-3-035",
-   "lang": "ja",
-   "category": "3",
-   "pass_rate": 0.8571,
-   "irt_a": 1.165,
-   "irt_b": -1.978,
-   "fail_labels": {
-    "phonetic": 2,
-    "dropped": 1
-   }
-  },
-  {
-   "id": "ja-1a-001",
-   "lang": "ja",
-   "category": "1a",
-   "pass_rate": 0.1429,
-   "irt_a": 3.439,
-   "irt_b": 1.439,
-   "fail_labels": {
-    "phonetic": 13,
-    "wrong_word": 3,
-    "translated": 1,
-    "other": 1
-   }
-  },
-  {
-   "id": "ja-2a-018",
-   "lang": "ja",
-   "category": "2a",
-   "pass_rate": 0.9524,
-   "irt_a": 0.711,
-   "irt_b": -3.674,
-   "fail_labels": {
-    "translated": 1
-   }
-  },
-  {
-   "id": "zh-2b-027",
-   "lang": "zh",
-   "category": "2b",
-   "pass_rate": 0.8571,
-   "irt_a": 2.888,
-   "irt_b": -1.48,
-   "fail_labels": {
     "phonetic": 1,
-    "wrong_word": 2
+    "dropped": 1,
+    "translated": 1,
+    "partial": 1
    }
   },
   {
-   "id": "zh-2b-050",
-   "lang": "zh",
-   "category": "2b",
-   "pass_rate": 0.9048,
-   "irt_a": 2.285,
-   "irt_b": -2.185,
-   "fail_labels": {
-    "phonetic": 2
-   }
-  },
-  {
-   "id": "ko-2a-024",
-   "lang": "ko",
-   "category": "2a",
-   "pass_rate": 0.1905,
-   "irt_a": 4.0,
-   "irt_b": 1.252,
-   "fail_labels": {
-    "phonetic": 14,
-    "other": 1,
-    "translated": 2
-   }
-  },
-  {
-   "id": "ko-2b-050",
-   "lang": "ko",
-   "category": "2b",
-   "pass_rate": 0.9524,
-   "irt_a": 1.754,
-   "irt_b": -2.847,
-   "fail_labels": {
-    "dropped": 1
-   }
-  },
-  {
-   "id": "zh-2a-045",
-   "lang": "zh",
-   "category": "2a",
-   "pass_rate": 0.9048,
-   "irt_a": 1.646,
-   "irt_b": -2.245,
-   "fail_labels": {
-    "phonetic": 2
-   }
-  },
-  {
-   "id": "es-1b-050",
-   "lang": "es",
-   "category": "1b",
-   "pass_rate": 0.5238,
-   "irt_a": 1.245,
-   "irt_b": 0.098,
-   "fail_labels": {
-    "phonetic": 10
-   }
-  },
-  {
-   "id": "id-2b-049",
+   "id": "id-3-019",
    "lang": "id",
-   "category": "2b",
-   "pass_rate": 0.7619,
-   "irt_a": 0.986,
-   "irt_b": -1.353,
+   "category": "3",
+   "pass_rate": 0.75,
+   "irt_a": 1.328,
+   "irt_b": -1.042,
    "fail_labels": {
     "phonetic": 3,
     "dropped": 2
    }
   },
   {
-   "id": "zh-1a-025",
-   "lang": "zh",
-   "category": "1a",
-   "pass_rate": 0.1429,
-   "irt_a": 0.801,
-   "irt_b": 2.24,
-   "fail_labels": {
-    "dropped": 1,
-    "phonetic": 17
-   }
-  },
-  {
-   "id": "ko-2b-045",
-   "lang": "ko",
-   "category": "2b",
-   "pass_rate": 0.9524,
-   "irt_a": 1.754,
-   "irt_b": -2.847,
-   "fail_labels": {
-    "dropped": 1
-   }
-  },
-  {
-   "id": "ja-1b-005",
-   "lang": "ja",
-   "category": "1b",
-   "pass_rate": 0.9048,
-   "irt_a": 2.285,
-   "irt_b": -2.185,
-   "fail_labels": {
-    "phonetic": 2
-   }
-  },
-  {
-   "id": "id-3-050",
-   "lang": "id",
-   "category": "3",
-   "pass_rate": 0.8095,
-   "irt_a": 2.762,
-   "irt_b": -1.008,
-   "fail_labels": {
-    "phonetic": 2,
-    "translated": 1,
-    "dropped": 1
-   }
-  },
-  {
-   "id": "es-1b-012",
-   "lang": "es",
-   "category": "1b",
-   "pass_rate": 0.1905,
-   "irt_a": 4.0,
-   "irt_b": 1.252,
-   "fail_labels": {
-    "phonetic": 17
-   }
-  },
-  {
-   "id": "es-2a-012",
+   "id": "es-2a-011",
    "lang": "es",
    "category": "2a",
-   "pass_rate": 0.9048,
-   "irt_a": 0.797,
-   "irt_b": -2.897,
+   "pass_rate": 0.85,
+   "irt_a": 0.872,
+   "irt_b": -2.204,
    "fail_labels": {
-    "translated": 1,
+    "phonetic": 2,
+    "wrong_word": 1
+   }
+  },
+  {
+   "id": "ja-1b-049",
+   "lang": "ja",
+   "category": "1b",
+   "pass_rate": 0.2,
+   "irt_a": 2.248,
+   "irt_b": 1.322,
+   "fail_labels": {
+    "phonetic": 15,
+    "other": 1
+   }
+  },
+  {
+   "id": "ko-2a-038",
+   "lang": "ko",
+   "category": "2a",
+   "pass_rate": 0.85,
+   "irt_a": 0.829,
+   "irt_b": -2.264,
+   "fail_labels": {
+    "phonetic": 2,
+    "other": 1
+   }
+  },
+  {
+   "id": "zh-1b-018",
+   "lang": "zh",
+   "category": "1b",
+   "pass_rate": 0.85,
+   "irt_a": 1.234,
+   "irt_b": -1.86,
+   "fail_labels": {
+    "phonetic": 3
+   }
+  },
+  {
+   "id": "ko-3-012",
+   "lang": "ko",
+   "category": "3",
+   "pass_rate": 0.8,
+   "irt_a": 0.893,
+   "irt_b": -1.766,
+   "fail_labels": {
+    "dropped": 3,
     "phonetic": 1
    }
   },
   {
-   "id": "es-3-050",
-   "lang": "es",
-   "category": "3",
-   "pass_rate": 0.9048,
-   "irt_a": 1.608,
-   "irt_b": -2.254,
+   "id": "ko-1a-037",
+   "lang": "ko",
+   "category": "1a",
+   "pass_rate": 0.35,
+   "irt_a": 1.574,
+   "irt_b": 0.82,
    "fail_labels": {
-    "phonetic": 2
+    "translated": 7,
+    "dropped": 1,
+    "other": 2,
+    "phonetic": 3
    }
   },
   {
-   "id": "es-1a-043",
-   "lang": "es",
-   "category": "1a",
-   "pass_rate": 0.6667,
-   "irt_a": 3.995,
-   "irt_b": -0.02,
+   "id": "id-3-041",
+   "lang": "id",
+   "category": "3",
+   "pass_rate": 0.8,
+   "irt_a": 1.031,
+   "irt_b": -1.594,
    "fail_labels": {
-    "dropped": 3,
-    "phonetic": 3,
-    "other": 1
+    "dropped": 2,
+    "phonetic": 1,
+    "translated": 1
+   }
+  },
+  {
+   "id": "zh-3-001",
+   "lang": "zh",
+   "category": "3",
+   "pass_rate": 0.9,
+   "irt_a": 1.039,
+   "irt_b": -2.521,
+   "fail_labels": {
+    "phonetic": 1,
+    "translated": 1
+   }
+  },
+  {
+   "id": "ko-1b-011",
+   "lang": "ko",
+   "category": "1b",
+   "pass_rate": 0.35,
+   "irt_a": 1.285,
+   "irt_b": 0.836,
+   "fail_labels": {
+    "phonetic": 13
+   }
+  },
+  {
+   "id": "ja-2a-018",
+   "lang": "ja",
+   "category": "2a",
+   "pass_rate": 0.95,
+   "irt_a": 0.704,
+   "irt_b": -3.63,
+   "fail_labels": {
+    "translated": 1
+   }
+  },
+  {
+   "id": "id-2a-005",
+   "lang": "id",
+   "category": "2a",
+   "pass_rate": 0.6,
+   "irt_a": 1.841,
+   "irt_b": -0.088,
+   "fail_labels": {
+    "phonetic": 6,
+    "other": 1,
+    "wrong_word": 1
+   }
+  },
+  {
+   "id": "id-1b-018",
+   "lang": "id",
+   "category": "1b",
+   "pass_rate": 0.8,
+   "irt_a": 1.5,
+   "irt_b": -1.306,
+   "fail_labels": {
+    "phonetic": 4
+   }
+  },
+  {
+   "id": "ja-3-003",
+   "lang": "ja",
+   "category": "3",
+   "pass_rate": 0.75,
+   "irt_a": 0.754,
+   "irt_b": -1.568,
+   "fail_labels": {
+    "partial": 1,
+    "dropped": 2,
+    "phonetic": 1,
+    "translated": 1
+   }
+  },
+  {
+   "id": "zh-1b-001",
+   "lang": "zh",
+   "category": "1b",
+   "pass_rate": 0.65,
+   "irt_a": 1.166,
+   "irt_b": -0.54,
+   "fail_labels": {
+    "phonetic": 7
+   }
+  },
+  {
+   "id": "ko-2a-025",
+   "lang": "ko",
+   "category": "2a",
+   "pass_rate": 0.9,
+   "irt_a": 1.595,
+   "irt_b": -2.217,
+   "fail_labels": {
+    "other": 1,
+    "phonetic": 1
+   }
+  },
+  {
+   "id": "ko-1b-046",
+   "lang": "ko",
+   "category": "1b",
+   "pass_rate": 0.15,
+   "irt_a": 3.316,
+   "irt_b": 1.441,
+   "fail_labels": {
+    "phonetic": 17
+   }
+  },
+  {
+   "id": "ja-2b-002",
+   "lang": "ja",
+   "category": "2b",
+   "pass_rate": 0.85,
+   "irt_a": 0.985,
+   "irt_b": -2.085,
+   "fail_labels": {
+    "phonetic": 2,
+    "dropped": 1
    }
   },
   {
@@ -729,69 +444,364 @@
    "lang": "zh",
    "category": "3",
    "pass_rate": 1.0,
-   "irt_a": 2.0,
-   "irt_b": -3.704,
+   "irt_a": 1.994,
+   "irt_b": -3.672,
    "fail_labels": {}
+  },
+  {
+   "id": "zh-2b-046",
+   "lang": "zh",
+   "category": "2b",
+   "pass_rate": 0.75,
+   "irt_a": 1.229,
+   "irt_b": -1.101,
+   "fail_labels": {
+    "phonetic": 4,
+    "partial": 1
+   }
+  },
+  {
+   "id": "es-1b-050",
+   "lang": "es",
+   "category": "1b",
+   "pass_rate": 0.5,
+   "irt_a": 1.233,
+   "irt_b": 0.194,
+   "fail_labels": {
+    "phonetic": 10
+   }
+  },
+  {
+   "id": "zh-2a-004",
+   "lang": "zh",
+   "category": "2a",
+   "pass_rate": 0.9,
+   "irt_a": 0.897,
+   "irt_b": -2.687,
+   "fail_labels": {
+    "translated": 1,
+    "phonetic": 1
+   }
+  },
+  {
+   "id": "ja-1a-001",
+   "lang": "ja",
+   "category": "1a",
+   "pass_rate": 0.15,
+   "irt_a": 3.316,
+   "irt_b": 1.441,
+   "fail_labels": {
+    "phonetic": 12,
+    "wrong_word": 3,
+    "translated": 1,
+    "other": 1
+   }
+  },
+  {
+   "id": "es-3-005",
+   "lang": "es",
+   "category": "3",
+   "pass_rate": 0.85,
+   "irt_a": 1.054,
+   "irt_b": -1.995,
+   "fail_labels": {
+    "translated": 2,
+    "dropped": 1
+   }
+  },
+  {
+   "id": "ja-2a-020",
+   "lang": "ja",
+   "category": "2a",
+   "pass_rate": 0.85,
+   "irt_a": 0.985,
+   "irt_b": -2.085,
+   "fail_labels": {
+    "translated": 1,
+    "phonetic": 2
+   }
+  },
+  {
+   "id": "id-2a-047",
+   "lang": "id",
+   "category": "2a",
+   "pass_rate": 0.85,
+   "irt_a": 1.234,
+   "irt_b": -1.86,
+   "fail_labels": {
+    "phonetic": 3
+   }
+  },
+  {
+   "id": "es-1b-012",
+   "lang": "es",
+   "category": "1b",
+   "pass_rate": 0.2,
+   "irt_a": 4.0,
+   "irt_b": 1.247,
+   "fail_labels": {
+    "phonetic": 16
+   }
+  },
+  {
+   "id": "ko-2b-050",
+   "lang": "ko",
+   "category": "2b",
+   "pass_rate": 0.95,
+   "irt_a": 1.752,
+   "irt_b": -2.81,
+   "fail_labels": {
+    "dropped": 1
+   }
+  },
+  {
+   "id": "ja-2b-035",
+   "lang": "ja",
+   "category": "2b",
+   "pass_rate": 0.75,
+   "irt_a": 3.047,
+   "irt_b": -0.583,
+   "fail_labels": {
+    "phonetic": 3,
+    "wrong_word": 1,
+    "other": 1
+   }
+  },
+  {
+   "id": "zh-2b-045",
+   "lang": "zh",
+   "category": "2b",
+   "pass_rate": 0.95,
+   "irt_a": 1.834,
+   "irt_b": -2.796,
+   "fail_labels": {
+    "phonetic": 1
+   }
+  },
+  {
+   "id": "ja-1a-045",
+   "lang": "ja",
+   "category": "1a",
+   "pass_rate": 0.2,
+   "irt_a": 1.957,
+   "irt_b": 1.358,
+   "fail_labels": {
+    "phonetic": 10,
+    "translated": 4,
+    "other": 2
+   }
+  },
+  {
+   "id": "ko-1a-017",
+   "lang": "ko",
+   "category": "1a",
+   "pass_rate": 0.8,
+   "irt_a": 0.5,
+   "irt_b": -2.629,
+   "fail_labels": {
+    "phonetic": 4
+   }
+  },
+  {
+   "id": "es-2a-014",
+   "lang": "es",
+   "category": "2a",
+   "pass_rate": 0.85,
+   "irt_a": 0.958,
+   "irt_b": -2.091,
+   "fail_labels": {
+    "dropped": 1,
+    "phonetic": 1,
+    "translated": 1
+   }
+  },
+  {
+   "id": "ja-1b-013",
+   "lang": "ja",
+   "category": "1b",
+   "pass_rate": 0.65,
+   "irt_a": 3.997,
+   "irt_b": 0.014,
+   "fail_labels": {
+    "dropped": 1,
+    "phonetic": 6
+   }
+  },
+  {
+   "id": "ja-3-041",
+   "lang": "ja",
+   "category": "3",
+   "pass_rate": 0.75,
+   "irt_a": 0.816,
+   "irt_b": -1.48,
+   "fail_labels": {
+    "wrong_word": 1,
+    "phonetic": 2,
+    "dropped": 2
+   }
+  },
+  {
+   "id": "zh-1a-047",
+   "lang": "zh",
+   "category": "1a",
+   "pass_rate": 0.35,
+   "irt_a": 0.797,
+   "irt_b": 0.905,
+   "fail_labels": {
+    "phonetic": 11,
+    "translated": 2
+   }
+  },
+  {
+   "id": "es-2b-033",
+   "lang": "es",
+   "category": "2b",
+   "pass_rate": 0.8,
+   "irt_a": 1.218,
+   "irt_b": -1.461,
+   "fail_labels": {
+    "phonetic": 3,
+    "wrong_word": 1
+   }
+  },
+  {
+   "id": "ko-2b-045",
+   "lang": "ko",
+   "category": "2b",
+   "pass_rate": 0.95,
+   "irt_a": 1.752,
+   "irt_b": -2.81,
+   "fail_labels": {
+    "dropped": 1
+   }
+  },
+  {
+   "id": "zh-2a-013",
+   "lang": "zh",
+   "category": "2a",
+   "pass_rate": 0.85,
+   "irt_a": 0.705,
+   "irt_b": -2.471,
+   "fail_labels": {
+    "translated": 2,
+    "phonetic": 1
+   }
+  },
+  {
+   "id": "id-1a-034",
+   "lang": "id",
+   "category": "1a",
+   "pass_rate": 0.15,
+   "irt_a": 3.558,
+   "irt_b": 1.433,
+   "fail_labels": {
+    "phonetic": 17
+   }
+  },
+  {
+   "id": "id-1a-035",
+   "lang": "id",
+   "category": "1a",
+   "pass_rate": 0.85,
+   "irt_a": 0.838,
+   "irt_b": -2.235,
+   "fail_labels": {
+    "phonetic": 3
+   }
+  },
+  {
+   "id": "id-2b-037",
+   "lang": "id",
+   "category": "2b",
+   "pass_rate": 0.85,
+   "irt_a": 2.888,
+   "irt_b": -1.439,
+   "fail_labels": {
+    "phonetic": 1,
+    "other": 1,
+    "dropped": 1
+   }
+  },
+  {
+   "id": "es-1a-043",
+   "lang": "es",
+   "category": "1a",
+   "pass_rate": 0.65,
+   "irt_a": 3.997,
+   "irt_b": 0.014,
+   "fail_labels": {
+    "dropped": 3,
+    "phonetic": 3,
+    "other": 1
+   }
+  },
+  {
+   "id": "id-2b-029",
+   "lang": "id",
+   "category": "2b",
+   "pass_rate": 0.9,
+   "irt_a": 0.935,
+   "irt_b": -2.638,
+   "fail_labels": {
+    "phonetic": 2
+   }
+  },
+  {
+   "id": "zh-1a-008",
+   "lang": "zh",
+   "category": "1a",
+   "pass_rate": 0.2,
+   "irt_a": 0.672,
+   "irt_b": 1.95,
+   "fail_labels": {
+    "phonetic": 13,
+    "dropped": 3
+   }
+  },
+  {
+   "id": "id-1b-035",
+   "lang": "id",
+   "category": "1b",
+   "pass_rate": 0.95,
+   "irt_a": 1.752,
+   "irt_b": -2.81,
+   "fail_labels": {
+    "phonetic": 1
+   }
   },
   {
    "id": "es-3-046",
    "lang": "es",
    "category": "3",
-   "pass_rate": 0.8571,
+   "pass_rate": 0.85,
    "irt_a": 2.888,
-   "irt_b": -1.48,
+   "irt_b": -1.439,
    "fail_labels": {
     "partial": 1,
     "phonetic": 2
    }
   },
   {
-   "id": "zh-3-006",
-   "lang": "zh",
-   "category": "3",
-   "pass_rate": 0.619,
-   "irt_a": 0.733,
-   "irt_b": -0.655,
-   "fail_labels": {
-    "phonetic": 6,
-    "wrong_word": 1,
-    "translated": 1
-   }
-  },
-  {
-   "id": "es-2b-044",
-   "lang": "es",
-   "category": "2b",
-   "pass_rate": 0.9048,
-   "irt_a": 2.285,
-   "irt_b": -2.185,
-   "fail_labels": {
-    "phonetic": 2
-   }
-  },
-  {
-   "id": "es-1a-012",
+   "id": "es-1a-032",
    "lang": "es",
    "category": "1a",
-   "pass_rate": 0.2857,
-   "irt_a": 1.765,
-   "irt_b": 1.039,
+   "pass_rate": 0.65,
+   "irt_a": 3.997,
+   "irt_b": 0.014,
    "fail_labels": {
-    "dropped": 2,
-    "phonetic": 12,
-    "other": 1
+    "phonetic": 6,
+    "wrong_word": 1
    }
   },
   {
-   "id": "es-2a-001",
+   "id": "es-2b-036",
    "lang": "es",
-   "category": "2a",
-   "pass_rate": 0.8571,
-   "irt_a": 0.489,
-   "irt_b": -3.041,
+   "category": "2b",
+   "pass_rate": 0.95,
+   "irt_a": 1.752,
+   "irt_b": -2.81,
    "fail_labels": {
-    "wrong_word": 1,
-    "translated": 2
+    "phonetic": 1
    }
   }
  ]

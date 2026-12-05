@@ -35,7 +35,7 @@ def load():
     rows = [json.loads(l) for l in GRADED.open() if l.strip()]
     tts = [r for r in rows if r["source"] == "tts" and r["hint"] == "none"]
     cover = Counter(r["model"] for r in tts)
-    models = sorted(m for m, n in cover.items() if n >= FULL)
+    models = sorted(m for m, n in cover.items() if n >= FULL and not m.startswith("groq-"))
     tasks = {}
     for lang in LANGS:
         for l in (TASKS / f"{lang}.jsonl").open():
