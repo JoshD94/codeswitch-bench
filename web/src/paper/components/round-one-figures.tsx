@@ -13,13 +13,12 @@ type FigureProps = {
   title: string;
   caption: ReactNode;
   children: ReactNode;
-  featured?: boolean;
 };
 
-export function MeasuredFigure({ id, title, caption, children, featured = false }: FigureProps) {
+export function MeasuredFigure({ id, title, caption, children }: FigureProps) {
   return (
     <figure
-      className={`results-measured-figure${featured ? " figure-featured" : ""}`}
+      className="results-measured-figure"
       data-figure-id={id}
       aria-labelledby={`${id}-title`}
     >
@@ -66,7 +65,6 @@ export function LeaderboardFigure({ data }: { data: RoundOneData }) {
     <MeasuredFigure
       id="FIG-03"
       title="Model leaderboard"
-      featured
       caption={
         <>
           Global ranks use adjudicated pass rates on the ElevenLabs voice without a language hint.

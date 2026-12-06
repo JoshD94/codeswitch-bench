@@ -103,7 +103,7 @@ export function Shell() {
       </main>
       <footer className={cn('mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-2 border-t border-line px-4 py-4 text-[12px] text-ink-muted md:px-7', phone && 'mb-24')}>
         <span>CodeSwitch Bench · speech-to-text on code-switched speech</span>
-        <a className="hover:text-ink" href="https://github.com/JoshD94/codeswitch-bench" target="_blank" rel="noreferrer">
+        <a className="-my-2 py-2 hover:text-ink" href="https://github.com/JoshD94/codeswitch-bench" target="_blank" rel="noreferrer">
           Source on GitHub
         </a>
       </footer>

@@ -95,7 +95,7 @@ export function Examples() {
         {phone ? null : <Search value={q} onValueChange={setQ} placeholder="Search sentences" wrapperClassName="w-60" />}
         <FiltersButton />
       </PageHeader>
-      {phone ? <Search value={q} onValueChange={setQ} placeholder="Search sentences" /> : null}
+      {phone ? <Search value={q} onValueChange={setQ} placeholder="Search sentences" wrapperClassName="w-full" /> : null}
       <div className="grid items-start gap-gap md:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">
         <Card inset="nest" className="grid gap-1 md:sticky md:top-16 md:max-h-[calc(100dvh-88px)] md:overflow-y-auto">
           {!data ? (

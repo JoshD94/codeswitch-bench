@@ -105,9 +105,10 @@
     clip-path: inset(50%);
   }
 
-  :where(.paper-report) .benchmark-coverage tbody th {
+  :where(.paper-report) .benchmark-coverage tbody th:first-child {
     width: auto;
     padding-bottom: 2px;
+    overflow-wrap: normal;
   }
 
   :where(.paper-report) .benchmark-coverage td {

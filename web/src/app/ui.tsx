@@ -25,7 +25,7 @@ export function TextTabs<T extends string>({ value, onValueChange, options, ...a
           aria-checked={o.value === value}
           onClick={() => onValueChange(o.value)}
           className={cn(
-            'h-7 cursor-pointer border-b text-[12.5px] transition-colors',
+            'relative h-7 cursor-pointer border-b text-[12.5px] transition-colors after:absolute after:-inset-x-1 after:-inset-y-2 after:content-[\'\']',
             o.value === value ? 'border-ink text-ink' : 'border-transparent text-ink-muted hover:text-ink',
           )}
         >
@@ -37,7 +37,7 @@ export function TextTabs<T extends string>({ value, onValueChange, options, ...a
 }
 
 export function TileRow({ children }: { children: React.ReactNode }) {
-  return <div className="-mx-4 flex gap-gap overflow-x-auto px-4 pb-1 md:mx-0 md:flex-wrap md:overflow-visible md:px-0 md:pb-0">{children}</div>
+  return <div className="flex flex-wrap gap-gap max-md:*:grow">{children}</div>
 }
 
 export function AccessTag({ access }: { access: Access }) {
