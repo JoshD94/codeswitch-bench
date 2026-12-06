@@ -1,0 +1,12 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store
+audio/raw/
+results/tmp/
+audio/human/
+.vercel
+.env*

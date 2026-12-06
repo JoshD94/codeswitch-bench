@@ -1,0 +1,8 @@
+assemblyai-stt-3.7: 876 to run, 211 done
+gemini-3.5-transcribe: 876 to run, 622 done
+gpt-4o-transcribe: 876 to run, 889 done
+voxtral-mini-transcribe-3: 876 to run, 883 done
+assemblyai-stt-3.7: ran 876, gateway spend $0.1944
+gemini-3.5-transcribe: ran 876, gateway spend $0.2724
+gpt-4o-transcribe: ran 876, gateway spend $0.1976
+voxtral-mini-transcribe-3: ran 876, gateway spend $0.1449

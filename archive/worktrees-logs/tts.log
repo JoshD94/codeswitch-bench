@@ -1,0 +1,2 @@
+.subset-done: ok=200 fail=0 missing=0 seconds=580.1 cost=$0.2430
+.all-done: ok=1250 fail=0 missing=0 seconds=3682.5 cost=$1.5168

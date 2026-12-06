@@ -1,0 +1,10 @@
+gpt-transcribe: 878 to run, 1622 done
+deepgram-nova-3: 2 to run, 2498 done
+elevenlabs-scribe-v3: 2 to run, 2498 done
+grok-stt: 2 to run, 2498 done
+mai-transcribe-2: 2 to run, 2498 done
+gpt-transcribe: ran 878, gateway spend $0.2503
+deepgram-nova-3: ran 2, gateway spend $0.0000
+elevenlabs-scribe-v3: ran 2, gateway spend $0.0000
+grok-stt: ran 2, gateway spend $0.0002
+mai-transcribe-2: ran 2, gateway spend $0.0002

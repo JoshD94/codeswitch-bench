@@ -1,0 +1,66 @@
+import json
+from collections import defaultdict
+from pathlib import Path
+
+from build_site_data import LANGUAGES, MODELS
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "web" / "public" / "explorer-data"
+HINTS = ("none", "lang")
+
+
+def load_tasks():
+    tasks = []
+    for lang in LANGUAGES:
+        for line in (ROOT / "tasks" / f"{lang['id']}.jsonl").read_text().splitlines():
+            if line.strip():
+                tasks.append(json.loads(line))
+    return tasks
+
+
+def main():
+    tasks = load_tasks()
+    runs = defaultdict(dict)
+    seen = set()
+    for line in (ROOT / "results" / "graded.jsonl").read_text().splitlines():
+        if not line.strip():
+            continue
+        r = json.loads(line)
+        if r["source"] != "tts" or r["hint"] not in HINTS:
+            continue
+        seen.add(r["model"])
+        runs[(r["id"], r["hint"])][r["model"]] = r
+    order = [m for m in MODELS if m in seen] + sorted(seen - set(MODELS))
+    models = [{"id": m, "name": MODELS[m][0] if m in MODELS else m} for m in order]
+
+    def code(task_id, hint):
+        got = runs.get((task_id, hint), {})
+        out = []
+        for m in order:
+            r = got.get(m)
+            if r is None:
+                out.append("-")
+            else:
+                out.append(str(int(bool(r["pass_strict"])) + 2 * int(bool(r.get("pass_adjudicated")))))
+        return "".join(out)
+
+    index = []
+    chunks = defaultdict(dict)
+    for t in tasks:
+        index.append([t["id"], t["text"], [k["text"] for k in t["keys"]], code(t["id"], "none"), code(t["id"], "lang")])
+        detail = {"keys": [{"text": k["text"], "gloss": k.get("gloss"), "accept": k.get("accept", []) + k.get("accept_translit", [])} for k in t["keys"]]}
+        for hint in HINTS:
+            got = runs.get((t["id"], hint), {})
+            detail[hint] = [[got[m]["text"], got[m].get("fail_label")] if m in got else None for m in order]
+        chunks[t["lang"]][t["id"]] = detail
+
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "index.json").write_text(json.dumps({"models": models, "tasks": index}, ensure_ascii=False, separators=(",", ":")))
+    for lang, data in chunks.items():
+        (OUT / f"{lang}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    for p in sorted(OUT.glob("*.json")):
+        print(p.relative_to(ROOT), p.stat().st_size)
+
+
+if __name__ == "__main__":
+    main()
